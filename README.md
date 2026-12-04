@@ -20,8 +20,7 @@ hermes skills tap add Danil0ws/open-finance-brasil
 
 ### Claude Code
 ```bash
-npx skills add https://github.com/danil0ws/open-finance-brasil \
-  --skill security-audit
+npx skills add https://github.com/danil0ws/open-finance-brasil --skill open-finance-brasil
 ```
 
 
