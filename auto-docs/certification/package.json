@@ -1,0 +1,36 @@
+{
+  "name": "gitlab-wiki-certification-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scraper seguro e estruturado da GitLab Wiki de Certificação do Open Finance",
+  "main": "gitlab-wiki-scraper.js",
+  "bin": {
+    "scrape-wiki": "gitlab-wiki-scraper.js"
+  },
+  "scripts": {
+    "clean": "rm -rf data-simple/ && echo 'Dados removidos'",
+    "simple:work-items": "node scraper-simples.js work-items",
+    "simple:wikis": "node scraper-simples.js wikis",
+    "simple:all": "npm run simple:wikis && npm run simple:work-items",
+    "simple:work-items:debug": "DEBUG=1 node scraper-simples.js work-items",
+    "simple:wikis:debug": "DEBUG=1 node scraper-simples.js wikis"
+  },
+  "keywords": [
+    "gitlab",
+    "wiki",
+    "scraper",
+    "open-finance",
+    "certification"
+  ],
+  "author": "OPF Tools",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "@gitbeaker/node": "^35.8.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}

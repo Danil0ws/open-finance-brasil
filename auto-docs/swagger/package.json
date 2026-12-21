@@ -1,0 +1,12 @@
+{
+  "name": "swagger-2-llms",
+  "version": "1.0.0",
+  "description": "Clona o repo OpenBanking-Brasil/all-services-repo, extrai specs OpenAPI e gera llms.txt",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "js-yaml": "4.1.0"
+  }
+}

@@ -1,0 +1,8 @@
+.env
+node_modules/
+overview/
+openfinance_pages/
+
+# Saída gerada pelo downloader (mantém o .gitkeep versionado)
+openfinance_markdown/*
+!openfinance_markdown/.gitkeep

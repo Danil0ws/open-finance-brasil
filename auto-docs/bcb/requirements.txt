@@ -1,0 +1,7 @@
+# Dependências efetivamente usadas por src/convert_to_markdown.py
+# Extração/conversão de PDF
+pymupdf
+pymupdf4llm
+# Conversão de HTML -> Markdown
+beautifulsoup4
+markdownify

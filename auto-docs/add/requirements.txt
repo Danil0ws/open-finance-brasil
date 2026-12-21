@@ -1,0 +1,4 @@
+# Dependências para conversão de PDF para Markdown
+pymupdf4llm>=0.0.17
+pytesseract
+pillow

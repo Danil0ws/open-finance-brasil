@@ -1,0 +1,32 @@
+{
+  "name": "opf-tools-auto-docs",
+  "version": "1.0.0",
+  "description": "Automação de documentação Open Finance Brasil",
+  "scripts": {
+    "add": "./scripts/run-add.sh",
+    "add:python": "./scripts/run-add-python.sh",
+    "bcb": "./scripts/run-bcb.sh",
+    "bcb:python": "./scripts/run-bcb-python.sh",
+    "certification": "./scripts/run-certification.sh",
+    "certification:work-items": "./scripts/run-certification.sh work-items",
+    "certification:wikis": "./scripts/run-certification.sh wikis",
+    "swagger": "./scripts/run-swagger.sh",
+    "copy": "node scripts/run.js",
+    "generate-index": "./scripts/run-generate-index.sh",
+    "map-links": "./scripts/run-map-external-links.sh",
+    "participants": "node participants/index.js",
+    "remap-links": "./scripts/run-remap-links.sh",
+    "update-links": "./scripts/run-update-links.sh",
+    "all": "./scripts/run-all.sh",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "open-finance",
+    "documentation",
+    "automation",
+    "swagger",
+    "confluence"
+  ],
+  "author": "",
+  "license": "MIT"
+}

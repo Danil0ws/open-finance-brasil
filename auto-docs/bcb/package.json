@@ -1,0 +1,28 @@
+{
+  "name": "bcb-openfinance-scraper",
+  "version": "1.0.0",
+  "description": "Scraper para dados do BCB e Open Finance RSS feed",
+  "main": "bcb_scraper.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.9.11",
+    "@pinecone-database/pinecone": "^7.1.0",
+    "cheerio": "^1.0.0-rc.12",
+    "csv-parse": "^5.5.2",
+    "csv-stringify": "^6.4.4",
+    "xml2js": "^0.6.2"
+  },
+  "keywords": [
+    "bcb",
+    "banco-central",
+    "open-finance",
+    "scraper",
+    "csv",
+    "dataset"
+  ],
+  "author": "Você",
+  "license": "MIT"
+}

@@ -1,0 +1,31 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Node / Python
+node_modules/
+__pycache__/
+.venv/
+
+# Generated archives
+data-*.zip
+
+# Consolidated output (synced to main by GitHub Actions)
+data/*
+!data/.gitkeep
+
+# Scraper outputs (keep .gitkeep)
+bcb/files/*
+!bcb/files/.gitkeep
+bcb/markdown/*
+!bcb/markdown/.gitkeep
+certification/data-simple/*
+!certification/data-simple/.gitkeep
+swagger/all-services-repo/*
+!swagger/all-services-repo/.gitkeep
+swagger/docs/

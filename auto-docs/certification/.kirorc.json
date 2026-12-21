@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "GitLab Wiki Certification Scraper",
+    "description": "Scraper seguro e estruturado para a wiki do GitLab de Certificação do Open Finance",
+    "version": "1.0.0",
+    "author": "OPF Tools",
+    "repository": "https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/home"
+  },
+  "scripts": {
+    "start": "npm start",
+    "test": "npm run validate",
+    "build": "npm run build:index",
+    "clean": "npm run clean"
+  },
+  "documentation": {
+    "quickstart": "QUICKSTART.md",
+    "readme": "README.md",
+    "technical": "TECHNICAL.md",
+    "examples": "USAGE-EXAMPLES.md"
+  },
+  "tools": {
+    "scraper": "gitlab-wiki-scraper.js",
+    "validator": "validate-downloads.js",
+    "indexer": "build-index.js"
+  }
+}
