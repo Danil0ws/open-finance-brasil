@@ -12,7 +12,7 @@ A concessão da waiver é de competência exclusiva do Banco Central do Brasil e
 
 A instituição poderá solicitar uma waiver ao Banco Central do Brasil (BCB) quando não estiver apta a cumprir uma obrigação relacionada ao Open Finance dentro do prazo regulamentar.
 
-Conforme a [Instrução Normativa BCB nº 365/2023](data/references/Instrução_Normativa_BCB_365.md), a solicitação deverá ser acompanhada de um plano de adequação contendo a justificativa para o não cumprimento da obrigação e um cronograma com as ações e o prazo previsto para regularização.
+Conforme a [Instrução Normativa BCB nº 365/2023](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=365), a solicitação deverá ser acompanhada de um plano de adequação contendo a justificativa para o não cumprimento da obrigação e um cronograma com as ações e o prazo previsto para regularização.
 
 O BCB analisará a solicitação e poderá solicitar informações complementares antes de decidir pela concessão ou não da waiver.
 
@@ -21,8 +21,6 @@ O BCB analisará a solicitação e poderá solicitar informações complementare
 A solicitação de waiver deverá ser encaminhada ao Banco Central do Brasil (BCB) por e-mail, utilizando os seguintes destinatários:
 
 -   Para: [openfinance.desup@bcb.gov.br](mailto:openfinance.desup@bcb.gov.br)
-    
--   Com cópia: [monitoramento-fvp@openfinancebrasil.org.br](mailto:monitoramento-fvp@openfinancebrasil.org.br)
     
 
 ## **Prazos e análise**

@@ -12,6 +12,10 @@
 
 Versão inicial
 
+002
+
+Reformulação da Definição Operacional do item monitorado 2.3 (Cronograma de regularização dos tickets em aberto)
+
 # 1\. Introdução e Objetivos
 
 Orientar as instituições participantes a preencherem o Plano de Adequação, estruturando-o de forma prática, com informações objetivas, rastreáveis e verificáveis, conforme determinações da Instrução normativa BCB nº 706 de 29/01/2026, que divulga a versão 3.0 do Manual de Monitoramento do _Open Finance_.
@@ -22,13 +26,13 @@ Aplica-se às instituições participantes do _Open Finance_, que necessitam apr
 
 # 3\. Documentos de referência
 
--   [Instrução Normativa BCB nº 588, de 31/01/2025 - Manual de Serviços](data/references/Instrução_Normativa_BCB_588.md)
+-   [Instrução Normativa BCB nº 588, de 31/01/2025 - Manual de Serviços](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588)
     
--   [Instrução Normativa BCB n° 615 de 06/05/2025 - Manual de APIs do Open Finance](data/references/Instrução_Normativa_BCB_615.md) 
+-   [Instrução Normativa BCB n° 615 de 06/05/2025 - Manual de APIs do Open Finance](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=615) 
     
--   [Instrução Normativa BCB n° 637 de 13/06/2025 - Manual de Experiencia do Cliente Open Finance](data/references/Instrução_Normativa_BCB_637.md) 
+-   [Instrução Normativa BCB n° 637 de 13/06/2025 - Manual de Experiencia do Cliente Open Finance](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=637) 
     
--   [Instrução Normativa BCB n° 706 de 29/01/2026 - Manual de Monitoramento do Open Finance](data/references/Instrução_Normativa_BCB_706.md)
+-   [Instrução Normativa BCB n° 706 de 29/01/2026 - Manual de Monitoramento do Open Finance](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=706)
     
 
 # 4\. Finalidade da resposta
@@ -41,7 +45,7 @@ A resposta deve ser detalhada de forma clara e objetiva, sendo que resposta decl
 
 O Plano de Adequação deve ser elaborado para cada item monitorado apontado em desconformidade, apresentar cronograma individualizado por item (sendo que os itens podem ser consolidados em um único documento para formalização) e estar assinado pelo diretor responsável pelo compartilhamento de dados e serviços no âmbito do _Open Finance_.
 
--   **Importante:** conforme determina o [Manual de Monitoramento do Open Finance](data/references/Instrução_Normativa_BCB_706.md), o Plano de Adequação deve entrar em execução assim que for apresentado, sendo que não serão aceitos Planos com início futuro para as ações corretivas.
+-   **Importante:** conforme determina o [Manual de Monitoramento do Open Finance](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=706), o Plano de Adequação deve entrar em execução assim que for apresentado, sendo que não serão aceitos Planos com início futuro para as ações corretivas.
     
 
 # 5\. Cadeia de adequação: etapas que sustentam a resposta
@@ -490,7 +494,7 @@ Apresentação dos mecanismos implementados para prevenção de nova ocorrência
 
 **Cronograma de regularização dos tickets em aberto**
 
-Apresentação de cronograma detalhado para solução de cada ticket atrasado em aberto na data de apuração, com identificação do ticket, situação atual e data prevista de conclusão, permitindo o acompanhamento objetivo do cumprimento dos prazos assumidos.
+Apresentação do cronograma que lista cada ticket em atraso ainda em aberto na **data de elaboração do plano** (data de apuração), com o número do ticket, a situação atual e a data prevista para conclusão, de modo que o cumprimento dos prazos assumidos possa ser acompanhado de forma objetiva.
 
 **Exemplos fictícios de causas corretamente formuladas X rótulos genéricos:**
 

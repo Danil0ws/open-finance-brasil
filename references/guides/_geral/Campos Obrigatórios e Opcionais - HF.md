@@ -1,6 +1,6 @@
 # Campos Obrigatórios e Opcionais - HF
 
-v 1.01
+v 1.0.2
 
 Dica: para rolar a tabela horizontalmente, segure SHIFT e utilize o botão de rolagem do mouse.
 
@@ -38,7 +38,7 @@ Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se se
 
 clientOrgId
 
-A ser enviado vazio caso o report seja da mesma instituição que obteve o token para uso da PCM e, caso contrário, deve ser preenchido com o organisationId da instituição filha para o qual a instituição mãe está fazendo o report.
+Identificador da organização de onde a chamada foi disparada
 
 Sim
 
@@ -175,7 +175,7 @@ BROWSER
 
 serverOrgId
 
-A ser enviado vazio caso o report seja da mesma instituição que obteve o token para uso da PCM e, caso contrário, deve ser preenchido com o organasationId da instituição filha para o qual a instituição mãe está fazendo o report
+Identificador da organização para onde a chamada foi feita
 
 Sim
 
@@ -274,9 +274,7 @@ v2
 
 200
 
-^\[- /:\_.',0-9a-zA-Z\]{0,200}$
-
-[https://receptora.com.br/open-banking/landing-page](https://receptora.com.br/open-banking/landing-page)
+https://receptora.com.br/open-banking/landing-page
 
 uriAuthorizationEndpoint
 
@@ -297,9 +295,7 @@ v2
 
 200
 
-^\[- /:\_.',0-9a-zA-Z\]{0,200}$
-
-[https://auth.banco.com.br/open-banking/Auth](https://auth.banco.com.br/open-banking/Auth)
+https://auth.banco.com.br/open-banking/Auth
 
 ## Campos retornados em response
 
@@ -333,7 +329,7 @@ string <uuid>
 
 ^\[0-9a-fA-F\]{8}-\[0-9a-fA-F\]{4}-\[0-9a-fA-F\]{4}-\[0-9a-fA-F\]{4}-\[0-9a-fA-F\]{12}$
 
-uGQHwNupARo7I9E2PLJZph18a0M9y7DcUe7ITt3DqUOJd9NVjnskxf2
+9a97c2df-b261-4fc2-aa66-d1b5168397da
 
 status
 
@@ -341,7 +337,7 @@ Informa o status do registro de reporte.
 **ACCEPTED:** O status ACCEPTED indica que a validação de formato do reporte não tem erros e este será enviado para processamento.  
 **DISCARDED:** O status DISCARDED indica que o reporte enviado pelo participante foi rejeitado pela PCM. O motivo do descarte será enviado com a resposta, podendo ser por conta de um reporte inválido ou por um erro no processamento. Não é possível modificar um reporte DISCARDED, portanto o reportador deverá corrigir o registro que apresentou erro e reenviar via POST.
 
-enum <string>
+enum<string>
 
 ACCEPTED, DISCARDED
 

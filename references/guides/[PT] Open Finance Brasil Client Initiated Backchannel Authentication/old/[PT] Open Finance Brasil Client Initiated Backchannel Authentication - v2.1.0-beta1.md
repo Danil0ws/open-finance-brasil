@@ -225,7 +225,7 @@ O Servidor de Autorização CIBA:
 
 ### **6.3. Cliente confidencial**
 
-O Cliente confidencial que participa de fluxos CIBA no Open Finance Brasil deve atender aos seguintes requisitos adicionais aos estabelecidos em [OFB-FAPI-BR](data/references/guides/PT.md) e [FAPI-CIBA](https://bitbucket.org/openid/fapi/src/master/Financial_API_WD_CIBA.md).
+O Cliente confidencial que participa de fluxos CIBA no Open Finance Brasil deve atender aos seguintes requisitos adicionais aos estabelecidos em [OFB-FAPI-BR](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3) e [FAPI-CIBA](https://bitbucket.org/openid/fapi/src/master/Financial_API_WD_CIBA.md).
 
 #### 6.3.1. Escopo parametrizado (Lodging Intent)
 

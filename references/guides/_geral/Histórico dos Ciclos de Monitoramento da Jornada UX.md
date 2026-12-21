@@ -8,110 +8,161 @@
 
 **Escopo**
 
+**Ciclo 16**
+
+-   **Gestão de Vinculação de Conta (JSR)**
+    
+    -   Detentoras - PF e PJ
+        
+    -   Alçada Simples
+        
+-   **Pagamentos Agendados**
+    
+    -   Pagamentos Agendados via hybrid -flow
+        
+    -   Pagamentos Agendados via JSR
+        
+    -   Gestão de Pix Agendado
+        
+    -   Detentoras e Iniciadoras - PF
+        
+    -   Alçada simples
+        
+
+**Ciclo 15**
+
+-   Jornada de Vinculação de Conta (JSR)
+    
+    -   PF e PJ
+        
+    -   Detentoras
+        
+    -   Alçada Simples
+        
+
+**Ciclo 14**
+
+-   Jornada Básica de **Iniciação de Pagamento**, Gestão de Pagamentos Pix
+    
+    -   PJ
+        
+    -   Alçada Simples
+        
+
 **Ciclo 13**
 
 -   Jornada Básica de **Iniciação de Pagamento**, Gestão de Pagamentos Pix
     
--   PF
-    
--   Alçada Simples
-    
+    -   PF
+        
+    -   Alçada Simples
+        
 
 **Ciclo 12**
 
 -   **Compartilhamento de Dados** (Jornada de Compartilhamento de dados, Consulta e Revogação)
     
--   Segmento PF e PJ
-    
--   Alçada Simples
-    
+    -   Segmento PF e PJ
+        
+    -   Alçada Simples
+        
 
 **Ciclo 11**
 
 -   Jornadas de **Jornada sem Redirecionamento** (Vinculação de Conta, Pagamento sem Redirecionamento e Gestão de Vínculo de Conta)
     
--   Segmentos **PF**
-    
--   Alçada simples
-    
+    -   Segmentos **PF**
+        
+    -   Alçada simples
+        
 
 **Ciclo 10**
 
-Jornadas de **Transferências Inteligentes**
-
-Segmentos **PF e PJ**
-
-Alçada simples
+-   Jornadas de **Transferências Inteligentes**
+    
+-   -   Segmentos **PF e PJ**
+        
+    -   Alçada simples
+        
 
 **Ciclo 09**
 
-Homologar novas **Transmissoras de Dados** para 3 jornadas do escopo de **compartilhamentos de dados** (novo consentimento, consulta ao ambiente de gestão e revogação).
-
-**Segmento PF e PJ**
+-   Homologar novas **Transmissoras de Dados** para 3 jornadas do escopo de **compartilhamentos de dados** (novo consentimento, consulta ao ambiente de gestão e revogação).
+    
+-   -   **Segmento PF e PJ**
+        
 
 Ponto de Atenção: O saldo de vagas não ocupadas pelo escopo acima será remanejar para o Piloto de **Pix Automático**, onde seria possível homologar marcas **Detentoras** que, no plano inicial, haviam sido selecionadas para participação, mas foram despriorizadas.
 
 **Ciclo 08**
 
-Monitorar as **jornadas infelizes** para **novos consentimentos e novos pagamentos**
-
-Segmento **PJ**
-
-Alçada Simples e Múltipla (para Alçadas Múltiplas foram testadas as jornadas felizes)
+-   Monitorar as **jornadas infelizes** para **novos consentimentos e novos pagamentos**
+    
+    -   Segmento **PJ**
+        
+    -   Alçada Simples e Múltipla (para Alçadas Múltiplas foram testadas as jornadas felizes)
+        
 
 **Ciclo 07**
 
-Jornadas de **gestão do consentimento**
-
-Segmentos **PF e PJ**
+-   Jornadas de **gestão do consentimento**
+    
+    -   Segmentos **PF e PJ**
+        
 
 **Ciclo 06**
 
-Jornadas de **compartilhamento de dados**
-
-Segmentos **PF**
-
-Alçada simples e múltipla em App
+-   Jornadas de **compartilhamento de dados**
+    
+    -   Segmentos **PF**
+        
+    -   Alçada simples e múltipla em App
+        
 
 **Ciclo 05**
 
-Jornadas de **compartilhamento de dados**
-
-Segmentos **PJ**
-
-Alçada simples e múltipla em App
+-   Jornadas de **compartilhamento de dados**
+    
+    -   Segmentos **PJ**
+        
+    -   Alçada simples e múltipla em App
+        
 
 **Ciclo 04**
 
-Iniciação de **PIX imediato**
-
-Segmentos **PF e PJ**
-
-Alçada Simples e Múltipla m App
+-   Iniciação de **PIX imediato**
+    
+    -   Segmentos **PF e PJ**
+        
+    -   Alçada Simples e Múltipla m App
+        
 
 **Ciclo 03**
 
-**Gestão do Consentimento**
-
-Segmento **PF e PJ**
-
-Alçada Simples em APP
+-   **Gestão do Consentimento**
+    
+    -   Segmento **PF e PJ**
+        
+    -   Alçada Simples em APP
+        
 
 **Ciclo 02**
 
-Cenários de erro, cancelamento e estresse
-
-Segmento **PF**
-
-Alçada Simples
+-   Cenários de erro, cancelamento e estresse
+    
+    -   Segmento **PF**
+        
+    -   Alçada Simples
+        
 
 **Ciclo 01**
 
-Criação de **Novo Consentimento** e **Iniciação de Novo Pagamento**
-
-Segmento **PF e PJ**
-
-Alçada Simples e Múltipla
+-   Criação de **Novo Consentimento** e **Iniciação de Novo Pagamento**
+    
+    -   Segmento **PF e PJ**
+        
+    -   Alçada Simples e Múltipla
+        
 
 ## Ciclo 1 de Monitoramento da Jornada UX
 
@@ -1731,3 +1782,377 @@ Alçada Simples e Múltipla
 -   CAIXA
     
 -   Mercado Pago
+    
+
+## Ciclo 14 de Monitoramento da Jornada UX
+
+**Período**
+
+-   **Agosto** a **Setembro/2026**
+    
+
+**Versão do Guia de UX**
+
+-   Neste ciclo, a versão do Guia de UX utilizada como referência é a v22.00.02 de 25/06/2026
+    
+
+**Escopo**
+
+-   Jornada Básica de Iniciação de Pagamento, Gestão de Pagamentos Pix
+    
+-   PJ
+    
+-   Alçada Simples
+    
+
+**Marcas Participantes**
+
+**Marcas - Iniciadoras PJ**
+
+**Marcas - Detentoras PJ**
+
+1.BTG Empresas
+
+2.Sicredi
+
+3.PagBank
+
+4.Banco Inter Pagamentos PJ
+
+5.Sicoob
+
+6.Banco XP S.A. (XP Empresas)
+
+7.Nubank
+
+8.Banco do Brasil
+
+9.Itaú Empresas
+
+10.Bradesco Pessoa Jurídica
+
+11.Banco Santander Pessoa Jurídica
+
+12.PicPay Negócios
+
+13.CAIXA
+
+14.Mercado Pago
+
+1.BTG Empresas
+
+2.Sicredi
+
+3.PagBank
+
+4.Banco Inter Pagamentos PJ
+
+5.Sicoob
+
+6.Banco XP S.A. (XP Empresas)
+
+7.Nubank
+
+8.Banco do Brasil
+
+9.Itaú Empresas
+
+10.Bradesco Pessoa Jurídica
+
+11.Banco Santander Pessoa Jurídica
+
+12.C6 Bank
+
+13.PicPay Negócios
+
+14.CAIXA
+
+15.Mercado Pago
+
+## Ciclo 15 de Monitoramento da Jornada UX
+
+**Período**
+
+-   **Outubro/2026**
+    
+
+**Versão do Guia de UX**
+
+-   Neste ciclo, a versão do Guia de UX utilizada como referência é a **v.23.00.00** publicado em **27/08/2026**
+    
+
+**Escopo**
+
+-   Vinculação de Conta (JSR)
+    
+-   PF e PJ
+    
+-   Detentoras
+    
+-   Alçada Simples
+    
+
+**Marcas Participantes**
+
+**Marcas - Detentoras PF**
+
+**Marcas - Detentoras PJ**
+
+1.  Banco do Brasil
+    
+2.  Banco Inter  PF
+    
+3.  Banco PAN
+    
+4.  Banco Santander Pessoa Física
+    
+5.  Banco XP SA
+    
+6.  banco Digio
+    
+7.  Bradesco Pessoa Física
+    
+8.  Banco Bmg S.A
+    
+9.  BTG Banking
+    
+10.  C6 Bank
+     
+11.  CAIXA
+     
+12.  Itaú
+     
+13.  Mercado Pago
+     
+14.  Neon
+     
+15.  Nubank
+     
+16.  PagBank
+     
+17.  PicPay
+     
+18.  Sicoob
+     
+19.  Sicredi
+     
+
+1.  BTG Empresas
+    
+2.  Sicredi
+    
+3.  PagBank
+    
+4.  Banco Inter PJ
+    
+5.  Banco Bmg S.A
+    
+6.  Sicoob
+    
+7.  Banco XP S.A. (XP Empresas)
+    
+8.  Nubank
+    
+9.  Banco do Brasil
+    
+10.  Itaú Emps
+     
+11.  Bradesco Pessoa Jurídica
+     
+12.  C6 Bank
+     
+13.  Banco Santander Pessoa Jurídica
+     
+14.  PicPay Negócios
+     
+15.  CAIXA
+     
+16.  Mercado Pago
+     
+
+## Ciclo 16 de Monitoramento da Jornada UX
+
+**Período**
+
+-   **Novembro/2026**
+    
+
+**Versão do Guia de UX**
+
+-   v25.00.00
+    
+    Publicada em 08/10/2026
+    
+
+**Escopo**
+
+-   **01 | Gestão de Vinculação de Conta (JSR)**
+    
+    Detentoras - PF e PJ
+    
+    **02 | Pagamentos Agendados**
+    
+    -   -   Pagamentos Agendados via hybrid -flow
+            
+        -   Pagamentos Agendados via JSR
+            
+        -   Gestão de Pix Agendado
+            
+    
+    Detentoras e Iniciadoras - PF
+    
+
+**Marcas Participantes**
+
+Instituições participantes do 16º Ciclo de Monitoramento da Jornada UX
+
+01 | **Gestão de Vinculação de Conta (JSR)**
+
+**DETENTORAS PF**
+
+**19 -** Marcas participantes
+
+**DETENTORAS PJ**
+
+**16 -** Marcas participantes
+
+1.  Banco do Brasil
+    
+2.  Banco Inter  PF
+    
+3.  Banco PAN
+    
+4.  Banco Santander Pessoa Física
+    
+5.  Banco XP SA
+    
+6.  banco Digio
+    
+7.  Bradesco Pessoa Física
+    
+8.  Banco Bmg S.A
+    
+9.  BTG Banking
+    
+10.  C6 Bank
+     
+11.  CAIXA
+     
+12.  Itaú
+     
+13.  Mercado Pago
+     
+14.  Neon
+     
+15.  Nubank
+     
+16.  PagBank
+     
+17.  PicPay
+     
+18.  Sicoob
+     
+19.  Sicredi
+     
+
+1.  Banco do Brasil
+    
+2.  Banco Inter PJ
+    
+3.  Banco Santander Pessoa Jurídica
+    
+4.  Banco XP S.A. (XP Empresas)
+    
+5.  Bradesco Pessoa Jurídica
+    
+6.  Banco Bmg S.A
+    
+7.  BTG Empresas
+    
+8.  C6 Bank
+    
+9.  CAIXA
+    
+10.  Itaú Emps
+     
+11.  Mercado Pago
+     
+12.  Nubank
+     
+13.  PagBank
+     
+14.  PicPay Negócios
+     
+15.  Sicoob
+     
+16.  Sicredi
+     
+
+02 | **Pagamentos Agendados**
+
+**INICIADORAS PF**
+
+**10 -** Marcas participantes
+
+**DETENTORAS PF**
+
+**19 -** Marcas participantes
+
+1.  Banco Santander PF
+    
+2.  Bradesco PF
+    
+3.  Mercado Pago
+    
+4.  PicPay
+    
+5.  Belvo
+    
+6.  Celcoin
+    
+7.  Cumbuca
+    
+8.  Google
+    
+9.  Iniciador
+    
+10.  Lina
+     
+
+1.  Banco do Brasil
+    
+2.  Banco Inter  PF
+    
+3.  Banco PAN
+    
+4.  Banco Santander Pessoa Física
+    
+5.  Banco XP SA
+    
+6.  banco Digio
+    
+7.  Bradesco Pessoa Física
+    
+8.  Banco Bmg S.A
+    
+9.  BTG Banking
+    
+10.  C6 Bank
+     
+11.  CAIXA
+     
+12.  Itaú
+     
+13.  Mercado Pago
+     
+14.  Neon
+     
+15.  Nubank
+     
+16.  PagBank
+     
+17.  PicPay
+     
+18.  Sicoob
+     
+19.  Sicredi

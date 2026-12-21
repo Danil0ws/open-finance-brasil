@@ -1,10 +1,10 @@
 # SLA de Envio - Estados de Pagamento - SV
 
-v 1.00
+v 1.0.2
 
 ## **Objetivo**   
 
-Apontar os casos em que o envio dos reportes pelas organizações não ocorreu dentro do SLA de D+1 até às 8:00.
+Apontar os casos em que o envio dos reportes pelas organizações não ocorreu dentro do SLA de D+1 até às 08:00 (horário de Brasília, equivalente a 11:00 UTC).
 
 ## **Escopo**   
 
@@ -22,37 +22,45 @@ Em uma interação, a parte que solicita os dados é chamada de _client_, ao pas
 
 Diariamente são apurados os reportes que não cumpriram o SLA de envio da seguinte forma:
 
-1.  Contam-se todos os reportes de uma determinada referência, enviados pela organização que foram recebidos pela PCM após D+1 às 08:00 (GMT)
+1.  Contam-se todos os reportes de uma determinada referência, enviados pela organização que foram recebidos pela PCM após D+1 às 08:00 (horário de Brasília, equivalente a 11:00 UTC)
     
 
 Em um exemplo prático:
 
 -   Apuração em 03/08/2025 para o Banco X
     
--   Quantidade de reportes de 01/08/2025 enviados pelo Banco X após 02/08/2025 às 08:00 = 2
+-   Quantidade de reportes de 01/08/2025 enviados pelo Banco X após 02/08/2025 às 08:00 (horário de Brasília) = 2
     
 -   Neste exemplo, o Banco X receberá um ticket de não cumprimento do SLA
     
 
 ## **Pontos importantes**
 
--   Diferentemente do cálculo de SLA de 95% até D+1 08:00, não existe pareamento para reportes de Estado de Pagamento e, por consequência, não existem reportes “faltantes” na visão de contraparte. 
+-   Todos os prazos de SLA usam o horário de Brasília (UTC-3). 08:00 em Brasília equivale a 11:00 UTC.
     
--   Não existe um percentual mínimo, envio recebimento de reporte fora do SLA de D+1 08:00 provoca a emissão de ticket.
+-   Diferentemente do cálculo de SLA de 95% até D+1 08:00 (horário de Brasília, equivalente a 11:00 UTC), não existe pareamento para reportes de Estado de Pagamento e, por consequência, não existem reportes “faltantes” na visão de contraparte. 
+    
+-   Não existe um percentual mínimo, envio recebimento de reporte fora do SLA de D+1 às 08:00 (horário de Brasília, equivalente a 11:00 UTC) provoca a emissão de ticket.
+    
+-   A apuração ocorre em D+2 e considera os reportes recebidos pela PCM até aquele momento. Reportes recebidos depois não entram no ticket da referência.
     
 
 ## **Arquivo de evidências**
 
 Todo ticket aberto possui anexado um arquivo de evidências, onde são listados até 5 reportId para cada caso encontrado por dia, para facilitar a investigação das causas pelas organizações.
 
-**Campos do arquivo de evidências**  
+ Nome do arquivo: `[paymentstatus]-sla - <organização> - <dd-mm-aaaa>.csv`
 
--   oragnisation\_id: id da organização reportadora do reporte
+**Campos do arquivo de evidências**
+
+-   orgid: id da organização reportadora do reporte
     
--   name: nome da organização reportadora do reporte
+-   organisationname: nome da organização reportadora do reporte
+    
+-   parent\_orgid: id da organização-mãe (conglomerado)
     
 -   data\_ref: data de referência do reporte (eventDateTime)
     
--   qtd\_reportes\_fora\_sla: quantidade de reportes enviados fora do SLA de D+1 08:00
+-   qtd\_reportes\_fora\_sla: quantidade de reportes enviados fora do SLA de D+1 às 08:00 (horário de Brasília, equivalente a 11:00 UTC)
     
--   evidencias\_reports: reportId de exemplo
+-   evidencias\_reports: até 5 reportId de exemplo

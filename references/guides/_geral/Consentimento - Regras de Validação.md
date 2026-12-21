@@ -1,6 +1,6 @@
 # Consentimento - Regras de Validação
 
-v 1.04
+v 1.0.8
 
 **Objetivo desta página**
 
@@ -15,6 +15,8 @@ Demonstrar funcionalmente as regras de validação de qualidade de campos básic
 
 Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se selecionar o conteúdo da página com CTRL+A, copiar e colar no Excel.
 
+**IMPORTANTE: as regras destacadas em verde são válidas apenas durante o período de adequação à próxima release.**
+
 # **Dados Cadastrais e Transacionais**
 
 ### Consentimento
@@ -22,6 +24,26 @@ Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se se
 **Campo**
 
 **Regra**
+
+authorisationFlowIntent
+
+**SE**
+
+-   Role = CLIENT
+    
+-   **E** endpoint = %consents/v_x_/consents
+    
+-   **E** método = POST
+    
+
+**ENTÃO**
+
+-   Se authorisationFlowIntent for nulo, retorna Nulo
+    
+-   Se authorisationFlowIntent for vazio, retorna Vazio
+    
+-   SeauthorisationFlowIntent não for HYBRID\_FLOW ou CIBA, retorna Inválido
+    
 
 companyProfileInfo
 
@@ -31,8 +53,8 @@ companyProfileInfo
     
 -   **E** personType = PJ ou PESSOA\_JURIDICA
     
-    -   **E** endpoint = %consents/v_X_/consents
-        
+-   **E** endpoint = %consents/v_x_/consents
+    
 -   **E** método = POST
     
 
@@ -85,6 +107,26 @@ dropReason
 -   Se o dropReason não for CREDENTIAL\_UNAVAILABLE, NONE, NO\_CREDENTIAL, NO\_AUTHORITY ou NO\_AUTHORITY\_PERSON\_MISMATCH retorna Invalido
     
 
+expirationDateTime
+
+**SE**
+
+-   Role = CLIENT
+    
+-   **E** endpoint = %/consents/v_x_/consents/%
+    
+-   **E** método = POST ou GET
+    
+-   **E** statusCode não for 4xx e 5xx
+    
+
+**ENTÃO**
+
+-   Se o expirationDateTime for nulo, retorna Nulo
+    
+-   Se o expirationDateTime for vazio, retorna Vazio
+    
+
 journeyIsLinked
 
 **SE**
@@ -102,7 +144,7 @@ journeyIsLinked
     
 -   Se o journeyIsLinked for vazio, retorna Vazio
     
--   Se o journeyIsLinked não for TRUE ou FALSE, retorna Invalido
+-   Se o journeyIsLinked não for TRUE, FALSE, true ou false, retorna Invalido
     
 
 personType
@@ -123,6 +165,54 @@ personType
 -   Se o personType for vazio, retorna Vazio
     
 -   Se o personType não for PF, PJ, PESSOA\_NATURAL ou PESSOA\_JURIDICA, retorna Invalido
+    
+
+rejectedBy
+
+**SE**
+
+-   Role = CLIENT
+    
+-   **E** endpoint = %/consents/v_x_/consents/%
+    
+-   **E** método = GET
+    
+-   **E** statusCode não for 4xx e 5xx
+    
+-   **E** status = REJECTED
+    
+
+**ENTÃO**
+
+-   Se o rejectedBy for nulo, retorna Nulo
+    
+-   Se o rejectedBy for vazio, retorna Vazio
+    
+-   Se o rejectedBy não for USER, ASPSP ou TPP, retorna Invalido
+    
+
+rejectionReasonCode
+
+**SE**
+
+-   Role = CLIENT
+    
+-   **E** endpoint = %/consents/v_x_/consents/%
+    
+-   **E** método = GET
+    
+-   **E** statusCode não for 4xx e 5xx
+    
+-   **E** status = REJECTED
+    
+
+**ENTÃO**
+
+-   Se o rejectionReasonCode for nulo, retorna Nulo
+    
+-   Se o rejectionReasonCode for vazio, retorna Vazio
+    
+-   Se o rejectionReasonCode não for CONSENT\_EXPIRED, CUSTOMER\_MANUALLY\_REJECTED, CUSTOMER\_MANUALLY\_REVOKED, CONSENT\_MAX\_DATE\_REACHED, CONSENT\_TECHNICAL\_ISSUE, INTERNAL\_SECURITY\_REASON ou CONSENT\_MISSING\_INFORMATION, retorna Invalido
     
 
 status

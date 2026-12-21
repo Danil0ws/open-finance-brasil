@@ -134,7 +134,7 @@ As informações contidas neste item têm como objetivo ajudar o usuário a comp
 
 Em “**Controles**”:
 
-![Controles.png](images/Controles.png)
+![Controles.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699779/download)
 
 **Campos**
 
@@ -160,11 +160,11 @@ Em “**Desconformidade mensal**” é apresentado o resultado consolidado da ap
 
 O painel é interativo. Por exemplo, ao clicar na célula “**NÃO CONFORME**” do conglomerado ou da organização, serão exibidos os detalhamentos do mês de apuração. Além disso, é possível maximizar a visualização do painel e exportar os dados para CSV ou Excel.
 
-![painel 2.png](images/painel%202.png)
+![painel 2.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699785/download)
 
 Nos detalhes do mês de apuração:
 
-![image-20250325-133054.png](images/image-20250325-133054.png)
+![image-20250325-133054.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699791/download)
 
 **Campos**
 
@@ -204,7 +204,7 @@ não conforme (P95>SLA\*1,2)
 
 No detalhamento, é possível visualizar:
 
-![detalhamento 2.png](images/detalhamento%202.png)
+![detalhamento 2.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699797/download)
 
 **Campos**
 
@@ -242,7 +242,7 @@ não conforme (P95 > SLA\*1,2)
 
 **Importante**: para que o detalhamento seja exibido, deve-se sempre clicar na célula “NÃO CONFORME”.
 
-![detalhamento 3.png](images/detalhamento%203.png)
+![detalhamento 3.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699803/download)
 
 **Campos**
 

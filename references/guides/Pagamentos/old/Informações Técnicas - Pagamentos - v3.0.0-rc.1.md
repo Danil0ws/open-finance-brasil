@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/payments-3.0.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/payments/?urls.primaryName=3.0.0-rc.1)
 
 ## **Especificação em OAS 3.0**
 

@@ -30,7 +30,7 @@ Tags: [CNPJ (CNPJ Number)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContracts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContracts_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_loans_contract_list.csv)
 
@@ -61,7 +61,7 @@ Tags: [CNPJ (CNPJ Number)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_loans_contract.csv)
 
@@ -91,7 +91,7 @@ Tags: [Empréstimo (Loan)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractIdWarranties_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractIdWarranties_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_loans_warranties.csv)
 
@@ -121,7 +121,7 @@ Tags: [Empréstimo (Loan)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractIdPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractIdPayments_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_loans_payments.csv)
 
@@ -151,6 +151,6 @@ Tags: [Empréstimo (Loan)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractIdScheduledInstalments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractIdScheduledInstalments_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_loans_scheduled_instalments.csv)

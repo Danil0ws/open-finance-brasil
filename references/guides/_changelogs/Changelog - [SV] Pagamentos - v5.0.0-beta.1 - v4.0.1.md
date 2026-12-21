@@ -46,7 +46,7 @@ de conta devem estar assinados. Para o processo de assinatura destes \`payloads\
   
 \[\[EN\] Padrão de Certificados Open Finance Brasil 2.1\](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82084176/EN+Padr+o+de+Certificados+Open+Finance+Brasil+2.1%20%E2%80%8B)
 
--   Como assinar o payload JWS: \[Como Assinar o Payload\](data/references/guides/Como.md)
+-   Como assinar o payload JWS: \[Como Assinar o Payload\](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/180061175/Como+Assinar+o+Payload+-+v3.0.0+-+Pagamentos)
     
 
 \## Controle de acesso
@@ -278,7 +278,7 @@ de conta devem estar assinados. Para o processo de assinatura destes \`payloads\
   
 \[\[EN\] Padrão de Certificados Open Finance Brasil 2.1\](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82084176/EN+Padr+o+de+Certificados+Open+Finance+Brasil+2.1%20%E2%80%8B)
 
--   Como assinar o payload JWS: \[Como Assinar o Payload\](data/references/guides/Como.md)
+-   Como assinar o payload JWS: \[Como Assinar o Payload\](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/180061175/Como+Assinar+o+Payload+-+v3.0.0+-+Pagamentos)
     
 
 \## Controle de acesso

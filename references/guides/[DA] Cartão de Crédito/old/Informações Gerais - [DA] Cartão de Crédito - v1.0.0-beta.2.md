@@ -27,6 +27,6 @@ Referente a cartão de crédito. Instrumento de pagamento que possibilita a aqui
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados pessoa natural](data/references/openapi/dictionary-getPersonalCreditCards_v1.md)
+[Fazer download do dicionário de dados pessoa natural](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalCreditCards_v1.csv)
 
-[Fazer download do dicionário de dados pessoa jurídica](data/references/openapi/dictionary-getBusinessCreditCards_v1.md)
+[Fazer download do dicionário de dados pessoa jurídica](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessCreditCards_v1.csv)

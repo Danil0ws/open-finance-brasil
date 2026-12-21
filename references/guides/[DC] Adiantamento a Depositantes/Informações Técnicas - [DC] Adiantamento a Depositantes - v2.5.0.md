@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/unarranged-accounts-overdraft-2.5.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/unarranged-accounts-overdraft/?urls.primaryName=2.5.0)
 
 ## **Especificação em OAS 3.0**
 

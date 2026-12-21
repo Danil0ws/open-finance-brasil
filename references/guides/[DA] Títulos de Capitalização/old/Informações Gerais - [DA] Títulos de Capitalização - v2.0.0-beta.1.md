@@ -26,7 +26,7 @@ A estrutura base do endpoint disponibilizado nesta API é visualizada na Figura 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-capitalizationBondsGetProducts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/capitalizationBondsGetProducts_v2.csv)
 
 ## **DE-PARA de campos**
 

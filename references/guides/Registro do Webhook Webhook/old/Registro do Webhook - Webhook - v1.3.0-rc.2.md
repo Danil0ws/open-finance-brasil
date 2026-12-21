@@ -26,7 +26,7 @@ As **detentoras** de conta e transmissoras de dados devem **sincronizar** o seu 
 
 **Para mais detalhes sobre consultas e regras de validações,consultar a página do Dynamic Client Registration no Portal do Desenvolvedor.**
 
-[https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82215063/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3#7.1.-Servidor-de-Autoriza%C3%A7%C3%A3o](data/references/guides/PT.md)
+[https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82215063/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3#7.1.-Servidor-de-Autoriza%C3%A7%C3%A3o](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82215063/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3#7.1.-Servidor-de-Autoriza%C3%A7%C3%A3o)
 
 -   _Itens 18 e 19._
     

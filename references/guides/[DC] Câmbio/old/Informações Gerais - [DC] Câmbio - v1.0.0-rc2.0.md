@@ -28,7 +28,7 @@ Obtém a lista de operações de Câmbio mantidas pelo cliente na instituição 
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-exchangesGetOperations_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/exchangesGetOperations_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_exchangesGetOperations_v1.csv)
 
@@ -56,7 +56,7 @@ Obtém os dados da operação de Câmbio identificada por operationId.
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-exchangesGetOperationsOperationId_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/exchangesGetOperationsOperationId_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_exchangesGetOperationsOperationId_v1.csv)
 
@@ -84,6 +84,6 @@ Obtém os dados dos eventos da operação de Câmbio identificada por operationI
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-exchangesGetOperationsOperationIdEvents_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/exchangesGetOperationsOperationIdEvents_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_exchangesGetOperationsOperationIdEvents_v1.csv)

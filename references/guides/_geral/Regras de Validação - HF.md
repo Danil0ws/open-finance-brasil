@@ -1,6 +1,6 @@
 # Regras de Validação - HF
 
-v 1.01
+v 1.0.2
 
 **Objetivo desta página**
 
@@ -154,4 +154,32 @@ type
     
 -   Para o endpoint /server/redirect-to-client, se o type não for AUTHORISED ou REJECTED, retorna Invalido
     
--   Para o endpoint /server/reidrect-target, se o type não for AWAITING\_HANDOFF, AWAITING\_USER\_AUTH ou AWAITING\_REDIRECT\_TO\_APP, retorna Invalido
+-   Para o endpoint /server/redirect-target, se o type não for AWAITING\_HANDOFF, AWAITING\_USER\_AUTH ou AWAITING\_REDIRECT\_TO\_APP, retorna Invalido
+    
+
+uri\_callback
+
+**SE**
+
+-   Endpoint = %/server/redirect-to-client
+    
+
+**ENTÃO**
+
+-   Se o uri\_callback for nulo, retorna Nulo
+    
+-   Se o uri\_callback for vazio, retorna Vazio
+    
+
+uriAuthorizationEndpoint
+
+**SE**
+
+-   Endpoint = %/client/redirect-to-server ou %/server/redirect-target
+    
+
+**ENTÃO**
+
+-   Se o uriAuthorizationEndpoint for nulo, retorna Nulo
+    
+-   Se o uriAuthorizationEndpoint for vazio, retorna Vazio

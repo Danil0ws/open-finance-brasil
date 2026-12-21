@@ -2,7 +2,7 @@
 
 ### Informação Técnica
 
-[Abrir informação técnica](data/references/openapi/common-1.0.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/common/?urls.primaryName=1.0.0-rc5.2)
 
 ### Especificação em OAS 3.0
 

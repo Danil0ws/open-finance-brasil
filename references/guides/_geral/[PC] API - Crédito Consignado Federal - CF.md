@@ -10,7 +10,17 @@ O **Crédito Consignado Federal** é uma modalidade de empréstimo pessoal desti
 
 Essa forma de crédito é considerada uma das mais seguras e acessíveis do mercado, tanto para o cliente quanto para as instituições financeiras, porque o **risco de inadimplência é reduzido**, já que o pagamento das parcelas é descontado na origem da renda.
 
-## 2\. Cronograma
+## 2\. Cronograma - Suspenso\*
+
+panel\_c1
+
+[Informa 901](https://us5.campaign-archive.com/?u=49f5ff8910ce85bdb1d9a7864&id=64fe5957ab):
+
+Conforme cronograma anteriormente divulgado no **Informa #812**, a implementação da _Portabilidade de Crédito — Consignado para Servidor Público Federal_ seguia datas aprovadas, conforme governança.
+
+Considerando as discussões realizadas e os pleitos apresentados por entidades participantes do Open Finance, optou-se por **suspender o cronograma atualmente vigente.** A decisão visa viabilizar a construção da integração entre a jornada do Open Finance e a jornada da **averbadora** para gestão da margem consignável.
+
+O cronograma do Consignado Federal será **retomado oportunamente**, conforme diretrizes a serem estabelecidas pelo Banco Central do Brasil.
 
 ![image-20251107-124211.png](images/image-20251107-124211.png)
 

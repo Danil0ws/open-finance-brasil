@@ -12,7 +12,7 @@ A API Credit-cards-accounts viabiliza o compartilhamento dos dados de conta pós
 
 Método para obter a lista de contas de pagamento pós-paga mantidas pelo cliente na instituição transmissora e para as quais ele tenha fornecido consentimento
 
-Tags: [Bandeira (Credit Card Network)](data/references/guides/Gloss.md)), [Cartão Múltiplo (Multiple CreditCard)](data/references/guides/Gloss.md)), [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)) e [Conta de pagamento pós-paga (Credit Card)](data/references/guides/Gloss.md)).
+Tags: [Bandeira (Credit Card Network)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Bandeira-\(Credit-Card-Network\)), [Cartão Múltiplo (Multiple CreditCard)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Cart%C3%A3o-M%C3%BAltiplo-\(Multiple-CreditCard\)), [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -32,7 +32,7 @@ Tags: [Bandeira (Credit Card Network)](data/references/guides/Gloss.md)), [Cart�
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccounts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccounts_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccounts_v2.csv)
 
@@ -42,7 +42,7 @@ Tags: [Bandeira (Credit Card Network)](data/references/guides/Gloss.md)), [Cart�
 
 Obtém dados relativos ao conjunto de informações referentes à identificação da conta de pagamento pós-paga
 
-Tags: [Bandeira (Credit Card Network)](data/references/guides/Gloss.md)), [Cartão Múltiplo (Multiple CreditCard)](data/references/guides/Gloss.md)), [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)) e [Conta de pagamento pós-paga (Credit Card)](data/references/guides/Gloss.md)).
+Tags: [Bandeira (Credit Card Network)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Bandeira-\(Credit-Card-Network\)), [Cartão Múltiplo (Multiple CreditCard)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Cart%C3%A3o-M%C3%BAltiplo-\(Multiple-CreditCard\)), [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)).
 
 Visão de alto de nível das estruturas de dados
 
@@ -62,7 +62,7 @@ Visão de alto de nível das estruturas de dados
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccountsCreditCardAccountId_v2.csv)
 
@@ -73,7 +73,7 @@ Visão de alto de nível das estruturas de dados
 
 Obtém dados dos limites: de Crédito Total e por Modalidade de Crédito relativos à conta de pagamento pós-paga.
 
-Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Empréstimo Cartão Consignado (Payroll Loan)](data/references/guides/Gloss.md)) e [Limite Flexível (Flexible Limit)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Empréstimo Cartão Consignado (Payroll Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-Cart%C3%A3o-Consignado-\(Payroll-Loan\)) e [Limite Flexível (Flexible Limit)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Limite-Flex%C3%ADvel-\(Flexible-Limit\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -93,7 +93,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdLimits_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdLimits_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccountsCreditCardAccountIdLimits_v2.csv)
 
@@ -103,7 +103,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 Obtém dados das transações relativas à conta de pagamento pós-paga.
 
-Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Crédito Rotativo (Overdraft)](data/references/guides/Gloss.md)) e [MCC (Merchant Category Code)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Crédito Rotativo (Overdraft)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Cr%C3%A9dito-Rotativo-\(Overdraft\)) e [MCC (Merchant Category Code)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#MCC-\(Merchant-Category-Code\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -123,7 +123,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccountsCreditCardAccountIdTransactions_v2.csv)
 
@@ -133,7 +133,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 Obtém dados das transações relativas à conta de pagamento pós-paga.
 
-Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Crédito Rotativo (Overdraft)](data/references/guides/Gloss.md)) e [MCC (Merchant Category Code)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Crédito Rotativo (Overdraft)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Cr%C3%A9dito-Rotativo-\(Overdraft\)) e [MCC (Merchant Category Code)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#MCC-\(Merchant-Category-Code\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -153,7 +153,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdTransactionsCurrent_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdTransactionsCurrent_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccountsCreditCardAccountIdTransactionsCurrent_v2.csv)
 
@@ -164,7 +164,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 Obtém dados referentes à fatura da conta de pagamento pós-paga.
 
-Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Crédito Rotativo (Overdraft)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Cr%C3%A9dito-Rotativo-\(Overdraft\)) e [Fatura (Bill)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)) e [Conta de pagamento pós-paga (Credit Card)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Conta-de-Pagamento-P%C3%B3s-paga-\(Credit-Card\)), [Crédito Rotativo (Overdraft)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Cr%C3%A9dito-Rotativo-\(Overdraft\)) e [Fatura (Bill)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Fatura-\(Bill\)).
 
 Visão de alto de nível das estruturas de dados
 
@@ -184,7 +184,7 @@ DER - Diagramas de Entidade e Relacionamento
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdBills_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdBills_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccountsCreditCardAccountIdBills_v2.csv)
 
@@ -214,6 +214,6 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.csv)

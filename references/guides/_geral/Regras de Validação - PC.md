@@ -1,6 +1,6 @@
 # Regras de Validação - PC
 
-v 1.04
+v 1.0.4
 
 **Objetivo desta página**
 
@@ -29,7 +29,7 @@ clientSSId
     
 -   **E** método = POST, GET ou PATCH
     
--   **E** endpoint = %/credit-portability/v_x_/portabilities%
+-   **E** endpoint = %/credit-portability/v_x_/portabilities% ou %/credit-portability/v_x_/credit-operations/{contractId}/portability-eligibility
     
 
 **ENTÃO**
@@ -47,7 +47,7 @@ consentId
 
 -   Método = POST
     
--   **E** endpoint = %/credit-portability/v_x_/portabilities ou %/credit-portability/v_x_/portabilities/{portabilityId}
+-   **E** endpoint = %/credit-portability/v_x_/portabilities ou %/credit-portability/v_x_/credit-operations/{contractId}/portability-eligibility
     
 -   **E** statusCode não é 4xx ou 5xx
     
@@ -71,7 +71,7 @@ creationDateTime
     
 -   **E** statusCode não é 4xx ou 5xx
     
--   **E** endpoint = %/credit-portability/v_x_/portabilities ou %/credit-portability/v_x_/portabilities
+-   **E** endpoint = %/credit-portability/v_x_/portabilities ou %/credit-portability/v_x_/portabilities/{portabilityId}
     
 
 **ENTÃO**
@@ -138,7 +138,7 @@ errorCode
 
 -   Role = CLIENT
     
--   **E** endpoint = %/credit-portability/v_x_/portabilities%
+-   **E** endpoint = %/credit-portability/v_x_/portabilities% ou %/credit-portability/v_x_/credit-operations/{contractId}/portability-eligibility
     
 -   **E** método = POST, GET ou PATCH
     
@@ -213,7 +213,7 @@ rejectionReason
     
 -   Se o rejectionReason for vazio, retorna Vazio
     
--   Se o rejectedBy não for POLITICA\_DE\_CREDITO, SALDO\_DEVEDOR\_ATUALIZADO\_SUBSTANCIALMENTE\_DIVERGENTE, CLIENTE\_COM\_ACAO\_JUDICIAL, CONTRATO\_JA\_LIQUIDADO, DECURSO\_DO\_PRAZO\_PARA\_PAGAMENTO, MODALIDADE\_DA\_OPERACAO\_INCOMPATIVEL, PORTABILIDADE\_CANCELADA\_POR\_FALTA\_DE\_LIQUIDACAO, PORTABILIDADE\_EM\_ANDAMENTO, RETENCAO\_DO\_CLIENTE, CANCELADO\_PELO\_CLIENTE, DIVERGENCIA\_DE\_PAGAMENTO\_EFETUADO ou OUTROS, retorna Invalido
+-   Se o rejectionReason não for POLITICA\_DE\_CREDITO, SALDO\_DEVEDOR\_ATUALIZADO\_SUBSTANCIALMENTE\_DIVERGENTE, CLIENTE\_COM\_ACAO\_JUDICIAL, CONTRATO\_JA\_LIQUIDADO, DECURSO\_DO\_PRAZO\_PARA\_PAGAMENTO, MODALIDADE\_DA\_OPERACAO\_INCOMPATIVEL, PORTABILIDADE\_CANCELADA\_POR\_FALTA\_DE\_LIQUIDACAO, PORTABILIDADE\_EM\_ANDAMENTO, RETENCAO\_DO\_CLIENTE, CANCELADO\_PELO\_CLIENTE, DIVERGENCIA\_DE\_PAGAMENTO\_EFETUADO ou OUTROS, retorna Invalido
     
 
 statusUpdateDateTime

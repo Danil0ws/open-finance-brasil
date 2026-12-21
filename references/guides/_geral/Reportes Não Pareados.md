@@ -1,6 +1,6 @@
 # Reportes Não Pareados
 
-v 1.00
+v 1.0.1
 
 ## **Objetivo**   
 
@@ -10,7 +10,7 @@ Para melhor visualização dos dados, é possível consultar os detalhes no Dash
 
 ## **Escopo**   
 
-São analisados o pareamento dos reportes de Dados Transacionais e Cadastrais (fases 2 e 4b) e Dados de Pagamentos (Fase 3).
+São analisados o pareamento dos reportes de Dados Transacionais e Cadastrais (fases 2 e 4b), Dados de Pagamentos (Fase 3) e Portabilidade de Crédito.
 
 ## **Terminologia**   
 
@@ -46,13 +46,17 @@ Assim, teríamos um percentual de não pareamento igual a 2 / 5 = 40%, portanto 
 
 Todo ticket aberto possui anexado um arquivo de evidências, onde são listados até 5 fapiInteractionId para cada caso encontrado por dia, para facilitar a investigação das causas pelas organizações.
 
-**Campos do arquivo de evidências**  
+ **C****ampos do arquivo de evidências**
 
 -   org\_faltante, nome\_faltante, role\_faltante: informações da organização que não enviou os dados
     
+-   parent\_orgid: id da organização-mãe (conglomerado) da organização faltante
+    
+-   org\_reportadora, nome\_reportadora, role\_reportadora: informações da organização que enviou o reporte contra a organização faltante
+    
 -   data\_referencia: data GMT do envio do reporte
     
--   api\_family, api\_version, endpoint, httpmethod, statuscode: identificação do reporte enviado
+-   api\_family, api\_version, endpoint, httpmethod: identificação do reporte enviado
     
 -   contagem\_unpaired\_referencia: quantidade de reportes não pareados na data de referência
     

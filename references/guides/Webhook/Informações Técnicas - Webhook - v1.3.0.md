@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/webhook-1.3.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/draft-openapi/swagger-apis/webhook/?urls.primaryName=1.3.0-beta.1)
 
 ## **Especificação em OAS 3.0**
 

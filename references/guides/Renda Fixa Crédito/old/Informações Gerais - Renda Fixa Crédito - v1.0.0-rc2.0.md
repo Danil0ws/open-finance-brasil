@@ -26,7 +26,7 @@ Obtém a lista de operações de Renda Fixa Crédito mantidas pelo cliente na in
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditFixedIncomesGetInvestments_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditFixedIncomesGetInvestments_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditFixedIncomesGetInvestments_v1.csv)
 
@@ -54,7 +54,7 @@ Obtém os dados da operação de Renda Fixa Crédito identificada por investment
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditFixedIncomesGetInvestmentsInvestmentId_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditFixedIncomesGetInvestmentsInvestmentId_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditFixedIncomesGetInvestmentsInvestmentId_v1.csv)
 
@@ -82,7 +82,7 @@ Obtém a posição da operação de Renda Fixa Crédito identificada por investm
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditFixedIncomesGetInvestmentsInvestmentIdBalances_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditFixedIncomesGetInvestmentsInvestmentIdBalances_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditFixedIncomesGetInvestmentsInvestmentIdBalances_v1.csv)
 
@@ -110,7 +110,7 @@ Obtém as movimentações da operação de Renda Fixa Crédito identificada por 
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditFixedIncomesGetInvestmentsInvestmentIdTransactions_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditFixedIncomesGetInvestmentsInvestmentIdTransactions_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditFixedIncomesGetInvestmentsInvestmentIdTransactions_v1.csv)
 
@@ -138,6 +138,6 @@ Obtém as movimentações recentes da operação de Fundos de Investimento ident
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditFixedIncomesGetInvestmentsInvestmentIdTransactionsCurrent_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditFixedIncomesGetInvestmentsInvestmentIdTransactionsCurrent_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_creditFixedIncomesGetInvestmentsInvestmentIdTransactionsCurrent_v1.csv)

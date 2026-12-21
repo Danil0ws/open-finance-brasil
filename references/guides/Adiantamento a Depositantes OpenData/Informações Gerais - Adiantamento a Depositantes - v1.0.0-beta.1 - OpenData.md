@@ -12,7 +12,7 @@ Obtém a lista de adiantamento de depositante de Pessoa Natural.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalUnarrangedAccountOverdraft_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalUnarrangedAccountOverdraft_v1.csv)
 
 ## **Obtém a lista de adiantamento de depositante**: (GET /opendata-unarranged/v1/business-unarranged-account-overdraft)
 
@@ -20,4 +20,4 @@ Obtém a lista de adiantamento de depositante de Pessoa Jurídica.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessUnarrangedAccountOverdraft_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessUnarrangedAccountOverdraft_v1.csv)

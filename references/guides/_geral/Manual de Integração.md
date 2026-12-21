@@ -84,19 +84,19 @@ Sandbox/Piloto
 
 client\_id do Software Statement do diretório de sandbox
 
-Certificado emitido pelo diretório central de sandbox
+Certificado emitido pelo diretório central de sandbox - BRCAC2022
 
 Produção
 
 client\_id do Software Statement do diretório de produção
 
-Certificado emitido por autoridade certificadora aceita pelo ecossistema \[1\]
+Certificado emitido por autoridade certificadora aceita pelo ecossistema - BRCAC \[1\]
 
 O endpoint de recuperação de token é: 
 
 `<endereço de autenticação conforme ambiente>/token/`
 
-**Importante**: manter a última barra ("/") depois de _token_. 
+panel\_c1**Importante**: manter a última barra ("/") depois de _token_. 
 
 Para se recuperar um token, é necessário estabelecer uma comunicação mTLS entre o cliente que está fazendo a chamada e o authorization server, utilizando um certificado de cliente. Os passos para configuração de certificados cliente no Postman podem ser encontrados em [https://learning.postman.com/docs/sending-requests/certificates/](https://learning.postman.com/docs/sending-requests/certificates/).
 

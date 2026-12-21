@@ -30,7 +30,7 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openfinancebr
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContracts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContracts_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059965/invoiceFinancingsGetContracts.csv?api=v2&download=true)
 
@@ -60,7 +60,7 @@ Tags: [Custo Efetivo Total (CET)](https://openfinancebrasil.atlassian.net/wiki/s
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractId_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059965/invoiceFinancingsGetContractsContractId.csv?api=v2&download=true)
 
@@ -90,7 +90,7 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openfinancebr
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractIdWarranties_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractIdWarranties_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059965/invoiceFinancingsGetContractsContractIdWarranties.csv?api=v2&download=true)
 
@@ -120,7 +120,7 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openfinancebr
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractIdPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractIdPayments_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059965/invoiceFinancingsGetContractsContractIdPayments.csv?api=v2&download=true)
 
@@ -151,6 +151,6 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openfinancebr
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractIdScheduledInstalments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractIdScheduledInstalments_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059965/invoiceFinancingsGetContractsContractIdScheduledInstalments.csv?api=v2&download=true)

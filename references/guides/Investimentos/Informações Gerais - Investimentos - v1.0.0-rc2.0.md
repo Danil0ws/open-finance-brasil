@@ -12,7 +12,7 @@ Método para obter a lista de todos os fundos de investimento de uma instituiç�
 
 Campos de resposta do endpoint de `/funds`
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-investmentsGetFunds_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/investmentsGetFunds_v1.csv)
 
 ## **Lista de produtos de renda fixa bancária (CDB, RDB, LCI e LCA)**: (GET /opendata-investments/v1/bank-fixed-incomes)
 
@@ -20,7 +20,7 @@ Método para obter a lista de todos os produtos de renda fixa bancária de uma i
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-investmentsGetFixedIncomeBank_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/investmentsGetFixedIncomeBank_v1.csv)
 
 ## **Lista de produtos de renda fixa crédito (Debêntures, CRI e CRA)**: (GET /opendata-investments/v1/credit-fixed-incomes)
 
@@ -28,7 +28,7 @@ Método para obter a lista de todos os produtos de renda fixa crédito de uma in
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-investmentsGetFixedIncomeCredit_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/investmentsGetFixedIncomeCredit_v1.csv)
 
 ## **Lista de produtos de renda variável (Ações e Fundos de Índices)**: (GET /opendata-investments/v1/variable-incomes)
 
@@ -36,7 +36,7 @@ Método para obter a lista de todos os produtos de renda variável de uma instit
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-investmentsGetVariableIncome_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/investmentsGetVariableIncome_v1.csv)
 
 ## **Lista de informações sobre títulos do tesouro direto:** (GET /opendata-investments/v1/treasure-titles)
 
@@ -44,4 +44,4 @@ Método para obter a lista de todas as informações sobre títulos do tesouro d
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-investmentsGetTreasure_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/investmentsGetTreasure_v1.csv)

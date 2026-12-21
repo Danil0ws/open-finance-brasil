@@ -28,7 +28,7 @@ Obtém a lista de operações de Fundos de Investimento mantidas pelo cliente na
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-fundsGetInvestments_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/fundsGetInvestments_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_fundsGetInvestments_v1.csv)
 
@@ -56,7 +56,7 @@ Obtém os dados da operação de Fundos de Investimento identificada por investm
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-fundsGetInvestmentsInvestmentId_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/fundsGetInvestmentsInvestmentId_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_fundsGetInvestmentsInvestmentId_v1.csv)
 
@@ -84,7 +84,7 @@ Obtém a posição da operação de Fundos de Investimento identificada por inve
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-fundsGetInvestmentsInvestmentIdBalances_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/fundsGetInvestmentsInvestmentIdBalances_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_fundsGetInvestmentsInvestmentIdBalances_v1.csv)
 
@@ -112,7 +112,7 @@ Obtém as movimentações históricas (últimos 12 meses) da operação de Fundo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-fundsGetInvestmentsInvestmentIdTransactions_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/fundsGetInvestmentsInvestmentIdTransactions_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_fundsGetInvestmentsInvestmentIdTransactions_v1.csv)
 
@@ -140,6 +140,6 @@ Obtém as movimentações recentes da operação de Fundos de Investimento ident
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-fundsGetInvestmentsInvestmentIdTransactionsCurrent_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/fundsGetInvestmentsInvestmentIdTransactionsCurrent_v1.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_fundsGetInvestmentsInvestmentIdTransactionsCurrent_v1.csv)

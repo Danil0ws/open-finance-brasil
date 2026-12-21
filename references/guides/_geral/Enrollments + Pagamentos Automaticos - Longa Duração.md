@@ -13,7 +13,7 @@ A ferramenta pode ser acessada no link: [https://web.fvp.directory.openbankingbr
     -   **2º Módulo:** enrollments\_api\_automatic-payments\_automatic-pix-scheduling\_2-2\_test-module\_v2-2
         
 
-wide760
+panel\_c1wide760
 
 O Pix Automático foi desenvolvido para pagamentos destinados a pessoas jurídicas (empresas). A conta a ser creditada deve ser corporativa (CNPJ). Pagamentos para pessoas físicas não são suportados.
 
@@ -118,7 +118,7 @@ Obrigatório
 
 **Conta credora (PF e PJ)**
 
-wide760
+panel\_c1wide760
 
 Importante: A conta recebedora deve, obrigatoriamente, pertencer a uma pessoa jurídica (CNPJ). Contas de pessoas físicas (CPF) não são válidas para fluxos de Pix Automático.
 
@@ -130,7 +130,23 @@ Importante: A conta recebedora deve, obrigatoriamente, pertencer a uma pessoa ju
 
 **Exemplo**
 
-Creditor Account ISPB
+Contract Debtor Name
+
+Nome do titular da conta Debtor.
+
+Obrigatório
+
+João da Silva
+
+Contract Debtor Identification
+
+CPF ou CNPJ do titular da conta Debtor.
+
+Obrigatório
+
+001000200312
+
+Creditor Account ISP
 
 Código ISPB da instituição financeira credora.
 
@@ -178,7 +194,7 @@ Obrigatório
 
 50685362006773
 
-wide760
+panel\_c1wide760
 
 Sobre o campo **accountType**: Indica o tipo de conta bancária utilizada pelo credor (recebedor). Este campo é obrigatório e deve ser consistente com os demais dados da conta (ISPB, agência, número).
 
@@ -200,13 +216,13 @@ TRAN
 
 Conta de Pagamento Pré-Paga
 
-wide760
+panel\_c1wide760
 
 _**Nota**: Contas salário (SLRY) não são permitidas nessa API._
 
 **Modelo de Configuração FVP**
 
-![att\_0\_for\_2065171016.png](images/att_0_for_2065171016.png)
+![2.png](images/2.png)
 
 **Modelo JSON**
 

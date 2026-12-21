@@ -1,6 +1,6 @@
 # Investimentos - Regras de Validação
 
-v 1.04
+v 1.0.5
 
 **Objetivo desta página**
 
@@ -29,7 +29,7 @@ consentId
 
 -   Role = CLIENT
     
--   **E** endpoint = %/investments/%
+-   **E** endpoint = %/investments% ou %/broker-notes/{brokerNoteId}
     
 -   **E** método = GET
     
@@ -49,7 +49,7 @@ tokenId
 
 -   Role = CLIENT
     
--   **E** endpoint = %/investments/%
+-   **E** endpoint = %/investments%
     
 -   **E** statusCode não é 4xx ou 5xx
     

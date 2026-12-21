@@ -16,7 +16,7 @@ Versão inicial
 
 **Nome do conglomerado:** \[preencher\]
 
-**Indicador da organização (OrganisationID**): \[preencher\]
+**Indicador da organização (OrganisationID):** \[preencher\]
 
 **Data de criação do plano:** \[preencher\]
 
@@ -52,27 +52,49 @@ Descrição dos mecanismos de mitigação e controle implementados ou planejados
 
 A instituição deverá detalhar, no cronograma abaixo, as ações necessárias, seus respectivos prazos de início e conclusão, e responsáveis pela execução e acompanhamento, permitindo o monitoramento contínuo da evolução do plano. 
 
-Ação ID
+**Ação ID**
 
-Título da Ação
+**Título da Ação**
 
-Descrição da Ação
+**Descrição da Ação**
 
-Ticket(s) Relacionado(s)
+**Ticket(s) Relacionado(s)**
 
-Responsável pela Execução
+**Responsável pela Execução**
 
-Responsável pelo Acompanhamento
+**Responsável pelo Acompanhamento**
 
-Data de Início
+**Data de Início**
 
-Data de Conclusão
+**Data de Conclusão**
 
-Dependência
+**Dependência**
 
-Resultado Esperado
+**Resultado Esperado**
 
-Status
+**Status**
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
+
+\[preencher\]
 
 -   Cada ação deverá possuir identificação única (Ação ID) e estar vinculada ao item monitorado em desconformidade.
     
@@ -99,36 +121,74 @@ O presente plano de adequação deverá ser assinado pelo Diretor responsável p
 
 # 3\. Glossário
 
-**Plano de Adequação:** documento apresentado pela instituição para detalhar ações, prazos e controles destinados a sanar a desconformidade e prevenir sua recorrência, conforme o Manual de Monitoramento do Open Finance.
+**Termo**
 
-**Item Monitorado:** item do Manual de Monitoramento ao qual a desconformidade está associada (ex.: 2.2, 2.3, 2.4, 2.6.2).
+**Definição**
 
-**Contexto do Problema:** descrição do cenário de identificação da desconformidade, com referência ao painel e, quando aplicável, à circunstância ou evento originador. 
+**Plano de Adequação**
 
-**Causa Raiz:** motivo fundamental que originou a desconformidade (processos, técnica, governança, priorização, dependências externas etc.).
+Documento apresentado pela instituição para detalhar ações, prazos e controles destinados a sanar a desconformidade e prevenir sua recorrência, conforme o Manual de Monitoramento do Open Finance.
 
-**Soluções Aplicadas:** ações corretivas adotadas ou planejadas para corrigir a desconformidade e restabelecer a conformidade.
+**Item Monitorado**
 
-**Controles Mitigatórios:** mecanismos preventivos e/ou detectivos para reduzir a probabilidade de recorrência e sustentar a solução.
+Item do Manual de Monitoramento ao qual a desconformidade está associada (ex.: 2.2, 2.3, 2.4, 2.6.2).
 
-**Cronograma do Plano de Adequação:** tabela que consolida ações, prazos, responsáveis, dependências, resultados esperados e evidências, permitindo o acompanhamento da execução.
+**Contexto do Problema**
 
-**Ação (do Cronograma):** atividade específica prevista para correção da desconformidade ou mitigação de riscos, identificada por Ação ID.
+Descrição do cenário de identificação da desconformidade, com referência ao painel e, quando aplicável, à circunstância ou evento originador.
 
-**Ação ID:** identificador único de cada ação do cronograma para fins de rastreabilidade.
+**Causa Raiz**
 
-**Resultado Esperado:** condição ou efeito esperado ao término da ação, demonstrando a correção da desconformidade ou mitigação do risco.
+Motivo fundamental que originou a desconformidade (processos, técnica, governança, priorização, dependências externas etc.).
 
-**Dependências:** condições e pré-requisitos que impactam o início ou a conclusão de uma ação.
+**Soluções Aplicadas**
 
-**Responsável pela Execução:** área, equipe ou pessoa designada para executar a ação prevista.
+Ações corretivas adotadas ou planejadas para corrigir a desconformidade e restabelecer a conformidade.
 
-**Responsável pelo Acompanhamento:** área, equipe ou pessoa que acompanha prazos e valida a conclusão da ação.
+**Controles Mitigatórios**
 
-**Evidências:** descrição do tipo de documentação que comprovará a execução e o resultado da ação, a ser anexada ao ticket ao final da conclusão.
+Mecanismos preventivos e/ou detectivos para reduzir a probabilidade de recorrência e sustentar a solução.
 
-**Ticket de Monitoramento:** registro utilizado para acompanhar a desconformidade e as ações corretivas associadas no âmbito da Estrutura de Governança.
+**Cronograma do Plano de Adequação**
 
-**Estoque de Tickets:** conjunto de tickets fora do SLA na data-base de apuração (aplicável ao item 2.3).
+Tabela que consolida ações, prazos, responsáveis, dependências, resultados esperados e evidências, permitindo o acompanhamento da execução.
 
-**Data-base:** data de referência utilizada para apuração da desconformidade.
+**Ação (do Cronograma)**
+
+Atividade específica prevista para correção da desconformidade ou mitigação de riscos, identificada por Ação ID.
+
+**Ação ID**
+
+Identificador único de cada ação do cronograma para fins de rastreabilidade.
+
+**Resultado Esperado**
+
+Condição ou efeito esperado ao término da ação, demonstrando a correção da desconformidade ou mitigação do risco.
+
+**Dependências**
+
+Condições e pré-requisitos que impactam o início ou a conclusão de uma ação.
+
+**Responsável pela Execução**
+
+Área, equipe ou pessoa designada para executar a ação prevista.
+
+**Responsável pelo Acompanhamento**
+
+Área, equipe ou pessoa que acompanha prazos e valida a conclusão da ação.
+
+**Evidências**
+
+Descrição do tipo de documentação que comprovará a execução e o resultado da ação, a ser anexada ao ticket ao final da conclusão.
+
+**Ticket de Monitoramento**
+
+Registro utilizado para acompanhar a desconformidade e as ações corretivas associadas no âmbito da Estrutura de Governança.
+
+**Estoque de Tickets**
+
+Conjunto de tickets fora do SLA na data-base de apuração (aplicável ao item 2.3).
+
+**Data-base**
+
+Data de referência utilizada para apuração da desconformidade.

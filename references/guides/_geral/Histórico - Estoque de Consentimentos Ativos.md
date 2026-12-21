@@ -1,4 +1,4 @@
-# Histórico - Estoque de Consentimentos Ativos 
+# Histórico - Estoque de Consentimentos Ativos
 
 # Esta é a documentação legada, e deve ser consultada apenas para fins de histórico. A página atualizada pode ser encontrada aqui:
 

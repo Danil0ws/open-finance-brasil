@@ -20,7 +20,7 @@ Adicionalmente é possível consultar aqui um fluxo mais detalhado elaborado p
 
 ## **Tempestividade dos dados na Fase 2**
 
-Conforme publicado na [Resolução nº 86](data/references/resolução_BCB_86.md) admite-se que os dados compartilhados pela instituição transmissora dos dados tenham como defasagem máxima em relação à sua disponibilização em seus canais eletrônicos:
+Conforme publicado na [Resolução nº 86](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=resolu%C3%A7%C3%A3o%20BCB&numero=86) admite-se que os dados compartilhados pela instituição transmissora dos dados tenham como defasagem máxima em relação à sua disponibilização em seus canais eletrônicos:
 
 -   I - até cinco minutos, com relação aos dados relativos ao saldo e às transações realizadas em conta de depósitos ou de pagamento;
     

@@ -27,6 +27,6 @@ O valor que o banco libera na conta-corrente do cliente, em casos excepcionais, 
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados pessoa natural](data/references/openapi/dictionary-getPersonalUnarrangedAccountOverdraft_v1.md)
+[Fazer download do dicionário de dados pessoa natural](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalUnarrangedAccountOverdraft_v1.csv)
 
-[Fazer download do dicionário de dados pessoa jurídica](data/references/openapi/dictionary-getBusinessUnarrangedAccountOverdraft_v1.md)
+[Fazer download do dicionário de dados pessoa jurídica](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessUnarrangedAccountOverdraft_v1.csv)

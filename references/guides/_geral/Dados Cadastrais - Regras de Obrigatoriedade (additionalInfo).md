@@ -1,12 +1,12 @@
 # Dados Cadastrais - Regras de Obrigatoriedade (additionalInfo)
 
-v 1.06
+v 1.0.7
 
 **Guia de leitura**
 
 1.  Se o campo não está listado, é porque não existe a obrigatoriedade de enviá-lo.
     
-2.  Nos endpoints, a referência “v_x_” indica que se aplicam às versões listadas na coluna “Versões”. Por exemplo, Endpoint “open-banking/automatic-payments/v_x_/recurring-consents/{recurringConsentId}” e Versões “v1 v2” significa que o endpoint é válido para as versões 1 e 2.
+2.  Nos endpoints, a referência “v_x_” indica que se aplicam às versões listadas na coluna “Versões”. Por exemplo, Endpoint “/open-banking/customers/v_x_/personal/identifications” e Versões “v2” significa que o endpoint é válido para a versão 2.
     
 
 Dica: para rolar a tabela horizontalmente, segure SHIFT e utilize o botão de rolagem do mouse.
@@ -51,7 +51,7 @@ string
 
 CLIENT
 
-Todos
+Todos exceto 4xx e 5xx
 
 GET
 
@@ -77,7 +77,7 @@ A implementação do tokenId preencherá a lacuna de rastreabilidade, permitindo
 
 O tokenId será gerado pelo cliente (role CLIENT) no momento do reporte para a PCM, aplicado um hash SHA256 sobre o token recebido e um Pepper (segredo) gerenciado internamente pela instituição. Este tokenId deve ser reportado na PCM, complementando as informações já existentes de grant\_type e consentId (onde aplicável). Para garantir a robustez criptográfica do hash, o Pepper utilizado deverá ser um valor aleatório e criptograficamente forte, gerenciado internamente pela instituição. Recomenda-se um tamanho de 128 a 256 bits para o Pepper, aplicado no cálculo do tokenId, como por exemplo, SHA256 (token + Pepper). O tokenId será composto pelos 72 bits iniciais do hash Base64URL-safe encoded. 
 
- **Importante:** O tokenId será gerado apenas quando o token for recebido com sucesso na resposta do POST /token. Em casos nos quais a requisição ao POST /token resultar em erros 4xx ou 5xx, o token não será obtido e, consequentemente, o tokenId não poderá ser gerado. Nessas situações, o campo tokenId deve ser omitido do reporte à PCM.
+**Importante:** O tokenId será gerado apenas quando o token for recebido com sucesso na resposta do POST /token. Em casos nos quais a requisição ao POST /token resultar em erros 4xx ou 5xx, o token não será obtido e, consequentemente, o tokenId não poderá ser gerado. Nessas situações, o campo tokenId deve ser omitido do reporte à PCM.
 
 string
 

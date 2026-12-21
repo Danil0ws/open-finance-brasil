@@ -15,7 +15,7 @@ O MQD valida dois grupos de APIs:
 2.  **Portabilidade de Crédito (PC)** — Portabilidade de Crédito.
     
 
-A lista completa de endpoints pode ser consultada na página: [https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/619413971/Tabela+de+endpoints+validados+pelo+Motor+de+Qualidade+de+Dados+MQD?atl\_f=PAGETREE](data/references/guides/Tabela.md)
+A lista completa de endpoints pode ser consultada na página: [https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/619413971/Tabela+de+endpoints+validados+pelo+Motor+de+Qualidade+de+Dados+MQD?atl\_f=PAGETREE](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/619413971/Tabela+de+endpoints+validados+pelo+Motor+de+Qualidade+de+Dados+MQD?atl_f=PAGETREE)
 
 * * *
 

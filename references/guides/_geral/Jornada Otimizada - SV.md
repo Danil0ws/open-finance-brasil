@@ -1,6 +1,6 @@
 # Jornada Otimizada - SV
 
-v 1.01
+v 1.0.1
 
 ## **Objetivo**
 
@@ -33,7 +33,7 @@ Para consultar os detalhes técnicos da implementação destes additilnalInfo, p
 
 -   **PIX Automático**
     
-    -   ⁠**Regra de preenchimento:** Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.isLinked”, retornado após a chamada inicial na API “POST /consent” em caso de Jornada Otimizada. Em casos em que a informação não está disponível espera-se o envio do valor FALSE.
+    -   ⁠**Regra de preenchimento:** Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.isLinked”, retornado após a chamada inicial na API “POST /consents” em caso de Jornada Otimizada. Em casos em que a informação não está disponível espera-se o envio do valor FALSE.
         
     -   **Exemplo:** true 
         
@@ -73,7 +73,7 @@ Para consultar os detalhes técnicos da implementação destes additilnalInfo, p
 
 -   **PIX Automático**
     
-    -   ⁠**Regra de preenchimento:** Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.linkId”, retornado após a chamada inicial na API “POST /consent” em caso de Jornada Otimizada. Deve ser enviado se journeyIsLinked for TRUE.
+    -   ⁠**Regra de preenchimento:** Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.linkId”, retornado após a chamada inicial na API “POST /consents” em caso de Jornada Otimizada. Deve ser enviado se journeyIsLinked for TRUE.
         
     -   **Roles:** CLIENT 
         

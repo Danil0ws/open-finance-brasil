@@ -1,6 +1,6 @@
 # Reportes Descartados
 
-v 1.01
+v 1.0.2
 
 ## **Objetivo**   
 
@@ -10,7 +10,7 @@ Para melhor visualização dos dados, é possível consultar os detalhes no Dash
 
 ## **Escopo**   
 
-São analisados os descartes dos reportes de Dados Transacionais e Cadastrais (fases 2 e 4b) e Dados de Pagamentos (Fase 3), Hybridflow e Segurança.
+São analisados os descartes dos reportes de Dados Transacionais e Cadastrais (fases 2 e 4b), Dados de Pagamentos (Fase 3), Hybridflow, Segurança, Portabilidade de Crédito, Estados de Pagamentos e Endpoints Inválidos (Unlisted).
 
 ## **Terminologia**   
 
@@ -22,7 +22,7 @@ Em uma interação, a parte que solicita os dados é chamada de _client_, ao pas
 
 ## **Motivos de descartes**
 
-Os motivos de descarte de um reporte dependem de regras específicas para cada campo de cada API. As regras de descarte para cada campo podem ser consultadas em em cada domínio: [https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/1215135767?draftShareId=7d7a2fd7-611e-419d-8342-6729b93eaf62](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/1215135767?draftShareId=7d7a2fd7-611e-419d-8342-6729b93eaf62).
+Os motivos de descarte de um reporte dependem de regras específicas para cada campo de cada API. As regras de descarte para cada campo podem ser consultadas em em cada domínio: Especificações por domínio.
 
 ## **Descarte do reporte**
 
@@ -32,26 +32,32 @@ O processo de identificação e descarte do reporte pode ser encontrado em Proce
 
 Todo ticket aberto possui anexado um arquivo de evidências, onde são listados até 5 fapiInteractionId para cada caso encontrado por dia, para facilitar a investigação das causas pelas organizações.
 
-**Campos do arquivo de evidências**  
+ **Campos do arquivo de evidências**
 
--   role, orgid, nome: informações da organização que enviou os dados
+-   role, orgid, nome: informações da organização que enviou os dados (em `unlisted`, o id vem em `organisationid`; em `paymentstatus` e `hybridflow`, o campo role não é gerado)
+    
+-   parent\_orgid: id da organização-mãe (conglomerado)
     
 -   data\_referencia: data GMT do envio do reporte
     
--   data\_deescartado: data em que foi feito o descarte do reporte
+-   data\_descartado: data em que foi feito o descarte do reporte
     
--   serverorgid e clientorgid: dados das organizações envolvidas na comuicação
+-   status: status do reporte descartado **\[confirmar\]**
     
--   api\_family, api\_version, endpoint, httpmethod, statuscode: identificação do reporte enviado
+-   serverorgid e clientorgid: dados das organizações envolvidas na comunicação (não gerados em `paymentstatus` e `unlisted`)
     
--   mensagem\_erro\_1, mensagem\_erro\_2, mensagem\_erro\_3, mensagem\_erro\_4: motivo pelo qual o relatório foi descartado; é apresentado em até 4 campos separados porque é possível que o reporte tenha sido descartado por mais de um motivo. Neste caso, cada motivo será demonstrado separadamente
+-   api\_family, api\_version, endpoint, httpmethod, statuscode: identificação do reporte enviado (em Hybridflow, httpmethod e statuscode não são gerados; em `paymentstatus`, nenhum desses campos é gerado)
     
--   campo\_error\_1, campo\_erro\_2, campo\_erro\_3, campo\_erro\_4: campo do reporte que foi validado para o desscarte
+-   os, osversion: sistema operacional e versão informados no reporte (somente Hybridflow) **\[confirmar\]**
     
--   evidencias\_de\_xfapi: lista de até 5 xfapis que foram descartados pelos motivos apresentados em cada linha do arquivo de evidências. No caso de Hybridflow, são os reportid relacionados.
+-   error1, error2, error3, error4, error5, error6: motivo pelo qual o reporte foi descartado. São apresentados em até 6 campos separados porque é possível que o reporte tenha sido descartado por mais de um motivo; cada motivo é demonstrado separadamente
+    
+-   evidencias\_de\_fapi\_discarded: lista de até 5 fapiInteractionId descartados pelos motivos apresentados em cada linha (em `unlisted`, a coluna se chama evidencias\_de\_fapiinteractionid\_discarded)
+    
+-   evidencias\_de\_reportid\_discarded: lista de até 5 reportId descartados pelos motivos apresentados em cada linha. No caso de Hybridflow e Estados de Pagamento, é a única coluna de evidências
     
 
-## **Referências**
+ **Referências**
 
 Fluxo de pareamento de reportes na PCM
 

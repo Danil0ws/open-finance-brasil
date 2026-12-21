@@ -1,6 +1,6 @@
 # Investimentos - Regras de Obrigatoriedade (additionalInfo)
 
-v 1.06
+v 1.0.6
 
 **Guia de leitura**
 
@@ -49,7 +49,7 @@ Fundos de Investimento
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -79,7 +79,7 @@ Renda Fixa Bancária
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -91,9 +91,9 @@ GET
 
 /open-banking/bank-fixed-incomes/v_x_/investments  
 /open-banking/bank-fixed-incomes/v_x_/investments/{investmentId}  
-/open-banking/bank-fixed-incomes/v_x_/investments{investmentId}/balances  
-/open-banking/bank-fixed-incomes/v_x_/investments{investmentId}/transactions  
-/open-banking/bank-fixed-incomes/v_x_/investments{investmentId}/transactions-current
+/open-banking/bank-fixed-incomes/v_x_/investments/{investmentId}/balances  
+/open-banking/bank-fixed-incomes/v_x_/investments/{investmentId}/transactions  
+/open-banking/bank-fixed-incomes/v_x_/investments/{investmentId}/transactions-current
 
 v1
 
@@ -109,7 +109,7 @@ Renda Fixa Crédito
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -139,7 +139,7 @@ Renda Variável
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -170,7 +170,7 @@ Títulos do Tesouro Direto
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 

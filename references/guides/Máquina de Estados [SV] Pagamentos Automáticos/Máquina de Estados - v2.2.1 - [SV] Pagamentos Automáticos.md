@@ -17,7 +17,7 @@
 -   CONSUMED - Consumido
     
 
-![API\_Automatic\_Payments\_v2.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2114125903/child/attachment/att2114125918/download)
+![API\_Automatic\_Payments\_v2.png](images/API_Automatic_Payments_v2.png)
 
 Algumas definições são importantes para tratar a transição dos estados do consentimento em diferentes momentos do fluxo:
 
@@ -96,7 +96,7 @@ A consulta via GET, para verificar o processamento da transação, pode ser efet
 -   SCHD
     
 
-![image-20231122-132829.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2114125903/child/attachment/att2114125921/download)
+![image-20231122-132829.png](images/image-20231122-132829.png)
 
 Abaixo segue a descrição dos status relacionados a máquina de estados pertinente aos tipos de pagamento Pix:
 

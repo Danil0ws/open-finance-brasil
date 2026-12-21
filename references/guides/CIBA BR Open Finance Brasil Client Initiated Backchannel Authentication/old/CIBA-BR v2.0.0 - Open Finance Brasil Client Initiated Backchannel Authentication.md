@@ -38,7 +38,7 @@ O fluxo CIBA está descrito em quatro documentos técnicos que se complementam m
 
 o   Esta é a principal especificação do fluxo CIBA divulgada pela OpenID Foundation, contendo detalhes de implementação, requisitos e recomendações, e referências a outras especificações basais.
 
--   [Open Finance Brasil Financial-grade API Security Profile 1.0 Implementers Draft 3](data/references/guides/PT.md)  
+-   [Open Finance Brasil Financial-grade API Security Profile 1.0 Implementers Draft 3](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3)  
     
 
 o   Este é o perfil de regras e recomendações de autenticação e segurança proposto pelo GT de Segurança do Open Finance Brasil.
@@ -93,7 +93,7 @@ The CIBA flow is outlined in four mutually complementary technical documents, wh
 
 o   This is the primary specification for the CIBA flow published by the OpenID Foundation, containing implementation details, requirements, recommendations, and references to foundational specifications.          
 
--   [Open Finance Brasil Financial-grade API Security Profile 1.0 Implementers Draft 3](data/references/guides/PT.md)  
+-   [Open Finance Brasil Financial-grade API Security Profile 1.0 Implementers Draft 3](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3)  
     
 
 o   This profile provides authentication and security rules and recommendations proposed by the Open Finance Brasil Security Working Group.

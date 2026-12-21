@@ -30,7 +30,7 @@ Tags: [Bandeira (Credit Card Network)](https://openbanking-brasil.github.io/area
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccounts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccounts_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_list.csv)
 
@@ -61,7 +61,7 @@ Visão de alto de nível das estruturas de dados
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_identification.csv)
 
@@ -92,7 +92,7 @@ Tags: [CNPJ (CNPJ Number)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdLimits_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdLimits_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_limits.csv)
 
@@ -122,7 +122,7 @@ Tags: [CNPJ (CNPJ Number)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_transactions.csv)
 
@@ -152,7 +152,7 @@ Tags: [CNPJ (CNPJ Number)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccountsAccountIdTransactionsCurrent_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/accountsGetAccountsAccountIdTransactionsCurrent_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_transactions.csv)
 
@@ -183,7 +183,7 @@ DER - Diagramas de Entidade e Relacionamento
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdBills_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdBills_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_bill.csv)
 
@@ -213,6 +213,6 @@ Tags: [CNPJ (CNPJ Number)](https://openbanking-brasil.github.io/areadesenvolvedo
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_credit_cards_accounts_transactions.csv)

@@ -1,6 +1,6 @@
 # Iniciação de Pagamentos Sem Redirecionamento - Regras de Validação
 
-v 1.06
+v 1.0.9
 
 **Objetivo desta página**
 
@@ -14,6 +14,8 @@ Demonstrar funcionalmente as regras de validação de qualidade de campos básic
     
 
 Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se selecionar o conteúdo da página com CTRL+A, copiar e colar no Excel.
+
+**IMPORTANTE: as regras destacadas em verde são válidas apenas durante o período de adequação à próxima release.**
 
 # **Pagamentos**
 
@@ -161,17 +163,17 @@ errorCodes
 
 -   Role = CLIENT
     
--   **E** statusCode = 4xx ou 5xx
+-   **E** statusCode = 422
     
--   **E** endpoint = %/enrollments/v_x_/enrollments/%
+-   **E** endpoint = %/enrollments/v_x_/enrollments%
     
     -   Se o errorCodes for nulo, retorna Nulo
         
     -   Se o errorCodes for vazio, retorna Vazio
         
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
         
-    -   Se statusCode = 422 e errorCodes não for \["CONTA\_INVALIDA"\], \["ERRO\_IDEMPOTENCIA"\], \["MOTIVO\_REJEICAO"\], \["MOTIVO\_REVOGACAO"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PERMISSOES\_INVALIDAS"\], \["REJEITADO\_OUTRO\_SEM\_DETALHES"\], \["REVOGADO\_OUTRO\_SEM\_DETALHES"\] ou \["STATUS\_INVALIDO"\], retorna Invalido
+    -   Se errorCodes não for CONTA\_INVALIDA, ERRO\_IDEMPOTENCIA, MOTIVO\_REJEICAO, MOTIVO\_REVOGACAO, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, PERMISSOES\_INVALIDAS, REJEITADO\_OUTRO\_SEM\_DETALHES, REVOGADO\_OUTRO\_SEM\_DETALHES ou STATUS\_INVALIDO, retorna Invalido
         
 -   **OU** endpoint = %/enrollments/v_x_/enrollments/{enrollmentId}/fido%
     
@@ -179,19 +181,19 @@ errorCodes
         
     -   Se o errorCodes for vazio, retorna Vazio
         
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
         
-    -   Se statusCode = 422 e errorCodes não for \["CHALLENGE\_INVALIDO"\], \["ERRO\_IDEMPOTENCIA"\], \["EXTENSION\_INVALIDA"\], \["MAXIMO\_CHALLENGES\_ATINGIDO"\], \["ORIGEM\_FIDO\_INVALIDA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PERMISSAO\_INVALIDA\_VINCULO\_CONSENTIMENTO"\], \["PUBLIC\_KEY\_INVALIDA"\], \["RP\_INVALIDA"\], \["STATUS\_CONSENTIMENTO\_INVALIDO"\] ou \["STATUS\_VINCULO\_INVALIDO"\], retorna Invalido
+    -   Se errorCodes não for CHALLENGE\_INVALIDO, ERRO\_IDEMPOTENCIA, EXTENSION\_INVALIDA, MAXIMO\_CHALLENGES\_ATINGIDO, ORIGEM\_FIDO\_INVALIDA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, PERMISSAO\_INVALIDA\_VINCULO\_CONSENTIMENTO, PUBLIC\_KEY\_INVALIDA, RP\_ID\_HASH\_INVALIDO, RP\_INVALIDA, STATUS\_CONSENTIMENTO\_INVALIDO ou STATUS\_VINCULO\_INVALIDO, retorna Invalido
         
--   OU endpoint = %/enrollments/v_x_/enrollments/{enrollmentId}/risk%
+-   **OU** endpoint = %/enrollments/v_x_/enrollments/{enrollmentId}/risk%
     
     -   Se o errorCodes for nulo, retorna Nulo
         
     -   Se o errorCodes for vazio, retorna Vazio
         
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
         
-    -   Se statusCode = 422 e errorCodes não for \["ERRO\_IDEMPOTENCIA"\], \["FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\] ou \["STATUS\_VINCULO\_INVALIDO"\], retorna Invalido
+    -   Se errorCodes não for ERRO\_IDEMPOTENCIA, FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO ou STATUS\_VINCULO\_INVALIDO, retorna Invalido
         
 -   **OU** endpoint = %/enrollments/v_x_/consents%
     
@@ -199,9 +201,19 @@ errorCodes
         
     -   Se o errorCodes for vazio, retorna Vazio
         
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
         
-    -   Se statusCode = 422 e errorCodes não for \["COMBINACAO\_PERMISSOES\_INCORRETA"\], \["CONTA\_DEBITO\_DIVERGENTE\_CONSENTIMENTO\_VINCULO"\], \["DATA\_EXPIRACAO\_INVALIDA"\], \["DEPENDE\_MULTIPLA\_ALCADA"\], \["ERRO\_IDEMPOTENCIA"\], \["ERRO\_NAO\_MAPEADO"\], \["ESTADO\_CONSENTIMENTO\_INVALIDO"\], \["FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA"\], \["INFORMACOES\_PJ\_NAO\_INFORMADAS"\], \["ORIGEM\_FIDO\_INVALIDA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PERMISSAO\_PF\_PJ\_EM\_CONJUNTO"\], \["PERMISSOES\_PJ\_INCORRETAS"\], \["RISCO"\], \["SEM\_PERMISSOES\_FUNCIONAIS\_RESTANTES"\], \["STATUS\_CONSENTIMENTO\_INVALIDO"\] ou \["STATUS\_VINCULO\_INVALIDO"\], retorna Invalido
+    -   Se statusCode = 422 e errorCodes não for CONTA\_DEBITO\_DIVERGENTE\_CONSENTIMENTO\_VINCULO, ERRO\_IDEMPOTENCIA, FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA, ORIGEM\_FIDO\_INVALIDA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, RISCO, STATUS\_CONSENTIMENTO\_INVALIDO ou STATUS\_VINCULO\_INVALIDO, retorna Invalido
+        
+-   **OU** endpoint = %/enrollments/v_x_/recurring-consents/{recurringConsentId}/authorise
+    
+    -   Se o errorCodes for nulo, retorna Nulo
+        
+    -   Se o errorCodes for vazio, retorna Vazio
+        
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
+        
+    -   Se errorCodes não for STATUS\_VINCULO\_INVALIDO, STATUS\_CONSENTIMENTO\_INVALIDO, ORIGEM\_FIDO\_INVALIDA, RISCO, FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA, CONTA\_DEBITO\_DIVERGENTE\_CONSENTIMENTO\_VINCULO, PARAMETRO\_NAO\_INFORMADO, PARAMETRO\_INVALIDO ou ERRO\_IDEMPOTENCIA, retorna Invalido
         
 
 journeyIsLinked
@@ -210,7 +222,7 @@ journeyIsLinked
 
 -   Role = CLIENT
     
--   **E** endpoint = %/enrollments/v_x/_enrollments ou %/enrollments/v_x_/enrollments/{enrollmentId}
+-   **E** endpoint = %/enrollments/vx/enrollments ou %/enrollments/vx/enrollments/{enrollmentId}
     
 -   **E** método = POST ou GET
     
@@ -221,7 +233,7 @@ journeyIsLinked
     
 -   Se journeyIsLinked for vazio, retorna Vazio
     
--   Se journeyIsLinked não for TRUE ou FALSE, retorna Invalido
+-   Se journeyIsLinked não for true, false, TRUE ou FALSE, retorna Invalido
     
 
 journeyLinkId
@@ -230,11 +242,11 @@ journeyLinkId
 
 -   Role = CLIENT
     
--   **E** endpoint = %/enrollments/v_x/_enrollments ou %/enrollments/v_x_/enrollments/{enrollmentId}
+-   **E** endpoint = %/enrollments/vx/enrollments ou %/enrollments/vx/enrollments/{enrollmentId}
     
 -   **E** método = POST ou GET
     
--   **E** journeyIsLinked = TRUE
+-   **E** journeyIsLinked = true ou TRUE
     
 
 **ENTÃO**
@@ -261,7 +273,7 @@ nfcPayment
     
 -   Se nfcPayment for vazio, retorna Vazio
     
--   Se nfcPayment não for TRUE ou FALSE, retorna Invalido
+-   Se nfcPayment não for true, false, TRUE ou FALSE, retorna Invalido
     
 
 personType

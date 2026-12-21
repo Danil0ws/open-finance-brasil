@@ -2,7 +2,7 @@
 
 O Reporte é o dado que as instituições participantes enviam para a Plataforma de Coleta de Métricas para catalogar a interação entre elas.
 
-note8e78e168-3297-4961-b56f-4483117060c3
+note8e78e168-3297-4961-b56f-4483117060c3panel\_c1
 
 **Nota sobre segurança**
 
@@ -36,7 +36,7 @@ O esquema abaixo mostra a interação entre as duas instituições.
 4.  Instituição A recebe a resposta da instituição B e envia o reporte para Plataforma Coleta de Métricas.
     
 
-note69a912a2-37a8-409a-b39e-1a7c2f8b0be1
+note69a912a2-37a8-409a-b39e-1a7c2f8b0be1panel\_c1
 
 **Cabeçalho** `x-fapi-interaction-id`
 
@@ -63,7 +63,7 @@ Uma instituição é identificada pelo seu `organisationId` (com "s").
 
 No contexto de uma chamada, os dados enviados para a Plataforma de Coleta de Métricas pelo client e pelo server são diferentes, uma vez que essa diferença reflete os contextos de execução da transação de cada um dos lados.
 
-wide760
+panel\_c1wide760
 
 **Importante**
 
@@ -109,13 +109,13 @@ Identificador da organização **para onde** a chamada foi feita
 
 ID de correlação que identifica uma sequência de chamadas inter-relacionadas. Diferente do `fapiInteractionId` que serve para identificar cada par request-response (interação), o identificador de correlação serve para ligar diferentes reportes quando estes representam uma jornada ou uma sequência de chamadas.
 
-wide760
+panel\_c1wide760
 
 **statusCode e timeout**
 
 Quando o client não receber uma resposta do server em tempo hábil, ele deve enviar no reporte o status `408` no campo `statusCode`, e o tempo que aguardou até o evento de timeout ocorrer no campo `processTimespan` do modelo do client.
 
-wide760
+panel\_c1wide760
 
 **Timeout e divergências**
 
@@ -185,7 +185,7 @@ Deve ser preenchido com a mesma string obtida no "data.rejectionReason"
 
 ENUM indicando se o reporte que está sendo enviado apresenta a visão do server ou do client. Obrigatório valor "CLIENT"
 
-wide760
+panel\_c1wide760
 
 **Importante:** Os atributos do campo `additionalInfo` deverão ser preenchidos de maneira contextual conforme valor do campo `endpoint`. Informações adicionais podem ser encontradas aqui: Especificações por domínio.
 
@@ -267,7 +267,7 @@ O campo `additionalInfo` tem por objetivo concentrar informações adicionais de
 
 Especificações por domínio contém o detalhamento das regras de envio de cada informação no campo `additionalInfo` conforme o contexto.
 
-wide760
+panel\_c1wide760
 
 **Nota sobre** `consentId` **no endpoint** `/token`
 
@@ -283,7 +283,7 @@ O limite operacional estabelecido para o envio é de no máximo 5.000 reportes p
 
 Em todos os casos, o processamento dos dados é feito de forma assíncrona.
 
-wide1800
+panel\_c1wide1800
 
 **Período para reporte e tratamento**
 

@@ -14,7 +14,7 @@ Dependência própria é o espaço físico destinado ao atendimento ao público.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-branches.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/branches.csv)
 
 ## **Canais de atendimento eletrônico** : _(GET_ /channels/v1/electronic-channels)
 
@@ -28,7 +28,7 @@ Esse _endpoint_ retorna os possíveis canais de atendimento eletrônico, bem c
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-electronic_channels.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/electronic_channels.csv)
 
 ## **Canais de atendimento telefônico** : (_GET_ /channels/v1/phone-channels)
 
@@ -42,7 +42,7 @@ Esse _endpoint_ retorna os possíveis canais de atendimento telefônico bem co
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-phone_channels.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/phone_channels.csv)
 
 ## **Correspondentes Bancários** : (_GET_ /channels/v1/banking-agents)
 
@@ -54,7 +54,7 @@ Obtém a lista de Correspondentes bancários.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-banking_agents.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/banking_agents.csv)
 
 ## **Terminais de autoatendimento compartilhados** : (_GET_ /channels/v1/shared-automated-teller-machines)
 
@@ -66,4 +66,4 @@ Obtém a lista de terminais compartilhados de autoatendimento da instituição f
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automated_teller_machines.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automated_teller_machines.csv)

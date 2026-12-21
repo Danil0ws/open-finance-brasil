@@ -1,6 +1,11 @@
 # Campos Obrigatórios e Opcionais - PC
 
-v 1.08
+v 1.0.9
+
+**Guia de leitura**
+
+1.  Nos endpoints, a referência “v_x_” indica que se aplicam às versões listadas na coluna “Versões”. Por exemplo, Endpoint “/open-banking/credit-portability/v_x_/portabilities” e Versões “v1” significa que o endpoint é válido para a versão 1.
+    
 
 # **Credit Portability API**
 
@@ -106,9 +111,9 @@ consentId
 
 Código identificador do consentimento de dados utilizado pela instituição proponente para acessar as informações do contrato de crédito do cliente na credora
 
-Sim
+Condicional (exceto se erro)
 
-string <uuid>
+string
 
 CLIENT
 
@@ -166,7 +171,7 @@ Data e hora em que a Proponente registrou a presente proposta (chamada ao POST /
 
 Preencher com o valor do campo "/data/creationDateTime" no response do POST
 
-Sim
+Condicional (exceto se erro)
 
 string
 
@@ -194,7 +199,7 @@ Informação sobre o status de um pedido de portabilidade de crédito
 
 Preencher com o valor do campo "/data/status"
 
-Sim
+Condicional (exceto se erro)
 
 string
 
@@ -223,7 +228,7 @@ Exemplo: Se a requisição foi para /open-banking/credit-cards-accounts/v1/accou
 
 Sim
 
-string
+string <uri>
 
 CLIENT
 
@@ -251,7 +256,7 @@ v1
 endpointUriPrefix
 
 Endereço do servidor de destino da chamada, incluindo o prefixo quando houver. O formato do campo deverá ser o seguinte:  
-[https://{host}/{prefixo},](#) sendo:  
+https://{host}/{prefixo}, sendo:  
 host: endereço FQDN do servidor de destino  
 prefixo: toda a parte do path que vem antes da string /open-banking
 
@@ -292,15 +297,15 @@ v1
 
 ^\[- /:\_.',0-9a-zA-Z\]{0,200}$
 
-[https://openbanking.instituicao-1.com.br/opbk](https://openbanking.instituicao-1.com.br/opbk)
+https://openbanking.institicao-1.com.br/opbk
 
 errorCode
 
 Registra os códigos de erro detalhados de uma requisição que resultou em um erro HTTP (série 4xx ou 5xx).
 
-Caso o HTTP Code seja 4XX ou 5XX, esse campo deve ser preenchido com a lista das strings obtidas em ".errors\[\].code", devendo constar apenas um código de erro.
+Caso o HTTP Code seja 4XX ou 5XX, esse campo deve ser preenchido com a string obtida em ".errors\[\].code". Caso a informação esteja em formato de lista, enviar apenas o primeiro item da lista.
 
-Não
+Condicional (somente se erro)
 
 string
 
@@ -400,9 +405,9 @@ portabilityId
 Código identificador do pedido de portabilidade realizado.
 
 O envio dessa informação é obrigatório, exceto nos casos onde ela não esteja disponível como, por exemplo, em respostas com status 5xx, ou em chamadas que terminaram por timeout onde o reporte tem que ser enviado, mas sem esse atributo. Nos demais cenários, o envio é obrigatório.  
-Preencher com o valor do campo "/data/portabilityId"​no response do POST
+Preencher com o valor do campo "/data/portabilityId"no response do POST
 
-Sim
+Condicional (exceto se erro)
 
 string <uuid>
 
@@ -429,6 +434,9 @@ v1
 processTimespan
 
 Tempo em milissegundos inteiros decorrido desde o registro do timestamp até a chegada do primeiro byte da resposta do server.
+
+**Client:** as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;  
+**Server:** A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado
 
 Não
 
@@ -464,7 +472,7 @@ Quando a origem da informação for o PROPONENTE, preencher com o valor enviado 
   
 Só será preenchido caso o status seja REJECTED ou CANCELLED
 
-Não
+Condicional (exceto se erro e se for consentimento rejeitado)
 
 string
 
@@ -492,12 +500,12 @@ Motivo de recusa do pedido de portabilidade.
 Só será preenchido caso o status seja REJECTED ou CANCELLED  
 A consulta ao endpoint de GET é requerida para o fluxo de portabilidade:
 
--   Quando a origem da informação for a CREDORA, preencher com o valor do campo "/data/statusReason/reasonType”
+-   Quando a origem da informação for a CREDORA, preencher com o valor do campo “/data/statusReason/reasonType”
     
--   Quando a origem da informação for o PROPONENTE, preencher com o valor enviado no campo "/data/reason/type"
+-   Quando a origem da informação for o PROPONENTE, preencher com o valor enviado no campo “/data/reason/type"
     
 
-Não
+Condicional (exceto se erro e se for consentimento rejeitado)
 
 enum<string> 
 
@@ -525,7 +533,7 @@ Data e hora em que o contrato teve o status atualizado. Uma string com data e ho
 
 Preencher com o valor do campo "/data/statusUpdateDateTime"
 
-Sim
+Condicional (exceto se erro)
 
 string
 
@@ -610,7 +618,7 @@ reportId
 
 Identificador único interno do reporte no formato UUID v4.
 
-string
+string <uuid>
 
 36
 
@@ -622,7 +630,13 @@ status
 
 Informa o status do registro de reporte.
 
-string
+**ACCEPTED**: O status ACCEPTED indica que a validação de formato do reporte não tem erros e este será enviado para processamento.  
+**DISCARDED:** O status DISCARDED indica que o reporte enviado pelo participante foi rejeitado pela PCM. O motivo do descarte será enviado com a resposta, podendo ser por conta de um reporte inválido ou por um erro no processamento. Não é possível modificar um reporte DISCARDED, portanto o reportador deverá corrigir o registro que apresentou erro e reenviar via POST.  
+**UNPAIRED:** O status UNPAIRED significa que o reporte atual não possui uma correspondência em outro reporte através do atributo fapiInteractionId. Indica um reporte divergente.  
+**PAIRED\_INCONSISTENT:** O status PAIRED\_INCONSISTENT significa que o reporte corrente possui uma contraparte com o mesmo fapiInteractionId, mas os demais dados estão inconsistentes. Indica um reporte divergente.  
+**PAIRED:** Indica que o reporte tem uma contraparte com o mesmo fapiInteractionId e os demais dados estão conciliados. Representa o estado final desejado em um fluxo correto.
+
+enum<string>
 
 ACCEPTED, DISCARDED, PAIRED, PAIRED\_INCONSISTENT, UNPAIRED
 
@@ -656,7 +670,7 @@ string <date-time>
 
 28
 
-2020-07-21T08:30:00Z
+2026-01-14T13:08:25.319Z
 
 pairedReportId
 
@@ -665,6 +679,8 @@ Esse atributo indica o reportId do registro que forma uma correlação com o pre
 Não
 
 string <uuid>
+
+36
 
 ^\[0-9a-fA-F\]{8}-\[0-9a-fA-F\]{4}-\[0-9a-fA-F\]{4}-\[0-9a-fA-F\]{4}-\[0-9a-fA-F\]{12}$
 
@@ -680,4 +696,4 @@ string <date-time>
 
 28
 
-2026-01-14 15:53:50.978000 UTC
+2026-01-14T15:53:50.978Z

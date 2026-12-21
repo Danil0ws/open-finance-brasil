@@ -6,7 +6,7 @@ Abaixo podem ser consultadas as principais diretrizes do Open Finance Brasil:
 
 -   Custeio da Estrutura de governança
     
-    -   [Instrução Normativa BCB Nº 485](data/references/Instrução_Normativa_BCB_485.md)
+    -   [Instrução Normativa BCB Nº 485](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=485)
         
 -   Política de segurança
     

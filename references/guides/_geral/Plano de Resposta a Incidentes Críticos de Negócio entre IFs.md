@@ -8,7 +8,7 @@ Este guia tem como objetivo informar as diretrizes para garantir a tratativa de 
 
 **1 - Identificação do Incidente**
 
-Os [**critérios**](data/references/guides/01.md) para acionamento de incidentes críticos relacionados ao negócio incluem conforme **árvore de decisão de criticidade**:
+Os [**critérios**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/524124246/01.+Identifica+o+do+Incidente#Crit%C3%A9rios) para acionamento de incidentes críticos relacionados ao negócio incluem conforme **árvore de decisão de criticidade**:
 
 1.Perda financeira significativa
 
@@ -18,17 +18,17 @@ Os [**critérios**](data/references/guides/01.md) para acionamento de incidentes
 
 **2 - Registro e Reporte do Incidente**
 
-Ao identificar um incidente crítico de negócio, a IF deverá registrar a ocorrência na **ferramenta** [**Service Desk**](https://servicedesk.openfinancebrasil.org.br/servicePortal) e, em seguida, reportar o incidente à DTO por contato telefônico [**(Lista de Sobreaviso)**](data/references/guides/02.md) e por e-mail **tecnologia@openfinancebrasil.org.br**, informando o número do incidente atribuído pela ferramenta. Esta ação preferencialmente deverá ocorrer nos primeiros minutos após a identificação do incidente.
+Ao identificar um incidente crítico de negócio, a IF deverá registrar a ocorrência na **ferramenta** [**Service Desk**](https://servicedesk.openfinancebrasil.org.br/servicePortal) e, em seguida, reportar o incidente à DTO por contato telefônico [**(Lista de Sobreaviso)**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/524124294/02.+Registro+e+Reporte+do+Incidente#Reporte-do-Incidente-a-DTO) e por e-mail **tecnologia@openfinancebrasil.org.br**, informando o número do incidente atribuído pela ferramenta. Esta ação preferencialmente deverá ocorrer nos primeiros minutos após a identificação do incidente.
 
 **3 - Análise e Comunicação**  
 
-O responsável da DTO avaliará tecnicamente o incidente e decidirá por seguir a tratativa via estrutura de suporte DTO ou por mobilizar os líderes técnicos de acordo com a  [**matriz de escalonamento das IFs**](data/references/guides/03.md) para a abertura de uma  Sala de Crise. 
+O responsável da DTO avaliará tecnicamente o incidente e decidirá por seguir a tratativa via estrutura de suporte DTO ou por mobilizar os líderes técnicos de acordo com a  [**matriz de escalonamento das IFs**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/524124347/03.+Analise+e+Comunica+o#Matriz-de-Escalonamento-IFs) para a abertura de uma  Sala de Crise. 
 
 **4 - Tratativa do Incidente Crítico**
 
-O responsável da DTO abrirá a sala de crise utilizando o [**canal privado**](data/references/guides/04.md) da ferramenta **Microsoft Teams**  para conduzir e comunicar-se entre os envolvidos. Ele manterá o engajamento dos participantes e acompanhará todos os passos até a resolução do incidente.
+O responsável da DTO abrirá a sala de crise utilizando o [**canal privado**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/524124380/04.+Tratativa+do+Incidente+Cr+tico#Canal-Privado-Microsoft-Teams) da ferramenta **Microsoft Teams**  para conduzir e comunicar-se entre os envolvidos. Ele manterá o engajamento dos participantes e acompanhará todos os passos até a resolução do incidente.
 
-As medidas da sala de crise serão documentadas no [](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/524124380#Documenta%C3%A7%C3%A3o)[**Relatório da Sala de Crise**](data/references/guides/04.md)**,** que será mantido na DTO para análise posterior e compartilhado às IFs envolvidas, caso solicitado.
+As medidas da sala de crise serão documentadas no [](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/524124380#Documenta%C3%A7%C3%A3o)[**Relatório da Sala de Crise**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/524124380/04.+Tratativa+do+Incidente+Cr+tico#Documenta%C3%A7%C3%A3o)**,** que será mantido na DTO para análise posterior e compartilhado às IFs envolvidas, caso solicitado.
 
  **5 - Conclusão**
 

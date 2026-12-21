@@ -131,7 +131,7 @@ O monitoramento inclui várias etapas:
 -   Para cada minuto, realiza o cálculo do percentual de disponibilidade:
     
 
-![image-20250324-190228.png](images/image-20250324-190228.png)
+![image-20250324-190228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601474/download)
 
 **AGRUPAR POR DIA E CALCULAR O TOTAL DE MINUTOS DISPONÍVEIS**
 
@@ -199,7 +199,7 @@ Os resultados da métrica serão interpretados para verificar se as instituiçõ
 -   A disponibilidade pontual (t) é calculada como a fração do total de requisições válidas processadas com sucesso a cada intervalo de 1 minuto. Por exemplo, a disponibilidade pontual de um endpoint referente ao minuto 11:34, de um determinado dia, no qual houve um total de requisições válidas com sucesso de 255 e um total de requisições válidas com erro de 4, é calculada da seguinte forma:
     
 
-![image-20250324-210825.png](images/image-20250324-210825.png)
+![image-20250324-210825.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601486/download)
 
 A disponibilidade diária é calculada baseada nas informações das disponibilidades pontuais.
 
@@ -222,7 +222,7 @@ Para ilustrar as condições de conformidade e desconformidade, considere os seg
 
 Por exemplo, considerando um dia (ex.: 10/06/2024) em que houve requisições válidas em 1.360 das 1.440 faixas de 1 minuto possíveis (1 dia = 24h \* 60min= 1.440 faixas de horário) para um _endpoint_ específico "x" de versão 1, e dos quais 30 períodos tiveram a disponibilidade menor que o limite de disponibilidade definido (95%), a Disponibilidade Diária de "x" v1 será igual a:
 
-![image-20250324-211434.png](images/image-20250324-211434.png)
+![image-20250324-211434.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601492/download)
 
 ## Interpretação dos Dados no Painel
 
@@ -230,7 +230,7 @@ As informações contidas neste item têm como objetivo ajudar o usuário a comp
 
 Em “**Controles**”:
 
-![controles.png](images/controles.png)
+![controles.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601498/download)
 
 **Campos**
 
@@ -252,11 +252,11 @@ Em “**Desconformidade Consolidada**” é apresentado o resultado consolidado 
 
 O painel é interativo. Por exemplo, ao clicar na célula “**NÃO CONFORME**” do conglomerado ou da organização, será exibido os detalhamentos do mês de apuração. Além disso, é possível maximizar a visualização do painel e exportar os dados para CSV ou Excel.
 
-![image-20250325-133421.png](images/image-20250325-133421.png)
+![image-20250325-133421.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601504/download)
 
 Nos detalhes da “**Desconformidade Mensal**”, têm-se:
 
-![descoformidade mensal.png](images/descoformidade%20mensal.png)
+![descoformidade mensal.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601510/download)
 
 **Campos**
 
@@ -288,7 +288,7 @@ Para que o detalhamento seja exibido, deve-se clicar nas células “NÃO CONFOR
 
 Em “**Disponibilidade Diária**”, têm-se:
 
-![image-20250324-192037.png](images/image-20250324-192037.png)
+![image-20250324-192037.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601516/download)
 
 **Campos**
 
@@ -328,7 +328,7 @@ Ao clicar nas células das colunas “**nr. minutos disponíveis**” ou “**nr
 
 Em “**Disponibilidade Pontual**”, têm-se:
 
-![image-20250324-192313.png](images/image-20250324-192313.png)
+![image-20250324-192313.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601522/download)
 
 **Campos**
 
@@ -366,7 +366,7 @@ percentual da disponibilidade pontual aferida
 
 Em “**Disponibilidade Longa**”, têm-se:
 
-![image-20250325-133547.png](images/image-20250325-133547.png)
+![image-20250325-133547.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601528/download)
 
 **Campos**
 
@@ -400,7 +400,7 @@ não conforme**\***
 
 Em “**Disponibilidade de Serviços**”, têm-se:
 
-![image-20250325-133617.png](images/image-20250325-133617.png)
+![image-20250325-133617.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601534/download)
 
 **Campos**
 

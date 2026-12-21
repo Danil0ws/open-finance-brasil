@@ -52,7 +52,7 @@ Os seguintes documentos referenciados são indispensáveis para a adoção das e
 
 [ISODIR2](https://www.iso.org/sites/directives/current/part2/index.xhtml) - ISO/IEC Directives Part 2
 
-[OFB-FAPI-BR](data/references/guides/PT.md) – Open Finance Brasil Financial-grade API Security Profile
+[OFB-FAPI-BR](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3) – Open Finance Brasil Financial-grade API Security Profile
 
 OFB-FAPI-BR-DCR - Open Finance Brasil Financial-grade API Dynamic Client Registration Profile
 
@@ -118,7 +118,7 @@ Este perfil descreve as provisões de segurança e requisitos funcionais para se
 -   a exigência de que os clientes indiquem, por meio de um identificador de consentimento ou de vínculo de dispositivo, o recurso que será utilizado para identificar o usuário em jornada como parte do fluxo CIBA.
     
 
-Os requisitos deste perfil são adicionais e restritivos em relação às especificações [CIBA-Core](https://openid.net/specs/openid-financial-api-ciba-ID1.html) e [FAPI-CIBA](https://openid.net/specs/openid-financial-api-ciba-ID1.html), e devem ser observados conjuntamente com [OFB-FAPI-BR](data/references/guides/PT.md).
+Os requisitos deste perfil são adicionais e restritivos em relação às especificações [CIBA-Core](https://openid.net/specs/openid-financial-api-ciba-ID1.html) e [FAPI-CIBA](https://openid.net/specs/openid-financial-api-ciba-ID1.html), e devem ser observados conjuntamente com [OFB-FAPI-BR](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3).
 
 ### **6.2. Servidor de Autorização**
 

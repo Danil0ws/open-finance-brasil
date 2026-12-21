@@ -32,7 +32,7 @@ Tags: [Adiantamento a Depositante (Unarranged Account Overdraft)](https://openba
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-unarrangedAccountsOverdraftGetContracts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/unarrangedAccountsOverdraftGetContracts_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_unarranged_accounts_overdraft_contract_list.csv)
 
@@ -63,7 +63,7 @@ Tags: [Adiantamento a Depositante (Unarranged Account Overdraft)](https://openba
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-unarrangedAccountsOverdraftGetContractsContractId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/unarrangedAccountsOverdraftGetContractsContractId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_unarranged_accounts_overdraft_contract.csv)
 
@@ -93,7 +93,7 @@ Tags: [Adiantamento a Depositante (Unarranged Account Overdraft)](https://openba
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-unarrangedAccountsOverdraftGetContractsContractIdWarranties_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/unarrangedAccountsOverdraftGetContractsContractIdWarranties_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_unarranged_accounts_overdraft_warranties.csv)  
 
@@ -123,7 +123,7 @@ Tags: [Adiantamento a Depositante (Unarranged Account Overdraft)](https://openba
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-unarrangedAccountsOverdraftGetContractsContractIdPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/unarrangedAccountsOverdraftGetContractsContractIdPayments_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_unarranged_accounts_overdraft_payments.csv)
 
@@ -154,6 +154,6 @@ Tags: [Adiantamento a Depositante (Unarranged Account Overdraft)](https://openba
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-unarrangedAccountsOverdraftGetContractsContractIdScheduledInstalments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/unarrangedAccountsOverdraftGetContractsContractIdScheduledInstalments_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_unarranged_accounts_overdraft_scheduled_instalments.csv)

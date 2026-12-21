@@ -284,9 +284,9 @@ NÃO
 -   **Exemplo de aplicabilidade - Diagrama**
     
 
-![TentativaLiquidacao-IntradiaSucesso-20250723-194816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2114126015/child/attachment/att2114126043/download)
+![TentativaLiquidacao-IntradiaSucesso-20250723-194816.png](images/TentativaLiquidacao-IntradiaSucesso-20250723-194816.png)
 
-![FalhaTentativasLiquidacaoIntra&Extradia-20250723-194750.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2114126015/child/attachment/att2114126040/download)
+![FalhaTentativasLiquidacaoIntra&Extradia-20250723-194750.png](images/FalhaTentativasLiquidacaoIntra&Extradia-20250723-194750.png)
 
 Exemplos de aplicabilidade - Cenário
 

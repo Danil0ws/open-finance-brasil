@@ -2,7 +2,7 @@
 
 # Esta é a documentação legada, e deve ser consultada apenas para fins de histórico. A página atualizada pode ser encontrada aqui:
 
-Tabela de Obrigatoriedade de additionalInfo
+Iniciação de Pagamentos Sem Redirecionamento - Regras de Obrigatoriedade (additionalInfo)
 
 Abaixo a tabela com os campos especiais additionalinfo.
 

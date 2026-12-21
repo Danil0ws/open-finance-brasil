@@ -16,7 +16,7 @@ No âmbito da [Resolução conjunta nº 1](https://www.in.gov.br/en/web/dou/-/re
 
 No contexto do Open Finance as instituições detentoras de conta deverão observar critérios de segurança e conformidade previamente definidos.
 
-Consulte neste [link](data/references/guides/v1.md) as especificações de segurança aplicáveis.
+Consulte neste [link](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/240648471/v1.0+-+Guia+do+usu+rio) as especificações de segurança aplicáveis.
 
 ## **Instituição iniciadora de transação de pagamento**
 

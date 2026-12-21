@@ -1,0 +1,99 @@
+{
+  "acr_values_supported": [
+    "urn:brasil:openbanking:loa2",
+    "urn:brasil:openbanking:loa3"
+  ],
+  "authorization_endpoint": "https://api.openfinance.qitech.app/auth",
+  "claims_parameter_supported": true,
+  "claims_supported": [
+    "sub",
+    "acr",
+    "auth_time",
+    "iss",
+    "sid"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "implicit",
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "issuer": "https://api.openfinance.qitech.app",
+  "jwks_uri": "https://api.openfinance.qitech.app/jwks",
+  "registration_endpoint": "https://mtls.openfinance.qitech.app/reg",
+  "authorization_response_iss_parameter_supported": true,
+  "response_modes_supported": [
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code id_token",
+    "code id_token token"
+  ],
+  "scopes_supported": [
+    "openid",
+    "offline_access",
+    "payments",
+    "recurring-payments",
+    "consents",
+    "resources",
+    "invoice-financings",
+    "financings",
+    "loans",
+    "unarranged-accounts-overdraft",
+    "bank-fixed-incomes",
+    "credit-fixed-incomes",
+    "variable-incomes",
+    "treasure-titles",
+    "funds",
+    "exchanges",
+    "customers",
+    "accounts"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "token_endpoint": "https://mtls.openfinance.qitech.app/token",
+  "id_token_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "id_token_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "id_token_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "pushed_authorization_request_endpoint": "https://mtls.openfinance.qitech.app/request",
+  "require_pushed_authorization_requests": true,
+  "request_parameter_supported": true,
+  "request_uri_parameter_supported": false,
+  "request_object_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "require_signed_request_object": true,
+  "request_object_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "request_object_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "userinfo_endpoint": "https://mtls.openfinance.qitech.app/me",
+  "claim_types_supported": [
+    "normal"
+  ],
+  "mtls_endpoint_aliases": {
+    "token_endpoint": "https://mtls.openfinance.qitech.app/token",
+    "userinfo_endpoint": "https://mtls.openfinance.qitech.app/me",
+    "pushed_authorization_request_endpoint": "https://mtls.openfinance.qitech.app/request",
+    "registration_endpoint": "https://mtls.openfinance.qitech.app/reg"
+  },
+  "tls_client_certificate_bound_access_tokens": true
+}

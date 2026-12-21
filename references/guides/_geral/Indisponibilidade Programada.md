@@ -75,6 +75,6 @@ Várias janelas seguidas, ou múltiplas janelas no mesmo dia afetando o mesmo co
 **Referências** 
 
 Manual de Serviços Prestados pela Estrutura de Governança do Open Finance:   
-[https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588](data/references/Instrução_Normativa_BCB_588.md) 
+[https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588) 
 
-Manual de APIs do Open Finance: [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=615](data/references/Instrução_Normativa_BCB_615.md)
+Manual de APIs do Open Finance: [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=615](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=615)

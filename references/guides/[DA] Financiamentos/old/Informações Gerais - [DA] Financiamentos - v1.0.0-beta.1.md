@@ -12,7 +12,7 @@ Obtém a lista de Financiamentos de Pessoa Natural.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalFinancings_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalFinancings_v1.csv)
 
 ## **Obtém a lista de Financiamentos de Pessoa Jurídica**: (GET /opendata-financings/v1/business-financings)
 
@@ -20,4 +20,4 @@ Obtém a lista de Financiamentos de Pessoa Jurídica.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessFinancings_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessFinancings_v1.csv)

@@ -1,6 +1,6 @@
 # Iniciação de Pagamentos Sem Redirecionamento - Regras de Obrigatoriedade (additionalInfo)
 
-v 1.10
+v 1.1.2
 
 **Guia de leitura**
 
@@ -41,11 +41,11 @@ Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se se
 
 **Exemplo**
 
-authenticatorAttachment​
+authenticatorAttachment
 
 Descreve como o autenticador (por exemplo, um dispositivo FIDO) está anexado ao cliente que realiza a autenticação (ex: platform para autenticadores integrados como Face ID ou cross-platform para chaves de segurança USB).
 
-Deve ser preenchido com a mesma string definida em ".data.authenticatorAttachment". Não havendo string, deve ser explicitamente enviada esse additionalInfo como sendo uma string vazia.​  
+Deve ser preenchido com a mesma string definida em ".data.authenticatorAttachment". Não havendo string, deve ser explicitamente enviada esse additionalInfo como sendo uma string vazia.  
 Caso seja enviado um valor neste campo, o mesmo será validado contra o domínio dele.
 
 string
@@ -58,7 +58,7 @@ POST
 
 platform, cross-platform
 
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}/fido-registration​
+/open-banking/enrollments/v_x_/enrollments/{enrollmentId}/fido-registration
 
 v2
 
@@ -81,7 +81,7 @@ GET
 
 INICIADORA, DETENTORA
 
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}​
+/open-banking/enrollments/v_x_/enrollments/{enrollmentId}
 
 v2
 
@@ -98,6 +98,10 @@ Os itens indentados abaixo pertencem ao objeto companyProfileInfo e seguem as me
     
 -   [Portal de Dados Abertos](https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj) (arquivo de dados)
     
+-   [Consulta CNPJ](https://www.loja.serpro.gov.br/consulta-cnpj/product/consultacnpj) (API Consulta CNPJ)
+    
+
+Para mais detalhes, consulte nosso FAQ.
 
 object
 
@@ -110,6 +114,8 @@ POST
 /open-banking/enrollments/v_x_/enrollments
 
 v2
+
+Objeto JSON
 
 { "naturezaJuridica": "2135", "porteEmpresa": "01" }
 
@@ -157,7 +163,7 @@ v2
 
 01
 
-consentId​
+consentId
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
@@ -184,14 +190,18 @@ dropReason
 
 Razão pela qual um usuário não conseguiu prosseguir em uma jornada, especificamente no contexto de consentimentos
 
-O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)  
-O reporte deverá ser feito por todos os transmissores de dados e detentoras de conta. Para os casos em que ocorram falhas técnicas que impossibilitem a verificação do CPF/CNPJ (incluindo, mas não se limitando, a erros HTTP 4xx, 500 ou timeout na resposta), o reporte deve ser realizado com o valor NO\_CREDENTIAL, Em jornadas de múltipla alçada de pessoas jurídicas, quando a autenticação é bem-sucedida mas os poderes constituídos são insuficientes para finalização do Hybrid Flow, deve-se usar NO\_AUTHORITY.
+O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)
 
-**NONE**: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta.  
-**NO\_CREDENTIAL**: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201.  
-**NO\_AUTHORITY**: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços.  
-**NO\_AUTHORITY\_PERSON\_MISMATCH**: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ.  
-**CREDENTIAL\_UNAVAILABLE:** O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está **temporariamente indisponível** para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição.
+-   **NONE:** O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono).
+    
+-   **NO\_CREDENTIAL:** Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2.
+    
+-   **CREDENTIAL\_UNAVAILABLE:** Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial.
+    
+-   **NO\_AUTHORITY:** Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços.
+    
+-   **NO\_AUTHORITY\_PERSON\_MISMATCH:** Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow.
+    
 
 string
 
@@ -259,9 +269,9 @@ urn:bancoex:C1DD33123
 
 errorCodes
 
-Registrar os códigos de erro detalhados de uma requisição que resultou em um erro HTTP (série 4xx ou 5xx).
+Registrar os códigos de erro detalhados de uma requisição que resultou em um erro HTTP
 
-Caso o HTTP Code seja 4XX ou 5XX, esse campo deve ser preenchido com a lista das strings obtidas em ".errors\[\].code", devendo constar apenas um código de erro.
+Caso o HTTP Code seja 422, esse campo deve ser preenchido com a string obtida em ".errors\[\].code". Caso a informação esteja em formato de lista, enviar apenas o primeiro item da lista.
 
 string
 
@@ -273,50 +283,22 @@ POST
 GET  
 PATCH
 
-**422ReponseError Create Enrollment**  
-\["CONTA\_INVALIDA"\], \["ERRO\_IDEMPOTENCIA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PERMISSOES\_INVALIDAS"\]  
-**422ReponseError Cancel Enrollment**  
-\["ERRO\_IDEMPOTENCIA"\], \["MOTIVO\_REJEICAO"\], \["MOTIVO\_REVOGACAO"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["REJEITADO\_OUTRO\_SEM\_DETALHES"\], \["REVOGADO\_OUTRO\_SEM\_DETALHES"\], \["STATUS\_INVALIDO"\]  
+**422ResponseError Create Enrollment**  
+CONTA\_INVALIDA, ERRO\_IDEMPOTENCIA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, PERMISSOES\_INVALIDAS  
+**422ResponseError Cancel Enrollment**  
+ERRO\_IDEMPOTENCIA, MOTIVO\_REJEICAO, MOTIVO\_REVOGACAO, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, REJEITADO\_OUTRO\_SEM\_DETALHES, REVOGADO\_OUTRO\_SEM\_DETALHES, STATUS\_INVALIDO  
 **422ResponseError Fido Registration**  
-\["CHALLENGE\_INVALIDO"\], \["ERRO\_IDEMPOTENCIA"\], \["EXTENSION\_INVALIDA"\], \["ORIGEM\_FIDO\_INVALIDA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PUBLIC\_KEY\_INVALIDA"\], \["RP\_INVALIDA"\], \["STATUS\_VINCULO\_INVALIDO"\]  
+CHALLENGE\_INVALIDO, ERRO\_IDEMPOTENCIA, EXTENSION\_INVALIDA, ORIGEM\_FIDO\_INVALIDA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, PUBLIC\_KEY\_INVALIDA, RP\_ID\_HASH\_INVALIDO, STATUS\_VINCULO\_INVALIDO  
 **422ResponseError Fido Registration-Options**  
-\["ERRO\_IDEMPOTENCIA"\], \["MAXIMO\_CHALLENGES\_ATINGIDO"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["RP\_INVALIDA"\], \["STATUS\_VINCULO\_INVALIDO"\]  
+ERRO\_IDEMPOTENCIA, MAXIMO\_CHALLENGES\_ATINGIDO, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, RP\_INVALIDA, STATUS\_VINCULO\_INVALIDO  
 **422ResponseError Risk Signals**  
-\["ERRO\_IDEMPOTENCIA"\], \["FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["STATUS\_VINCULO\_INVALIDO"\]  
+ERRO\_IDEMPOTENCIA, FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, STATUS\_VINCULO\_INVALIDO  
 **422ResponseError Fido Sign Options**  
-\["ERRO\_IDEMPOTENCIA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PERMISSAO\_INVALIDA\_VINCULO\_CONSENTIMENTO"\], \["RP\_INVALIDA"\], \["STATUS\_CONSENTIMENTO\_INVALIDO"\], \["STATUS\_VINCULO\_INVALIDO"\]  
+ERRO\_IDEMPOTENCIA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, PERMISSAO\_INVALIDA\_VINCULO\_CONSENTIMENTO, RP\_INVALIDA, STATUS\_CONSENTIMENTO\_INVALIDO, STATUS\_VINCULO\_INVALIDO  
 **422ResponseError Consents Authorization**  
-\["CONTA\_DEBITO\_DIVERGENTE\_CONSENTIMENTO\_VINCULO"\], \["ERRO\_IDEMPOTENCIA"\], \["FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA"\], \["ORIGEM\_FIDO\_INVALIDA"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["RISCO"\], \["STATUS\_CONSENTIMENTO\_INVALIDO"\], \["STATUS\_VINCULO\_INVALIDO"\]  
-**422ResponseError Create Consent**  
-\["COMBINACAO\_PERMISSOES\_INCORRETA"\], \["DATA\_EXPIRACAO\_INVALIDA"\], \["DEPENDE\_MULTIPLA\_ALCADA"\], \["ERRO\_NAO\_MAPEADO"\], \["ESTADO\_CONSENTIMENTO\_INVALIDO"\], \["INFORMACOES\_PJ\_NAO\_INFORMADAS"\], \["PERMISSAO\_PF\_PJ\_EM\_CONJUNTO"\], \["PERMISSOES\_PJ\_INCORRETAS"\], \["SEM\_PERMISSOES\_FUNCIONAIS\_RESTANTES"\]
-
-/open-banking/enrollments/v_x_/enrollments  
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}  
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}/fido-registration-options  
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}/fido-registration  
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}/fido-sign-options  
-/open-banking/enrollments/v_x_/enrollments/{enrollmentId}/risk-signals  
-/open-banking/enrollments/v_x_/consents/{consentId}/authorise
-
-v2
-
-PARAMETRO\_INVALIDO
-
-errorCodes
-
-Registrar os códigos de erro detalhados de uma requisição que resultou em um erro HTTP (série 4xx ou 5xx).
-
-Caso o HTTP Code seja 4XX ou 5XX, esse campo deve ser preenchido com a lista das strings obtidas em ".errors\[\].code", devendo constar apenas um código de erro.
-
-string
-
-CLIENT
-
-4xx e 5xx exceto 422
-
-POST  
-GET  
-PATCH
+CONTA\_DEBITO\_DIVERGENTE\_CONSENTIMENTO\_VINCULO, ERRO\_IDEMPOTENCIA, FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA, ORIGEM\_FIDO\_INVALIDA, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, RISCO, STATUS\_CONSENTIMENTO\_INVALIDO, STATUS\_VINCULO\_INVALIDO  
+**422ResponseRecurringConsentsAuthorization**  
+STATUS\_VINCULO\_INVALIDO, STATUS\_CONSENTIMENTO\_INVALIDO, ORIGEM\_FIDO\_INVALIDA, RISCO, FALTAM\_SINAIS\_OBRIGATORIOS\_DA\_PLATAFORMA, CONTA\_DEBITO\_DIVERGENTE\_CONSENTIMENTO\_VINCULO, PARAMETRO\_NAO\_INFORMADO, PARAMETRO\_INVALIDO, ERRO\_IDEMPOTENCIA
 
 /open-banking/enrollments/v_x_/enrollments  
 /open-banking/enrollments/v_x_/enrollments/{enrollmentId}  
@@ -329,12 +311,14 @@ PATCH
 
 v2
 
+PARAMETRO\_INVALIDO
+
 journeyIsLinked
 
 Indica que o consentimento faz parte de uma jornada otimizada
 
 Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.isLinked”, retornado após a chamada inicial na API “POST /enrollments” em caso de Jornada Otimizada.  
-Em casos em que a informação não está disponível espera-se o envio do valor FALSE.
+Em casos em que a informação não está disponível espera-se o envio do valor “false”.
 
 string
 
@@ -345,14 +329,14 @@ Todos
 POST  
 GET
 
-TRUE, FALSE
+true, false
 
 /open-banking/enrollments/v_x_/enrollments  
 /open-banking/enrollments/v_x_/enrollments/{enrollmentId}
 
 v2
 
-FALSE
+false
 
 journeyLinkId
 
@@ -370,7 +354,7 @@ Todos
 POST  
 GET
 
-/open-banking/enrollments/v_x/_enrollments  
+/open-banking/enrollments/vx/enrollments  
 /open-banking/enrollments/v_x_/enrollments/{enrollmentId}
 
 v2
@@ -393,13 +377,13 @@ Todos
 
 POST
 
-TRUE, FALSE
+true, false
 
 /open-banking/enrollments/v_x_/consents/{consentId}/authorise
 
 v2
 
-FALSE
+false
 
 personType
 
@@ -448,7 +432,7 @@ v2
 
 ANDROID
 
-recurringConsentId​
+recurringConsentId
 
 Identificador único do consentimento de longa duração criado para a iniciação de pagamento solicitada
 
@@ -484,7 +468,7 @@ rejectionReasonCode
 Código da razão pela qual um consentimento ou pagamento foi rejeitado
 
 Deve ser preenchido com a mesma string obtida no ".data.rejectionReason.code, “data.rejection.reason.code” ou “data.cancellation.reason.rejectionReason". Caso a informação esteja em formato de lista, enviar apenas o valor do primeiro item da lista.  
-Dever ser enviado quando o status for REJECTED
+Deve ser enviado quando o status for REJECTED
 
 string
 
@@ -508,7 +492,7 @@ revocationReasonCode
 Código indicador do motivo da revogação
 
 Deve ser preenchido com a mesma string obtida no ".data.cancellation.reason.revocationReason". Caso a informação esteja em formato de lista, enviar apenas o valor do primeiro item da lista.  
-Dever ser enviado quando o status for REVOKED
+Deve ser enviado quando o status for REVOKED
 
 string
 
@@ -547,7 +531,7 @@ POST
 
 v2
 
-[passkey.app-demo.io](http://passkey.app-demo.io)
+passkey.app-demo.io
 
 status
 

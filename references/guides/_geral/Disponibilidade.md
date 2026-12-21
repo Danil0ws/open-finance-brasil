@@ -34,7 +34,7 @@ Observação: Endpoint com path variable, a exemplo {contractId}, podem ser envi
 
 Todos os endpoints das APIs classificadas como ‘Serviços’ deverão possuir a mesma disponibilidade do arranjo de pagamento ou do serviço aos quais estão associadas.
 
-A disponibilidade é checada no endpoint GET /discovery/status, conforme documentada no item [API de Status](data/references/guides/Informa.md).
+A disponibilidade é checada no endpoint GET /discovery/status, conforme documentada no item [API de Status](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377105/Informa+es+Gerais+-+APIs+Comuns+-+v1.0.2).
 
 A cada 30 segundos, a API de status é requisitada com timeout de 1s.
 

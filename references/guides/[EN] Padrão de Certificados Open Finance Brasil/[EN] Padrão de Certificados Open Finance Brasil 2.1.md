@@ -623,7 +623,7 @@ Open Finance is an initiative of the Brazil Central Bank whose main objectives a
 
 An approved certificate issuer is understood to be a certification authority that is linked to ITI/ICP, meeting all requirements and current legislation related to ITI/ICP's public key infrastructure and that is duly registered by the Open Finance ecosystem as a certification authority able to issue digital certificates in ITI/ICP's Brasil (Management Committee of the Brazilian Public Key Infrastructure) V5 and V10 chains,  following all the requirements listed in the Digital Certificate Standard.
 
-You can find the list of approved organizations here: [Participating Certificate Authorities](data/references/guides/EN.md).
+You can find the list of approved organizations here: [Participating Certificate Authorities](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/246054913/EN+Padr+o+de+Certificados+Open+Finance+Brasil+2.1#5.2.-ICP-Brasil-Certificates).
 
 #### 8.5.2. Responsibilities and Prerequisites
 
@@ -643,7 +643,7 @@ For message signing and secure communication with APIs used for the sharing of c
 
 Prior knowledge of the documents, standards and legislation listed below is recommended for the correct execution and analysis proposed by this guide:
 
--   Normative Instruction BCB n° 305 of 15/9/2022 - [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305](data/references/Instrução_Normativa_BCB_305.md)
+-   Normative Instruction BCB n° 305 of 15/9/2022 - [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305)
     
 -   Central Directory Operation Guide - Guia de Operação do Diretório Central
     

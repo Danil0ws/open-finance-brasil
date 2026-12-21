@@ -76,4 +76,4 @@ Essa medida visa proteger contra possíveis ataques e também evitar o uso indev
 
 ### Dicionário de Dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getMetrics_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getMetrics_v2.csv)

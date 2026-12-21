@@ -6,6 +6,6 @@
 
 ## **Especificação em OAS 3.0**
 
-[Download da Especificação (OAS 3.0)](https://raw.githubusercontent.com/OpenBanking-Brasil/all-services-repo/refs/heads/main/api_automatic_payments_-_open_finance_brasil/2.2.0.yaml)
+[Download da Especificação (OAS 3.0)](https://raw.githubusercontent.com/OpenBanking-Brasil/all-services-repo/refs/heads/main/api_automatic_payments_-_open_finance_brasil/2.2.1.yaml)
 
 no100%hide82583

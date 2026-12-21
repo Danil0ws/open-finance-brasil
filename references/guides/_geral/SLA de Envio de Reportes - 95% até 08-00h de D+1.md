@@ -1,10 +1,10 @@
 # SLA de Envio de Reportes - 95% até 08:00h de D+1
 
-v 1.03
+v 1.0.5
 
 ## **Objetivo**   
 
-Apontar os casos em que o envio dos reportes pelas organizações não ocorreu dentro do SLA de no mínimo 95% em D+1 até às 8:00.
+Apontar os casos em que o envio dos reportes pelas organizações não ocorreu dentro do SLA de no mínimo 95% em D+1 até às 08:00 (horário de Brasília, equivalente a 11:00 UTC).
 
 Para melhor visualização dos dados, é possível consultar os detalhes no Dashboard de Monitoramento Operacional - Aba Reporte de Informações.
 
@@ -28,11 +28,11 @@ Quando uma organização envia um reporte contra uma outra organização, caso e
 
 Diariamente são apurados os reportes que não cumpriram o SLA de envio da seguinte forma:
 
-1.  Contam-se todos os reportes enviados pela organização que foram recebidos pela PCM até D-1 às 08:00 (GMT) por endpoint e método
+1.  Contam-se todos os reportes enviados pela organização que foram recebidos pela PCM até D+1 às 08:00 (horário de Brasília, equivalente a 11:00 UTC) por endpoint e método
     
 2.  Contam-se todos os reportes enviados contra a organização e que não foram pareados (faltantes) por endpoint e método; este número representa o total de reportes não enviados
     
-3.  Calcula-se o total de reportes esperados: não enviados + recebidos até 08:00 de D+1
+3.  Calcula-se o total de reportes esperados: não enviados + recebidos até D+1 às 08:00 (horário de Brasília, equivalente a 11:00 UTC)
     
 4.  O quociente entre os faltantes pelos esperados representa o percentual de não cumprimento, e o SLA do dia para a organização é calculado por **\[1-(faltantes/esperados)\]\*100**
     
@@ -41,7 +41,7 @@ Em um exemplo prático:
 
 -   Apuração em 03/08/2025 para o Banco X
     
--   Quantidade de reportes de 01/08/2025 enviados pelo Banco X até 02/08/2025 às 08:00 para o endpoint /payments, método POST = 18
+-   Quantidade de reportes de 01/08/2025 enviados pelo Banco X até 02/08/2025 às 08:00 (horário de Brasília, equivalente a 11:00 UTC) para o endpoint /payments, método POST = 18
     
 -   Quantidade de reportes de 01/08/2025 enviados contra o Banco X, endpoint /payments, método POST e que não foram pareados (Banco X faltante) = 2
     
@@ -54,6 +54,8 @@ Em um exemplo prático:
 
 ## **Pontos importantes**
 
+-   Todos os prazos de SLA usam o horário de Brasília (UTC-3). 08:00 em Brasília equivale a 11:00 UTC.
+    
 -   O envio do ticket ocorre se qualquer os endpoints reportados pela organização e contra a organização estiver abaixo de 95%, independente do total de envios realizados pela organização no dia.
     
 -   Neste caso, se uma organização enviar reportes de 10 endpoints diferentes mas 1 deles estiver com SLA abaixo de 95%, o ticket será enviado independente do percentual dos outros endpoints.
@@ -63,24 +65,48 @@ Em um exemplo prático:
 
 Todo ticket aberto possui anexado um arquivo de evidências, onde são listados até 5 fapiInteractionId para cada caso encontrado por dia, para facilitar a investigação das causas pelas organizações.
 
-**Campos do arquivo de evidências**  
+ **Campos do arquivo de evidências (Dados Cadastrais, Transacionais e Pagamentos)**
 
--   timestamp\_gmt\_date: timestamp do reporte no formato GMT
+-   org\_faltante: id da organização notificada, que não enviou o reporte esperado
     
--   fapiinteractionid: xfapi de exemplo do endpoint e método que não cumpriu o SLA diário
+-   nome\_faltante: nome da organização notificada
     
--   organisationid: id da organização reportadora do reporte encontrado contra a organização notificada
+-   parent\_orgid: id da organização-mãe (conglomerado) da organização notificada, quando existir
     
--   clientorgid: id da organização identificada com client no reporte encontrado contra a organização notificada
+-   data\_referencia: data da transação dos reportes avaliados (formato AAAA-MM-DD, fuso de Brasília)
     
--   serverorgid: id da organização identificada com server no reporte encontrado contra a organização notificada
+-   endpoint: endpoint que não cumpriu o SLA
     
--   role: role do reporte encontrado contra a organização notificada
+-   httpmethod: método HTTP do endpoint que não cumpriu o SLA
     
--   status: status do reporte encontrado contra a organização notificada
+-   clientorgid: id da organização identificada como client nos reportes encontrados contra a organização notificada
     
--   httpmethod: método do reporte que não cumpriu o SLA
+-   serverorgid: id da organização identificada como server nos reportes encontrados contra a organização notificada
     
--   endpoint: endpoint do reporte que não cumpriu o SLA
+-   perc\_sla: percentual de SLA calculado para o endpoint e método na data de referência
     
--   timestamp: timestamp do reporte encontrado contra a organização notificada
+-   evidencias\_de\_xfapi: até 5 fapiInteractionId (xfapi) de exemplo dos reportes que não cumpriram o SLA, separados por `|`
+    
+
+**Estoque de Consentimentos**
+
+Nome do arquivo: `[estoque-de-consentimentos]-sla-envio - <organização> - <dd-mm-aaaa>.csv`
+
+-   id\_org: id da organização notificada
+    
+-   organisationname: nome da organização notificada
+    
+-   parent\_orgid: id da organização-mãe (conglomerado)
+    
+-   dt\_consent: data de criação do consentimento
+    
+-   data\_recebido: data em que o reporte do consentimento foi recebido pela PCM
+    
+
+**Estoque de Consentimentos - organizações que nunca reportaram**
+
+Nome do arquivo: `[estoque-de-consentimentos]-nunca-reportam - <organização> - <dd-mm-aaaa>.csv`
+
+-   orgid: id da organização que nunca reportou o estoque de consentimentos
+    
+-   name: nome da organização

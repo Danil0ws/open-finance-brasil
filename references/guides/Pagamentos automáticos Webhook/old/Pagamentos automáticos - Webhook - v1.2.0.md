@@ -126,16 +126,16 @@ _**\*O Campo é obrigatório para a instituição que optar pela utilização da
 
 O **Parâmetro** foi **incluso** nas **tabelas** abaixo:
 
--   [Cabeçalhos HTTP | Cabeçalho de requisição](data/references/guides/Cabe.md)
+-   [Cabeçalhos HTTP | Cabeçalho de requisição](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377351/Cabe+alhos+HTTP#Cabe%C3%A7alho-de-requisi%C3%A7%C3%A3o)
     
--   [Cabeçalhos HTTP | Cabeçalho de resposta](data/references/guides/Cabe.md)
+-   [Cabeçalhos HTTP | Cabeçalho de resposta](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377351/Cabe+alhos+HTTP#Cabe%C3%A7alho-de-resposta)
     
 
 ## Código de Resposta HTTP
 
 Foi definido código de resposta HTTP específico para o Webhook, que pode ser consultado no link abaixo:
 
-[Códigos de Resposta HTTP | Códigos de resposta HTTP](data/references/guides/C.md)
+[Códigos de Resposta HTTP | Códigos de resposta HTTP](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377374/C+digos+de+Resposta+HTTP#C%C3%B3digos-de-resposta-HTTP)
 
 ## Segurança
 

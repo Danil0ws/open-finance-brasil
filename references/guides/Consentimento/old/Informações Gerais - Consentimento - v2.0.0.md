@@ -10,7 +10,7 @@ Método para a criação de um novo consentimento.
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-consentsPostConsents_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/consentsPostConsents_v2.csv)
 
 ## **Obter detalhes do consentimento identificado por consentId** : (_GET_ /consents/v2/consents/{consentId})
 
@@ -18,7 +18,7 @@ Método para obter detalhes do consentimento identificado por consentId.
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-consentsGetConsentsConsentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/consentsGetConsentsConsentId_v2.csv)
 
 ## **Deletar / Revogar o consentimento identificado por consentId** : (_DELETE_ /consents/v2/consents/{consentId})
 

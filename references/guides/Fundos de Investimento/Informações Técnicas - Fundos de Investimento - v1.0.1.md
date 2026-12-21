@@ -2,10 +2,10 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/funds-1.0.1.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/funds/?urls.primaryName=1.0.1)
 
 ## **Especificação em OAS 3.0**
 
-[Download da Especificação (OAS 3.0)](data/references/openapi/funds-1.0.1.md)
+[Download da Especificação (OAS 3.0)](https://openbanking-brasil.github.io/openapi/swagger-apis/funds/1.0.1.yml)
 
 no100%hide108317

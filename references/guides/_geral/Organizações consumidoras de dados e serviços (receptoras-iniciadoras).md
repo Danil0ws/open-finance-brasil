@@ -10,16 +10,16 @@ Após a criação da declaração de software, a organização deverá obter um 
 
 A entrada em produção de instituições consumidora de dados e serviços só deverá ocorrer após a obtenção de certificação de segurança RP e a realização das devidas integrações com ferramentas do perímetro central. Instituições que atuarem na modalidade de iniciadoras de pagamento deverão realizar o processo de _onboarding_ de ITPs.
 
-[Clique para conferir o passo a passo para criar uma declaração de software](data/references/guides/12.md)
+[Clique para conferir o passo a passo para criar uma declaração de software](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819734/12.+Criando+um+Software+Statements?atlOrigin=eyJpIjoiM2ViMTE5MjY3MDRiNDJmOTg5ODU4NDFiODljNGVmZjIiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para vinculação do papel regulatório na declaração de software](data/references/guides/13.md)
+[Clique para conferir o passo a passo para vinculação do papel regulatório na declaração de software](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819817/13.+Criando+uma+nova+reivindica+o+de+autoridade+de+software?atlOrigin=eyJpIjoiM2U1ZDFlOTE1NDhkNGQ0OWE2MjAyZTk5MzVmOWU1MWEiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para registro de certificado de transporte    da declaração de software](data/references/guides/08.md)
+[Clique para conferir o passo a passo para registro de certificado de transporte    da declaração de software](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819091/08.+Carregando+certificados+emitidos+por+autoridade+de+certifica+o+em+Produ+o?atlOrigin=eyJpIjoiN2UxZDc4NDA4ZTYyNDdiYTg4MTY1ZTg4MjIxMjdjNzMiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para obter o](data/references/guides/14.md) _software statement assertition_ (SSA)
+[Clique para conferir o passo a passo para obter o](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819893/14.+Obtendo+um+Software+Statements+Assertion?atlOrigin=eyJpIjoiNGM3NjI2MDYzNDg1NGVjZTgwZDY2OWU1YjcxNzg1YWMiLCJwIjoiYyJ9) _software statement assertition_ (SSA)
 
-[Clique para conferir o passo a passo para emissão de certificados no Diretório para uso exclusivo do ambiente sandbox](data/references/guides/07.md)
+[Clique para conferir o passo a passo para emissão de certificados no Diretório para uso exclusivo do ambiente sandbox](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818944/07.+Criando+certificados+de+transporte+e+assinatura+em+Sandbox?atlOrigin=eyJpIjoiNmIyMjBlYTYyZDQ4NDA4Y2ExNzdkYTZhNjQzMzk4MGIiLCJwIjoiYyJ9)
 
-[Clique para conferir as regras e obrigações das instituições participantes do Open Finance Brasil](data/references/guides/Regras.md)
+[Clique para conferir as regras e obrigações das instituições participantes do Open Finance Brasil](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818371/Regras+e+obriga+es+das+institui+es+participantes+do+Open+Finance+Brasil?atlOrigin=eyJpIjoiZWY5OTI4YzAwNWQzNGZjYmFhOWYyMTJiYWE4YTVkNGQiLCJwIjoiYyJ9)
 
 * * *

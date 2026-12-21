@@ -1,6 +1,6 @@
 # Jornada Otimizada - DC
 
-v 1.00
+v 1.0.0
 
 ## **Objetivo**
 

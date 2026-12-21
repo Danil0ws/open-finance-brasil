@@ -9,7 +9,7 @@ A ferramenta pode ser acessada no link: [https://web.fvp.directory.openbankingbr
 -   **Módulo de teste:** fvp\_automatic-payments\_api\_automatic-pix-semanal-core\_open\_test-module\_v2-2
     
 
-wide760
+panel\_c1wide760
 
 Nota: O Pix Automático foi desenvolvido para pagamentos destinados a pessoas jurídicas (empresas). A conta a ser creditada deve ser corporativa (CNPJ). Pagamentos para pessoas físicas não são suportados.
 
@@ -107,7 +107,7 @@ Obrigatório
 
 **Conta credora**
 
-wide760
+panel\_c1wide760
 
 Importante: A conta recebedora deve, obrigatoriamente, pertencer a uma pessoa jurídica (CNPJ). Contas de pessoas físicas (CPF) não são válidas para fluxos de Pix Automático.
 
@@ -167,11 +167,11 @@ Obrigatório
 
 50685362006773
 
-wide760
+panel\_c1wide760
 
 **Sobre o campo accountType**: Indica o tipo de conta bancária utilizada pelo credor (recebedor). Este campo é obrigatório e deve ser consistente com os demais dados da conta (ISPB, agência, número).
 
-**Valores Permitidos (conforme versão 2.2.0 da API do Open Finance Brasil):**
+**Valores Permitidos (conforme versão 2.2.1 da API do Open Finance Brasil):**
 
 **Valor**
 
@@ -189,7 +189,7 @@ TRAN
 
 Conta de Pagamento Pré-Paga
 
-wide760
+panel\_c1wide760
 
 **Nota**: Contas salário (SLRY) não são permitidas nessa API.
 

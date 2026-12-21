@@ -234,7 +234,7 @@ Antes de concluir o registro CIBA, o RP deve garantir que o endpoint declarado e
 
 -   O RP deve implementar logging, alertas e controles de disponibilidade para garantir que notificações PING não sejam perdidas por indisponibilidade do endpoint;
     
--   Em caso de indisponibilidade temporária, o RP deve estar preparado para utilizar polling como fallback (conforme descrito no [capítulo 4](data/references/guides/Guia.md)).
+-   Em caso de indisponibilidade temporária, o RP deve estar preparado para utilizar polling como fallback (conforme descrito no [capítulo 4](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/1799946318/Guia+de+Implementa+o+CIBA+OpenID+Provider+RP+-+v1.0.0-beta1#4.-Jornada-CIBA)).
     
 
 # 4\. Jornada CIBA
@@ -297,9 +297,9 @@ Observação operacional: como no Open Finance Brasil existem vários produtos (
 
 Antes de chamar CIBA com um OP, o RP deve:
 
--   consumir o discovery do OP e validar os metadados CIBA ([capítulo 2](data/references/guides/Guia.md)));
+-   consumir o discovery do OP e validar os metadados CIBA ([capítulo 2](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/1799946318/Guia+de+Implementa+o+CIBA+OpenID+Provider+RP+-+v1.0.0-beta1#2.-Discovery-\(well-known\)));
     
--   garantir que o client\_id está registrado com CIBA habilitado via DCR/DCM ([capítulo 3](data/references/guides/Guia.md)));
+-   garantir que o client\_id está registrado com CIBA habilitado via DCR/DCM ([capítulo 3](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/1799946318/Guia+de+Implementa+o+CIBA+OpenID+Provider+RP+-+v1.0.0-beta1#3.-Registro-\(DCR%2FDCM\)));
     
 -   obter o `backchannel_authentication_endpoint` do OP via discovery;
     
@@ -330,7 +330,7 @@ Parâmetros que o RP deve considerar (no request object e/ou conforme o método 
 
 **login\_hint**
 
--   conter o contexto de autorização conforme especificado no [capítulo 4.2](data/references/guides/Guia.md)).
+-   conter o contexto de autorização conforme especificado no [capítulo 4.2](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/1799946318/Guia+de+Implementa+o+CIBA+OpenID+Provider+RP+-+v1.0.0-beta1#4.2.-Pr%C3%A9-condi%C3%A7%C3%A3o%3A-contexto-autoriz%C3%A1vel-e-identificador-opaco-\(login_hint\)).
     
 
 **scope**
@@ -346,7 +346,7 @@ Parâmetros que o RP deve considerar (no request object e/ou conforme o método 
     
 -   o RP deve gerar valor imprevisível e associá-lo internamente ao estado da transação (`auth_req_id` quando recebido);
     
--   o RP deve validar esse token quando receber a notificação (ver [capítulo 4.6](data/references/guides/Guia.md))), para evitar confusão de transações e ataques de injeção.
+-   o RP deve validar esse token quando receber a notificação (ver [capítulo 4.6](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/1799946318/Guia+de+Implementa+o+CIBA+OpenID+Provider+RP+-+v1.0.0-beta1#4.6.-Recebimento-da-notifica%C3%A7%C3%A3o-PING-\(backchannel_client_notification_endpoint\))), para evitar confusão de transações e ataques de injeção.
     
 
 **requested\_expiry**

@@ -1,6 +1,6 @@
 # Pagamentos Automáticos - Regras de Validação
 
-v 1.06
+v 1.1.1
 
 **Objetivo desta página**
 
@@ -14,6 +14,8 @@ Demonstrar funcionalmente as regras de validação de qualidade de campos básic
     
 
 Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se selecionar o conteúdo da página com CTRL+A, copiar e colar no Excel.
+
+**IMPORTANTE: as regras destacadas em verde são válidas apenas durante o período de adequação à próxima release.**
 
 # **Pagamentos**
 
@@ -182,27 +184,27 @@ errorCodes
 
 -   Role = CLIENT
     
--   **E** statusCode = 4xx ou 5xx
+-   **E** statusCode = 422
     
--   **E** endpoint = %automatic-payments/v_x_/recurring-payments%
-    
-    -   Se o errorCodes for nulo, retorna Nulo
-        
-    -   Se o errorCodes for vazio, retorna Vazio
-        
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
-        
-    -   Se statusCode = 422 e errorCodes não for \["CANCELAMENTO\_FORA\_PERIODO\_PERMITIDO"\], \["CONSENTIMENTO\_INVALIDO"\], \["CONSENTIMENTO\_PENDENTE\_AUTORIZACAO"\], \["DETALHE\_PAGAMENTO\_INVALIDO"\], \["ERRO\_IDEMPOTENCIA"\], \["FORA\_PRAZO\_PERMITIDO"\], \["LIMITE\_PERIODO\_QUANTIDADE\_EXCEDIDO"\], \["LIMITE\_PERIODO\_VALOR\_EXCEDIDO"\], \["LIMITE\_VALOR\_TOTAL\_CONSENTIMENTO\_EXCEDIDO"\], \["LIMITE\_VALOR\_TRANSACAO\_CONSENTIMENTO\_EXCEDIDO"\], \["NAO\_INFORMADO"\], \["PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO"\], \["PAGAMENTO\_NAO\_PERMITE\_CANCELAMENTO"\], \["PAGAMENTO\_RECUSADO\_DETENTORA"\], \["PAGAMENTO\_RECUSADO\_SPI"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["SALDO\_INSUFICIENTE"\], \["VALOR\_ACIMA\_LIMITE"\] ou \["VALOR\_INVALIDO"\], retorna Invalido
-        
--   **OU** endpoint = %automatic-payments/v_x_/recurring-consents%
+-   **E** endpoint = %/automatic-payments/vx/pix/recurring-payments%
     
     -   Se o errorCodes for nulo, retorna Nulo
         
     -   Se o errorCodes for vazio, retorna Vazio
         
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
         
-    -   Se statusCode = 422 e errorCodes não for \["CAMPO\_NAO\_PERMITIDO"\], \["CONSENTIMENTO\_NAO\_PERMITE\_CANCELAMENTO"\], \["DATA\_PAGAMENTO\_INVALIDA"\], \["DETALHE\_EDICAO\_INVALIDO"\], \["DETALHE\_PAGAMENTO\_INVALIDO"\], \["ERRO\_IDEMPOTENCIA"\], \["FALTAM\_SINAIS\_OBRIGATORIOS\_PLATAFORMA"\], \["FUNCIONALIDADE\_NAO\_HABILITADA"\], \["NAO\_INFORMADO"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["PERMISSAO\_INSUFICIENTE"\], retorna Invalido
+    -   Se errorCodes não for CANCELAMENTO\_FORA\_PERIODO\_PERMITIDO, CONSENTIMENTO\_INVALIDO, CONSENTIMENTO\_PENDENTE\_AUTORIZACAO, DETALHE\_PAGAMENTO\_INVALIDO, DETALHE\_TENTATIVA\_INVALIDO, ERRO\_IDEMPOTENCIA, FALHA\_INFRAESTRUTURA\_DETENTORA, FORA\_PRAZO\_PERMITIDO, LIMITE\_PERIODO\_QUANTIDADE\_EXCEDIDO, LIMITE\_PERIODO\_VALOR\_EXCEDIDO, LIMITE\_TENTATIVAS\_EXCEDIDO, LIMITE\_VALOR\_TOTAL\_CONSENTIMENTO\_EXCEDIDO, LIMITE\_VALOR\_TRANSACAO\_CONSENTIMENTO\_EXCEDIDO, NAO\_INFORMADO, NAO\_PERMITIDO, PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO, PAGAMENTO\_NAO\_PERMITE\_CANCELAMENTO, PAGAMENTO\_RECUSADO\_DETENTORA, PAGAMENTO\_RECUSADO\_SPI, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, SALDO\_INSUFICIENTE, VALOR\_ACIMA\_LIMITE ou VALOR\_INVALIDO, retorna Invalido
+        
+-   **OU** endpoint = %/automatic-payments/v_x_/recurring-consents%
+    
+    -   Se o errorCodes for nulo, retorna Nulo
+        
+    -   Se o errorCodes for vazio, retorna Vazio
+        
+    -   Se o errorCodes possuir mais de um item, retorna Multiplos itens
+        
+    -   Se errorCodes não for CAMPO\_NAO\_PERMITIDO, CONSENTIMENTO\_NAO\_PERMITE\_CANCELAMENTO, DATA\_PAGAMENTO\_INVALIDA, DETALHE\_EDICAO\_INVALIDO, DETALHE\_PAGAMENTO\_INVALIDO, ERRO\_IDEMPOTENCIA, FALTAM\_SINAIS\_OBRIGATORIOS\_PLATAFORMA, FUNCIONALIDADE\_NAO\_HABILITADA, NAO\_INFORMADO, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO ou PERMISSAO\_INSUFICIENTE, retorna Invalido
         
 
 hasMinimumAmount
@@ -295,7 +297,7 @@ isRetryAccepted
     
 -   Se isRetryAccepted for vazio, retorna Vazio
     
--   Se isRetryAccepted não for TRUE ou FALSE, retorna Invalido
+-   Se isRetryAccepted não for true, false, TRUE ou FALSE, retorna Invalido
     
 
 journeyIsLinked
@@ -315,7 +317,7 @@ journeyIsLinked
     
 -   Se journeyIsLinked for vazio, retorna Vazio
     
--   Se journeyIsLinked não for TRUE ou FALSE, retorna Invalido
+-   Se journeyIsLinked não for true, false, TRUE ou FALSE, retorna Invalido
     
 
 journeyLinkId
@@ -328,7 +330,7 @@ journeyLinkId
     
 -   **E** método = POST ou GET
     
--   **E** journeyIsLinked = TRUE
+-   **E** journeyIsLinked = true ou TRUE
     
 
 **ENTÃO**
@@ -348,7 +350,7 @@ localInstrument
     
 -   **E** método = POST
     
-    -   **OU** PATCH, GET com statusCode diferente de 4xx e 5xx
+    -   **OU** PATCH com statusCode diferente de 4xx e 5xx
         
 
 **ENTÃO**
@@ -357,7 +359,7 @@ localInstrument
     
 -   Se o localInstrument for vazio, retorna Vazio
     
--   Se o localInstrument não for DICT, INIC, MANU, QRDN, QRES, AUTO, APDN ou APES, retorna Invalido
+-   Se o localInstrument não for DICT, INIC, MANU ou AUTO, retorna Invalido
     
 
 originalRecurringPaymentId
@@ -366,18 +368,24 @@ originalRecurringPaymentId
 
 -   Role = CLIENT
     
--   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
-    
--   **E** método = POST
-    
--   **E** paymentType = AUTOMATIC
-    
+    -   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments ou %/automatic-payments/v_x_/pix/recurring-payments/{recurringPaymentId}
+        
+        -   **E** método = POST ou PATCH
+            
+            -   **OU** método = GET exceto 4xx e 5xx
+                
+        -   **E** paymentType = AUTOMATIC
+            
+    -   **OU** endpoint = %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
+        
+        -   **E** método = POST exceto 4xx e 5xx
+            
 
 **ENTÃO**
 
--   Se o originalRecurringPaymentId for nulo, retorna Nulo
-    
 -   Se o originalRecurringPaymentId for vazio, retorna Vazio
+    
+-   Se o endpoint for %/automatic-payments/vx/pix/recurring-payments/{originalRecurringPaymentId}/retry **E** originalRecurringPaymentId for nulo, retorna Nulo
     
 
 paymentList
@@ -386,7 +394,7 @@ paymentList
 
 -   Role = CLIENT
     
--   **E** endpoint = automatic-payments/v_x_/pix/recurring-payments
+-   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments
     
 -   **E** método = GET
     
@@ -408,7 +416,7 @@ paymentReference
 
 -   Role = CLIENT
     
--   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments% ou /automatic-payments/v_x_/pix/recurring-payments/{recurringPaymentId}
+-   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments ou /automatic-payments/v_x_/pix/recurring-payments/{recurringPaymentId}
     
 -   **E** método = POST e PATCH  
     **OU** GET e statusCode diferente de 4xx e 5xx
@@ -473,9 +481,9 @@ recurringConsentId
 
 -   Role = CLIENT
     
--   **E** endpoint = /automatic-payments/v_x_/recurring-consents
+-   **E** endpoint = %/automatic-payments/v_x_/recurring-consents ou %/automatic-payments/v_x_/pix/recurring-payments/{recurringPaymentId}
     
-    -   **E** método = POST
+    -   **E** método = POST ou GET
         
     -   **E** statusCode diferente de 4xx e 5xx
         
@@ -483,7 +491,7 @@ recurringConsentId
     
     -   **E** método = GET ou PATCH
         
--   **OU** endpoint = %/automatic-payments/v_x_/pix/recurring-payments, %/automatic-payments/v_x_/pix/recurring-payments/{recurringPaymentId} ou
+-   **OU** endpoint = %/automatic-payments/v_x_/pix/recurring-payments ou
     
     %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
     
@@ -553,7 +561,7 @@ referenceStartDate
     
 -   **E** statusCode = 2xx
     
--   **E** paymenttType = AUTOMATIC
+-   **E** paymentType = AUTOMATIC
     
 
 **ENTÃO**
@@ -619,7 +627,7 @@ rejectionReasonCode
     
 -   **E** status = RJCT ou REJECTED
     
--   **E** endpoint = %/automatic-payments/v_x_/recurring-consents% ou %/automatic-payments/v_x_/pix/recurring-payments%
+-   **E** endpoint = %/automatic-payments/vx/recurring-consents% ou %/automatic-payments/vx/pix/recurring-payments%
     
 -   **E** endpoint não for %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
     
@@ -634,7 +642,7 @@ rejectionReasonCode
     
 -   Se rejectionReasonCode for vazio, retorna Vazio
     
--   Se rejectionReasonCode não for CONSENTIMENTO\_INVALIDO, CONTA\_NAO\_PERMITE\_PAGAMENTO, CONTAS\_ORIGEM\_DESTINO\_IGUAIS, FALHA\_INFRAESTRUTURA, FALHA\_INFRAESTRUTURA\_DETENTORA, FALHA\_INFRAESTRUTURA\_ICP, FALHA\_INFRAESTRUTURA\_PSP\_RECEBEDOR, FALHA\_INFRAESTRUTURA\_SPI, FLUXO\_NAO\_SUPORTADO\_PRODUTO, FORA\_PRAZO\_PERMITIDO, LIMITE\_PERIODO\_QUANTIDADE\_EXCEDIDO, LIMITE\_PERIODO\_VALOR\_EXCEDIDO, LIMITE\_TENTATIVAS\_EXCEDIDO, LIMITE\_VALOR\_TOTAL\_CONSENTIMENTO\_EXCEDIDO, LIMITE\_VALOR\_TRANSACAO\_CONSENTIMENTO\_EXCEDIDO, NAO\_INFORMADO, PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO, PAGAMENTO\_RECUSADO\_DETENTORA, PAGAMENTO\_RECUSADO\_SPI, REJEITADO\_USUARIO, SALDO\_INSUFICIENTE, TEMPO\_EXPIRADO\_AUTORIZACAO, TITULARIDADE\_INCONSISTENTE, VALOR\_ACIMA\_LIMITE, VALOR\_INVALIDO, retorna Invalido
+-   Se rejectionReasonCode não for AUTENTICACAO\_DIVERGENTE, CONSENTIMENTO\_INVALIDO, CONTA\_NAO\_PERMITE\_PAGAMENTO, CONTAS\_ORIGEM\_DESTINO\_IGUAIS, DETALHE\_PAGAMENTO\_INVALIDO, DETALHE\_TENTATIVA\_INVALIDO, FALHA\_INFRAESTRUTURA, FALHA\_INFRAESTRUTURA\_DETENTORA, FALHA\_INFRAESTRUTURA\_ICP, FALHA\_INFRAESTRUTURA\_PSP\_RECEBEDOR, FALHA\_INFRAESTRUTURA\_SPI, FLUXO\_NAO\_SUPORTADO\_PRODUTO, FORA\_PRAZO\_PERMITIDO, LIMITE\_PERIODO\_QUANTIDADE\_EXCEDIDO, LIMITE\_PERIODO\_VALOR\_EXCEDIDO, LIMITE\_TENTATIVAS\_EXCEDIDO, LIMITE\_VALOR\_TOTAL\_CONSENTIMENTO\_EXCEDIDO, LIMITE\_VALOR\_TRANSACAO\_CONSENTIMENTO\_EXCEDIDO, NAO\_INFORMADO, PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO, PAGAMENTO\_RECUSADO\_DETENTORA, PAGAMENTO\_RECUSADO\_SPI, REJEITADO\_USUARIO, SALDO\_INSUFICIENTE, TEMPO\_EXPIRADO\_AUTORIZACAO, TITULARIDADE\_INCONSISTENTE, VALOR\_ACIMA\_LIMITE ou VALOR\_INVALIDO, retorna Invalido
     
 
 rejectionReasonDetail
@@ -645,7 +653,7 @@ rejectionReasonDetail
     
 -   **E** status = RJCT ou REJECTED
     
--   **E** endpoint = %/automatic-payments/v_x_/recurring-consents/ ou %/automatic-payments/v_x_/recurring-consents//{recurringConsentId}
+-   **E** endpoint = %/automatic-payments/v_x_/recurring-consents ou %/automatic-payments/v_x_/recurring-consents/{recurringConsentId}
     
 -   **E** método = POST, GET ou PATCH
     
@@ -692,7 +700,7 @@ revocationReasonDetail
     
 -   **E** status = REVOKED
     
--   **E** endpoint = %/automatic-payments/v_x_/recurring-consents% ou %/automatic-payments/v_x_/recurring-payments%
+-   **E** endpoint = %/automatic-payments/v_x_/recurring-consents% ou %/automatic-payments/v_x_/pix/recurring-payments%
     
 -   **E** endpoint não for %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
     
@@ -715,8 +723,6 @@ status
     
 -   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments% ou %/automatic-payments/v_x_/recurring-consents%
     
--   **E** endpoint não for %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
-    
 -   **E** método = GET, PATCH ou POST
     
 -   **E** statusCode = 2xx
@@ -728,7 +734,7 @@ status
     
 -   Se status for vazio, retorna Vazio
     
--   Se status não for AWAITING\_AUTHORISATION, AUTHORISED, REJECTED, PARTIALLY\_ACCEPTED, REVOKED, CONSUMED, AWAITING\_RISK\_SIGNALS, AWAITING\_ACCOUNT\_HOLDER\_VALIDATION, AWAITING\_ENROLLMENT, RCVD, CANC, ACCP, ACPD, RJCT, ACSC, PDNG ou SCHD, retorna Invalido
+-   Se status não for AUTHORISED, AWAITING\_AUTHORISATION, REJECTED, PARTIALLY\_ACCEPTED, REVOKED, CONSUMED, RCVD, CANC, ACCP, ACPD, RJCT, ACSC, PDNG ou SCHD, retorna Invalido
     
 
 tokenId
@@ -738,8 +744,6 @@ tokenId
 -   Role = CLIENT
     
 -   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments% ou %/automatic-payments/v_x_/recurring-consents%
-    
--   **E** endpoint não for %/automatic-payments/v_x_/pix/recurring-payments/{originalRecurringPaymentId}/retry
     
 -   **E** statusCode não é 4xx ou 5xx
     

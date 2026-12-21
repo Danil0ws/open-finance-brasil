@@ -36,6 +36,6 @@ Etapa que visa a análise e a geração de relatório(s) e dossiê(s) contendo u
 
 ## Referências
 
--   [IN 706](data/references/Instrução_Normativa_BCB_706.md) - Divulga a versão 3.0 do Manual de Monitoramento do Open Finance
+-   [IN 706](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=706) - Divulga a versão 3.0 do Manual de Monitoramento do Open Finance
     
--   [RC nº4](data/references/Resolução_Conjunta_4.md) - Resolução Conjunta nº4
+-   [RC nº4](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=4) - Resolução Conjunta nº4

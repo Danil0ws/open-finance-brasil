@@ -12,8 +12,8 @@ Ao adicionar o certificado no Diretório duas validações serão feitas:
 
 No ambiente sandbox, é possível a geração de certificados de assinatura emitidos pelo próprio Diretório para uso exclusivo neste ambiente.
 
-[Clique para conferir o passo a passo para registro de certificado de assinatura](data/references/guides/08.md)
+[Clique para conferir o passo a passo para registro de certificado de assinatura](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819091/08.+Carregando+certificados+emitidos+por+autoridade+de+certifica+o+em+Produ+o?atlOrigin=eyJpIjoiYzQwOGU0ZDJkZDE1NDMwMWI1NjczNmM3NDUzNTA0N2MiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para emissão de certificados no Diretório para uso exclusivo do ambiente sandbox](data/references/guides/07.md)
+[Clique para conferir o passo a passo para emissão de certificados no Diretório para uso exclusivo do ambiente sandbox](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818944/07.+Criando+certificados+de+transporte+e+assinatura+em+Sandbox?atlOrigin=eyJpIjoiMTczZTY1OGUwOGY0NDE3ZmE5YTY5MWM4YzQyMjhjNWQiLCJwIjoiYyJ9)
 
 * * *

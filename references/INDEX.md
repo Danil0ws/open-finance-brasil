@@ -1,8 +1,8 @@
 # 📑 Índice do Acervo Local - Open Finance Brasil
 
-> **Última atualização:** 18/09/2026, 11:44:57
-> **Total de diretórios:** 794
-> **Total de arquivos:** 8934
+> **Última atualização:** 21/12/2026, 17:14:51
+> **Total de diretórios:** 964
+> **Total de arquivos:** 2591
 
 Este índice lista todos os diretórios disponíveis em `references/`.
 
@@ -10,12 +10,10 @@ Este índice lista todos os diretórios disponíveis em `references/`.
 
 | Categoria | Diretórios | Arquivos |
 |-----------|------------|----------|
-| Outros | 789 | 2964 |
-| Guias | 1 | 4696 |
-| Informes | 2 | 845 |
-| OpenAPI | 1 | 53 |
-| Regulatório | 1 | 267 |
-| **Total** | **794** | **8934** |
+| Guias | 1 | 2591 |
+| Outros | 962 | 0 |
+| Informes | 1 | 0 |
+| **Total** | **964** | **2591** |
 
 ## 📁 Estrutura Principal
 
@@ -32,11 +30,6 @@ references/
 
 ## 📂 Lista Completa de Diretórios
 
-- 📂 `certification/`
-  - 📂 `wikis/`
-    - 📄 `_attachments/`
-  - 📂 `work-items/`
-    - 📄 `details/`
 - 📂 `guides/`
   - 📂 `API Admin/`
     - 📄 `images/`
@@ -56,13 +49,12 @@ references/
   - 📂 `APIs Admins/`
     - 📄 `images/`
     - 📄 `old/`
-  - 📂 `APIs Service Desk/`
-    - 📄 `images/`
   - 📂 `APIs da PCM/`
     - 📄 `pdfs/`
   - 📄 `APIs do Diretório/`
   - 📂 `Acesso e gestão do Open Finance/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📄 `Adaptações para Consultas de Recursos na API Pagamentos entre Versões e/`
   - 📂 `Adaptações para consultas de recursos entre as versões e ou superiores da API Pagamentos Automáticos/`
     - 📄 `old/`
@@ -75,9 +67,11 @@ references/
     - 📄 `old/`
   - 📂 `Admins/`
     - 📄 `old/`
-  - 📄 `Ambiente Open Finance/`
+  - 📂 `Ambiente Open Finance/`
+    - 📄 `old/`
   - 📄 `Analise requisitos de criptografia ID_TOKEN/`
-  - 📄 `Anexos/`
+  - 📂 `Anexos/`
+    - 📄 `old/`
   - 📂 `Assinatura de Mensagem vs Idempotência Pagamentos/`
     - 📄 `old/`
   - 📂 `Assinatura de Mensagem vs Idempotência Pagamentos Automáticos/`
@@ -89,6 +83,7 @@ references/
   - 📄 `Assinaturas/`
   - 📂 `Boas práticas para desktop/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `CIBA BR Guia de Implantação/`
     - 📄 `old/`
   - 📂 `CIBA BR Open Finance Brasil Client Initiated Backchannel Authentication/`
@@ -105,24 +100,35 @@ references/
   - 📄 `Casos de Erro/`
   - 📂 `Casos de erro da Jornada Otimizada na Vinculação de Conta/`
     - 📄 `images/`
-  - 📄 `Casos de erro de Compartilhamento de Dados PF/`
-  - 📄 `Casos de erro de Compartilhamento de Dados PJ/`
+    - 📂 `old/`
+  - 📂 `Casos de erro de Compartilhamento de Dados PF/`
+    - 📄 `old/`
+  - 📂 `Casos de erro de Compartilhamento de Dados PJ/`
+    - 📄 `old/`
   - 📂 `Casos de erro de Pix/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro de Pix Agendado/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro de Pix Automático/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro de Pix Saque e Pix Troco/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro de Pix com vencimento através de QR Code dinâmico/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro de Transferências Inteligentes/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro na Jornada Otimizada em Transferências Inteligentes/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Casos de erro na Vinculação de Conta (JSR)/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📄 `Cenário 1- credit portability_api_core_test module CPC/`
   - 📂 `Cenário 1- credit portability_api_core_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
@@ -223,27 +229,46 @@ references/
     - 📄 `old/`
   - 📄 `Como assinar o payload [PC] Portabilidade de Crédito CF/`
   - 📄 `Como assinar o payload [PC] Portabilidade de Crédito CPC/`
-  - 📄 `Como ler o Guia de UX do Open Finance/`
-  - 📄 `Compartilhamento de Dados/`
-  - 📄 `Compartilhamento de Dados PF/`
+  - 📂 `Como ler o Guia de UX do Open Finance/`
+    - 📄 `old/`
+  - 📂 `Compartilhamento de Dados/`
+    - 📄 `old/`
+  - 📂 `Compartilhamento de Dados PF/`
+    - 📄 `old/`
   - 📂 `Compartilhamento de Dados PF com fallback/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Compartilhamento de Dados PF via CIBA/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Compartilhamento de Dados PF via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Compartilhamento de Dados PF via hybrid flow com hand off/`
     - 📄 `images/`
-  - 📄 `Compartilhamento de Dados PJ/`
+    - 📂 `old/`
+  - 📂 `Compartilhamento de Dados PJ/`
+    - 📄 `old/`
   - 📂 `Compartilhamento de Dados PJ com múltiplos aprovadores/`
+    - 📂 `old/`
+  - 📂 `Compartilhamento de Dados PJ via CIBA/`
+    - 📄 `images/`
+  - 📂 `Compartilhamento de Dados PJ via CIBA com múltiplos aprovadores/`
+    - 📄 `images/`
+  - 📂 `Compartilhamento de Dados PJ via Hybrid flow com múltiplos aprovadores/`
     - 📄 `images/`
   - 📂 `Compartilhamento de Dados PJ via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
+  - 📂 `Compartilhamento de Dados PJ via hybrid flow com CIBA fallback/`
+    - 📄 `images/`
   - 📂 `Compartilhamento de Dados PJ via hybrid flow com hand off/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Consentimento/`
     - 📄 `old/`
-  - 📄 `Consignado Federal/`
+  - 📂 `Consignado Federal/`
+    - 📄 `old/`
   - 📂 `Contas/`
     - 📄 `images/`
     - 📂 `old/`
@@ -257,7 +282,8 @@ references/
     - 📄 `old/`
   - 📂 `Credenciamento/`
     - 📄 `old/`
-  - 📄 `Crédito Pessoal sem Consignação/`
+  - 📂 `Crédito Pessoal sem Consignação/`
+    - 📄 `old/`
   - 📂 `Câmbio/`
     - 📄 `old/`
   - 📄 `DCR BR Open FinanceBrasil Dynamic Client Registration/`
@@ -283,12 +309,15 @@ references/
     - 📂 `old/`
   - 📂 `Diferenciação entre -marca- e -instituição- para o usuário/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Direitos Creditórios Descontados/`
     - 📄 `images/`
     - 📂 `old/`
   - 📄 `Diretrizes para validação de certificados digitais no Open Finance Brasil/`
   - 📄 `Documento de Requisito do Produto (PRD) API de Cartão de Crédito/`
+  - 📄 `Documento de Requisito do Produto (PRD) API de Consentimento/`
   - 📄 `Documento de Requisito do Produto (PRD) API de Contas/`
+  - 📄 `Documento de Requisito do Produto (PRD) API de Recursos/`
   - 📂 `Documento de Requisitos do Produto PRD API Portabilidade de Crédito/`
     - 📄 `images/`
     - 📂 `old/`
@@ -299,12 +328,15 @@ references/
   - 📄 `Edição do vínculo de dispositivo [SV] Pagamentos Automáticos/`
   - 📂 `Edição do vínculo de dispositivo [SV] Vínculo de dispositivo/`
     - 📄 `old/`
+  - 📂 `Efetivação de Pagamento/`
+    - 📄 `images/`
   - 📂 `Empréstimos/`
     - 📄 `images/`
     - 📂 `old/`
   - 📄 `Escopo da API Pagamentos [SV] Pagamentos/`
   - 📄 `Escopo da API de Pagamentos [SV] Pagamentos/`
-  - 📄 `Experiência do Usuário/`
+  - 📂 `Experiência do Usuário/`
+    - 📄 `old/`
   - 📂 `FAPI BR Open Finance Brasil Financial grade API Security Profile/`
     - 📄 `old/`
   - 📂 `FAQ JSR [SV] Vínculo de dispositivo/`
@@ -319,33 +351,48 @@ references/
     - 📂 `old/`
   - 📂 `Gestão de Compartilhamento de Dados PF/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Compartilhamento de Dados PJ/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Consignado Federal/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Contas Salvas via CIBA/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Crédito Pessoal sem Consignação/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Pix/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Pix Agendado/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Pix Automático/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Pix Saque e Pix Troco/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Pix com vencimento através de QR Code dinâmico/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Transações Temporizadas/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Transferências Inteligentes/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Gestão de Vinculação de Conta (JSR)/`
     - 📄 `images/`
-  - 📄 `Glossário/`
+    - 📂 `old/`
+  - 📂 `Glossário/`
+    - 📄 `old/`
   - 📄 `Glossário de Segurança/`
-  - 📄 `Guia de Experiência do Usuário/`
+  - 📂 `Guia de Experiência do Usuário/`
+    - 📄 `old/`
   - 📂 `Guia de Implementação CIBA OpenID Provider (RP)/`
     - 📄 `old/`
   - 📂 `Guia de UX API Portabilidade de Crédito/`
@@ -364,29 +411,36 @@ references/
     - 📄 `old/`
   - 📂 `Idempotência [SV] Pagamentos Automáticos/`
     - 📄 `old/`
-  - 📂 `Introdução Segurança/`
-    - 📄 `pdfs/`
+  - 📄 `Introdução Segurança/`
   - 📂 `Investimentos/`
     - 📄 `old/`
   - 📂 `Jornada Otimizada em Transferências Inteligentes/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Jornada Otimizada em Vinculação de Conta (JSR)/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Jornada de Consignado Federal/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Jornada de Crédito Pessoal sem Consignação/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Jornada de Dados do Cliente com CIBA/`
     - 📄 `images/`
     - 📂 `old/`
   - 📂 `Jornada de Iniciação de Pagamento Whitelabel/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📄 `Jornada sem Redirecionamento [JO] Jornada Otimizada/`
   - 📄 `MQD Documentação da API versão/`
   - 📂 `Manual de uso da marca Open Finance Brasil/`
     - 📄 `images/`
-  - 📄 `Modalidades de Crédito/`
-  - 📄 `Motivos de Cancelamento do Pedido de Portabilidade (UX)/`
+    - 📂 `old/`
+  - 📂 `Modalidades de Crédito/`
+    - 📄 `old/`
+  - 📂 `Motivos de Cancelamento do Pedido de Portabilidade (UX)/`
+    - 📄 `old/`
   - 📂 `Máquina de Estados API Portabilidade de Crédito/`
     - 📄 `images/`
     - 📂 `old/`
@@ -397,11 +451,12 @@ references/
     - 📄 `images/`
     - 📂 `old/`
   - 📄 `Máquina de Estados [PC] Portabilidade de Crédito CF/`
-  - 📄 `Máquina de Estados [PC] Portabilidade de Crédito CPC./`
+  - 📄 `Máquina de Estados [PC] Portabilidade de Crédito CPC/`
   - 📂 `Máquina de Estados [SV] Pagamentos/`
     - 📄 `images/`
     - 📂 `old/`
   - 📂 `Máquina de Estados [SV] Pagamentos Automáticos/`
+    - 📄 `images/`
     - 📂 `old/`
   - 📂 `Máquina de estados API Pagamentos sem Redirecionamento/`
     - 📂 `old/`
@@ -410,33 +465,56 @@ references/
     - 📄 `old/`
   - 📂 `Notificações de Consignado Federal/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Crédito Pessoal sem Consignação/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Pagamentos com Múltiplos Aprovadores/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Pix/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Pix Agendado/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Pix Automático/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Pix Saque e Pix Troco/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Pix com vencimento através de QR Code dinâmico/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Transações Temporizadas/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Transferências Inteligentes/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Notificações de Vinculação de Conta (JSR)/`
     - 📄 `images/`
-  - 📄 `Open Finance Brasil/`
+    - 📂 `old/`
+  - 📂 `Open Finance Brasil/`
+    - 📄 `old/`
+  - 📂 `Optimised Journey Automatic Payments API/`
+    - 📄 `images/`
+  - 📂 `Optimised Journey Core/`
+    - 📄 `images/`
+  - 📂 `Optimised Journey Enrollments API/`
+    - 📄 `images/`
   - 📄 `Orientações/`
   - 📄 `Orientações Gerais [JO] Jornada Otimizada/`
-  - 📄 `Orientações transversais/`
-  - 📄 `PDF da versão/`
+  - 📂 `Orientações transversais/`
+    - 📄 `old/`
+  - 📂 `PDF da versão/`
+    - 📄 `old/`
+  - 📂 `PDF dos catálogos de requisitos/`
+    - 📄 `old/`
   - 📄 `PDFs dos catálogos de requisitos/`
-  - 📄 `Padrão de Certificados/`
+  - 📂 `Padrão de Certificados/`
+    - 📄 `old/`
   - 📂 `Pagamentos/`
     - 📄 `old/`
   - 📂 `Pagamentos Automáticos/`
@@ -455,10 +533,13 @@ references/
     - 📂 `old/`
   - 📂 `Pagamentos com Múltiplos Aprovadores/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pagamentos com Múltiplos Aprovadores via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pagamentos com Múltiplos Aprovadores via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pagamentos sem Redirecionamento/`
     - 📄 `old/`
   - 📂 `Pagamentos sem redirecionamento Webhook/`
@@ -466,54 +547,80 @@ references/
     - 📂 `old/`
   - 📂 `Pagamentos via CIBA/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pagamentos via hybrid flow com hand off/`
     - 📄 `images/`
+    - 📂 `old/`
+  - 📄 `Painel Unificado de Produtos/`
   - 📂 `Período de Convivência FAPI BR (FAPI Único)/`
     - 📄 `images/`
-  - 📄 `Pesquisa- Avalie a sua experiência com o Guia de UX/`
+  - 📂 `Pesquisa- Avalie a sua experiência com o Guia de UX/`
+    - 📄 `old/`
   - 📂 `Piloto de Jornada sem redirecionamento (JSR)/`
     - 📄 `images/`
-  - 📄 `Pix/`
-  - 📄 `Pix Agendado/`
+  - 📂 `Piloto de Portabilidade de Crédito sem Consignação/`
+    - 📄 `images/`
+  - 📂 `Pix/`
+    - 📄 `old/`
+  - 📂 `Pix Agendado/`
+    - 📄 `old/`
   - 📂 `Pix Agendado via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pix Agendado via hybrid flow/`
     - 📄 `images/`
-  - 📄 `Pix Automático/`
+    - 📂 `old/`
+  - 📂 `Pix Automático/`
+    - 📄 `old/`
   - 📂 `Pix Automático Guia para versão e anteriores/`
     - 📄 `images/`
     - 📄 `pdfs/`
   - 📂 `Pix Automático via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pix Automático via hybrid flow/`
     - 📄 `images/`
-  - 📄 `Pix Saque e Pix Troco/`
+    - 📂 `old/`
+  - 📂 `Pix Saque e Pix Troco/`
+    - 📄 `old/`
   - 📂 `Pix Saque e Pix Troco via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pix Saque e Pix Troco via hybrid flow/`
     - 📄 `images/`
-  - 📄 `Pix com vencimento através de QR Code dinâmico/`
+    - 📂 `old/`
+  - 📂 `Pix com vencimento através de QR Code dinâmico/`
+    - 📄 `old/`
   - 📂 `Pix com vencimento através de QR Code dinâmico via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pix com vencimento através de QR Code dinâmico via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pix via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Pix via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
     - 📄 `pdfs/`
-  - 📄 `Portabilidade de Crédito/`
+  - 📂 `Portabilidade de Crédito/`
+    - 📄 `old/`
+  - 📄 `Portabilidade de Crédito sem Consignação/`
   - 📂 `Premissas de implementação/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Previdência/`
     - 📄 `old/`
-  - 📄 `Princípios de Experiência no Open Finance Brasil/`
+  - 📂 `Princípios de Experiência no Open Finance Brasil/`
+    - 📄 `old/`
   - 📂 `Problemas conhecidos/`
     - 📄 `old/`
   - 📂 `Produtos e Serviços/`
     - 📄 `old/`
   - 📂 `Proto personas e Casos de uso/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Recomendação Uso de Polling e Controle de Acesso Pagamentos/`
     - 📄 `old/`
   - 📂 `Recomendação Uso de Polling e Controle de Acesso Pagamentos Automáticos/`
@@ -540,12 +647,15 @@ references/
     - 📄 `images/`
   - 📂 `Requisitos para uso e disponibilização de logotipos/`
     - 📄 `images/`
-  - 📄 `Requisitos, recomendações, telas ilustrativas e instituições fictícias/`
+    - 📂 `old/`
+  - 📂 `Requisitos, recomendações, telas ilustrativas e instituições fictícias/`
+    - 📄 `old/`
   - 📂 `Resources/`
     - 📄 `old/`
   - 📂 `Seguros/`
     - 📄 `old/`
-  - 📄 `Sobre o Guia/`
+  - 📂 `Sobre o Guia/`
+    - 📄 `old/`
   - 📄 `Swagger API Cartão de Crédito/`
   - 📂 `Swagger API Consentimento/`
     - 📄 `old/`
@@ -555,22 +665,33 @@ references/
     - 📄 `old/`
   - 📂 `Swagger [PC] Portabilidade de Crédito CF/`
     - 📄 `old/`
-  - 📄 `Tabela de Dados/`
+  - 📂 `Tabela de Dados/`
+    - 📄 `old/`
   - 📂 `Taxa de Conversão/`
     - 📄 `images/`
-  - 📂 `Tentativas Intradia e Extradia para Pix automático [SV] Pagamentos Automáticos/`
     - 📂 `old/`
-  - 📄 `Termos e condições de uso/`
+  - 📂 `Taxa de Conversão v4[VIGENTE]/`
+    - 📄 `images/`
+  - 📂 `Tentativas Intradia e Extradia para Pix automático [SV] Pagamentos Automáticos/`
+    - 📄 `images/`
+    - 📂 `old/`
+  - 📂 `Termos e condições de uso/`
+    - 📄 `old/`
   - 📂 `Transações Temporizadas/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Transações Temporizadas via JSR/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Transações Temporizadas via hybrid flow/`
     - 📄 `images/`
-  - 📄 `Transferências Inteligentes/`
+    - 📂 `old/`
+  - 📂 `Transferências Inteligentes/`
+    - 📄 `old/`
   - 📄 `Transferências Inteligentes [JO] Jornada Otimizada/`
   - 📂 `Transferências Inteligentes via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Títulos de Capitalização/`
     - 📄 `old/`
   - 📂 `Títulos do Tesouro Direto/`
@@ -581,14 +702,18 @@ references/
     - 📄 `old/`
   - 📂 `Validação de informações no DICT [SV] Pagamentos/`
     - 📄 `old/`
-  - 📄 `Variações da jornada de Pagamentos/`
+  - 📂 `Variações da jornada de Pagamentos/`
+    - 📄 `old/`
   - 📂 `Versionamento Webhook/`
     - 📄 `old/`
-  - 📄 `Vinculação de Conta (JSR)/`
+  - 📂 `Vinculação de Conta (JSR)/`
+    - 📄 `old/`
   - 📂 `Vinculação de Conta (JSR) via hybrid flow/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Vinculação de Conta (JSR) via hybrid flow com hand off/`
     - 📄 `images/`
+    - 📂 `old/`
   - 📂 `Visão Geral/`
     - 📄 `images/`
     - 📂 `old/`
@@ -696,8 +821,6 @@ references/
   - 📄 `[EN] Perfil CIBA de Segurança do Open Finance Brasil/`
   - 📄 `[PCM] Telemetria/`
   - 📄 `[PC] Portabilidade de Crédito CPC/`
-  - 📂 `[PRÉVIA SET-26] Taxa de Conversão/`
-    - 📄 `images/`
   - 📂 `[PT] Open Finance Brasil Client Initiated Backchannel Authentication/`
     - 📄 `old/`
   - 📂 `[PT] Open Finance Brasil Dynamic Client Registration/`
@@ -714,7 +837,6 @@ references/
     - 📄 `pdfs/`
   - 📂 `[PT] Padrão de Certificados Open Finance Brasil/`
     - 📂 `old/`
-    - 📄 `pdfs/`
   - 📄 `[PT] Perfil CIBA de Segurança do Open Finance Brasil/`
   - 📂 `[SV] Pagamentos/`
     - 📄 `old/`
@@ -732,35 +854,6 @@ references/
   - 📂 `e Resiliência de APIs/`
     - 📄 `images/`
   - 📄 `sem-contexto/`
-- 📂 `openapi/`
-  - 📄 `UI/`
-  - 📄 `api_accounts_-_open_finance_brasil/`
-  - 📄 `api_acquiring_services_-_open_finance_brasil/`
-  - 📄 `api_automatic_payments_-_open_finance_brasil/`
-  - 📄 `api_capitalization-bonds_-_open_finance_brasil/`
-  - 📄 `api_consents_-_open_finance_brasil/`
-  - 📄 `api_contas_de_dados_abertos_do_open_finance_brasil/`
-  - 📄 `api_credit-cards-accounts_-_open_finance_brasil/`
-  - 📄 `api_credit_portability_-_open_finance_brasil/`
-  - 📄 `api_customers_-_open_finance_brasil/`
-  - 📄 `api_enrollments_for_payment_initiation_-_open_finance_brasil/`
-  - 📄 `api_exchange_-_open_finance_brasil/`
-  - 📄 `api_exchanges_-_open_finance_brasil/`
-  - 📄 `api_investments_-_open_finance_brasil/`
-  - 📄 `api_loans_-_open_finance_brasil/`
-  - 📄 `api_opendata_channels_do_open_finance_brasil/`
-  - 📄 `api_opendata_credit_cards_do_open_finance_brasil/`
-  - 📄 `api_opendata_financings_do_open_finance_brasil/`
-  - 📄 `api_opendata_invoice_financings_do_open_finance_brasil/`
-  - 📄 `api_opendata_loans_do_open_finance_brasil/`
-  - 📄 `api_opendata_unarranged_account_overdraft_do_open_finance_brasil​/`
-  - 📄 `api_payment_initiation_-_open_finance_brasil/`
-  - 📄 `api_payroll_credit_portability_-_open_finance_brasil/`
-  - 📄 `api_pension_-_open_finance_brasil/`
-  - 📄 `api_seguros_-_open_finance_brasil/`
-  - 📄 `api_webhook_-_open_finance_brasil/`
-- 📄 `regulatory/`
-- 📄 `reports/`
 
 ---
 

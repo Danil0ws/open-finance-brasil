@@ -4,7 +4,80 @@
 
 Acompanhar, em caráter preliminar, a lista e status das iniciativas previstas para cada novo ciclo de desenvolvimento da PCM
 
-Release 2026C1800
+1800Release 2026D
+
+**Contexto**
+
+**Detalhes**
+
+**Status atual**
+
+Ajustes no Swagger / yaml PCM
+
+-   Inclusão de enums faltantes no Swagger - Iniciação de Pagamentos - localInstrument - APDN e APES
+    
+-   Inclusão de enums faltantes no Swagger - Iniciação de Pagamentos / Dados Cadastrais e Transacionais - dropReason - CREDENTIAL\_UNAVAILABLE
+    
+
+Em desenvolvimento
+
+Ajustes na documentação funcional
+
+-   processTimespan: inclusão da regra de preenchimento - _"**Client:** as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento; **Server:** A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
+    
+-   status: retirada a obrigatoriedade para o endpoint _/open-banking/payments/v5/consents/{consentId}/pix/payments_
+    
+-   errorCodes: ajustada a regra de preenchimento para dar mais clareza
+    
+-   localInstrument: retirada a obrigatoriedade do GET
+    
+-   journeyIsLinked, isRetryAccepted e nfcPayment: obedecendo aos enums das APIs de Produtos, esses campos terão seus domínios alterados para true/false. Os demais campos com enum TRUE/FALSE permanecem em maiúsculas, obedecendo ao padrão da PCM.
+    
+
+Em desenvolvimento
+
+Ativação da regra do campo processTimespan
+
+-   A descrição do campo está errada, o processTimespan deve ser um valor positivo maior do que 0, e deve ser representado no formato decimal. Valores exatamente iguais a 0 serão descartados.
+    
+
+Em desenvolvimento
+
+dropReason
+
+-   Ajuste na documentação funcional e na página dedicada ao dropReason. A mudança principal é referente à utilização de NO\_CREDENTIAL e CREDENTIAL\_UNAVAILABLE.
+    
+-   Antes:  
+    _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
+    _O reporte deverá ser feito por todos os transmissores de dados e detentoras de conta. Para os casos em que ocorram falhas técnicas que impossibilitem a verificação do CPF/CNPJ (incluindo, mas não se limitando, a erros HTTP 4xx, 500 ou timeout na resposta), o reporte deve ser realizado com o valor NO\_CREDENTIAL, Em jornadas de múltipla alçada de pessoas jurídicas, quando a autenticação é bem-sucedida mas os poderes constituídos são insuficientes para finalização do Hybrid Flow, deve-se usar NO\_AUTHORITY._
+    
+    _**NONE**: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta._  
+    _**NO\_CREDENTIAL**: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201._  
+    _**NO\_AUTHORITY**: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    _**NO\_AUTHORITY\_PERSON\_MISMATCH**: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ._  
+    _**CREDENTIAL\_UNAVAILABLE:** O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está **temporariamente indisponível** para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição._
+    
+-   Depois:  
+    _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
+    _**NONE:** O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._  
+    _**NO\_CREDENTIAL:** Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._  
+    _**CREDENTIAL\_UNAVAILABLE:** Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._  
+    _**NO\_AUTHORITY:** Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    _**NO\_AUTHORITY\_PERSON\_MISMATCH:** Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
+    
+-   Estamos publicando uma página nova de documentação funcional, identificada como “RC 2026D”, que coexistirá com a página atual até a liberação da release em produção.  
+    \[RC 2026D\] Campo dropReason — Documentação Funcional para Organizações
+    
+
+Concluído
+
+Ingestão de reportes CIBA
+
+Criação de uma nova API na PCM para ingestão dos reportes de CIBA. Para maiores detalhes, consulte a página Reportes CIBA na PCM — Guia de Implementação
+
+Em desenvolvimento
+
+1800Release 2026C
 
 **Contexto**
 
@@ -31,7 +104,7 @@ Ajustes no Swagger / yaml PCM
 -   Correção de enum no swagger - API Private - personType - alterado de PESSOA\_JURÍDICA para PESSOA\_JURIDICA (sem acento)
     
 
-Publicando
+Concluído
 
 Ajustes na documentação funcional
 
@@ -66,7 +139,7 @@ Ajustes na documentação funcional
 -   Revisão da página de FAQ PCM
     
 
-Publicando
+Concluído
 
 Alteração no enum do dropReason
 
@@ -77,7 +150,7 @@ Inclusão de novo enum no additionalInfo dropReason
 
 Alteração na regra de preenchimento, criação de página dedicada à explanação
 
-Publicando
+Concluído
 
 Refinamento da regra de obrigatoriedade do campo recurringConsentId
 
@@ -91,9 +164,9 @@ Divisão da obrigatoriedade do campo da seguinte forma:
     /open-banking/automatic-payments/v2/pix/recurring-payments/{originalRecurringPaymentId}/retry - obrigatório para POST, GET ou PATCH para qualquer statusCode
     
 
-Publicando
+Concluído
 
-Release 2026B1800
+1800Release 2026B
 
 **Contexto**
 
@@ -493,7 +566,7 @@ Revisão das definições dos campos do reporte, ajustando conceitos e padrões
 
 Concluído
 
-Release 2026A1800
+1800Release 2026A
 
 **Contexto**
 
@@ -531,7 +604,7 @@ Criação do fluxo fresh (/token-fresh), que sempre gera um token novo, ignorand
 
 Finalizado
 
-Release 2025D1800
+1800Release 2025D
 
 **Data prevista da release:** 17/11/2025
 

@@ -1,12 +1,12 @@
 # Campo dropReason — Documentação Funcional para Organizações
 
-v 1.0
+v 2.0.0
 
 ## **Objetivo**
 
 Este documento descreve a definição funcional, os valores aceitos e as regras de classificação do campo `dropReason` no contexto do reporte de monitoramento da PCM (Plataforma de Coleta de Métricas) do Open Finance Brasil.
 
-Destina-se às **organizações participantes** que atuam no papel SERVER e são responsáveis por reportar o motivo pelo qual um fluxo de consentimento não foi concluído com sucesso (drop).
+Destina-se às organizações participantes que atuam no papel SERVER e são responsáveis por reportar o motivo pelo qual um fluxo de consentimento não foi concluído com sucesso (drop).
 
 ## **Escopo**
 
@@ -14,328 +14,165 @@ Destina-se às **organizações participantes** que atuam no papel SERVER e são
 
 **Papel responsável pelo reporte:** SERVER (detentora)
 
-## **O que é o dropReason**
+## **Diretrizes de preenchimento**
 
-O campo `dropReason` indica o **motivo pelo qual um fluxo de consentimento foi interrompido antes da aprovação**, sob a perspectiva da detentora de conta (papel SERVER).
+O campo `dropReason` deve ser adicionado nas informações do campo `additionalInfo` que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER). O campo deverá ser preenchido com um dos seguintes valores:
 
-Ele classifica o desfecho do fluxo em função do **estado da credencial e das alçadas do usuário** no momento da tentativa, permitindo ao ecossistema distinguir:
-
--   Abandono voluntário (credencial apta)
+-   **NONE:** O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono).
     
--   Ausência de relacionamento (não-cliente)
+-   **NO\_CREDENTIAL:** Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2.
     
--   Indisponibilidade de credencial (cliente sem acesso temporário)
+-   **CREDENTIAL\_UNAVAILABLE (novo):** Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial.
     
--   Falta de poderes ou identidade divergente
+-   **NO\_AUTHORITY:** Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços.
+    
+-   **NO\_AUTHORITY\_PERSON\_MISMATCH:** Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow.
     
 
-O `dropReason` **não** se destina a registrar falhas técnicas de infraestrutura, erros de payload ou estados intermediários de processamento.
+## **Matriz semântica dos enums**
 
-## **Valores Aceitos**
+Tabela de referência consolidando, para cada valor, a definição operacional, quando usar e quando não usar. A coluna _Não usar quando_ explicita a fronteira com os enums vizinhos e deve ser usada para desambiguar os casos de maior risco de classificação cruzada.
 
-Valor
+**Enum**
 
-Definição
+**Definição operacional**
 
-Classificação
+**Quando usar**
 
-`NONE`
-
-Credencial verificada e apta, alçadas suficientes. O drop ocorreu por outra razão — abandono, expiração de sessão, desistência voluntária do usuário.
-
-Cliente
-
-`NO_CREDENTIAL`
-
-Consulta à base confirmou que o CPF/CNPJ **não possui** credencial autenticadora cadastrada. Ausência comprovada de vínculo — trata-se de não-cliente nos termos da IN 706, §2.6.2.
-
-Não-cliente
-
-`CREDENTIAL_UNAVAILABLE`
-
-O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está **temporariamente indisponível** para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição.
-
-Cliente
-
-`NO_AUTHORITY`
-
-Credencial verificada com sucesso, porém o titular não possui poderes ou alçadas suficientes para a operação solicitada naquele contexto.
-
-Cliente
-
-`NO_AUTHORITY_PERSON_MISMATCH`
-
-A identidade autenticada diverge da identidade vinculada ao consentimento. Aplicável ao Hybrid Flow (fluxo com redirecionamento).
-
-Cliente
-
-## **Definição Detalhada por Valor**
+**Não usar quando**
 
 **NONE**
 
-Indica que a credencial do usuário foi verificada, está ativa e funcional, e que o titular possui alçadas adequadas para a operação — porém o fluxo não foi concluído. O drop decorreu de fatores como:
+O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir no fluxo e que as alçadas são suficientes para o fluxo solicitado, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono).
 
--   Abandono voluntário (fechou a tela, voltou ao iniciador)
+-   Cliente PF autenticou e seguiu até a conclusão do consentimento.
     
--   Expiração de sessão sem interação
+-   Cliente PF com credencial válida e alçadas verificadas que abandonou voluntariamente na tela de consentimento (após login bem-sucedido).
     
--   Desistência após visualizar termos ou dados
+-   Cliente PJ cujo CPF representante autenticou, cujas alçadas foram verificadas como suficientes, e completou o fluxo.
     
--   Timeout de inatividade
+-   Cliente cuja credencial e alçadas foram verificadas pela instituição (via pré-checagem proativa do loggedUser) e que abandonou antes de autenticar.
     
 
-Regra: só deve ser utilizado quando a verificação de credencial e alçadas foi concluída com sucesso.
+-   O servidor verificou credencial mas não verificou alçadas → use NO\_AUTHORITY se alçada insuficiente.
+    
+-   A verificação de poderes não foi possível por restrição operacional → reclassificar conforme o caso real.
+    
+-   Houve falha técnica em etapa anterior à verificação da credencial, que impeça determinar o estado → CREDENTIAL\_UNAVAILABLE. Se a credencial já foi verificada e a falha ocorreu depois, reportar o estado real (NONE) e tratar a falha por observabilidade, fora do dropReason.
+    
 
 **NO\_CREDENTIAL**
 
-Indica que a consulta à base da instituição **confirmou positivamente** a inexistência de credencial autenticadora para o CPF/CNPJ informado. Representa não-cliente.
+Consulta na base confirmou que o CPF/CNPJ não possui credencial autenticadora cadastrada — ausência comprovada, não presumida. Trata-se de não-cliente nos termos da definição regulatória.
 
-Condições obrigatórias para uso:
-
--   A base de credenciais foi consultada com sucesso
+-   PF sem qualquer relacionamento com a instituição (cenário canônico).
     
--   A resposta confirmou ausência de credencial cadastrada
+-   Correntista PF que nunca habilitou acesso digital (canal nunca foi ativado).
+    
+-   CPF que aparece na base apenas em registros transacionais (contraparte de operações), sem cadastro de credencial.
+    
+-   CPF (loggedUser) que se apresenta como representante de um CNPJ, mas o próprio CPF não possui credencial pessoal na instituição.
+    
+-   CNPJ não consta na base do transmissor (jornada PJ em que o businessEntity informado não corresponde a nenhuma entidade cliente).
     
 
-A impossibilidade técnica de consultar a base **NÃO autoriza** o uso de `NO_CREDENTIAL`. Nunca presumir ausência — na dúvida, utilizar `CREDENTIAL_UNAVAILABLE`.
+-   Cliente possui credencial cadastrada mas ela está bloqueada/expirada/indisponível → CREDENTIAL\_UNAVAILABLE.
+    
+-   Não foi possível consultar a base de credenciais por falha técnica → CREDENTIAL\_UNAVAILABLE, sem presumir ausência de vínculo. A indisponibilidade da consulta não autoriza tratar o usuário como não-cliente.
+    
+-   O CPF é cliente, mas usou credencial de terceiros na autenticação → NO\_AUTHORITY\_PERSON\_MISMATCH.
+    
 
 **CREDENTIAL\_UNAVAILABLE**
 
-Indica que o CPF/CNPJ possui vínculo com a instituição (é cliente), mas a credencial não pôde ser utilizada no momento da tentativa. Abrange dois grandes grupos de situação:
+O CPF/CNPJ é cliente, possui credencial autenticadora, mas ela está indisponível para uso imediato, ou não foi tecnicamente possível verificar seu estado. Em ambos os casos permanece cliente para fins da definição regulatória. Na dúvida técnica sobre o estado, classifica-se aqui; NO\_CREDENTIAL exige ausência comprovada de credencial.
 
-**Grupo 1 — Credencial identificada mas indisponível:**
-
--   Bloqueio por excesso de tentativas
+-   Senha bloqueada por excesso de tentativas.
     
--   Bloqueio cautelar ou administrativo
+-   Senha expirada aguardando renovação.
     
--   Certificado digital / token de segurança expirado
+-   2FA/token configurado mas indisponível no momento (app/dispositivo perdido, SMS não chegando).
     
--   Credencial inativada por inatividade prolongada
+-   Credencial inativada por inatividade prolongada.
     
--   Pendência de KYC / recadastramento
+-   Bloqueio cautelar (investigação de fraude, ordem judicial), credencial suspensa, não deletada.
     
--   Segundo fator (2FA) inacessível (dispositivo perdido, SMS não entregue, app não configurado)
+-   Cliente em recadastramento KYC com acesso temporariamente suspenso.
     
--   Canal/dispositivo não autorizado para a operação (requer habilitação prévia)
-    
--   Senha esquecida (credencial ativa mas inacessível sem fluxo de recuperação)
+-   Falha técnica impediu verificar o estado da credencial e há indício de que o CPF/CNPJ é cliente (ex.: relacionamento conhecido, credencial previamente existente).
     
 
-**Grupo 2 — Falha técnica com indício de cliente:**
-
--   Sistema de credenciais indisponível, mas há evidência de relacionamento (produto contratado, conta ativa, histórico de transações)
+-   CPF/CNPJ nunca teve credencial cadastrada → NO\_CREDENTIAL.
     
--   Timeout na consulta à base com indícios de vínculo
+-   Há ausência comprovada de credencial (a consulta foi possível e retornou negativa) → NO\_CREDENTIAL. A simples impossibilidade de consultar não é caso de NO\_CREDENTIAL; havendo indício de cliente, permanece aqui.
     
-
-**Regra geral:** quando há dúvida entre `NO_CREDENTIAL` e `CREDENTIAL_UNAVAILABLE`, utilizar `CREDENTIAL_UNAVAILABLE`. Não presumir ausência.
+-   Cliente conseguiu autenticar mas faltam poderes → NO\_AUTHORITY.
+    
 
 **NO\_AUTHORITY**
 
-Indica que a credencial foi verificada com sucesso (o usuário se autenticou), mas ele não possui poderes ou alçadas para a operação específica. Exemplos:
+Autenticação concluída com sucesso, mas a verificação de poderes/alçadas retornou insuficiente para o fluxo de compartilhamento solicitado.
 
--   Usuário PF sem poder de representação para operação PJ
+-   PJ em múltipla alçada: representante legal autenticou, mas o consentimento exige aprovação adicional de segundo signatário ainda pendente.
     
--   Aprovação pendente de segundo signatário (múltipla alçada PJ)
+-   PJ em que o CPF logado possui poderes apenas para consulta, mas o consentimento exige autorização de compartilhamento.
     
--   Perfil de acesso insuficiente para o tipo de consentimento
+-   Conta em regime de "consulta apenas" (restrição operacional vigente) impedindo autorização de compartilhamento.
+    
+-   Procurador com poderes limitados, não cobrindo o escopo solicitado no consentimento.
+    
+-   Restrições judiciais sobre operações específicas da PJ (ex.: ordem judicial restringindo compartilhamento de dados sem afetar credencial).
+    
+
+-   Falta de credencial ou credencial indisponível → NO\_CREDENTIAL ou CREDENTIAL\_UNAVAILABLE.
+    
+-   CPF logado não tem relação com a entidade do consentimento → NO\_AUTHORITY\_PERSON\_MISMATCH.
+    
+-   Cliente PJ cujo representante legal único autenticou e tem alçada plena → NONE.
     
 
 **NO\_AUTHORITY\_PERSON\_MISMATCH**
 
-Indica que a pessoa que se autenticou no fluxo **não é a mesma** vinculada ao consentimento. Aplicável exclusivamente ao **Hybrid Flow** (com redirecionamento), onde a transmissora verifica a identidade após autenticação.
-
-## **Hierarquia de Decisão**
-
-O fluxo abaixo orienta a classificação correta:
-
-![image-20260717-183838.png](images/image-20260717-183838.png)
-
-## **Cenários de Fronteira — Classificação Padronizada**
-
-Os cenários abaixo representam situações recorrentes com potencial de divergência interpretativa. A classificação é padronizada para garantir consistência entre organizações:
-
-#
-
-Cenário
-
-Classificação
-
-Justificativa
-
-1
-
-Falha técnica **após** autenticação bem-sucedida (ex.: timeout em etapa posterior à verificação de credencial)
-
-Estado real apurado (`NONE`, `NO_AUTHORITY` etc.)
-
-A verificação de credencial foi concluída; o dropReason reflete o estado da credencial, não a falha técnica
-
-2
-
-Erro HTTP 4xx por payload mal formado (antes de qualquer lookup de credencial)
-
-**Não gerar reporte de drop**
-
-Não representa estado do usuário — é erro de integração
-
-3
-
-Cliente em processo de encerramento de relacionamento
-
-`CREDENTIAL_UNAVAILABLE` se credencial suspensa pelo encerramento; estado real se credencial ainda funcional
-
-Reflete o estado da credencial, não o status administrativo
-
-4
-
-CPF é representante legal de PJ mas não é cliente PF
-
-Na jornada PF → `NO_CREDENTIAL`; na jornada PJ → conforme estado da credencial vinculada à PJ
-
-O contexto da jornada define qual credencial é avaliada
-
-5
-
-Aprovação pendente de 2º signatário (múltipla alçada PJ)
-
-`NO_AUTHORITY`
-
-Poderes insuficientes para aprovação unilateral
-
-6
-
-Senha esquecida (cliente não consegue autenticar)
-
-`CREDENTIAL_UNAVAILABLE`
-
-Credencial existe e está ativa, mas inacessível sem recuperação
-
-7
-
-Dispositivo/canal não autorizado para a operação
-
-`CREDENTIAL_UNAVAILABLE`
-
-Credencial principal existe; canal específico requer habilitação adicional não satisfeita
-
-## **Aplicabilidade por Fluxo**
-
-Fluxo
-
-Enums aplicáveis
-
-Observação
-
-**Redirect (Hybrid Flow)**
-
-Todos os 5 valores
-
-Cenário completo — inclui verificação de identidade
-
-**Sem Redirecionamento**
-
-`NONE`, `NO_CREDENTIAL`, `CREDENTIAL_UNAVAILABLE`, `NO_AUTHORITY`
-
-Sem mismatch (identidade resolvida previamente)
-
-**Pagamentos Automáticos**
-
-`NONE`, `NO_CREDENTIAL`, `CREDENTIAL_UNAVAILABLE`, `NO_AUTHORITY`
-
-Consentimento de longa duração
-
-**CIBA (Desacoplado)**
-
-`NONE`, `CREDENTIAL_UNAVAILABLE`
-
-Consentimento vinculado a titular já identificado
-
-## **Regras Gerais de Reporte**
-
-#
-
-Regra
-
-Descrição
-
-1
-
-**Papel obrigatório**
-
-O `dropReason` é reportado exclusivamente pelo papel SERVER (transmissora/detentora).
-
-2
-
-**Não presumir ausência**
-
-Se não foi possível verificar a base de credenciais, nunca reportar `NO_CREDENTIAL`. Utilizar `CREDENTIAL_UNAVAILABLE`.
-
-3
-
-**Estado real pós-verificação**
-
-Se a verificação de credencial foi concluída, reportar o estado real apurado — mesmo que haja falha técnica em etapa posterior.
-
-4
-
-**Falha técnica ≠ enum de drop**
-
-Não existe enum de falha técnica. Indisponibilidades de infraestrutura são monitoradas por observabilidade (IN 706, §2.1), fora do escopo do `dropReason`.
-
-5
-
-**Payload inválido ≠ drop**
-
-Erros de formação de payload (HTTP 4xx antes de lookup) não constituem drop e não devem gerar reporte.
-
-6
-
-**Um drop por tentativa**
-
-Cada tentativa de consentimento gera no máximo um reporte de `dropReason`.
-
-7
-
-**Na dúvida, CREDENTIAL\_UNAVAILABLE**
-
-Quando a classificação entre `NO_CREDENTIAL` e `CREDENTIAL_UNAVAILABLE` for ambígua, utilizar `CREDENTIAL_UNAVAILABLE`.
-
-## **Referências Normativas**
-
-Documento
-
-Descrição
-
-IN BCB nº 706, §2.6.2
-
-Definição regulatória de cliente e credencial
-
-IN BCB nº 706, §2.1
-
-Observabilidade e disponibilidade de APIs
-
-Swagger PCM (versão vigente)
-
-Especificação técnica do campo `dropReason`
-
-PAR-139 v3.4
-
-Proposta de inclusão do `CREDENTIAL_UNAVAILABLE` e refinamento semântico
-
-## **Histórico de Revisões**
-
-Versão
-
-Data
-
-Descrição
-
-1.0
-
-17/07/2026
-
-Versão inicial — documentação funcional completa do campo `dropReason`
-
-_Este documento é parte da documentação funcional do Open Finance Brasil e deve ser utilizado como referência pelas organizações participantes para implementação e classificação correta do campo dropReason._
+Autenticação concluída com sucesso, mas a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow.
+
+-   Consentimento criado para CPF A, login realizado por CPF B.
+    
+-   Consentimento criado para CNPJ, autenticado por CPF sem vínculo formal (não é representante legal nem procurador) com aquele CNPJ.
+    
+-   Tentativa explícita de uso da credencial de terceiros (potencial fraude/engenharia social).
+    
+
+-   CPF é de fato representante legal/procurador da PJ do consentimento, autenticando-se como tal → NONE ou NO\_AUTHORITY (conforme alçada).
+    
+-   CPF não foi reconhecido por ausência comprovada de credencial → NO\_CREDENTIAL.
+    
+-   Atualização cadastral legítima (mesmo CPF, dados de credencial atualizados) não é mismatch.
+    
+
+## **Regras complementares**
+
+O provedor do serviço deverá verificar a existência de credencial autenticadora cadastrada para o CPF/CNPJ antes de classificar entre NO\_CREDENTIAL e CREDENTIAL\_UNAVAILABLE. Quando a verificação não for tecnicamente possível, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado à ausência comprovada de credencial, nunca presumida a partir de falha técnica.
+
+Falhas técnicas ocorridas após a verificação bem-sucedida da credencial devem ser reportadas com o estado real do usuário (NONE, NO\_AUTHORITY etc.). A ocorrência da falha não altera a classificação do `dropReason` e é acompanhada por observabilidade da própria instituição (logs/APM/SLA), fora do reporte da PCM.
+
+Esta proposta substitui a regra atual de utilizar NO\_CREDENTIAL para falhas técnicas: a impossibilidade técnica de verificação passa a ser classificada como CREDENTIAL\_UNAVAILABLE, mantendo o usuário reconhecido como cliente e sanando a contaminação do indicador de não-cliente por problemas de infraestrutura, sem criar um novo motivo de drop específico para indisponibilidade.
+
+O reporte deverá continuar sendo feito por todos os provedores.
+
+## **Casos de fronteira e classificação recomendada**
+
+Situações que historicamente geram divergência interpretativa entre instituições. Sugestão de classificação para padronização:
+
+-   Falha técnica após verificação bem-sucedida da credencial e alçadas (ex.: timeout em passo posterior à autenticação): reportar com o estado real do usuário (NONE, NO\_AUTHORITY etc.). A ocorrência técnica é acompanhada por observabilidade da instituição (disponibilidade de APIs, subseção 2.1 da IN 706), fora do `dropReason`. Não há enum de falha técnica: quando a credencial não pôde ser verificada e há indício de cliente, usa-se CREDENTIAL\_UNAVAILABLE.
+    
+-   Erro HTTP 4xx por payload mal formado vindo do iniciador/receptor, antes de qualquer lookup: não é estado do usuário nem motivo de `dropReason`.
+    
+-   Cliente em encerramento dentro do prazo de vínculo: CREDENTIAL\_UNAVAILABLE se a credencial foi suspensa em razão do encerramento; NONE/NO\_AUTHORITY se ainda funcional, conforme alçada vigente. O reporte reflete o estado real da credencial, não o status administrativo do relacionamento.
+    
+-   CPF nunca foi cliente PF mas é representante legal de uma PJ cliente: na jornada PF, NO\_CREDENTIAL. Na jornada PJ, depende do estado da credencial vinculada à PJ (a credencial é sempre da pessoa física que opera; o contexto define qual é avaliada).
+    
+-   Cliente PJ em que o CPF autenticador é representante legal, mas a aprovação do consentimento (1ª etapa) exige assinatura adicional ainda pendente: NO\_AUTHORITY. Distingue-se da liberação de recursos (2ª etapa, após consentimento já aprovado), que não é `dropReason`.
+    
+-   Senha esquecida (cliente não consegue lembrar): CREDENTIAL\_UNAVAILABLE — a credencial existe e está ativa, apenas inacessível ao titular sem fluxo de recuperação completo.
+    
+-   Dispositivo/canal não autorizado para a operação: CREDENTIAL\_UNAVAILABLE quando a credencial principal existe mas o canal específico exige reconhecimento adicional não satisfeito (ex.: novo dispositivo sem habilitação prévia).

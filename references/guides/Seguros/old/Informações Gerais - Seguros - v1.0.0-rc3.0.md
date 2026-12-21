@@ -12,4 +12,4 @@ Método para obter a lista de todos os seguros pessoais de uma instituição.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalInsurance_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalInsurance_v1.csv)

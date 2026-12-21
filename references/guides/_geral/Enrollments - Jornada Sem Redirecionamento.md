@@ -85,6 +85,38 @@ Obrigatório
 
 **Exemplo**
 
+Debtor Account ISPB
+
+Código ISPB da instituição financeira Debtor.
+
+Obrigatório
+
+99999222
+
+Debtor Account Issuer
+
+Código da agência da conta do Debtor.
+
+Obrigatório
+
+0001
+
+Debtor Account Number
+
+Número da conta Debtor.
+
+Obrigatório
+
+11188111
+
+Debtor Account Type
+
+Tipo da conta Debtor.
+
+Obrigatório
+
+SVGS
+
 Creditor Account ISPB
 
 Código ISPB da instituição financeira credora.
@@ -125,14 +157,6 @@ Obrigatório
 
 Empresa Exemplo S.A.
 
-Creditor Account Proxy
-
-Proxy (chave Pix) do recebedor.
-
-Obrigatório
-
-12345678901
-
 Creditor Account CPF/CNPJ
 
 CPF ou CNPJ do titular da conta credora (recebedor)
@@ -141,9 +165,31 @@ Obrigatório
 
 50685362006773
 
+panel\_c1wide760
+
+**Sobre o campo accountType**: Indica o tipo de conta bancária utilizada pelo credor (recebedor). Este campo é obrigatório e deve ser consistente com os demais dados da conta (ISPB, agência, número).
+
+**Valores Permitidos (conforme versão 2.2.0 da API do Open Finance Brasil):**
+
+**Valor**
+
+**Descrição**
+
+CACC
+
+Conta Corrente
+
+SVGS
+
+Conta Poupança
+
+TRAN
+
+Conta de Pagamento Pré-Paga
+
 **Modelo de Configuração FVP**
 
-![att\_0\_for\_2064581263.png](images/att_0_for_2064581263.png)
+![1.png](images/1.png)
 
 **Modelo JSON**
 

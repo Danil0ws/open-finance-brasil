@@ -8,8 +8,12 @@ A participação na trilha de portabilidade como credora original é obrigatóri
 
 -   Habilitação do papel regulatório: Habilitar papel “DADOS” no Diretório de Participantes;
     
--   Publicação da API: Portabilidade de Crédito
+-   Publicação da APIs:
     
+    -   Empréstimos
+        
+    -   Portabilidade de Crédito
+        
 
 **Restrição de funcionalidades para testes:**
 

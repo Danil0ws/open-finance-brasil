@@ -75,7 +75,7 @@ Os seguintes documentos referenciados são indispensáveis para a aplicação de
 
 [FAPI-CIBA](https://openid.net/specs/openid-financial-api-ciba-ID1.html) - Financial-grade API: Client Initiated Backchannel Authentication Profile
 
-[FAPI-BR](data/references/guides/PT.md) – Open Finance Brasil Financial-grade API Security Profile 1.0
+[FAPI-BR](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3) – Open Finance Brasil Financial-grade API Security Profile 1.0
 
 [CIBA](https://openid.net/specs/openid-financial-api-ciba-ID1.html) - OpenID Connect Client Initiated Backchannel Authentication Core
 

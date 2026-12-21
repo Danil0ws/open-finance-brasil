@@ -164,6 +164,12 @@ Regras de Validação - EP
 
 Validações aplicadas
 
+🗑️
+
+Regras de Descarte - EP
+
+Critérios de rejeição
+
 ### 🔀 Portabilidade de Crédito (PC)
 
 Página
@@ -278,6 +284,30 @@ Regras de Validação
 
 Validações aplicadas
 
+### 📲 CIBA
+
+Página
+
+Descrição
+
+📝
+
+Campos Obrigatórios e Opcionais
+
+Campos do payload
+
+✅
+
+Regras de Validação
+
+Validações aplicadas
+
+🗑️
+
+Regras de Descarte
+
+Critérios de rejeição
+
 * * *
 
 ## ⚙️ Integração Técnica
@@ -306,7 +336,7 @@ Resolução de reports não pareados
 
 📡
 
-Documentação da API - Telemetria v2.1.2
+Documentação da API - Telemetria v3.9.2
 
 Contrato da API (endpoints, payloads, respostas)
 
@@ -318,11 +348,17 @@ Página
 
 Descrição
 
-📄
+🧪
 
 Campo dropReason — Documentação Funcional para Organizações
 
-Motivos de descarte retornados às organizações no campo dropReason
+Versão do dropReason prevista para a release 2026D
+
+📲
+
+Reportes CIBA na PCM — Guia de Implementação
+
+Como reportar os fluxos CIBA à PCM
 
 * * *
 
@@ -337,6 +373,42 @@ Descrição
 Notificações via ticket
 
 Tipos de ticket e suas regras
+
+⏱️
+
+↳ SLA de Envio de Reportes - 95% até 08:00h de D+1
+
+Ticket de SLA: 95% dos reportes enviados até 08:00 de D+1
+
+⏱️
+
+↳ SLA de Envio de Reportes - 99% até 7 dias da transação
+
+Ticket de SLA: 99% dos reportes enviados até 7 dias após a transação
+
+⏱️
+
+↳ SLA de Envio - Estados de Pagamento - SV
+
+Ticket de SLA de envio dos estados de pagamento
+
+📈
+
+↳ Qualidade de Dados
+
+Ticket de qualidade dos dados reportados
+
+🗑️
+
+↳ Reportes Descartados
+
+Ticket de reportes descartados pela PCM
+
+🔀
+
+↳ Reportes Não Pareados
+
+Ticket de reportes sem par entre cliente e servidor
 
 ❓
 

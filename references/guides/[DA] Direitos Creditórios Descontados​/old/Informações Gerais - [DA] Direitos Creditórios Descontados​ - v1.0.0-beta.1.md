@@ -12,7 +12,7 @@ Obtém a lista de Direitos Creditórios Descontados​ de Pessoa Natural.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalInvoiceFinancings_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalInvoiceFinancings_v1.csv)
 
 ## **Obtém a lista de Direitos Creditórios Descontados​ de Pessoa Jurídica**: (GET /opendata-invoice-financings/v1/business-invoice-financings)
 
@@ -20,4 +20,4 @@ Obtém a lista de Direitos Creditórios Descontados​ de Pessoa Jurídica.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessInvoiceFinancings_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessInvoiceFinancings_v1.csv)

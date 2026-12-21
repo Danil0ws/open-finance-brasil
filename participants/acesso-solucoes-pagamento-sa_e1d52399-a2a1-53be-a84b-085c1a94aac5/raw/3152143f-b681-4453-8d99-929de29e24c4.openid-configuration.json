@@ -1,0 +1,131 @@
+{
+  "acr_values_supported": [
+    "urn:brasil:openbanking:loa2",
+    "urn:brasil:openbanking:loa3"
+  ],
+  "authorization_endpoint": "https://recargafacilomnnion.onelink.me/tszR/910ystuq",
+  "claims_parameter_supported": true,
+  "claims_supported": [
+    "sub",
+    "name",
+    "updated_at",
+    "acr",
+    "sid",
+    "auth_time",
+    "iss",
+    "given_name",
+    "family_name",
+    "refresh_token_expires_at",
+    "sharing_expires_at",
+    "channel"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "implicit",
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "issuer": "https://api-openbanking.bvopen.com.br/oidc/v1",
+  "jwks_uri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
+  "response_modes_supported": [
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code id_token"
+  ],
+  "scopes_supported": [
+    "openid",
+    "consents",
+    "resources",
+    "customers",
+    "accounts",
+    "credit-cards-accounts",
+    "loans",
+    "financings",
+    "invoice-financings",
+    "unarranged-accounts-overdraft",
+    "payments",
+    "bank-fixed-incomes",
+    "treasure-titles",
+    "credit-fixed-incomes",
+    "funds",
+    "variable-incomes",
+    "exchanges",
+    "recurring-payments",
+    "credit-portability",
+    "nrp-consents"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "token_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/token",
+  "pushed_authorization_request_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/par",
+  "request_object_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "request_parameter_supported": true,
+  "request_uri_parameter_supported": true,
+  "require_request_uri_registration": true,
+  "userinfo_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/me",
+  "userinfo_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "introspection_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/token/introspection",
+  "introspection_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "introspection_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "revocation_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/token/revocation",
+  "revocation_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "revocation_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "id_token_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "id_token_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "userinfo_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "userinfo_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "request_object_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "request_object_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "claim_types_supported": [
+    "normal"
+  ],
+  "require_pushed_authorization_requests": true,
+  "tls_client_certificate_bound_access_tokens": true,
+  "registration_endpoint": "https://mtls-api-openbanking.bvopen.com.br/client-registration/v1/bankly-EASE_OMNION/register",
+  "mtls_endpoint_aliases": {
+    "token_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/token",
+    "pushed_authorization_request_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/par",
+    "userinfo_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/me",
+    "introspection_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/token/introspection",
+    "revocation_endpoint": "https://mtls-api-openbanking.bvopen.com.br/oidc/v1/token/revocation",
+    "registration_endpoint": "https://mtls-api-openbanking.bvopen.com.br/client-registration/v1/bankly-EASE_OMNION/register"
+  }
+}

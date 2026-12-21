@@ -30,7 +30,7 @@ This profile describes the capabilities and security features that shall be prov
 
 This profile also specifies the method for applications to:
 
--   obtain the OAuth tokens in an appropriately secure manner for access to critical data in a manner that meets the requirements of [Open Finance Brasil](data/references/Resolução_Conjunta_1.md);
+-   obtain the OAuth tokens in an appropriately secure manner for access to critical data in a manner that meets the requirements of [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1);
     
 -   use OpenID Connect to identify the Open Finance user; and
     
@@ -277,7 +277,7 @@ A confidential client is any client created through a secure method and that has
 
 ## 6\. Security considerations
 
-Participants shall support all security considerations specified in clause 8 of [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) and in the [Manual de Segurança de Banco Central do Brasil](data/references/Instrução_Normativa_BCB_305.md).
+Participants shall support all security considerations specified in clause 8 of [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) and in the [Manual de Segurança de Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305).
 
 The Brazilian ICP issues RSA x509 certificates only; therefore, for simplicity, this section removes support for EC algorithms and requires that only encryption algorithms recommended by IANA be used.
 

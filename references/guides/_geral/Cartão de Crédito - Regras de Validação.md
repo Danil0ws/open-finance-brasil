@@ -1,6 +1,6 @@
 # Cartão de Crédito - Regras de Validação
 
-v 1.04
+v 1.0.4
 
 **Objetivo desta página**
 
@@ -8,9 +8,7 @@ Demonstrar funcionalmente as regras de validação de qualidade de campos básic
 
 **Guia de leitura**
 
-1.  Nos endpoints, a referência “v_x_” deve ser substituída pela versão da API que está sendo enviada. Por exemplo, para a versão 4 (v4) dos endpoints de pagamento, enviar “open-banking/automatic-payments/**v**_**4**_/recurring-consents/{recurringConsentId}”.
-    
-2.  Nos endpoints, a referência % significa que vale para qualquer conteúdo antes ou depois, de acordo com o endpoint em questão. Por exemplo, “%/automatic-payments/v_x_/recurring-consents%” significa que vale para os endpoints “/open-banking/automatic-payments/v2/recurring-consents” e “/open-banking/automatic-payments/v2/recurring-consents/{recurringConsentId}”.
+1.  Nos endpoints, a referência % significa que vale para qualquer conteúdo antes ou depois, de acordo com o endpoint em questão. Por exemplo, “%/credit-cards-accounts/%” significa que vale para os endpoints “/open-banking/credit-cards-accounts/v2/accounts” e “/open-banking/credit-cards-accounts/v2/accounts/{creditCardAccountId}/limits”.
     
 
 Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se selecionar o conteúdo da página com CTRL+A, copiar e colar no Excel.

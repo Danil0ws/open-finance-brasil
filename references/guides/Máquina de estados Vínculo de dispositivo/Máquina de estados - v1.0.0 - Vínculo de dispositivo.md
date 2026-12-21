@@ -32,4 +32,4 @@ ITP e/ou Detentora de contas, a princípio, também podem realizar a revogação
 
 ## Iniciação de Pagamentos
 
-Será utilizada a máquina de estados vigente da API de Pagamentos conforme especificado na página [Máquina de Estados - v3.0.0-rc.1 - Pagamentos](data/references/guides/M.md).
+Será utilizada a máquina de estados vigente da API de Pagamentos conforme especificado na página [Máquina de Estados - v3.0.0-rc.1 - Pagamentos](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/164528271/M+quina+de+Estados+-+v3.0.0-rc.1+-+Pagamentos).

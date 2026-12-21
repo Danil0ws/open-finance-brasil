@@ -150,11 +150,11 @@ Obtain an access token and then retrieve the software statement for a applicatio
 
 ### 3.2. Sending an RFC7591 Dynamic Client Registration Request
 
-Please see [Open Finance Brasil Dynamic Client Registration](data/references/guides/EN.md)
+Please see [Open Finance Brasil Dynamic Client Registration](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3)
 
 ### 3.3. Saving the RFC7592 Dynamic Client Management Token
 
-Please see [Open Finance Brasil Dynamic Client Registration](data/references/guides/EN.md)
+Please see [Open Finance Brasil Dynamic Client Registration](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3)
 
 ### 3.4. Modifying a client using RFC7592 Dynamic Client Management Token
 

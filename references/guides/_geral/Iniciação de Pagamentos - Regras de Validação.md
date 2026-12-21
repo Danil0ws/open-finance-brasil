@@ -1,6 +1,6 @@
 # Iniciação de Pagamentos - Regras de Validação
 
-v 1.06
+v 1.1.0
 
 **Objetivo desta página**
 
@@ -75,6 +75,8 @@ cancellationReason
     
 -   **E** statusCode = 200
     
+-   **E** status = “CANC”
+    
 
 **ENTÃO**
 
@@ -82,7 +84,7 @@ cancellationReason
     
 -   Se o cancellationReason for vazio, retorna Vazio
     
--   Se o cancellationReason não for CANCELADO\_PENDENCIA, CANCELADO\_AGENDAMENTO ou CANCELADO\_MULTIPLAS\_ALCADA, retorna Invalido
+-   Se o cancellationReason não for CANCELADO\_PENDENCIA, CANCELADO\_AGENDAMENTO ou CANCELADO\_MULTIPLAS\_ALCADAS, retorna Invalido
     
 
 cancelledFrom
@@ -96,6 +98,8 @@ cancelledFrom
 -   **E** método = PATCH ou GET
     
 -   **E** statusCode = 200
+    
+-   **E** status = “CANC”
     
 
 **ENTÃO**
@@ -140,7 +144,7 @@ consentId
     -   **E** método = GET ou PATCH com qualquer statusCode  
         **OU** POST com statusCode diferente de 4xx e 5xx
         
--   **OU** %/payments/v_x_/pix/payments ou %/payments/v_x_/pix/payments/{paymentId}​ ou %/payments/v_4_/pix/payments/consents/{consentId} ou %/payments/v_5_/consents/{consentId}/pix/payments
+-   **OU** %/payments/v_x_/pix/payments ou %/payments/v_x_/pix/payments/{paymentId} ou %/payments/vx/consents/{consentId}/pix/payments
     
     -   **E** método = POST, GET ou PATCH com qualquer statusCode
         
@@ -171,7 +175,7 @@ dropReason
     
 -   Se o dropReason for vazio, retorna Vazio
     
--   Se o dropReaso não for CREDENTIAL\_UNAVAILABLE, NONE, NO\_CREDENTIAL, NO\_AUTHORITY ou NO\_AUTHORITY\_PERSON\_MISMATCH, retorna Invalido
+-   Se o dropReason não for CREDENTIAL\_UNAVAILABLE, NONE, NO\_CREDENTIAL, NO\_AUTHORITY ou NO\_AUTHORITY\_PERSON\_MISMATCH, retorna Invalido
     
 
 errorCodes
@@ -180,28 +184,23 @@ errorCodes
 
 -   Role = CLIENT
     
--   **E** statusCode = 4xx ou 5xx
+-   **E** statusCode = 422
     
--   **E** endpoint = %/payments/v_x_/consents%
+-   **E** endpoint = %/payments/vx/consents, %/payments/vx/consents/{consentId}, %/payments/vx/pix/payments, %/payments/vx/pix/payments/{paymentId} ou %/payments/vx/consents/{consentId}/pix/payments
     
-    -   Se o errorCodes for nulo, retorna Nulo
-        
-    -   Se o errorCodes for vazio, retorna Vazio
-        
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
-        
-    -   Se statusCode = 422 e errorCodes não for \["DATA\_PAGAMENTO\_INVALIDA"\], \["DETALHE\_PAGAMENTO\_INVALIDO"\], \["ERRO\_IDEMPOTENCIA"\], \["FORMA\_PAGAMENTO\_INVALIDA"\], \["NAO\_INFORMADO"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\] ou \[“PROPOSITO\_INVALIDO“\], retorna Invalido
-        
--   **OU** endpoint = %/payments/v_x_/pix/payments%
+
+**ENTÃO**
+
+-   Se o errorCodes for nulo, retorna Nulo
     
-    -   Se o errorCodes for nulo, retorna Nulo
-        
-    -   Se o errorCodes for vazio, retorna Vazio
-        
-    -   Se o errorCodes possui mais de um item, retorna Multiplos itens
-        
-    -   Se statusCode = 422 e errorCodes não for \["COBRANCA\_INVALIDA"\], \["CONSENTIMENTO\_INVALIDO"\], \["CONSENTIMENTO\_PENDENTE\_AUTORIZACAO"\], \["CONTA\_NAO\_PERMITE\_PAGAMENTO"\], \["DETALHE\_PAGAMENTO\_INVALIDO"\], \["ERRO\_IDEMPOTENCIA"\], \["NAO\_INFORMADO"\], \["PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO"\], \["PAGAMENTO\_NAO\_PERMITE\_CANCELAMENTO"\], \["PAGAMENTO\_RECUSADO\_DETENTORA"\], \["PAGAMENTO\_RECUSADO\_SPI"\], \["PARAMETRO\_INVALIDO"\], \["PARAMETRO\_NAO\_INFORMADO"\], \["QRCODE\_INVALIDO"\], \["SALDO\_INSUFICIENTE"\], \["VALOR\_ACIMA\_LIMITE"\] ou \["VALOR\_INVALIDO"\], retorna Invalido
-        
+-   Se o errorCodes for vazio, retorna Vazio
+    
+-   Se o errorCodes possuir mais de um item, retorna Multiplos itens
+    
+-   Se endpoint = %/payments/vx/consents ou %/payments/vx/consents/{consentId}, endpoint não terminar em /pix/payments, e errorCodes não for DATA\_PAGAMENTO\_INVALIDA, DETALHE\_PAGAMENTO\_INVALIDO, ERRO\_IDEMPOTENCIA, FORMA\_PAGAMENTO\_INVALIDA, NAO\_INFORMADO, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO ou PROPOSITO\_INVALIDO, retorna Invalido
+    
+-   Se endpoint = %/payments/vx/pix/payments, %/payments/vx/pix/payments/{paymentId} ou %/payments/vx/consents/{consentId}/pix/payments, e errorCodes não for COBRANCA\_INVALIDA, CONSENTIMENTO\_INVALIDO, CONSENTIMENTO\_PENDENTE\_AUTORIZACAO, CONTA\_NAO\_PERMITE\_PAGAMENTO, DETALHE\_PAGAMENTO\_INVALIDO, ERRO\_IDEMPOTENCIA, NAO\_INFORMADO, PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO, PAGAMENTO\_NAO\_PERMITE\_CANCELAMENTO, PAGAMENTO\_RECUSADO\_DETENTORA, PAGAMENTO\_RECUSADO\_SPI, PARAMETRO\_INVALIDO, PARAMETRO\_NAO\_INFORMADO, QRCODE\_INVALIDO, SALDO\_INSUFICIENTE, VALOR\_ACIMA\_LIMITE ou VALOR\_INVALIDO, retorna Invalido
+    
 
 localInstrument
 
@@ -213,7 +212,7 @@ localInstrument
     
 -   **E** método = POST
     
-    -   **OU** PATCH, GET com statusCode diferente de 4xx e 5xx
+    -   **OU** PATCH com statusCode diferente de 4xx e 5xx
         
 
 **ENTÃO**
@@ -222,7 +221,7 @@ localInstrument
     
 -   Se o localInstrument for vazio, retorna Vazio
     
--   Se o localInstrument não for DICT, INIC, MANU, QRDN, QRES, AUTO, APDN ou APES, retorna Invalido
+-   Se o localInstrument não for DICT, INIC, MANU, QRDN, QRES, APDN ou APES, retorna Invalido
     
 
 paymentDate
@@ -286,28 +285,12 @@ paymentSchedule
 
 **ENTÃO**
 
--   Se o conteúdo do paymentSchedule não tiver os tipos _single, daily, weekly, monthly_ ou _custom_, retorna Conteudo do additionalInfo paymentSchedule nulo ou invalido
+-   Se o paymentSchedule for nulo, retorna Nulo
     
--   Se o tipo de agendamento for _single_
+-   Se o paymentSchedule for vazio, retorna Vazio
     
-    -   Se não possuir o campo _date_, retorna Conteudo do agendamento single nulo ou invalido
-        
--   Se o tipo de agendamento for _daily_
+-   Se o paymentDate estiver preenchido, retorna paymentDate e paymentSchedule informados simultaneamente
     
-    -   Se não possuir os campos _startDate_ ou _quantity_, retorna Conteudo do agendamento diario nulo ou invalido
-        
--   Se o tipo de agendamento for _weekly_
-    
-    -   Se não possuir os campos _dayOfWeek, startDate_ ou _quantity_, retorna Conteudo do agendamento semanal nulo ou invalido
-        
--   Se o tipo de agendamento for _monthly_
-    
-    -   Se não possuir os campos _dayOfMonth, startDate_ ou _quantity_, retorna Conteudo do agendamento mensal nulo ou invalido
-        
--   Se o tipo de agendamento for _custom_
-    
-    -   Se não possuir o campo _dates_, retorna Conteudo do agendamento custom nulo ou invalido
-        
 
 paymentType
 
@@ -374,7 +357,7 @@ rejectionReasonCode
     
 -   Se rejectionReasonCode for vazio, retorna Vazio
     
--   Se rejectionReasonCode não for AUTENTICACAO\_DIVERGENTE, CHAVE\_PIX\_DIVERGENTE\_AGENDAMENTO\_LIQUIDACAO, COBRANCA\_INVALIDA, CONSENTIMENTO\_INVALIDO, CONSENTIMENTO\_REVOGADO, CONTA\_NAO\_PERMITE\_PAGAMENTO, CONTAS\_ORIGEM\_DESTINO\_IGUAIS, DETALHE\_PAGAMENTO\_INVALIDO, DETALHE\_TENTATIVA\_INVALIDO, FALHA\_AGENDAMENTO\_PAGAMENTOS, FALHA\_INFRAESTRUTURA, FALHA\_INFRAESTRUTURA\_DETENTORA, FALHA\_INFRAESTRUTURA\_DICT, FALHA\_INFRAESTRUTURA\_ICP, FALHA\_INFRAESTRUTURA\_PSP\_RECEBEDOR, FALHA\_INFRAESTRUTURA\_SPI, FORA\_PRAZO\_PERMITIDO, LIMITE\_PERIODO\_QUANTIDADE\_EXCEDIDO, LIMITE\_PERIODO\_VALOR\_EXCEDIDO LIMITE\_TENTATIVAS\_EXCEDIDO, LIMITE\_VALOR\_TOTAL\_CONSENTIMENTO\_EXCEDIDO, LIMITE\_VALOR\_TRANSACAO\_CONSENTIMENTO\_EXCEDIDO, NAO\_INFORMADO, PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO, PAGAMENTO\_RECUSADO\_DETENTORA, PAGAMENTO\_RECUSADO\_SPI, PERMISSAO\_INSUFICIENTE, QRCODE\_INVALIDO, REJEITADO\_USUARIO, SALDO\_INSUFICIENTE, TEMPO\_EXPIRADO\_AUTORIZACAO, TEMPO\_EXPIRADO\_CONSUMO, TITULARIDADE\_INCONSISTENTE, VALOR\_ACIMA\_LIMITE ou VALOR\_INVALIDO, retorna Invalido
+-   Se rejectionReasonCode não for AUTENTICACAO\_DIVERGENTE, CHAVE\_PIX\_DIVERGENTE\_AGENDAMENTO\_LIQUIDACAO, COBRANCA\_INVALIDA, CONTA\_NAO\_PERMITE\_PAGAMENTO, CONTAS\_ORIGEM\_DESTINO\_IGUAIS, DETALHE\_PAGAMENTO\_INVALIDO, FALHA\_AGENDAMENTO\_PAGAMENTOS, FALHA\_INFRAESTRUTURA, FALHA\_INFRAESTRUTURA\_DETENTORA, FALHA\_INFRAESTRUTURA\_DICT, FALHA\_INFRAESTRUTURA\_ICP, FALHA\_INFRAESTRUTURA\_PSP\_RECEBEDOR, FALHA\_INFRAESTRUTURA\_SPI, NAO\_INFORMADO, PAGAMENTO\_DIVERGENTE\_CONSENTIMENTO, PAGAMENTO\_RECUSADO\_DETENTORA, PAGAMENTO\_RECUSADO\_SPI, PERMISSAO\_INSUFICIENTE, QRCODE\_INVALIDO, REJEITADO\_USUARIO, SALDO\_INSUFICIENTE, TEMPO\_EXPIRADO\_AUTORIZACAO, TEMPO\_EXPIRADO\_CONSUMO, VALOR\_ACIMA\_LIMITE ou VALOR\_INVALIDO, retorna Invalido
     
 
 rejectionReasonDetail
@@ -405,7 +388,7 @@ status
 
 -   Role = CLIENT
     
--   **E** endpoint = %/payments/v_x_/consents, %/payments/v_x_/pix/payments, %/payments/v_x_/pix/payments/{paymentId}, %/payments/v_4_/pix/payments/consents/{consentId} ou %/payments/v_5_/consents/{consentId}/pix/payments
+-   **E** endpoint = %/payments/v_x_/consents%, %/payments/v_x_/pix/payments ou %/payments/v_x_/pix/payments/{paymentId} e não for %/payments/vx/consents/{consentId}/pix/payments
     
     -   **E** método = POST, GET ou PATCH
         
@@ -418,7 +401,7 @@ status
     
 -   Se status for vazio, retorna Vazio
     
--   Se status não for AWAITING\_AUTHORISATION, AUTHORISED, REJECTED, PARTIALLY\_ACCEPTED, REVOKED, CONSUMED, AWAITING\_RISK\_SIGNALS, AWAITING\_ACCOUNT\_HOLDER\_VALIDATION, AWAITING\_ENROLLMENT, RCVD, CANC, ACCP, ACPD, RJCT, ACSC, PDNG ou SCHD, retorna Invalido
+-   Se status não for AWAITING\_AUTHORISATION, AUTHORISED, REJECTED, PARTIALLY\_ACCEPTED, CONSUMED, RCVD, CANC, ACCP, ACPD, RJCT, ACSC, PDNG ou SCHD, retorna Invalido
     
 
 tokenId
@@ -427,7 +410,7 @@ tokenId
 
 -   Role = CLIENT
     
--   **E** endpoint = %/payments/%x/consents, %/payments/v%/consents/{consentId}, %/payments/v%/pix/payments, %/payments/v%/pix/payments/{paymentId}, %/payments/v4/pix/payments/consents/{consentId} ou %/payments/v5/consents/{consentId}/pix/payments
+-   **E** endpoint = %/payments/v_x_/consents, %/payments/v_x_/consents/{consentId}, %/payments/v_x_/pix/payments, %/payments/v_x_/pix/payments/{paymentId} ou %/payments/v_x_/consents/{consentId}/pix/payments
     
 -   **E** statusCode não é 4xx ou 5xx
     
@@ -437,21 +420,3 @@ tokenId
 -   Se o tokenId for nulo, retorna Nulo
     
 -   Se o tokenId for vazio, retorna Vazio
-    
-
-webhookInteractionId
-
-**SE**
-
--   Role = CLIENT
-    
--   **E** endpoint = %/payments/v_x_/consents/{consentId}
-    
--   **E** statusCode não é 4xx e 5xx
-    
-
-**ENTÃO**
-
--   Se o webhookInteractionId for nulo, retorna Nulo
-    
--   Se o webhookInteractionId for vazio, retorna Vazio

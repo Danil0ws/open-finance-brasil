@@ -2,13 +2,361 @@
 
 # Confira as últimas atualizações da Estrutura de Governança do Open Finance Brasil.
 
-Disponibilização de novo campo de flags no Diretório de Participantes. Para receber os Informas assim que forem publicados diretamente no seu e-mail, inscreva-se [clicando aqui.](http://eepurl.com/ikjMxr)**Link**
+Para receber os Informas assim que forem publicados diretamente no seu e-mail, inscreva-se [clicando aqui.](http://eepurl.com/ikjMxr)**Link**
 
 **Link**
 
 **Descrição**
 
-**Data de envio**
+**Data de Envio**
+
+[http://eepurl.com/7NC0vIMBN-/](http://eepurl.com/7NC0vIMBN-/)
+
+-   Disponibilização da versão estável do motor de conformidade e orientações gerais para a certificação da API Consents v3.4.0 e CIBA v2.1.0
+    
+-   Atualização da Flag de Seleção de Público do Diretório
+    
+-   Mapeamentos importantes pré-piloto CIBA
+    
+
+[http://eepurl.com/VUgO2C577-/](http://eepurl.com/VUgO2C577-/)
+
+-   Instabilidade do Service Desk
+    
+
+[http://eepurl.com/QMY6IaAYiC](http://eepurl.com/QMY6IaAYiC)
+
+-   NOVO PORTAL DO OPEN FINANCE: PERÍODO DE EXPERIMENTAÇÃO E GO-LIVE
+    
+
+[http://eepurl.com/V3liFp1b1e](http://eepurl.com/V3liFp1b1e)
+
+-   Disponibilização do Painel Unificado de Produtos no Portal do Desenvolvedor
+    
+
+[http://eepurl.com/bnnwTrH8VW](http://eepurl.com/bnnwTrH8VW)
+
+-   Diretório de Produção — Desativação de perfis com cadastro pendente
+    
+
+[http://eepurl.com/UlapT6oB\_\_](http://eepurl.com/UlapT6oB__)
+
+-   FVP Manual – Ciclo Aberto ou Restrito? Passo a passo para os testes de monitoramento da FVP Manual
+    
+
+[http://eepurl.com/E20m\_zhwuC](http://eepurl.com/E20m_zhwuC)
+
+-   \[Atualização\] Release 2026D da PCM – Publicação da versão final em ambiente de Sandbox e Produção
+    
+
+[http://eepurl.com/3merR0jIwc](http://eepurl.com/3merR0jIwc)
+
+-   Service Desk - Novas categorias de Testes em Produção e Não Atendimento de Testes Bilaterais
+    
+
+[http://eepurl.com/Gi3bvU5aDh](http://eepurl.com/Gi3bvU5aDh)
+
+-   PCM – Evolução e Modernização da Plataforma: Manutenções Programadas
+    
+
+[http://eepurl.com/5dyNyFeiXZ](http://eepurl.com/5dyNyFeiXZ)
+
+-   FVP Automática – Início das notificações do teste de scopes declarados no well-known
+    
+
+[http://eepurl.com/h0KMdPXI1U](http://eepurl.com/h0KMdPXI1U)
+
+-   Início do ciclo de testes de monitoramento da FVP – Dezembro/26
+    
+-   PCM - Janela de Manutenção Programada em 03/12/2026
+    
+
+[http://eepurl.com/XwV5ZNdza0](http://eepurl.com/XwV5ZNdza0)
+
+-   Service Desk - Novas categorias de notificação e contestação de não atendimento de marcos regulatórios
+    
+
+[http://eepurl.com/VjHgwL\_IQK](http://eepurl.com/VjHgwL_IQK)
+
+-   Publicação da especificação da API Consentimento v3.4.0 - estável e CIBA v2.1.0
+    
+
+[http://eepurl.com/-C6WdW9G01](http://eepurl.com/-C6WdW9G01)
+
+-   Service Desk – Atualização no formulário de Reexecução da Ferramenta de Validação em Produção (FVP)
+    
+
+[http://eepurl.com/t1uOp9wKuB](http://eepurl.com/t1uOp9wKuB)
+
+-   Disponibilização do MQD Client v.2.3.3 (Motor de Qualidade de Dados)
+    
+
+[http://eepurl.com/GiJ3NjlEZC](http://eepurl.com/GiJ3NjlEZC)
+
+-   Alteração do Prazo para Submissão e Processamento de Pedidos de Certificação da OIDF
+    
+
+[http://eepurl.com/\_qPwmxV5m1](http://eepurl.com/_qPwmxV5m1)
+
+-   Orientação sobre horários e prazos de reexecuções e contestações
+    
+-   Disponibilização de Novos Planos de Teste CIBA para o Marco de 100%
+    
+-   Service Desk – Novos campos nos tickets de Monitoramento de Desconformidade
+    
+
+[http://eepurl.com/m9p8z\_2fTp](http://eepurl.com/m9p8z_2fTp)
+
+-   Novas Adições ao \[BSC\] Resiliência de APIs
+    
+-   CIBA | Mapeamento de Instituições com Múltiplos Aprovadores de Recursos
+    
+-   CIBA | Divulgação dos materiais do Workshop de Experiência do Usuário
+    
+-   Orientações sobre o processo de reembolso da OpenID Foundation
+    
+
+[http://eepurl.com/u5rFfM-2ve](http://eepurl.com/u5rFfM-2ve)
+
+-   Release 2026D da PCM – Publicação da versão final em ambiente de Sandbox e Produção
+    
+-   Renovação antecipada de certificados BRCAC e orientações para a transição ao novo padrão
+    
+
+[http://eepurl.com/0yWqiLdJD8](http://eepurl.com/0yWqiLdJD8)
+
+-   Lembrete | Workshop de Implementação de UX do CIBA
+    
+
+[http://eepurl.com/gFMwizUosT](http://eepurl.com/gFMwizUosT)
+
+-   Manutenção programada na FVP Manual: 12/11, das 6h às 8h (BRT)
+    
+-   Gestão de Consequências: Fontes oficiais e Painel Consolidador
+    
+
+[http://eepurl.com/qaui7PAk8c](http://eepurl.com/qaui7PAk8c)
+
+-   Alterações nos planos de testes da API Consentimento v3.4.0 e de CIBA v2.1.0, postergação do marco de 100% e alteração do período de submissão de pedidos de certificação
+    
+-   Workshop de Implementação de UX do CIBA
+    
+-   Orientações para visualizar os logs na FVP
+    
+-   Inclusão dos testes da Jornada Otimizada nos ciclos de monitoramento da FVP
+    
+-   Parceria OpenID Foundation – Certificação CIBA
+    
+
+[http://eepurl.com/cvqE9twkiu](http://eepurl.com/cvqE9twkiu)
+
+-   Orientações sobre o pagamento da certificação CIBA
+    
+
+[http://eepurl.com/4\_zqWmJHmg](http://eepurl.com/4_zqWmJHmg)
+
+-   Liberação da FVP ajustada em produção e orientações para execução dos testes da API de Crédito Pessoal sem Consignação v1.1.0
+    
+-   Service Desk – Atualização no fluxo de migração dos tickets de Relatório de Situações de Desconformidade para Plano de Adequação
+    
+
+[http://eepurl.com/y6op2EMCAR](http://eepurl.com/y6op2EMCAR)
+
+-   Novos avanços no \[BSC\] Resiliência de APIs
+    
+-   Comunicado - Exposição de certificados de parceiros no Open Finance
+    
+-   LEMBRETE: Go Live das APIs de Crédito Pessoal sem Consignação v1.1.0 e Empréstimos v2.7.0 e período de validação da FVP
+    
+
+[http://eepurl.com/RQWwR98i7q](http://eepurl.com/RQWwR98i7q)
+
+-   Interesse em Participar como Receptora de Dados no Piloto CIBA
+    
+-   Atualização do Guia de Experiência do Usuário – versão 26.00.00
+    
+
+[http://eepurl.com/Ig8RFWFrW-/](http://eepurl.com/Ig8RFWFrW-/)
+
+-   Manutenção programada no ambiente MISP: hoje, 29/10, às 17h
+    
+
+[http://eepurl.com/ZGbF3OhM1B](http://eepurl.com/ZGbF3OhM1B)
+
+-   Adequação da classificação de frequência dos endpoints da API de Portabilidade de Crédito à IN BCB nº 615
+    
+
+[http://eepurl.com/B-wt0FnOq9](http://eepurl.com/B-wt0FnOq9)
+
+-   \[ERRATA\] Atenção a padronização para testes FAPI-CIBA na OIDF
+    
+-   FAPI-BR 2.2.1: Lembrete do Prazo de Testes e Orientações
+    
+
+[http://eepurl.com/ybHCYMFEEm](http://eepurl.com/ybHCYMFEEm)
+
+-   Atualização automática dos tickets de FVP Manual – Testes Abertos
+    
+
+[http://eepurl.com/q3BOQaJrTY](http://eepurl.com/q3BOQaJrTY)
+
+-   Atenção a padronização para testes FAPI-CIBA na OIDF
+    
+-   Disponibilização da versão estável do Motor de Conformidade para os produtos Portabilidade de Crédito sem Consignação e Empréstimos
+    
+
+[http://eepurl.com/HBQiNUHlEV](http://eepurl.com/HBQiNUHlEV)
+
+-   Consentimentos envolvendo instituições excluídas do Open Finance
+    
+-   Evolução do versionamento do Guia de Experiência e prazos de Monitoramento de UX
+    
+
+[http://eepurl.com/SIB28Ku20r](http://eepurl.com/SIB28Ku20r)
+
+-   Disponibilização do Dashboard de Indicadores de Monitoramento Regulatório e Governança Operacional - Participantes
+    
+
+[http://eepurl.com/V7nfAfVKQw](http://eepurl.com/V7nfAfVKQw)
+
+-   Atualização do POP – Contestação, Análise de Desconformidade e Análise de Ocorrência Reiterada
+    
+
+[http://eepurl.com/G1-c3vT2ZW](http://eepurl.com/G1-c3vT2ZW)
+
+-   Lembrete: Portabilidade de Crédito Pessoal sem Consignação v1.1.0 - Acionamento do fornecedor para os testes de FVP Manual
+    
+
+[http://eepurl.com/z6myALE19e](http://eepurl.com/z6myALE19e)
+
+-   \[ERRATA\] Manutenção programada da FVP
+    
+
+[http://eepurl.com/4ompkqEP2m](http://eepurl.com/4ompkqEP2m)
+
+-   Evolução do monitoramento e da apuração da qualidade de dados na PCM e no MQD
+    
+
+[http://eepurl.com/fDbAsT2cdM](http://eepurl.com/fDbAsT2cdM)
+
+-   Atualização do Guia de Experiência do Usuário – versão 25.00.00
+    
+
+-   Informa - Release 2026D da PCM – Publicação da Release Candidate na Área do Desenvolvedor
+    
+-   Manutenção programada da FVP – 09/10/2026 a 16/10/2026
+    
+
+[http://eepurl.com/s\_V-znk7eU](http://eepurl.com/s_V-znk7eU)
+
+-   Retomada da publicação da versão 2.2.1 da API Pagamentos Automáticos 
+    
+
+[http://eepurl.com/ScrcBkLnug](http://eepurl.com/ScrcBkLnug)
+
+-   Publicação da Página de Diretrizes de Portabilidade de Crédito Pessoal sem Consignação v.1.1.0 
+    
+
+[http://eepurl.com/BK\_vpWcQD-/](http://eepurl.com/BK_vpWcQD-/)
+
+-   Reforço sobre o registro das autodeclarações nos Planos de Adequação
+    
+
+[http://eepurl.com/mn-3DEvI8F](http://eepurl.com/mn-3DEvI8F)
+
+-   Service Desk – Nova Categoria de Análise de Ocorrência Reiterada
+    
+-   FVP – Adequações nos Logs e Evidências dos Ciclos de Monitoramento
+    
+
+[http://eepurl.com/jLeSYhTjiM](http://eepurl.com/jLeSYhTjiM)
+
+-   LEMBRETE – Marco A2 CIBA v2.1.0-beta2 e API de Consentimento v3.4.0-rc.1
+    
+-   Publicação da especificação da API Crédito Pessoal sem Consignação v1.1.0 e da API Empréstimos v2.7.0 (versão estável)
+    
+
+[http://eepurl.com/FVsbE5uTI0](http://eepurl.com/FVsbE5uTI0)
+
+-   Disponibilização dos testes do perfil FAPI-BR 2.2.1
+    
+
+[http://eepurl.com/sgZ3gf\_NP3](http://eepurl.com/sgZ3gf_NP3)
+
+-   Divulgação dos materiais do Workshop Técnico de Implementação do CIBA
+    
+-   Service Desk – Testes realizados em ambiente Sandbox
+    
+
+[http://eepurl.com/mU0mCvWFV9](http://eepurl.com/mU0mCvWFV9)
+
+-   Publicação da versão v2.3.0 da API de Vínculo de Dispositivo – Jornada sem Redirecionamento (JSR) 
+    
+
+[http://eepurl.com/6uTxkecH3h](http://eepurl.com/6uTxkecH3h)
+
+-   Atualização do Guia de Experiência do Usuário – versão 24.00.00
+    
+
+[http://eepurl.com/YH7WTj3xjQ](http://eepurl.com/YH7WTj3xjQ)
+
+-   Novas Adições ao \[BSC\] Produtos
+    
+
+[http://eepurl.com/EWxsqVPzcd](http://eepurl.com/EWxsqVPzcd)
+
+-   Esclarecimento Disponibilização de Motores CIBA e API de Consentimento
+    
+
+[http://eepurl.com/Yaj-2ZKW-i](http://eepurl.com/Yaj-2ZKW-i)
+
+-   Comunicado: IN BCB nº 746/2026 – Aplicabilidade aos Vínculos Existentes na Jornada sem Redirecionamento (JSR) v2.3.0
+    
+
+[http://eepurl.com/sPMqUkhp2R](http://eepurl.com/sPMqUkhp2R)
+
+-   Service Desk - Alteração no fluxo de tickets de Notificação
+    
+-   Atualização da flag de seleção de público do Diretório 
+    
+-   Disponibilização do Motor de Conformidade de CIBA com API Consentimento v3.4.0-rc.1
+    
+
+[http://eepurl.com/Y3FZvsWDS9](http://eepurl.com/Y3FZvsWDS9)
+
+-   Atualização dos Painéis de Monitoramento
+    
+-   Disponibilização do Módulo payments\_api\_dict-pix-response\_alphanumeric\_cnpj\_test-module\_v5 para teste de CNPJ Alfanumérico – API de Pagamentos
+    
+
+[http://eepurl.com/ZcTN5mEOZq](http://eepurl.com/ZcTN5mEOZq)
+
+-   Workshop Técnico de Implementação do CIBA – Disponibilização de Link Aberto
+    
+
+[http://eepurl.com/WHlWS4URQx](http://eepurl.com/WHlWS4URQx)
+
+-   Disponibilização do painel de Monitoramento da Jornada do Cliente – Participantes
+    
+-   Postergação do lançamento da versão 2.2.1 da API Pagamentos Automáticos 
+    
+-   Atualização do padrão de certificados BRCAC 
+    
+
+[http://eepurl.com/KtEIEp12\_P](http://eepurl.com/KtEIEp12_P)
+
+-   Publicação dos PRDs de CIBA, API de Consentimento e API de Recursos
+    
+
+[http://eepurl.com/rsU3rvyDCq](http://eepurl.com/rsU3rvyDCq)
+
+-   LEMBRETE - Marco de 100% das Certificações dos Produtos Portabilidade de Crédito sem Consignação e Empréstimos
+    
+
+[http://eepurl.com/d9ll2Am1NR](http://eepurl.com/d9ll2Am1NR)
+
+-   Disponibilização da versão 2.2.1 da API Pagamentos Automáticos
+    
 
 [http://eepurl.com/2gHwE-fnq3](http://eepurl.com/2gHwE-fnq3)
 

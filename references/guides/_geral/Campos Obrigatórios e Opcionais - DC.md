@@ -1,6 +1,6 @@
 # Campos Obrigatórios e Opcionais - DC
 
-v 1.02
+v 1.0.2
 
 Dica: para rolar a tabela horizontalmente, segure SHIFT e utilize o botão de rolagem do mouse.
 
@@ -147,7 +147,7 @@ CLIENT
 
 ^\[- /:\_.',0-9a-zA-Z\]{0,200}$
 
-[https://openbanking.instituicao-1.com.br/opbk](https://openbanking.instituicao-1.com.br/opbk)
+https://openbanking.instituicao-1.com.br/opbk
 
 fapiInteractionId
 
@@ -200,6 +200,9 @@ Tempo em milissegundos inteiros decorrido desde o registro do timestamp até a c
 Sim
 
 number
+
+**Client:** as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;  
+**Server:** A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado
 
 CLIENT
 
@@ -371,7 +374,7 @@ string <date-time>
 
 28
 
-2026-01-14 13:08:25.319000 UTC
+2026-01-14T13:08:25.319Z
 
 pairedReportId
 
@@ -397,4 +400,4 @@ string <date-time>
 
 28
 
-2026-01-14 15:53:50.978000 UTC
+2026-01-14T15:53:50.978Z

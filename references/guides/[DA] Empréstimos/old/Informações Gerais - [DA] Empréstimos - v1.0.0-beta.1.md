@@ -12,7 +12,7 @@ Obtém dados sobre empréstimos pessoa natural.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalLoans_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalLoans_v1.csv)
 
 ## **Obtém dados sobre empréstimos pessoa jurídica**: (GET /opendata-loans/v1/business-loans)
 
@@ -20,4 +20,4 @@ Obtém dados sobre empréstimos pessoa jurídica.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessLoans_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessLoans_v1.csv)

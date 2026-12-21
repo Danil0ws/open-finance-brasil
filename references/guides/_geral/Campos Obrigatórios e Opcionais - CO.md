@@ -1,6 +1,6 @@
 # Campos Obrigatórios e Opcionais - CO
 
-v 1.02
+v 1.0.2
 
 Dica: para rolar a tabela horizontalmente, segure SHIFT e utilize o botão de rolagem do mouse.
 
@@ -181,7 +181,7 @@ Informa o status do registro de reporte.
 **ACCEPTED:** O status ACCEPTED indica que a validação de formato do reporte não tem erros e este será enviado para processamento.  
 **DISCARDED:** O status DISCARDED indica que o reporte enviado pelo participante foi rejeitado pela PCM. O motivo do descarte será enviado com a resposta, podendo ser por conta de um reporte inválido ou por um erro no processamento. Não é possível modificar um reporte DISCARDED, portanto o reportador deverá corrigir o registro que apresentou erro e reenviar via POST.
 
-enum <string>
+enum<string>
 
 ACCEPTED, DISCARDED
 

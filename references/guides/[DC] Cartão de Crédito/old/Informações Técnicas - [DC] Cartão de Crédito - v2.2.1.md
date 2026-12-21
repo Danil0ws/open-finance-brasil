@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/credit-cards-2.2.1.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/credit-cards/?urls.primaryName=2.2.1)
 
 ## **Especificação em OAS 3.0**
 

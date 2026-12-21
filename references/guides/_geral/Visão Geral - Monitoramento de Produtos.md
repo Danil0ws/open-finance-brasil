@@ -60,7 +60,7 @@ Neste visual é apresentada a nota consolidada e o total de solicitações de co
 
 A nota exibida corresponde à média simples, por produto, dos seguintes indicadores: [**Conversão**](https://openfinancebrasil.atlassian.net/wiki/pages/resumedraft.action?draftId=2024931348&draftShareId=2279d172-b134-4b34-a65b-b21cdfda9fbe&atlOrigin=eyJpIjoiMjUxZDEyZGJlMzI5NDBjOTlhNzczYjIwOTkyOWJhOTciLCJwIjoiYyJ9)**,** [**Efetivação**](https://openfinancebrasil.atlassian.net/wiki/pages/resumedraft.action?draftId=2025685070&draftShareId=84cd85ac-0502-4141-8871-0b2f75a36b3c&atlOrigin=eyJpIjoiOGMxNjhiYmEzMWY3NGE3NmI3MDI4MjMwOTY1ZGFhN2UiLCJwIjoiYyJ9)**,** **Tempo de Resposta****,** **Disponibilidade****,** **Reporte****, UX e FVP**.
 
-O volume de solicitações exibido para cada produto é calculado conforme a metodologia descrita na seção [**Total de Solicitações de Criação de Consentimento**](data/references/guides/2.md) (disponível na documentação de Taxa de Conversão)
+O volume de solicitações exibido para cada produto é calculado conforme a metodologia descrita na seção [**Total de Solicitações de Criação de Consentimento**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2024931348/2.6.2+-+Taxa+de+Convers+o#4.-Total-de-Solicita%C3%A7%C3%B5es-de-Cria%C3%A7%C3%A3o-de-Consentimentos) (disponível na documentação de Taxa de Conversão)
 
 ![image-20260803-190521.png](images/image-20260803-190521.png)
 

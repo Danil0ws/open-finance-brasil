@@ -30,7 +30,7 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openbanking-b
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContracts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContracts_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_invoice_financings_contract_list.csv)
 
@@ -60,7 +60,7 @@ Tags: [Custo Efetivo Total (CET)](https://openbanking-brasil.github.io/areadesen
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_invoice_financings_contract.csv)
 
@@ -90,7 +90,7 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openbanking-b
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractIdWarranties_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractIdWarranties_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_invoice_financings_warranties.csv)
 
@@ -120,7 +120,7 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openbanking-b
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractIdPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractIdPayments_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_invoice_financings_payments.csv)
 
@@ -151,6 +151,6 @@ Tags: [Direito Creditório Descontado (Invoice Financing)](https://openbanking-b
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-invoiceFinancingsGetContractsContractIdScheduledInstalments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContractsContractIdScheduledInstalments_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/areadesenvolvedor/dictionary/example/examples_invoice_financings_instalments.csv)

@@ -1,6 +1,6 @@
 # Regras de Obrigatoriedade (additionalInfo) - SG
 
-v 1.03
+v 1.0.3
 
 **Guia de leitura**
 
@@ -23,7 +23,7 @@ Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se se
 
 **Regra de preenchimento**
 
-**Roles**
+**Tipo**
 
 **Roles**
 
@@ -47,7 +47,7 @@ Token
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”  
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”  
 \*Ao reportar o uso de um endpoint /token, o identificador único de consentimento só será reportado nos casos em que "grant\_type" é do tipo "authorization\_code" ou do tipo "refresh\_token"
 
 string
@@ -72,7 +72,7 @@ Token
 
 Identificador usado para registrar uma jornada ou um vínculo inicial
 
-Deve ser preenchido com a mesma string obtida no campo .data.enrollmentId retornado após a chamada inicial na API "POST /enrollments". Ao reportar o uso de um endpoint /token, o identificador único de consentimento só será reportado nos casos em que "grant\_type" é do tipo "authorization\_code" ou do tipo "refresh\_token"
+Deve ser preenchido com a mesma string obtida no campo .data.enrollmentId retornado após a chamada inicial na API “POST /enrollments". Ao reportar o uso de um endpoint /token, o identificador único de consentimento só será reportado nos casos em que "grant\_type" é do tipo "authorization\_code" ou do tipo "refresh\_token"
 
 string
 
@@ -96,7 +96,7 @@ Token
 
 Informa o tipo de concessão (grant type) utilizado em uma solicitação
 
-Deve ser preenchido com a mesma string enviada no campo ".grant\_type "​  
+Deve ser preenchido com a mesma string enviada no campo ".grant\_type"  
 **AUTHORIZATION\_CODE:** Utilizado na autorização de acesso a um recurso por meio de login de usuário  
 **REFRESH\_TOKEN:** Utilizado para obter um novo token de acesso quando o token anterior expira  
 **CLIENT\_CREDENTIALS:** Utilizado na autorização de acesso entre aplicações onde não há a figura do usuário

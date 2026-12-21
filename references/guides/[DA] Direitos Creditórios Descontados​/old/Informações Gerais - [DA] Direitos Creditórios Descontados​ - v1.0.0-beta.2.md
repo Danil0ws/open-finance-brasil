@@ -27,6 +27,6 @@ A API Direitos creditórios Descontados foi derivada da API Produtos e Serviços
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados pessoa natural](data/references/openapi/dictionary-getPersonalInvoiceFinancings_v1.md)
+[Fazer download do dicionário de dados pessoa natural](https://openbanking-brasil.github.io/draft-openapi/dictionary/getPersonalInvoiceFinancings_v1.csv)
 
-[Fazer download do dicionário de dados pessoa jurídica](data/references/openapi/dictionary-getBusinessInvoiceFinancings_v1.md)
+[Fazer download do dicionário de dados pessoa jurídica](https://openbanking-brasil.github.io/draft-openapi/dictionary/getBusinessInvoiceFinancings_v1.csv)

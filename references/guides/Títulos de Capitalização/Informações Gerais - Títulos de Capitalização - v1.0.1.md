@@ -14,4 +14,4 @@ Método para obter a lista de todos os títulos de Capitalização de uma instit
 
 Campos de resposta do endpoint de `/bonds`
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-capitalizationBondsGetProducts_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/capitalizationBondsGetProducts_v1.csv)

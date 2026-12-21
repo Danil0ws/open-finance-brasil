@@ -58,7 +58,7 @@ Caso a instituição opte por antecipar a atualização da máquina de estados p
 
 Indica que a contraproposta não foi aceita pelo cliente ou que a instituição credora não apresentou contraproposta dentro do prazo estabelecido.
 
-Nesta etapa, a instituição proponente deverá realizar a liquidação do contrato **no mesmo dia** em que o pedido entrar neste estado.
+Nesta etapa, a instituição proponente deverá realizar a liquidação do contrato **no mesmo dia** em que o pedido entrar neste estado, **respeitando a grade horária da STR**.
 
 Após realizar a liquidação do contrato via **STR0052**, recomenda-se que a proponente comunique a liquidação à instituição credora via **API padronizada**.  
 A máquina de estados será atualizada para **ACCEPTED\_SETTLEMENT\_COMPLETED**.

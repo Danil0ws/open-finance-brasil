@@ -18,7 +18,7 @@ Uma divergência é aberta quando um determinado _reporte_ não encontra uma cor
 
 Divergências também podem ser geradas por inconsistências absolutas ou lógicas entre os reportes, tais como dados que deveriam ser iguais e diferem no momento da conciliação (absolutas) ou parâmetros que carecem de sentido quanto combinados (lógicos).
 
-note
+note4626af96-2e20-31f4-be03-a3fcd7ca4c52panel\_c1
 
 **Exemplos de inconsistências**
 

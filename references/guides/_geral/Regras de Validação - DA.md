@@ -1,6 +1,6 @@
 # Regras de Validação - DA
 
-v 1.01
+v 1.0.2
 
 **Objetivo desta página**
 

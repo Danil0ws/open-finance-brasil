@@ -10,4 +10,4 @@ Método para obter a lista de recursos mantidos pelo cliente na instituição tr
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-resourcesGetResources_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/resourcesGetResources_v1.csv)

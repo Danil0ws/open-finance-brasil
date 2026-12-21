@@ -313,6 +313,12 @@ Instituição detentora de conta (ASPSP)
 
 openid
 
+payments
+
+recurring-payments
+
+nrp-consents
+
 Fase 3
 
 CCORR
@@ -323,7 +329,7 @@ openid
 
 Fase 3\*
 
-É necessário validar as roles ativas no software\_statement da aplicação. Na validação dessa informação deve ser utilizado o campo \_software\_statement\_roles, e deve ser verificado se as roles listadas estão ativas.
+É necessário validar as roles ativas no software\_statement da aplicação. Na validação dessa informação deve ser utilizado o campo software\_statement\_roles, e deve ser verificado se as roles listadas estão ativas.
 
 ## 8\. Declaração de Software
 
@@ -382,9 +388,9 @@ Por serem serviços auxiliares ao fluxo principal do Open Finance Brasil, os ser
 
 1.  validar a presença e a correspondência do header Bearer Authorization contendo o valor do atributo registration\_access\_token retornado durante o registro do cliente correspondente.
     
-2.  quando o método chamado for PUT /register, realizar as validações dos subitens 1, 2, 3 e 5 do item [Registro de cliente - POST /register](data/references/guides/PT.md).
+2.  quando o método chamado for PUT /register, realizar as validações dos subitens 1, 2, 3 e 5 do item [Registro de cliente - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82215063/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     
-3.  quando o método chamado for GET /register, realizar as validações dos subitens 1 e 5 do item [Registro de cliente - POST /register](data/references/guides/PT.md).
+3.  quando o método chamado for GET /register, realizar as validações dos subitens 1 e 5 do item [Registro de cliente - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82215063/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     
 4.  quando o método chamado for DELETE /register, realizar a validação do subitem 1 do item [Registro de cliente - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82215063/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     

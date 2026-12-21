@@ -20,7 +20,7 @@ Método para a criação do consentimento para iniciação de pagamento.
 
 Campos de resposta do endpoint de /recurring-consents
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsPostRecurringConsents_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsPostRecurringConsents_v2.csv)
 
 ## **Consultar consentimento para iniciação de pagamento** : (GET /automatic-payments/v2/recurring-consents/{recurringConsentId})
 
@@ -30,7 +30,7 @@ Método para consultar o consentimento para iniciação de pagamento.
 
 Campos de resposta do endpoint de /recurring-consents
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsGetRecurringConsentsConsentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsGetRecurringConsentsConsentId_v2.csv)
 
 ## **Consultar consentimento para iniciação de pagamento** : (PATCH /automatic-payments/v2/recurring-consents/{recurringConsentId})
 
@@ -40,7 +40,7 @@ Método para consultar o consentimento para iniciação de pagamento.
 
 Campos de resposta do endpoint de /recurring-consents
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsPatchRecurringConsentsConsentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsPatchRecurringConsentsConsentId_v2.csv)
 
 ## **Pix - Criar iniciação de pagamento** : (POST /automatic-payments/v2/pix/recurring-payments)
 
@@ -50,7 +50,7 @@ Método para a criação de uma iniciação de pagamento.
 
 Campos de resposta do endpoint de /pix/recurring-payments
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsPostPixRecurringPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsPostPixRecurringPayments_v2.csv)
 
 ## **Pix - Criar iniciação de pagamento** : (GET /automatic-payments/v2/pix/recurring-payments)
 
@@ -60,7 +60,7 @@ Método para a criação de uma iniciação de pagamento.
 
 Campos de resposta do endpoint de /pix/recurring-payments
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsGetPixRecurringPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsGetPixRecurringPayments_v2.csv)
 
 ## **Pix - Consultar iniciação de pagamento** : (GET /automatic-payments/v2/pix/recurring-payments/{recurringPaymentId})
 
@@ -70,7 +70,7 @@ Método para consultar uma iniciação de pagamento.
 
 Campos de resposta do endpoint de /pix/recurring-payments/{recurringPaymentId}.
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsGetPixRecurringPaymentsPaymentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsGetPixRecurringPaymentsPaymentId_v2.csv)
 
 ## **Pix - Cancelar iniciação de pagamento** : (PATCH /automatic-payments/v2/pix/recurring-payments/{recurringPaymentId})
 
@@ -80,4 +80,4 @@ Método para cancelar uma iniciação de pagamento.
 
 Campos de resposta do endpoint de /pix/recurring-payments/{recurringPaymentId}.
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-automaticPaymentsPatchPixRecurringPaymentsPaymentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/automaticPaymentsPatchPixRecurringPaymentsPaymentId_v2.csv)

@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/loans-2.4.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/loans/?urls.primaryName=2.4.0)
 
 ## **Especificação em OAS 3.0**
 

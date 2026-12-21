@@ -40,9 +40,9 @@ Aqui estão descritas as etapas técnicas para cadastrar usuários, criar e mant
         
 -   04\. Acessando uma Organisation
     
-    -   [Etapa 1: Exibindo Detalhes de uma Organização](data/references/guides/04.md)
+    -   [Etapa 1: Exibindo Detalhes de uma Organização](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283281/04.+Acessando+uma+Organisation#Etapa-1:-Exibindo-Detalhes-de-uma-Organização)
         
-    -   [Cadastramento Conglomerado](data/references/guides/04.md)
+    -   [Cadastramento Conglomerado](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283281/04.+Acessando+uma+Organisation#CADASTRAMENTO-DE-CONGLOMERADO)
         
 -   05\. Cadastrando contatos de notificação
     
@@ -64,25 +64,25 @@ Aqui estão descritas as etapas técnicas para cadastrar usuários, criar e mant
         
 -   08\. Cadastrando um Authorisation Server
     
-    -   [Etapa 1: Criando um Novo Servidor de Autorização](data/references/guides/08.md)
+    -   [Etapa 1: Criando um Novo Servidor de Autorização](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/133792023/08.+Cadastrando+um+Authorisation+Server#Etapa-1:-Criando-um-Novo-Servidor-de-Autorização)
         
-    -   [Etapa 2: Cadastrando uma Certificação de Segurança no Servidor](data/references/guides/08.md)
+    -   [Etapa 2: Cadastrando uma Certificação de Segurança no Servidor](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/133792023/08.+Cadastrando+um+Authorisation+Server#Etapa-1:-Criando-um-Novo-Servidor-de-Autorização)
         
 -   09\. Cadastrando recursos de uma API
     
     -   Cadastramento de Recursos
         
-    -   [Etapa 1: Cadastrando um Novo Recurso de uma API](data/references/guides/09.md)
+    -   [Etapa 1: Cadastrando um Novo Recurso de uma API](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/133759051/09.+Cadastrando+recursos+de+uma+API#Etapa-1:-Cadastrando-um-Novo-Recurso-de-uma-API)
         
-    -   [Etapa 2: Cadastrando um Novo Recurso de uma API com Certificação Automática - Fase 4A](data/references/guides/09.md)
+    -   [Etapa 2: Cadastrando um Novo Recurso de uma API com Certificação Automática - Fase 4A](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/133759051/09.+Cadastrando+recursos+de+uma+API#Etapa-2:-Cadastrando-um-Novo-Recurso-de-uma-API-com-Certificação-Automática---Fase-4A)
         
-    -   [Etapa 3: Removendo um Recurso de uma API](data/references/guides/09.md)
+    -   [Etapa 3: Removendo um Recurso de uma API](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/133759051/09.+Cadastrando+recursos+de+uma+API#Etapa-3:-Removendo-um-Recurso-de-uma-API)
         
 -   10\. Criando um Software Statements
     
-    -   [Etapa 1: Criando uma Nova Declaração de Software](data/references/guides/10.md)
+    -   [Etapa 1: Criando uma Nova Declaração de Software](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283423/10.+Criando+um+Software+Statements#Etapa-1:-Criando-uma-Nova-Declaração-de-Software)
         
-    -   [Etapa 2: Cadastrando Certificação de Declaração de Software](data/references/guides/10.md)
+    -   [Etapa 2: Cadastrando Certificação de Declaração de Software](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283423/10.+Criando+um+Software+Statements#Etapa-2:-Cadastrando-Certificação-de-Declaração-de-Software)
         
 -   11\. Criando uma nova reivindicação de autoridade de software
     
@@ -92,7 +92,7 @@ Aqui estão descritas as etapas técnicas para cadastrar usuários, criar e mant
     
     -   Etapa 1: Criando um Novo Certificado de Transporte
         
-    -   [Etapa 2: Criando um Novo Certificado de Assinatura](data/references/guides/12.md)
+    -   [Etapa 2: Criando um Novo Certificado de Assinatura](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/133792152/12.+Criando+certificados+de+transporte+e+assinatura+em+Sandbox#Etapa-2:-Criando-um-Novo-Certificado-de-Assinatura)
         
 -   13\. Carregando certificados emitidos por autoridade de certificação em Produção
     
@@ -158,4 +158,4 @@ Aqui estão descritas as etapas técnicas para cadastrar usuários, criar e mant
     
     -   Mapa de utilização do Guia Operacional do Diretório por Papel Regulatório
         
-    -   [Modelo de Segurança](data/references/guides/26.md)
+    -   [Modelo de Segurança](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134316186/26.+Anexos#MODELO-DE-SEGURANÇA)

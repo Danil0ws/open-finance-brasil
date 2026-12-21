@@ -1,6 +1,6 @@
 # Regras de Validação - SG
 
-v 1.03
+v 1.0.3
 
 **Objetivo desta página**
 

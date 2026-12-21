@@ -27,6 +27,6 @@ A API Empréstimos foi derivada da API Produtos e Serviços e está especificaç
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados pessoa natural](data/references/openapi/dictionary-getPersonalLoans_v1.md)
+[Fazer download do dicionário de dados pessoa natural](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalLoans_v1.csv)
 
-[Fazer download do dicionário de dados pessoa jurídica](data/references/openapi/dictionary-getBusinessLoans_v1.md)
+[Fazer download do dicionário de dados pessoa jurídica](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessLoans_v1.csv)

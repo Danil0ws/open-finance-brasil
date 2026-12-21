@@ -14,7 +14,7 @@ Esta especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-personal_accounts.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/personal_accounts.csv)
 
 ## **Contas pessoa jurídica** : (_GET_ /products-services/v1/business-accounts)
 
@@ -28,7 +28,7 @@ Esta especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-business_accounts.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/business_accounts.csv)
 
 ## **Empréstimos pessoa natural** : (_GET_ /products-services/v1/personal-loans)
 
@@ -42,7 +42,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-personal_loans.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/personal_loans.csv)
 
 ## **Empréstimos pessoa jurídica** : (_GET_ /products-services/v1/business-loans)
 
@@ -56,7 +56,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-business_loans.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/business_loans.csv)
 
 ## **Financiamento pessoa natural** : (_GET_ /products-services/v1/personal-financings)
 
@@ -70,7 +70,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-personal_financings.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/personal_financings.csv)
 
 ## **Financiamento pessoa jurídica** : (_GET_ /products-services/v1/business-financings)
 
@@ -84,7 +84,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-business_financings.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/business_financings.csv)
 
 ## **Antecipação de recebíveis pessoa natural** : (_GET_ /products-services/v1/personal-invoice-financings)
 
@@ -99,7 +99,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
   
 Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-personal_invoice_financings.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/personal_invoice_financings.csv)
 
 ## **Antecipação de recebíveis pessoa jurídica** : (GET /products-services/v1/business-invoice-financings)
 
@@ -113,7 +113,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-business_invoice_financings.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/business_invoice_financings.csv)
 
 ## **Cartão de crédito de pessoa natural** : (_GET_ /products-services/v1/personal-credit-cards)
 
@@ -125,7 +125,7 @@ Obtém os dados de produtos e serviços de cartões de crédito para pessoa natu
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-personal_credit_cards.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/personal_credit_cards.csv)
 
 ## **Cartão de crédito de pessoa jurídica** : (_GET_ /products-services/v1/business-credit-cards)
 
@@ -137,7 +137,7 @@ Obtém os dados de produtos e serviços de cartões de crédito para pessoa jur�
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-business_credit_cards.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/business_credit_cards.csv)
 
 ## **Adiantamento a depositante pessoa natural** : (_GET_ /products-services/v1/personal-unarranged-account-overdraft)
 
@@ -151,7 +151,7 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-personal_unarranged_account_overdraft.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/personal_unarranged_account_overdraft.csv)
 
 ## **Adiantamento a depositante pessoa jurídica** : (_GET_ /products-services/v1/business-unarranged-account-overdraft)
 
@@ -165,4 +165,4 @@ Esta especificação inclui todos os itens relevantes para a Especificação de 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-business_unarranged_account_overdraft.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/business_unarranged_account_overdraft.csv)

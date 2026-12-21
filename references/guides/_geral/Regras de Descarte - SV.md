@@ -1,6 +1,6 @@
 # Regras de Descarte - SV
 
-v 1.02
+v 1.0.3
 
 **Objetivo desta página**
 
@@ -41,7 +41,7 @@ clientOrgId
 
 -   **Invalid type: clientOrgId: Required:** campo ClientOrgId ausente
     
--   **Missing property: clientOrgId or serverOrgId:** campo clientOrgid ausente
+-   **Missing property: clientOrgId or serverOrgId:** campo clientOrgId ausente
     
 
 **Conteúdo inválido**
@@ -127,7 +127,7 @@ fapiInteractionId
 
 **Conteúdo inválido**
 
--   **Invalid format: fapiInteractionId must match format "uuid”:** campo fapiInteractionId com formato inválido (UUID) ou com menos de 36 caracteres
+-   **Invalid format: fapiInteractionId must match format “uuid”:** campo fapiInteractionId com formato inválido (UUID) ou com menos de 36 caracteres
     
 -   **Invalid format: : Unrecognized key(s) in object: 'fapiinteractionid':** conteúdo do campo fapiInteractionId inválido
     
@@ -229,7 +229,7 @@ timestamp
 
 -   **Error not mapped or not expected by validations: Report is too old:** campo timestamp com data passada de 7 dias
     
--   **Invalid format: timestamp: Invalid date:** conteúdo do campo timestamp inválidlo
+-   **Invalid format: timestamp: Invalid date:** conteúdo do campo timestamp inválido
     
 -   **Missing property, timestamp can't be empty:** campo timestamp não pode estar vazio
     
@@ -240,74 +240,4 @@ timestamp
 -   **Validation error: Report is too old:** campo timestamp com data passada de 7 dias
     
 
-# **API Estados de Pagamento**
-
-**Campo**
-
-**Regra**
-
-clientOrgId
-
--   Deve ser enviado no payload (não deve estar ausente)
-    
--   **clientOrgId must be a UUID:** campo clientOrgId deve estar no formato UUID
-    
--   **clientOrgId should not be empty:** campo vazio
-    
-
-consentId
-
--   Deve ser enviado no payload (não deve estar ausente)
-    
--   Deve estar no padrão especificado na documentação funcional para ser considerado válido
-    
--   **consentId should not be empty:** campo vazio
-    
--   **consentId must be a string:** tipo do campo consentId inválido; esperado string
-    
-
-eventDateTime
-
--   Não pode estar vazio
-    
--   Deve ser enviado no payload (não deve estar ausente)
-    
--   Deve estar no padrão especificado na documentação funcional para ser considerado válido
-    
--   **EventDateTime must not be older than 7 days:** campo eventDateTime com data passada de 7 dias
-    
-
-paymentId
-
--   Deve ser enviado no payload (não deve estar ausente)
-    
--   Deve estar no padrão especificado na documentação funcional para ser considerado válido
-    
--   **paymentId should not be empty:** campo vazio
-    
--   **paymentId must be a string:** tipo do campo paymentId inválido; esperado string
-    
-
-paymentStatus
-
--   Deve ser enviado no payload (não deve estar ausente)
-    
--   **paymentStatus should not be empty:** campo vazio
-    
--   **paymentStatus must be a string:** tipo do campo paymentStatus inválido; esperado string
-    
--   **paymentStatus must be one of the following values: ACSC, RJCT, CANC, SCHD:** conteúdo do campo paymentStatus inválido, recebido conteúdo não determinado no enum do campo
-    
-
-paymentType
-
--   Deve ser enviado no payload (não deve estar ausente)
-    
--   **paymentType should not be empty:** campo vazio
-    
--   **paymentType must be one of the following values: IMMEDIATE, RECURRENT, SWEEPING, AUTOMATIC, SCHEDULED:** conteúdo do campo paymentType inválido, recebido conteúdo não determinado no enum do campo
-    
-
-statusReasonCode
-
--   **statusReasonCode should not be empty:** campo vazio
+As regras de descarte da API de Estados de Pagamento estão documentadas na página Regras de Descarte - EP.

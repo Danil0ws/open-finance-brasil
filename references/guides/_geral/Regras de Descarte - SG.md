@@ -1,6 +1,6 @@
 # Regras de Descarte - SG
 
-v 1.01
+v 1.0.1
 
 **Objetivo desta página**
 
@@ -34,7 +34,7 @@ clientOrgId
 
 -   **Invalid type: clientOrgId: Required:** campo ClientOrgId ausente
     
--   **Missing property: clientOrgId:** campo clientOrgid ausente
+-   **Missing property: clientOrgId:** campo clientOrgId ausente
     
 
 **Conteúdo inválido**
@@ -140,7 +140,7 @@ grantType (additionalInfo)
     
 -   **Unsupported grant\_type:** campo grantType inválido, vazio ou ausente
     
--   **invalid type: additionalInfo.grantType: Expected string, received ‘xxxx’:** campo grantTypr deve ser do tipo string
+-   **invalid type: additionalInfo.grantType: Expected string, received ‘xxxx’:** campo grantType deve ser do tipo string
     
 
 processTimespan
@@ -214,7 +214,7 @@ timestamp
 
 -   **Error not mapped or not expected by validations: Report is too old:** campo timestamp com data passada de 7 dias
     
--   **Invalid format: timestamp: Invalid date:** conteúdo do campo timestamp inválidlo
+-   **Invalid format: timestamp: Invalid date:** conteúdo do campo timestamp inválido
     
 -   **Timestamp is older than 7 days:** campo timestamp com data passada de 7 dias
     
@@ -225,6 +225,6 @@ webhookEnable
 
 **Conteúdo inválido**
 
--   **Invalid type: additionalInfo.webhookEnable: Expected string, receivded 'xxxx':** conteúdo do campo webhookEnable inválido, deveria ser string, recebido boolean
+-   **Invalid type: additionalInfo.webhookEnable: Expected string, received 'xxxx':** conteúdo do campo webhookEnable inválido, deveria ser string, recebido boolean
     
 -   **webhookEnable must be a string:** conteúdo do campo webhookEnable inválido, deveria ser string

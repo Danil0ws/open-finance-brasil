@@ -36,8 +36,8 @@ Instituição que tenha firmado, na condição de contratante, contrato de corre
 
 Atualmente essa modalidade não é utilizada nas jornadas de compartilhamento de dados ou serviços do Open Finance.
 
-[Clique para conferir o passo a passo para registro do domínio de autoridade](data/references/guides/02.md)
+[Clique para conferir o passo a passo para registro do domínio de autoridade](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818484/02.+Cadastrando+reivindica+es+de+dom+nio+de+autoridade?atlOrigin=eyJpIjoiM2IwNGEzMTc0MWE2NDg4NTlkNDA1NzVhMjg5ZjIxNTUiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para registro do papel regulatório](data/references/guides/03.md)
+[Clique para conferir o passo a passo para registro do papel regulatório](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818522/03.+Cadastrando+reivindica+es+de+autoridade?atlOrigin=eyJpIjoiMjJlODQ2MmE3YzMyNGJjNjhkZTU3YjAyOWJjYjc2ZWMiLCJwIjoiYyJ9)
 
 * * *

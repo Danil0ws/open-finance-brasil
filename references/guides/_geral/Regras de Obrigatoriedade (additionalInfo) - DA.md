@@ -1,6 +1,6 @@
 # Regras de Obrigatoriedade (additionalInfo) - DA
 
-v 1.01
+v 1.0.1
 
 **Guia de leitura**
 
@@ -132,7 +132,7 @@ v1
 
 clientIp
 
-Credenciameto
+Credenciamento
 
 Endereço IPv4 ou IPv6 do client que fez a requisição
 
@@ -219,10 +219,10 @@ Todos
 GET
 
 /open-banking/investments/v_x_/funds  
-/open-banking/investments​/v_x_/bank-fixed-incomes  
-/open-banking/investments​/v_x_/credit-fixed-incomes  
-/open-banking/investments​/v_x_/variable-incomes  
-/open-banking/investments​/v_x_/treasure-titles
+/open-banking/investments/v_x_/bank-fixed-incomes  
+/open-banking/investments/v_x_/credit-fixed-incomes  
+/open-banking/investments/v_x_/variable-incomes  
+/open-banking/investments/v_x_/treasure-titles
 
 v1
 
@@ -267,7 +267,7 @@ v2
 
 clientIp
 
-Titulos de Capitalização
+Títulos de Capitalização
 
 Endereço IPv4 ou IPv6 do client que fez a requisição
 

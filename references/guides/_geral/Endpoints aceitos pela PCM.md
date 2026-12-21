@@ -1,6 +1,6 @@
 # Endpoints aceitos pela PCM
 
-v 1.06
+v 1.0.6
 
 Abaixo a lista dos endpoints aceitas pela PCM para cada categoria de API.
 

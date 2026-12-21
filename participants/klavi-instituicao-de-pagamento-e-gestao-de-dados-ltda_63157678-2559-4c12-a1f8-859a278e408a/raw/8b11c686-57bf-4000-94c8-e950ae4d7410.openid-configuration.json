@@ -1,0 +1,109 @@
+{
+  "acr_values_supported": [
+    "urn:brasil:openbanking:loa2"
+  ],
+  "authorization_endpoint": "https://auth-open.klavi.ai/auth",
+  "claims_parameter_supported": true,
+  "claims_supported": [
+    "sub",
+    "acr",
+    "sid",
+    "auth_time",
+    "iss",
+    "cpf",
+    "cnpj"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "implicit",
+    "authorization_code",
+    "refresh_token",
+    "client_credentials",
+    "urn:openid:params:grant-type:ciba"
+  ],
+  "issuer": "https://api-open.klavi.ai",
+  "jwks_uri": "https://api-open.klavi.ai/jwks",
+  "registration_endpoint": "https://mtls-api-open.klavi.ai/reg",
+  "authorization_response_iss_parameter_supported": true,
+  "response_modes_supported": [
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code id_token"
+  ],
+  "scopes_supported": [
+    "openid",
+    "consents",
+    "customers",
+    "invoice-financings",
+    "financings",
+    "loans",
+    "unarranged-accounts-overdraft",
+    "resources",
+    "credit-fixed-incomes",
+    "exchanges",
+    "bank-fixed-incomes",
+    "variable-incomes",
+    "treasure-titles",
+    "funds"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "token_endpoint": "https://mtls-api-open.klavi.ai/token",
+  "id_token_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "id_token_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "id_token_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "pushed_authorization_request_endpoint": "https://mtls-api-open.klavi.ai/request",
+  "require_pushed_authorization_requests": true,
+  "request_parameter_supported": true,
+  "request_uri_parameter_supported": false,
+  "request_object_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "require_signed_request_object": true,
+  "request_object_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "request_object_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "userinfo_endpoint": "https://mtls-api-open.klavi.ai/me",
+  "introspection_endpoint": "https://mtls-api-open.klavi.ai/token/introspection",
+  "revocation_endpoint": "https://mtls-api-open.klavi.ai/token/revocation",
+  "tls_client_certificate_bound_access_tokens": true,
+  "backchannel_authentication_endpoint": "https://mtls-api-open.klavi.ai/backchannel",
+  "backchannel_token_delivery_modes_supported": [
+    "ping"
+  ],
+  "backchannel_user_code_parameter_supported": false,
+  "backchannel_authentication_request_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "claim_types_supported": [
+    "normal"
+  ],
+  "mtls_endpoint_aliases": {
+    "registration_endpoint": "https://mtls-api-open.klavi.ai/reg",
+    "token_endpoint": "https://mtls-api-open.klavi.ai/token",
+    "pushed_authorization_request_endpoint": "https://mtls-api-open.klavi.ai/request",
+    "userinfo_endpoint": "https://mtls-api-open.klavi.ai/me",
+    "introspection_endpoint": "https://mtls-api-open.klavi.ai/token/introspection",
+    "revocation_endpoint": "https://mtls-api-open.klavi.ai/token/revocation",
+    "backchannel_authentication_endpoint": "https://mtls-api-open.klavi.ai/backchannel"
+  }
+}

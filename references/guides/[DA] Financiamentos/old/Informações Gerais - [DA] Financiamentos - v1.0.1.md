@@ -26,6 +26,6 @@ Parcelamento. Compra parcelada. Compra a prazo. É um crédito que a pessoa obt�
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados pessoa natural](data/references/openapi/dictionary-getPersonalFinancings_v1.md)
+[Fazer download do dicionário de dados pessoa natural](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalFinancings_v1.csv)
 
-[Fazer download do dicionário de dados pessoa jurídica](data/references/openapi/dictionary-getBusinessFinancings_v1.md)
+[Fazer download do dicionário de dados pessoa jurídica](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessFinancings_v1.csv)

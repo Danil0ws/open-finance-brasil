@@ -30,7 +30,7 @@ Esta especificação inclui todos os itens relevantes que permitam a ação e o 
 
 ### **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetPersonalIdentifications_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetPersonalIdentifications_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_customersGetPersonalIdentifications_v2.csv)
 
@@ -58,7 +58,7 @@ Esta especificação inclui todos os itens relevantes que permitam a ação e o 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetBusinessIdentifications_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetBusinessIdentifications_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_customersGetBusinessIdentifications_v2.csv)
 
@@ -86,7 +86,7 @@ Esta especificação inclui todos os itens relevantes, que permitam as institui�
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetPersonalQualifications_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetPersonalQualifications_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_customersGetPersonalQualifications_v2.csv)
 
@@ -114,7 +114,7 @@ Esta especificação inclui todos os itens relevantes, que permitam as institui�
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetBusinessQualifications_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetBusinessQualifications_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_customersGetBusinessQualifications_v2.csv)
 
@@ -142,7 +142,7 @@ Considera-se relacionamento as informações que permitam conhecer desde quando 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetPersonalFinancialRelations_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetPersonalFinancialRelations_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_customersGetPersonalFinancialRelations_v2.csv)
 
@@ -170,6 +170,6 @@ Considera-se relacionamento as informações que permitam conhecer desde quando 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetBusinessFinancialRelations_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetBusinessFinancialRelations_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_customersGetBusinessFinancialRelations_v2.csv)

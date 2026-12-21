@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/treasure-titles-1.0.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/treasure-titles/?urls.primaryName=1.0.0-rc2.0)
 
 ## **Especificação em OAS 3.0**
 

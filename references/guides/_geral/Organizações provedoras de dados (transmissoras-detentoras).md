@@ -112,15 +112,15 @@ Redirecionamento das solicitações de novos consentimentos.
 -   Os consentimentos de transmissão ativos na marca que está sendo descontinuada/aposentada deverão continuar acessíveis para as Instituições receptoras, seguindo as regras de "tempo" determinadas pela regulação e especificações vigentes.
     
 
-[Clique para conferir o passo a passo para registro de um servidor de autorização](data/references/guides/09.md)
+[Clique para conferir o passo a passo para registro de um servidor de autorização](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819190/09.+Cadastrando+um+Authorisation+Server?atlOrigin=eyJpIjoiNmFiMWVhMmE2ZTI0NDRjNDhkMTY1YmNhZDdiOTYxMTgiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para registro de certificação de segurança do servidor de autorização](data/references/guides/09.md)
+[Clique para conferir o passo a passo para registro de certificação de segurança do servidor de autorização](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819190/09.+Cadastrando+um+Authorisation+Server?atlOrigin=eyJpIjoiNmFiMWVhMmE2ZTI0NDRjNDhkMTY1YmNhZDdiOTYxMTgiLCJwIjoiYyJ9)
 
-[Clique para conferir o passo a passo para publicação de recursos no servidor de  autorização](data/references/guides/10.md)
+[Clique para conferir o passo a passo para publicação de recursos no servidor de  autorização](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819273/10.+Cadastrando+recursos+de+uma+API?atlOrigin=eyJpIjoiYTFjZmZkNzYzZTI1NDUyYWEwZGFlZTc1MTc4ZDU0YzEiLCJwIjoiYyJ9)
 
 [Clique para conferir orientações sobre o ciclo de vida do servidor de autorização](https://openfinancebrasil.atlassian.net/wiki/x/AQAWEw)
 
-[Clique para conferir as regras e obrigações das instituições participantes do Open Finance Brasil](data/references/guides/Regras.md)
+[Clique para conferir as regras e obrigações das instituições participantes do Open Finance Brasil](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818371/Regras+e+obriga+es+das+institui+es+participantes+do+Open+Finance+Brasil?atlOrigin=eyJpIjoiZWY5OTI4YzAwNWQzNGZjYmFhOWYyMTJiYWE4YTVkNGQiLCJwIjoiYyJ9)
 
 * * *
 

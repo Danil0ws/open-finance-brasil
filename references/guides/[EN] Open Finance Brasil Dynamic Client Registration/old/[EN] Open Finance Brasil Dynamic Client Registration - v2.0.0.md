@@ -369,9 +369,9 @@ To extend [RFC7591](https://tools.ietf.org/html/rfc7591) and [RFC7592](https://t
 
 1.  Validate the presence and matching of the Bearer header Authorization containing the value of the registration\_access\_token attribute returned during registration of the corresponding client.
     
-2.  When the invoked method is PUT / register, carry out the validations of sub-items 1, 2, 3, and 5 of item [Client registration - POST /register](data/references/guides/EN.md).
+2.  When the invoked method is PUT / register, carry out the validations of sub-items 1, 2, 3, and 5 of item [Client registration - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     
-3.  When the invoked method is GET /register, carry out the validations of sub-items 1 and 5 of item [Client registration - POST /register](data/references/guides/EN.md).
+3.  When the invoked method is GET /register, carry out the validations of sub-items 1 and 5 of item [Client registration - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     
 4.  When the invoked method is DELETE /register, carry out the validation of sub-item 1 of item [Client registration - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     

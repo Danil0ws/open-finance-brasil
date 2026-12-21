@@ -1,6 +1,6 @@
 # Regras de Descarte - DA
 
-v 1.01
+v 1.0.1
 
 **Objetivo desta página**
 
@@ -53,9 +53,9 @@ processTimespan
 
 **Conteúdo inválido**
 
--   **Invalid field value, processTimespan: process timespan must be a positive number:** campo timestamp deve se um número positivo
+-   **Invalid field value, processTimespan: process timespan must be a positive number:** campo processTimespan deve se um número positivo
     
--   **Invalid value: processTimespan must be greater than zero:** campo timestamp deve ser maior do que zero
+-   **Invalid value: processTimespan must be greater than zero:** campo processTimespan deve ser maior do que zero
     
 
 statusCode
@@ -74,7 +74,7 @@ timestamp
 
 **Conteúdo inválido**
 
--   **Validation error: Report is too old:** campo timestamp com data posterior a 7 dias
+-   **Validation error: Report is too old:** campo timestamp com data passada de 7 dias
     
 
 Campos inválidos

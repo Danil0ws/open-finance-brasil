@@ -1,6 +1,6 @@
 # Funcionalidade e Campos - PC
 
-v 1.01
+v 1.0.1
 
 ## Objetivo
 
@@ -8,7 +8,7 @@ Disponibilização de uma nova API dedicada à obtenção de dados referentes à
 
 Esta API atende o produto de Portabilidade de Crédito - Crédito Pessoal Clean (CPC).
 
-Esta é uma documentação funcional. Para a documentação técnica, acesso o link: Documentação da API - PCM
+Esta é uma documentação funcional. Para a documentação técnica, acesse o link: Documentação da API - PCM
 
 ## **Terminologia**  
 
@@ -126,8 +126,6 @@ Informação sobre o status de um pedido de portabilidade de crédito, onde: 
     
 
 -   PAYMENT\_ISSUE: Indica que a Instituição Credora encontrou alguma inconsistência na liquidação efetuada e que a Instituição Proponente deverá realizar ajustes conforme sugerido pela Instituição Credora para solucionar a pendência antes do cancelamento do pedido de portabilidade de crédito 
-    
--   AWAITING\_CONTRACT\_DISCHARGE: Indica que a credora finalizou a portabilidade fornecendo informações de quitação, pendente desaverbação junto à averbadora
     
 
 ¹ Campos com preenchimento obrigatório para que a mensagem seja considerada válida na ingestão 

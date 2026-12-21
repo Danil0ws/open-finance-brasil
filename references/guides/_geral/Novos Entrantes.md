@@ -12,4 +12,4 @@ As informações contidas abaixo são orientações sobre qual versão deverá s
         
     -   **Para as APIs de Dados abertos e Relatórios e Métricas**, os novos entrantes deverão disponibilizar as duas versões, nova versão (Current) e a versão antiga (Deprecated), durante o período de convivência, sendo vedada a implementação e disponibilização de apenas uma das versões neste período. Caso não queiram implementar as duas versões, deverão aguardar o término do período de convivência.
         
--   **Para maiores informações de versão das APIs, consultar a página de** [**Especificações de APIs**](data/references/guides/Especifica.md)
+-   **Para maiores informações de versão das APIs, consultar a página de** [**Especificações de APIs**](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17367659/Especifica+es+de+APIs)

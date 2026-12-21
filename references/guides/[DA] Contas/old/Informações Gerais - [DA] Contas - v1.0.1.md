@@ -34,6 +34,6 @@ Destinada à execução de transações de pagamento em moeda eletrônica realiz
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados pessoa natural](data/references/openapi/dictionary-getPersonalAccounts_v1.md)
+[Fazer download do dicionário de dados pessoa natural](https://openbanking-brasil.github.io/draft-openapi/dictionary/getPersonalAccounts_v1.csv)
 
-[Fazer download do dicionário de dados pessoa jurídica](data/references/openapi/dictionary-getBusinessAccounts_v1.md)
+[Fazer download do dicionário de dados pessoa jurídica](https://openbanking-brasil.github.io/draft-openapi/dictionary/getBusinessAccounts_v1.csv)

@@ -6,7 +6,7 @@ O conteúdo criado nessa página deve ser utilizado pelas instituições que for
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/payments-2.1.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/payments/?urls.primaryName=2.1.0)
 
 ## **Especificação em OAS 3.0**
 

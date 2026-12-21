@@ -10,7 +10,7 @@ Método para a criação de um novo consentimento.
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-consentsPostConsents_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/consentsPostConsents_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_consentsPostConsents_v2.csv)
 
@@ -20,7 +20,7 @@ Método para obter detalhes do consentimento identificado por consentId.
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-consentsGetConsentsConsentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/consentsGetConsentsConsentId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/draft-openapi/dictionary/example/examples_consentsGetConsentsConsentId_v2.csv)
 
@@ -34,7 +34,7 @@ Método para obter detalhes de extensões consentimento identificado por consent
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-consentsGetConsentsConsentIdExtends_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/consentsGetConsentsConsentIdExtends_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_consentsGetConsentsConsentIdExtends_v2.csv)
 
@@ -44,6 +44,6 @@ Método para renovar consentimento identificado por consentId, exceto casos com 
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-consentsPostConsentsConsentIdExtends_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/consentsPostConsentsConsentIdExtends_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_consentsPostConsentsConsentIdExtends_v2.csv)

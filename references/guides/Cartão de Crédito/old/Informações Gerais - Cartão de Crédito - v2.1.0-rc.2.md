@@ -30,7 +30,7 @@ Tags: [Bandeira (Credit Card Network)](https://openfinancebrasil.atlassian.net/w
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccounts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccounts_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts.csv?api=v2&download=true)
 
@@ -61,7 +61,7 @@ Visão de alto de nível das estruturas de dados
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountId_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts_creditCardAccountId.csv?api=v2&download=true)
 
@@ -92,7 +92,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/D
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdLimits_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdLimits_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts_creditCardAccountId_limits.csv?api=v2&download=true)
 
@@ -122,7 +122,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/D
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts_creditCardAccountId_transactions.csv?api=v2&download=true)
 
@@ -152,7 +152,7 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/D
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdTransactionsCurrent_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdTransactionsCurrent_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts_creditCardAccountId_transactions_current.csv?api=v2&download=true)
 
@@ -183,7 +183,7 @@ DER - Diagramas de Entidade e Relacionamento
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdBills_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdBills_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts_creditCardAccountId_bills.csv?api=v2&download=true)
 
@@ -213,6 +213,6 @@ Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/D
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/creditCardsGetAccountsCreditCardAccountIdBillsBillIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9863186/accounts_creditCardAccountId_bills_billId_transactions.csv?api=v2&download=true)

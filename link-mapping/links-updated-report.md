@@ -1,12 +1,12 @@
 # 🔄 Relatório de Atualização de Links
 
-**Gerado em:** 18/09/2026, 11:45:05
+**Gerado em:** 21/12/2026, 17:14:54
 
 ## 📊 Estatísticas
 
 | Métrica | Valor |
 |---------|-------|
-| Arquivos Processados | 5827 |
+| Arquivos Processados | 2592 |
 | Arquivos Modificados | 12 |
 | Links Atualizados | 14 |
 

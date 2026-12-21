@@ -30,4 +30,4 @@ O usuário, após ter concluído todo o processo de _enrollment_, decide cancela
 
 ## Iniciação de Pagamentos
 
-Será utilizada a máquina de estados vigente da API de Pagamentos conforme especificado na página [Máquina de Estados - v3.0.0-beta.2 - Pagamentos](data/references/guides/M.md).
+Será utilizada a máquina de estados vigente da API de Pagamentos conforme especificado na página [Máquina de Estados - v3.0.0-beta.2 - Pagamentos](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/142671991/M+quina+de+Estados+-+v3.0.0-beta.2+-+Pagamentos).

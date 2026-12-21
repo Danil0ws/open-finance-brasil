@@ -19,13 +19,32 @@ Caso ocorra algum problema que não esteja contemplado na documentação do Dire
 
 ## **B. Escopo de acesso ao Diretório**
 
-Para acessar a FVP, o usuário deverá possuir o papel "PFVPC" no Ambiente de Produção do Diretório, vinculado à organização que será testada.
+Para acessar a FVP, o usuário deverá possuir o papel **“PFVPC”** no Ambiente de Produção do Diretório, vinculado à organização que será testada.
 
 Caso o usuário não possua essa permissão, ao realizar o login será apresentada a mensagem:
 
-"403 – FORBIDDEN"
+> **403 – FORBIDDEN**
 
 Além da permissão “PFVPC”, o CPF utilizado deverá possuir acesso aos recursos que serão utilizados durante a execução dos testes, uma vez que será responsável pela autorização dos consentimentos necessários durante o fluxo.
+
+**Como cadastrar o papel PFVPC:**
+
+O cadastro deverá ser realizado por uma pessoa da instituição com acesso ao [Diretório de Produção](https://web.directory.openbankingbrasil.org.br/organisations), seguindo o caminho:
+
+> **Papéis** › _Papel da instituição_ › **Usuários do Domínio** › **Novo usuário de domínio de autorização**
+
+Na tela de cadastro, os campos **Domínio de Autorização** e **Papel de domínio de autorização** já virão preenchidos de acordo com o papel escolhido. Os demais campos deverão ser preenchidos da seguinte forma:
+
+1.  **Sistema:** Production Validation Tool (FVP)
+    
+2.  **Função de contato:** PFVPC
+    
+3.  **Email:** e-mail do usuário que irá realizar os testes na FVP
+    
+
+Após o preenchimento, clique em **Salvar** (4).
+
+![image-20261103-212132.png](images/image-20261103-212132.png)
 
 ## **C. Acessando a plataforma**
 
@@ -37,7 +56,7 @@ Após a autenticação, será apresentada a tela de aceite dos Termos e Condiç�
 
 Após aceitar os Termos e Condições, o usuário será direcionado para a tela de criação dos planos de teste.
 
-![att\_0\_for\_2065039588.png](images/att_0_for_2065039588.png)![att\_1\_for\_2065039588.png](images/att_1_for_2065039588.png)wide760
+![att\_0\_for\_2065039588.png](images/att_0_for_2065039588.png)![att\_1\_for\_2065039588.png](images/att_1_for_2065039588.png)panel\_c1wide760
 
 Os campos obrigatórios variam conforme o tipo de execução Pessoa Física ou Pessoa Jurídica. (Para mais detalhes de preenchimento acesse Planos e suas configurações)
 

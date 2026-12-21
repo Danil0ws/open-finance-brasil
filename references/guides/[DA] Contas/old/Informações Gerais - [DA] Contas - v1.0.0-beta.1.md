@@ -12,7 +12,7 @@ Obtém dados das contas.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalAccounts_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalAccounts_v1.csv)
 
 ## **Obtém dados das contas pessoa jurídica**: (GET /opendata-accounts/v1/business-accounts)
 
@@ -20,4 +20,4 @@ Obtém dados das contas pessoa jurídica.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessAccounts_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessAccounts_v1.csv)

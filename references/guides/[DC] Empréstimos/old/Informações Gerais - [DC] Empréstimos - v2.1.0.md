@@ -10,7 +10,7 @@ A API Loans viabiliza o compartilhamento de informações das Operações de Cr�
 
 Obtém a lista de contratos de empréstimos mantidos pelos clientes da instituição transmissora.
 
-Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [Custo Efetivo Total (CET)](data/references/guides/Gloss.md)), [Empréstimo (Loan)](data/references/guides/Gloss.md)), [Encargo (Charge)](data/references/guides/Gloss.md)), [Ente Consignante (CnpjConsignee)](data/references/guides/Gloss.md)), [Identificador padronizado da operação de crédito – Ipoc Code](data/references/guides/Gloss.md), [Indexador (Indexer)](data/references/guides/Gloss.md)), [Sistema de Amortização Constante (SAC)](data/references/guides/Gloss.md)), [Sistema Francês de Amortização (Price)](data/references/guides/Gloss.md)), [Tarifa (Fee)](data/references/guides/Gloss.md)), [Taxa Efetiva (EffectiveTax)](data/references/guides/Gloss.md)) e [Taxa nominal (NominalTax)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)), [Custo Efetivo Total (CET)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Custo-Efetivo-Total-\(CET\)), [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)), [Encargo (Charge)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Encargo-\(Charge\)), [Ente Consignante (CnpjConsignee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Ente-Consignante-\(CnpjConsignee\)), [Identificador padronizado da operação de crédito – Ipoc Code](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Identificador-Padronizado-da-Opera%C3%A7%C3%A3o-de-Cr%C3%A9dito-%E2%80%93-Ipoc-Code), [Indexador (Indexer)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Indexador-\(Indexer\)), [Sistema de Amortização Constante (SAC)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-de-Amortiza%C3%A7%C3%A3o-Constante-\(SAC\)), [Sistema Francês de Amortização (Price)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-Franc%C3%AAs-de-Amortiza%C3%A7%C3%A3o-\(Price\)), [Tarifa (Fee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Tarifa-\(Fee\)), [Taxa Efetiva (EffectiveTax)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Taxa-Efetiva-\(EffectiveTax\)) e [Taxa nominal (NominalTax)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Taxa-nominal-\(NominalTax\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -30,7 +30,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [Custo Efetivo Tot
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContracts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContracts_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9961490/loansGetContracts.csv?api=v2&download=true)
 
@@ -41,7 +41,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [Custo Efetivo Tot
 
 Obtém dados referentes à identificação da operação de crédito de Empréstimos
 
-Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [Custo Efetivo Total (CET)](data/references/guides/Gloss.md)), [Empréstimo (Loan)](data/references/guides/Gloss.md)), [Encargo (Charge)](data/references/guides/Gloss.md)), [Ente Consignante (CnpjConsignee)](data/references/guides/Gloss.md)), [Identificador padronizado da operação de crédito – Ipoc Code](data/references/guides/Gloss.md), [Indexador (Indexer)](data/references/guides/Gloss.md)), [Sistema de Amortização Constante (SAC)](data/references/guides/Gloss.md)), [Sistema Francês de Amortização (Price)](data/references/guides/Gloss.md)), [Tarifa (Fee)](data/references/guides/Gloss.md)), [Taxa Efetiva (EffectiveTax)](data/references/guides/Gloss.md)) e [Taxa nominal (NominalTax)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)), [Custo Efetivo Total (CET)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Custo-Efetivo-Total-\(CET\)), [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)), [Encargo (Charge)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Encargo-\(Charge\)), [Ente Consignante (CnpjConsignee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Ente-Consignante-\(CnpjConsignee\)), [Identificador padronizado da operação de crédito – Ipoc Code](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Identificador-Padronizado-da-Opera%C3%A7%C3%A3o-de-Cr%C3%A9dito-%E2%80%93-Ipoc-Code), [Indexador (Indexer)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Indexador-\(Indexer\)), [Sistema de Amortização Constante (SAC)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-de-Amortiza%C3%A7%C3%A3o-Constante-\(SAC\)), [Sistema Francês de Amortização (Price)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-Franc%C3%AAs-de-Amortiza%C3%A7%C3%A3o-\(Price\)), [Tarifa (Fee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Tarifa-\(Fee\)), [Taxa Efetiva (EffectiveTax)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Taxa-Efetiva-\(EffectiveTax\)) e [Taxa nominal (NominalTax)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Taxa-nominal-\(NominalTax\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -61,7 +61,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [Custo Efetivo Tot
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractId_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9961490/loansGetContractsContractId.csv?api=v2&download=true)
 
@@ -71,7 +71,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [Custo Efetivo Tot
 
 Obtém dados referentes às garantias que avalizam a operação de crédito de Empréstimos contratada
 
-Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)) e [Garantia (Warranty)](data/references/guides/Gloss.md)).
+Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)) e [Garantia (Warranty)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Garantia-\(Warranty\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -91,7 +91,7 @@ Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractIdWarranties_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractIdWarranties_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9961490/loansGetContractsContractIdWarranties.csv?api=v2&download=true)
 
@@ -101,7 +101,7 @@ Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 Obtém dados dos pagamentos referentes às operações de crédito de Empréstimos contratadas
 
-Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)), [Encargo (Charge)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Encargo-\(Charge\)), [Saldo Devedor (Outstanding Balance)](data/references/guides/Gloss.md)) e [Tarifa (Fee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Tarifa-\(Fee\)).
+Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)), [Encargo (Charge)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Encargo-\(Charge\)), [Saldo Devedor (Outstanding Balance)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Saldo-Devedor-\(Outstanding-Balance\)) e [Tarifa (Fee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Tarifa-\(Fee\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -121,7 +121,7 @@ Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractIdPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractIdPayments_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9961490/loansGetContractsContractIdPayments.csv?api=v2&download=true)
 
@@ -131,7 +131,7 @@ Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 Obtém dados referentes às parcelas / prestações da operação de crédito de Empréstimos contratadas
 
-Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)) e [Prestação Regular (Instalment)](data/references/guides/Gloss.md)).
+Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Empr%C3%A9stimo-\(Loan\)) e [Prestação Regular (Instalment)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Presta%C3%A7%C3%A3o-Regular-\(Instalment\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -151,6 +151,6 @@ Tags: [Empréstimo (Loan)](https://openfinancebrasil.atlassian.net/wiki/spaces/O
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-loansGetContractsContractIdScheduledInstalments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/loansGetContractsContractIdScheduledInstalments_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/9961490/loansGetContractsContractIdScheduledInstalments.csv?api=v2&download=true)

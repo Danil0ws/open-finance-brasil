@@ -1,6 +1,6 @@
 # Câmbio - Regras de Validação
 
-v 1.04
+v 1.0.4
 
 **Objetivo desta página**
 

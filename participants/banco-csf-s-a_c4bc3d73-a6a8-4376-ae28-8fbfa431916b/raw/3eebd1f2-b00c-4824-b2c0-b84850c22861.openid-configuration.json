@@ -1,0 +1,108 @@
+{
+  "acr_values_supported": [
+    "urn:brasil:openbanking:loa2",
+    "urn:brasil:openbanking:loa3"
+  ],
+  "authorization_endpoint": "https://openfinance-atc.carrefoursolucoes.com.br/atacadao/auth",
+  "claims_parameter_supported": true,
+  "claims_supported": [
+    "sub",
+    "acr",
+    "sid",
+    "auth_time",
+    "iss",
+    "cpf",
+    "cnpj",
+    "consent",
+    "enrollment",
+    "recurring-consent"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "implicit",
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "issuer": "https://openfinance.carrefoursolucoes.com.br/atacadao",
+  "jwks_uri": "https://openfinance.carrefoursolucoes.com.br/atacadao/jwks",
+  "registration_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/reg",
+  "response_modes_supported": [
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code id_token"
+  ],
+  "scopes_supported": [
+    "openid",
+    "consents",
+    "resources",
+    "customers",
+    "credit-cards-accounts",
+    "loans",
+    "financings",
+    "unarranged-accounts-overdraft",
+    "invoice-financings",
+    "credit-fixed-incomes",
+    "exchanges",
+    "bank-fixed-incomes",
+    "variable-incomes",
+    "treasure-titles",
+    "funds"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "token_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/token",
+  "pushed_authorization_request_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/request",
+  "require_pushed_authorization_requests": true,
+  "request_object_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "request_parameter_supported": true,
+  "request_uri_parameter_supported": true,
+  "require_request_uri_registration": true,
+  "userinfo_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/me",
+  "introspection_endpoint": "https://openfinance.carrefoursolucoes.com.br/atacadao/token/introspection",
+  "introspection_endpoint_auth_methods_supported": [
+    "private_key_jwt",
+    "client_secret_post"
+  ],
+  "introspection_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "id_token_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "id_token_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "request_object_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "request_object_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "tls_client_certificate_bound_access_tokens": true,
+  "claim_types_supported": [
+    "normal"
+  ],
+  "mtls_endpoint_aliases": {
+    "token_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/token",
+    "introspection_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/token/introspection",
+    "userinfo_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/me",
+    "pushed_authorization_request_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/request",
+    "registration_endpoint": "https://openfinance-mtls.carrefoursolucoes.com.br/atacadao/reg"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "issuer": "https://oauth.bb.com.br/oauth/of/bancodobrasil",
+  "authorization_endpoint": "https://open-finance.apps.bb.com.br/m/opr/opb-a2a",
+  "openid_configuration_uri": "https://oauth.bb.com.br/oauth/.well-known/openid-configuration",
+  "jwks_uri": "https://oauth.bb.com.br/oauth/jwks",
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "scopes_supported": [
+    "openid",
+    "consents",
+    "accounts",
+    "credit-cards-accounts",
+    "customers",
+    "invoice-financings",
+    "financings",
+    "loans",
+    "unarranged-accounts-overdraft",
+    "resources",
+    "payments",
+    "recurring-payments",
+    "nrp-consents",
+    "exchanges",
+    "bank-fixed-incomes",
+    "credit-fixed-incomes",
+    "variable-incomes",
+    "treasure-titles",
+    "funds",
+    "credit-portability"
+  ],
+  "claims_parameter_supported": true,
+  "claims_supported": [
+    "acr"
+  ],
+  "response_types_supported": [
+    "code id_token"
+  ],
+  "response_modes_supported": [
+    "fragment"
+  ],
+  "response_mode": "fragment",
+  "id_token_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "token_endpoint_auth_methods_supported": [
+    "private_key_jwt"
+  ],
+  "request_parameter_supported": true,
+  "request_object_signing_alg_values_supported": [
+    "PS256"
+  ],
+  "acr_values_supported": [
+    "urn:brasil:openbanking:loa2",
+    "urn:brasil:openbanking:loa3"
+  ],
+  "tls_client_certificate_bound_access_tokens": true,
+  "token_endpoint": "https://oauth-mtls.of.bb.com.br/token",
+  "userinfo_endpoint": "https://oauth-mtls.of.bb.com.br/userinfo",
+  "registration_endpoint": "https://oauth-mtls.of.bb.com.br/bancodobrasil/dcr/v1/register",
+  "request_object_encryption_alg": "RSA-OAEP",
+  "request_object_encryption_enc": "A256GCM",
+  "subject_types_supported": [
+    "public"
+  ],
+  "request_object_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "request_object_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "pushed_authorization_request_endpoint": "https://oauth-mtls.of.bb.com.br/par",
+  "require_pushed_authorization_requests": true,
+  "id_token_encrypted_response_alg": "RSA-OAEP",
+  "id_token_encrypted_response_enc": "A256GCM",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "id_token_encryption_alg_values_supported": [
+    "RSA-OAEP"
+  ],
+  "id_token_encryption_enc_values_supported": [
+    "A256GCM"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "PS256"
+  ]
+}

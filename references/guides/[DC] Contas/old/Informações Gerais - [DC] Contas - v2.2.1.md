@@ -30,7 +30,7 @@ Método para obter a lista de contas depósito à vista, poupança e pagamento p
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccounts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/accountsGetAccounts_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_accountsGetAccounts_v2.csv)
 
@@ -58,7 +58,7 @@ Essa especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccountsAccountId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/accountsGetAccountsAccountId_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_accountsGetAccountsAccountId_v2.csv)
 
@@ -86,7 +86,7 @@ Essa especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccountsAccountIdBalances_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/accountsGetAccountsAccountIdBalances_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_accountsGetAccountsAccountIdBalances_v2.csv)
 
@@ -114,7 +114,7 @@ Essa especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccountsAccountIdTransactions_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/accountsGetAccountsAccountIdTransactions_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_accountsGetAccountsAccountIdTransactions_v2.csv)
 
@@ -142,7 +142,7 @@ Essa especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccountsAccountIdTransactionsCurrent_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/draft-openapi/dictionary/accountsGetAccountsAccountIdTransactionsCurrent_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_accountsGetAccountsAccountIdTransactionsCurrent_v2.csv)
 
@@ -170,6 +170,6 @@ Essa especificação inclui todos os artefatos relevantes para a Especificação
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-accountsGetAccountsAccountIdOverdraftLimits_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/accountsGetAccountsAccountIdOverdraftLimits_v2.csv)
 
 [Fazer download dos exemplos](https://openbanking-brasil.github.io/openapi/dictionary/example/examples_accountsGetAccountsAccountIdOverdraftLimits_v2.csv)

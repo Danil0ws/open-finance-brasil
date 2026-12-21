@@ -20,7 +20,7 @@ Método para a criação do consentimento para iniciação de pagamento.
 
 Campos de resposta do endpoint de `/consents`
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-paymentsPostConsents_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/paymentsPostConsents_v2.csv)
 
 ## **Consultar consentimento para iniciação de pagamento** : (GET /payments/v2/consents/{consentId})
 
@@ -30,7 +30,7 @@ Método para consultar o consentimento para iniciação de pagamento.
 
 Campos de resposta do endpoint de `/consents`
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-paymentsGetConsentsConsentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/paymentsGetConsentsConsentId_v2.csv)
 
 ## **Pix - Criar iniciação de pagamento** : (POST /payments/v2/pix/payments)
 
@@ -40,7 +40,7 @@ Método para a criação de uma iniciação de pagamento.
 
 Campos de resposta do endpoint de `/pix/payments`
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-paymentsPostPixPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/paymentsPostPixPayments_v2.csv)
 
 ## **Pix - Consultar iniciação de pagamento** : (GET /payments/v2/pix/payments/{paymentId})
 
@@ -50,7 +50,7 @@ Método para consultar uma iniciação de pagamento.
 
 Campos de resposta do endpoint de `/pix/payments/{paymentId}`.
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-paymentsGetPixPaymentsPaymentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/paymentsGetPixPaymentsPaymentId_v2.csv)
 
 ## **Pix - Cancelar iniciação de pagamento** : (PATCH /payments/v2/pix/payments/{paymentId})
 
@@ -60,4 +60,4 @@ Método para cancelar uma iniciação de pagamento.
 
 Campos de resposta do endpoint de `/pix/payments/{paymentId}`.
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-paymentsPatchPixPaymentsPaymentId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/paymentsPatchPixPaymentsPaymentId_v2.csv)

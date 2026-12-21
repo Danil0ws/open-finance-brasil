@@ -530,7 +530,7 @@ Valida que a jornada otimizada é rejeitada quando vinculada a consentimento da 
 
 **Grupo de Controle**
 
-Selecionadas principais marcas de 16 conglomerados, de acordo com Anexo II da [Instrução Normativa BCB 725](data/references/Instrução_Normativa_BCB_725.md) de 16/04/26:
+Selecionadas principais marcas de 16 conglomerados, de acordo com Anexo II da [Instrução Normativa BCB 725](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=725) de 16/04/26:
 
 -   Banco do Brasil (marca "Banco do Brasil" para clientes pessoa natural e pessoa jurídica);
     
@@ -576,9 +576,9 @@ Para melhor apoiar as instituições participantes do Piloto de Jornada Otimizad
 
 **Alguns links úteis**
 
--   [Instrução Normativa BCB nº 740, de 29/05/2026](data/references/Instrução_Normativa_BCB_740.md): Base normativa do Piloto de Jornada Otimizada;
+-   [Instrução Normativa BCB nº 740, de 29/05/2026](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=740): Base normativa do Piloto de Jornada Otimizada;
     
--   [Instrução Normativa BCB nº 724, de 16/04/2026](data/references/Instrução_Normativa_BCB_724.md): Divulga a versão 7.0 do Manual de Escopo de Dados e Serviços do Open Finance, com inclusão do escopo da jornada otimizada (seção 7);
+-   [Instrução Normativa BCB nº 724, de 16/04/2026](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=724): Divulga a versão 7.0 do Manual de Escopo de Dados e Serviços do Open Finance, com inclusão do escopo da jornada otimizada (seção 7);
     
 -   Documentação de execução da FVP: [Documentação de execução](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Orientacoes_Execucao_FVP?redirected_from=Scheduled-Tests-[PT]).
     

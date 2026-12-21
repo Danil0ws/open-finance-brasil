@@ -1,6 +1,6 @@
 # SLA de Envio de Reportes - 99% até 7 dias da transação
 
-v 1.01
+v 1.0.2
 
 ## **Objetivo**   
 
@@ -32,15 +32,15 @@ Diariamente são apurados os reportes que não cumpriram o SLA de envio da segui
         
         1.  PAIRED
             
-        2.  PAIRED\_INCONSISTENT do role CLIENT, statusCode = 408 e processTimeSpan superior a 15.000 ms
+        2.  PAIRED\_INCONSISTENT do role CLIENT, statusCode = 408 e processTimeSpan superior ou igual a 15.000 ms
             
 2.  Em seguida, contam-se os reportes não-pareados por endpoint e método:
     
     1.  Enviados contra a organização e que não foram pareados (status UNPAIRED)
         
-    2.  Enviados pela organização que estão com status PAIRED\_INCONSISTENT, desde que não sejam do role CLIENT e statusCode = 408 e processTimeSpan superior a 15.000 ms
+    2.  Enviados contra a organização com status PAIRED\_INCONSISTENT que **não** se enquadram no critério do item 1 (role CLIENT, statusCode = 408 e processTimeSpan igual ou superior a 15.000 ms)
         
-3.  **IMPORTANTE:** se um reporte PAIRED\_INCONSISTENT estiver no role CLIENT, statusCode = 408 e processTimeSpan superior a 15.000 ms, tanto o role CLIENT quanto o role SERVER são considerados enviados.
+3.  **IMPORTANTE:** se um reporte PAIRED\_INCONSISTENT estiver no role CLIENT, com statusCode = 408 e processTimeSpan igual ou superior a 15.000 ms, tanto o reporte do role CLIENT quanto o do role SERVER da mesma interação são considerados enviados.
     
 4.  Calcula-se o total de reportes esperados: não pareados + recebidos até 7 dias da data da transação
     
@@ -53,13 +53,13 @@ Em um exemplo prático:
     
 -   Quantidade de reportes transacionados de 03/08/2025 enviados pelo banco X até 10/08/2025 para o endpoint /payments, método POST com status PAIRED --> 12
     
--   Quantidade de reportes transacionados de 03/08/2025 enviados pelo banco X até 10/08/2025 para o endpoint /payments, método POST com status PAIRED\_INCONSISTENT cujo role é CLIENT, statusCode = 408 e processTimeSpan >= 15.000 --> 3
+-   Quantidade de reportes transacionados de 03/08/2025 enviados pelo banco X até 10/08/2025 para o endpoint /payments, método POST com status PAIRED\_INCONSISTENT de interações que se enquadram no critério role CLIENT, statusCode = 408 e processTimeSpan >= 15.000 (reportes CLIENT e SERVER) --> 3
     
 -   Total de reportes enviados = 12 + 3 = 15
     
 -   Quantidade de reportes transacionados de 03/08/2025 enviados contra o Banco X, endpoint /payments, método POST e que não foram pareados (status UNPAIRED) --> 3
     
--   Quantidade de reportes transacionados de 03/08/2025 enviados pelo banco X até 10/08/2025 para o endpoint /payments, método POST com status PAIRED\_INCONSISTENT e que não se enquadram no critério role = CLIENT, statusCode = 408 e processTimeSpan >= 15.000 --> 2
+-   Quantidade de reportes transacionados de 03/08/2025 enviados contra o Banco X, endpoint /payments, método POST com status PAIRED\_INCONSISTENT e que não se enquadram no critério role = CLIENT, statusCode = 408 e processTimeSpan >= 15.000 --> 2
     
 -   Total de reportes não pareados = 3+ 2 = 5
     
@@ -81,11 +81,13 @@ Em um exemplo prático:
 
 Todo ticket aberto possui anexado um arquivo de evidências, onde são listados até 5 fapiInteractionId para cada caso encontrado por dia, para facilitar a investigação das causas pelas organizações.
 
-**Campos do arquivo de evidências**  
+ **Campos do arquivo consolidado**
 
--   org\_reportada: organização que não enviou o reporte, identificado através de reportes onde ela é a contraparte faltante no pareamento
+-   org\_reportada: organização que não enviou o reporte, identificada através de reportes onde ela é a contraparte faltante no pareamento
     
 -   nome\_reportado: nome da organização que não enviou o reporte
+    
+-   parent\_orgid: id da organização-mãe (conglomerado) da organização notificada
     
 -   data\_referencia: data da transação do reporte no formato GMT
     
@@ -93,18 +95,43 @@ Todo ticket aberto possui anexado um arquivo de evidências, onde são listados 
     
 -   httpmethod: método do reporte que não cumpriu o SLA
     
--   clientorgid: id da organização identificada com client no reporte encontrado contra a organização notificada
+-   clientorgid: id da organização identificada como client no reporte encontrado contra a organização notificada
     
--   serverorgid: id da organização identificada com server no reporte encontrado contra a organização notificada
+-   serverorgid: id da organização identificada como server no reporte encontrado contra a organização notificada
     
--   perc\_sla\_metodo\_endpoint: percentual calculado do SLA por método e endpoint
+-   percentual\_sla\_endpoint\_metodo: percentual calculado do SLA por método e endpoint
     
--   perc\_unpaired\_inconistent: percentual dos reportes com status PAIRED\_INCONSISTENT e UNPAIRED na data de referência
+-   perc\_unpaired\_inconsistent: percentual dos reportes com status PAIRED\_INCONSISTENT e UNPAIRED na data de referência
     
--   total\_paired: total de reportes com status PAIRED
+-   total\_paired: total de reportes enviados (PAIRED e PAIRED\_INCONSISTENT que atendem ao critério do item 1)
     
--   total\_paired\_inconsistent: total de reportes com status PAIRED\_INCOSNSISTENT
+-   total\_paired\_inconsistent: total de reportes PAIRED\_INCONSISTENT que não atendem ao critério do item 1 e contam como não enviados
     
 -   total\_unpaired: total de reportes com status UNPAIRED (reportados contra a organização que recebeu o ticket)
     
--   evidencias\_de\_xfapi: até 5 xfapis aleatórios que violaram o SLA ou os percentuais de UNPAIRED ou PAIRED\_INCONSISTENT
+-   evidencias\_de\_xfapi: até 5 xfapis aleatórios que violaram o SLA ou os percentuais de UNPAIRED ou PAIRED\_INCONSISTENT, separados por `|`
+    
+
+**Campos do arquivo de detalhamento**
+
+-   org\_reportada, nome\_reportada: organização notificada (que não enviou o reporte) e seu nome
+    
+-   org\_reportadora, nome\_reportadora: organização que enviou o reporte contra a organização notificada e seu nome
+    
+-   data\_referencia: data da transação do reporte no formato GMT
+    
+-   clientorgid\_reportada, serverorgid\_reportada: ids de client e server no reporte da organização notificada
+    
+-   clientorgid\_reportadora, serverorgid\_reportadora: ids de client e server no reporte da organização reportadora
+    
+-   endpoint\_reportada, endpoint\_reportadora: endpoint em cada um dos lados do reporte
+    
+-   httpmethod\_reportada, httpmethod\_reportadora: método HTTP em cada um dos lados do reporte
+    
+-   statuscode\_reportada, statuscode\_reportadora: status code HTTP em cada um dos lados do reporte
+    
+-   processtimespan\_reportada, processtimespan\_reportadora: tempo de processamento (ms) informado em cada um dos lados do reporte
+    
+-   fapiinteractionid: fapiInteractionId do reporte
+    
+-   reportid: id do reporte na PCM

@@ -1,6 +1,6 @@
 # Regras de Descarte - DC
 
-v 1.01
+v 1.0.1
 
 **Objetivo desta página**
 
@@ -38,7 +38,7 @@ clientOrgId
 
 -   **Invalid type: clientOrgId: Required:** campo ClientOrgId ausente
     
--   **Missing property: clientOrgId:** campo clientOrgid ausente
+-   **Missing property: clientOrgId:** campo clientOrgId ausente
     
 
 **Conteúdo inválido**
@@ -114,7 +114,7 @@ fapiInteractionId
 
 **Conteúdo inválido**
 
--   **Invalid format: fapiInteractionId must match format "uuid”:** campo fapiInteractionId com formato inválido (UUID) ou com menos de 36 caracteres
+-   **Invalid format: fapiInteractionId must match format “uuid”:** campo fapiInteractionId com formato inválido (UUID) ou com menos de 36 caracteres
     
 -   **Invalid format: : Unrecognized key(s) in object: 'fapiinteractionid':** conteúdo do campo fapiInteractionId inválido
     
@@ -199,6 +199,6 @@ timestamp
 
 -   **Error not mapped or not expected by validations: Report is too old:** campo timestamp com data passada de 7 dias
     
--   **Invalid format: timestamp: Invalid date:** conteúdo do campo timestamp inválidlo
+-   **Invalid format: timestamp: Invalid date:** conteúdo do campo timestamp inválido
     
 -   **Missing property, timestamp can't be empty:** campo timestamp não pode estar vazio

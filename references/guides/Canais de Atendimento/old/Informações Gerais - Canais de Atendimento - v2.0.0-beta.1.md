@@ -19,7 +19,7 @@ Dependência própria é o espaço físico destinado ao atendimento ao público.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBranches_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBranches_v2.csv)
 
 ## **Canais de atendimento eletrônico** : _(GET_ /channels/v2/electronic-channels)
 
@@ -33,7 +33,7 @@ Esse _endpoint_ retorna os possíveis canais de atendimento eletrônico, bem c
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getElectronicChannels_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getElectronicChannels_v2.csv)
 
 ## **Canais de atendimento telefônico** : (_GET_ /channels/v2/phone-channels)
 
@@ -47,7 +47,7 @@ Esse _endpoint_ retorna os possíveis canais de atendimento telefônico bem co
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPhoneChannels_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPhoneChannels_v2.csv)
 
 ## **Correspondentes Bancários** : (_GET_ /channels/v2/banking-agents)
 
@@ -59,7 +59,7 @@ Obtém a lista de Correspondentes bancários.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBankingAgents_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBankingAgents_v2.csv)
 
 ## **Terminais de autoatendimento compartilhados** : (_GET_ /channels/v2/shared-automated-teller-machines)
 
@@ -71,4 +71,4 @@ Obtém a lista de terminais compartilhados de autoatendimento da instituição f
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getSharedAutomatedTellerMachines_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getSharedAutomatedTellerMachines_v2.csv)

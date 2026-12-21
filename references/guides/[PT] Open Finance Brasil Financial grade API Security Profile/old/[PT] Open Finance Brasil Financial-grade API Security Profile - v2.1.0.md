@@ -30,7 +30,7 @@ Este perfil descreve as capacidades e os recursos de segurança que devem ser of
 
 Este perfil também especifica o método para os aplicativos:
 
--   obterem de maneira segura os tokens OAuth necessários para acesso a dados críticos de acordo com os requisitos do [Open Finance Brasil](data/references/Resolução_Conjunta_1.md);
+-   obterem de maneira segura os tokens OAuth necessários para acesso a dados críticos de acordo com os requisitos do [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1);
     
 -   utilizarem o OpenID Connect para identificação do usuário do Open Finance; e
     
@@ -280,7 +280,7 @@ Cliente confidencial é todo cliente criado através de um método seguro e que 
 
 ## 6\. Considerações de segurança
 
-Os participantes devem apoiar todas as considerações de segurança especificadas na cláusula 8 [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) e o [Manual de Segurança de Banco Central do Brasil](data/references/Instrução_Normativa_BCB_305.md).
+Os participantes devem apoiar todas as considerações de segurança especificadas na cláusula 8 [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) e o [Manual de Segurança de Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305).
 
 O ICP Brasil emite certificados RSA x509 somente, portanto, para simplificar, a seção remove o suporte para algoritmos EC e exige que apenas algoritmos de criptografia recomendados pela IANA sejam usados.
 

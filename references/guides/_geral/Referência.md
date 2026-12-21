@@ -2468,9 +2468,9 @@ NA
 
 POST / portabilities
 
-Média
+Alta
 
-2000
+1500
 
 15
 
@@ -2496,9 +2496,9 @@ NA
 
 PATCH /portabilities/{portabilityId}/cancel
 
-Média
+Alta
 
-2000
+1500
 
 15
 
@@ -2510,9 +2510,9 @@ NA
 
 GET /account-data
 
-Baixa
+Alta
 
-4000
+1500
 
 15
 
@@ -2524,9 +2524,9 @@ NA
 
 POST /portabilities/{portability}/payment
 
-Média
+Alta
 
-2000
+1500
 
 15
 

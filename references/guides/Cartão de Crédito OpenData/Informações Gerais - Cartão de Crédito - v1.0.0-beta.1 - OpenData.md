@@ -12,7 +12,7 @@ Obtém dados sobre cartões de crédito pessoa natural.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalCreditCards_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalCreditCards_v1.csv)
 
 ## **Obtém a lista de cartão de crédito**: (GET /opendata-creditcards/v1/business-credit-cards)
 
@@ -20,4 +20,4 @@ Obtém dados sobre cartões de crédito pessoa jurídica.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessCreditCards_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessCreditCards_v1.csv)

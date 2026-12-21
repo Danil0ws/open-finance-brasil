@@ -84,3 +84,21 @@ Utilize o Service Desk, reportando através de tickets suas dúvidas para análi
 
 Os impedimentos colocados na API de pagamentos dizem respeito ao que não informar ao iniciador no momento de criação de consentimento e, portanto, não se aplicam ao processo de reporte, que ocorre de forma assíncrona à criação do consentimento, e reporta-se ao perímetro central. Por este motivo, entendemos não haver incoerência entre as recomendações.  
 O consentimento é criado sem qualquer crítica e, depois, em tempo de reporte, eventuais críticas ou complementação de dados são executadas para enviar o reporte apenas ao perímetro central.
+
+#### Como deve ser feito o envio do additionalInfo companyProfileInfo?
+
+Neste campo devem ser informados o porte da empresa e a natureza jurídica das transações envolvendo PJ. As informações de natureza jurídica e porte devem ser obtidas prioritariamente da **API oficial Consulta CNPJ (RFB/SERPRO) ou dos Dados Abertos do CNPJ (RFB)**, conforme o Dicionário de Dados do CNPJ da Receita Federal. Este objeto deve ser enviado como parte do additionalInfo ao consumir as APIs de criação de consentimento para dados e serviços.
+
+-   -   [Consulta CNPJ — Catálogo de APIs governamentais](https://www.gov.br/conecta/catalogo/apis/consulta-cnpj) (API/Swagger)
+        
+    -   [Portal de Dados Abertos](https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj) (arquivo de dados)
+        
+
+Existem situações em relação à defasagem de atualização dos Dados Abertos do CNPJ e reconhecemos que a utilização dessa fonte pode implicar indisponibilidade temporária de informações referentes a empresas constituídas após sua última publicação. Entretanto, é importante esclarecer que o preenchimento do campo companyProfileInfo é necessário para a composição das informações de telemetria da PCM, conforme os requisitos estabelecidos pela Estrutura. Trata-se de uma informação necessária ao monitoramento, cuja disponibilização é acompanhada também pelo Banco Central e pela área de Produtos.
+
+Nesse contexto, embora a regulamentação do Banco Central não estabeleça diretamente a obrigatoriedade de contratação de uma fonte específica, a instituição deve assegurar o fornecimento das informações requeridas pela Estrutura. Assim, quando a informação não estiver disponível na fonte gratuita utilizada, cabe à instituição buscar os meios necessários para obtê-la, inclusive por meio de fontes alternativas, como a API Consulta CNPJ.
+
+-   -   [Consulta CNPJ](https://www.loja.serpro.gov.br/consulta-cnpj/product/consultacnpj) (API Consulta CNPJ)
+        
+
+Dessa forma, não há previsão de dispensa do preenchimento do campo ou de tratamento da sua ausência como uma situação de conformidade. Consequentemente, os apontamentos realizados no monitoramento permanecem sujeitos aos critérios atualmente estabelecidos.

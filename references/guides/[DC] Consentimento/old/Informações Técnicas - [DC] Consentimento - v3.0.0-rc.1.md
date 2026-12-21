@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/consents-3.0.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/consents/?urls.primaryName=3.0.0-rc.1)
 
 ## **Especificação em OAS 3.0**
 

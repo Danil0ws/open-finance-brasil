@@ -1,6 +1,6 @@
 # Recursos - Regras de Validação
 
-v 1.04
+v 1.0.4
 
 **Objetivo desta página**
 
@@ -53,7 +53,7 @@ statusSummary
     
 -   **E** método = GET
     
--   **E** statusCode - 200
+-   **E** statusCode = 200
     
 
 **ENTÃO**

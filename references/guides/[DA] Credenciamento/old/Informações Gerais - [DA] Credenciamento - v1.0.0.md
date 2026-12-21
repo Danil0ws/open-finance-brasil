@@ -10,7 +10,7 @@ Método para disponibilizar as taxas e tarifas por serviços.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPersonalAcquiringServices_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPersonalAcquiringServices_v1.csv)
 
 ## **Conjunto de informações de Credenciamento para Pessoa Jurídica**: (GET /opendata-acquiring-services/v1/businesses)
 
@@ -18,4 +18,4 @@ Método para disponibilizar as taxas e tarifas por serviços.
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getBusinessAcquiringServices_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getBusinessAcquiringServices_v1.csv)

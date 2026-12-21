@@ -300,6 +300,12 @@ Instituição detentora de conta (ASPSP)
 
 openid
 
+payments
+
+recurring-payments
+
+nrp-consents
+
 Phase 3
 
 CCORR
@@ -310,7 +316,7 @@ openid
 
 Phase 3\*
 
-It is requiread that the active roles in the application's software\_statement are validated. The field \_software\_statement\_roles shall be used for validation and currently listed roles shall be active.
+It is requiread that the active roles in the application's software\_statement are validated. The field software\_statement\_roles shall be used for validation and currently listed roles shall be active.
 
 ## 8\. Software Statement Assertion
 
@@ -371,9 +377,9 @@ To extend [RFC7591](https://tools.ietf.org/html/rfc7591) and [RFC7592](https://t
 
 1.  Validate the presence and matching of the Bearer header Authorization containing the value of the registration\_access\_token attribute returned during registration of the corresponding client.
     
-2.  When the invoked method is PUT / register, carry out the validations of sub-items 1, 2, 3, and 5 of item [Client registration - POST /register](data/references/guides/EN.md).
+2.  When the invoked method is PUT / register, carry out the validations of sub-items 1, 2, 3, and 5 of item [Client registration - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     
-3.  When the invoked method is GET /register, carry out the validations of sub-items 1 and 5 of item [Client registration - POST /register](data/references/guides/EN.md).
+3.  When the invoked method is GET /register, carry out the validations of sub-items 1 and 5 of item [Client registration - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     
 4.  When the invoked method is DELETE /register, carry out the validation of sub-item 1 of item [Client registration - POST /register](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051199/EN+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3).
     

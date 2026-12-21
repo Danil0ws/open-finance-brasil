@@ -1,6 +1,6 @@
 # Regras de Descarte - HF
 
-v 1.00
+v 1.0.0
 
 **Objetivo desta página**
 
@@ -88,7 +88,7 @@ osVersion
     
 -   **Invalid format: osVersion: Invalid:** conteúdo do campo osVersion inválido
     
--   **Invalid format: osVersion: String must contain at least 1 character(s):** conteúdo do campo osVersion inválido, deve possuir pelo menos um caracter
+-   **Invalid format: osVersion: String must contain at least 1 character(s):** conteúdo do campo osVersion inválido, deve possuir pelo menos um caractere
     
 -   **Invalid type: osVersion: Expected string, received ‘xxxx’:** conteúdo do campo osVersion inválido, deve ser string
     

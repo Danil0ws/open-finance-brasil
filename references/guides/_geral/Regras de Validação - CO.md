@@ -1,6 +1,6 @@
 # Regras de Validação - CO
 
-v 1.01
+v 1.0.1
 
 **Objetivo desta página**
 
@@ -27,7 +27,7 @@ A soma das quantidades de estoques únicos PF e PJ (totalCustomerPF e totalCusto
 
 Data do consentimento
 
-Deve haver envio dário
+Deve haver envio diário
 
 clientOrgId
 

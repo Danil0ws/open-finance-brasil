@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/variable-incomes-1.2.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/variable-incomes/?urls.primaryName=1.2.0)
 
 ## **Especificação em OAS 3.0**
 

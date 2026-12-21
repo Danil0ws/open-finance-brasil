@@ -269,7 +269,7 @@ Deve abrir uma **Solicitação de Informação** pelos canais oficiais de atendi
 
 Para mais informações, consulte a nossa página Dúvidas comuns.
 
-As informações contidas neste documento estão fundamentadas na [Instrução Normativa BCB nº 588](data/references/Instrução_Normativa_BCB_588.md), de 31 de janeiro de 2025, publicada pelo Banco Central do Brasil, e refletem as orientações vigentes relacionadas aos serviços e processos da Estrutura de Governança do Open Finance.
+As informações contidas neste documento estão fundamentadas na [Instrução Normativa BCB nº 588](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588), de 31 de janeiro de 2025, publicada pelo Banco Central do Brasil, e refletem as orientações vigentes relacionadas aos serviços e processos da Estrutura de Governança do Open Finance.
 
 ## Fluxo de Contestação:
 

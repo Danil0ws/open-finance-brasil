@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/capitalization-bonds-2.0.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/capitalization-bonds/?urls.primaryName=2.0.0-rc.1)
 
 ## **Especificação em OAS 3.0**
 

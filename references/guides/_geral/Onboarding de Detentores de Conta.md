@@ -71,7 +71,12 @@ Realização de pagamentos liquidados com 10 ITPs
     -   70 _recurring payments_
         
 
-100 pagamentos
+100 pagamentos, sendo:
+
+-   100 pagamentos, com pelo menos 30 pagamentos agendados e 15 pagamentos PJ
+    
+-   100 pagamentos (Pix automático), com pelo menos 30 first payments, 70 recurring payments e 15 pagamentos PJ
+    
 
 Incidentes bilaterais
 

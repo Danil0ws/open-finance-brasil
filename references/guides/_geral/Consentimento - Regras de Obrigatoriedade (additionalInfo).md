@@ -1,6 +1,6 @@
 # Consentimento - Regras de Obrigatoriedade (additionalInfo)
 
-v 1.06
+v 1.0.9
 
 **Guia de leitura**
 
@@ -43,6 +43,30 @@ Dica: não existe a opção de exportar as tabelas para Excel, porém pode-se se
 
 **Exemplo**
 
+authorisationFlowIntent
+
+Intenção de início da jornada Hybrid flow ou CIBA pela instituição receptora
+
+O campo deve ser preenchido obrigatoriamente com um dos valores do enum: HYBRID\_FLOW, CIBA
+
+Nota técnica: Esta informação não existe tecnicamente na API de Consentimento; caberá a instituição receptora, por seu conhecimento prévio, reportar sua intenção de fluxo que será efetivamente utilizado.
+
+string
+
+CLIENT
+
+Todos
+
+POST
+
+HYBRID\_FLOW, CIBA
+
+/open-banking/consents/v_x_/consents
+
+v3
+
+CIBA
+
 companyProfileInfo
 
 Objeto JSON que representa o perfil da Pessoa Jurídica (PJ) do cliente, contendo informações como a natureza jurídica e o porte da empresa, conforme a classificação oficial da Receita Federal do Brasil.
@@ -53,6 +77,10 @@ Objeto JSON que representa o perfil da Pessoa Jurídica (PJ) do cliente, contend
     
 -   [Portal de Dados Abertos](https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj) (arquivo de dados)
     
+-   [Consulta CNPJ](https://www.loja.serpro.gov.br/consulta-cnpj/product/consultacnpj) (API Consulta CNPJ)
+    
+
+Para mais detalhes, consulte nosso FAQ.
 
 object
 
@@ -124,7 +152,7 @@ consentId
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consents”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -153,14 +181,18 @@ dropReason
 
 Razão pela qual um usuário não conseguiu prosseguir em uma jornada, especificamente no contexto de consentimentos
 
-O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)  
-O reporte deverá ser feito por todos os transmissores de dados e detentoras de conta. Para os casos em que ocorram falhas técnicas que impossibilitem a verificação do CPF/CNPJ (incluindo, mas não se limitando, a erros HTTP 4xx, 500 ou timeout na resposta), o reporte deve ser realizado com o valor NO\_CREDENTIAL, Em jornadas de múltipla alçada de pessoas jurídicas, quando a autenticação é bem-sucedida mas os poderes constituídos são insuficientes para finalização do Hybrid Flow, deve-se usar NO\_AUTHORITY.
+O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)
 
-**NONE**: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta.  
-**NO\_CREDENTIAL**: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201.  
-**NO\_AUTHORITY**: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços.  
-**NO\_AUTHORITY\_PERSON\_MISMATCH**: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ.  
-**CREDENTIAL\_UNAVAILABLE:** O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está **temporariamente indisponível** para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição.
+-   **NONE:** O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono).
+    
+-   **NO\_CREDENTIAL:** Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2.
+    
+-   **CREDENTIAL\_UNAVAILABLE:** Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial.
+    
+-   **NO\_AUTHORITY:** Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços.
+    
+-   **NO\_AUTHORITY\_PERSON\_MISMATCH:** Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow.
+    
 
 string
 
@@ -178,12 +210,40 @@ v3
 
 NO\_CREDENTIAL
 
+expirationDateTime
+
+Data e hora de expiração da permissão. Reflete a data limite de validade do consentimento. Uma string com data e hora conforme especificação RFC-3339, sempre com a utilização de timezone UTC(UTC time format).
+
+De preenchimento obrigatório nos casos em que houver validade determinada. Em casos de consentimento com prazo indeterminado o campo não deve ser preenchido.
+
+string
+
+CLIENT
+
+Todos exceto 4xx e 5xx
+
+POST  
+GET
+
+/open-banking/consents/v_x_/consents  
+/open-banking/consents/v_x_/consents/{consentId}  
+/open-banking/consents/v_x_/consents/{consentId}/extends  
+/open-banking/consents/v_x_/consents/{consentId}/extensions
+
+v3
+
+20
+
+(^(\\d{4})-(1\[0-2\]|0?\[1-9\])-(3\[01\]|\[12\]\[0-9\]|0?\[1-9\])T(?:\[01\]\\d|2\[0123\]):(?:\[012345\]\\d):(?:\[012345\]\\d)Z$)
+
+2021-05-21T08:30:00Z
+
 journeyIsLinked
 
 Indica que o consentimento é vinculado a outro em uma Jornada Otimizada
 
-Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.isLinked”, retornado após a chamada inicial na API “POST /consent” (Pagamentos Automáticos) ou “POST /enrollments” (Jornada Sem Redirecionamento) em caso de Jornada Otimizada  
-Em casos em que a informação não está disponível espera-se o envio do valor FALSE.
+Deve ser preenchido com a mesma string enviada ou recebida no campo “.data.journey.isLinked”, retornado após a chamada inicial na API “POST /consents” (Pagamentos Automáticos) ou “POST /enrollments” (Jornada Sem Redirecionamento) em caso de Jornada Otimizada  
+Em casos em que a informação não está disponível espera-se o envio do valor “false”.
 
 string
 
@@ -194,14 +254,14 @@ Todos
 POST  
 GET
 
-TRUE, FALSE
+true, false
 
 /open-banking/consents/v_x_/consents  
 /open-banking/consents/v_x_/consents/{consentId}
 
 v3
 
-FALSE
+false
 
 personType
 
@@ -224,6 +284,70 @@ PESSOA\_JURIDICA, PESSOA\_NATURAL, PF, PJ
 v3
 
 PJ
+
+rejectedBy
+
+Informar usuário responsável pela rejeição.
+
+Deve ser enviado quando o status for REJECTED
+
+USER - usuário
+
+ASPSP - instituição transmissora
+
+TPP - instituição receptora
+
+string
+
+CLIENT
+
+Todos exceto 4xx e 5xx
+
+GET
+
+USER, ASPSP, TPP
+
+/open-banking/consents/v_x_/consents/{consentId}
+
+v3
+
+ASPSP
+
+rejectionReasonCode
+
+Define o código da razão pela qual o consentimento foi rejeitado.
+
+Deve ser enviado quando o status for REJECTED
+
+CONSENT\_EXPIRED – consentimento que ultrapassou o tempo limite para autorização.
+
+CUSTOMER\_MANUALLY\_REJECTED – cliente efetuou a rejeição do consentimento manualmente através de interação nas instituições participantes.
+
+CUSTOMER\_MANUALLY\_REVOKED – cliente efetuou a revogação após a autorização do consentimento.
+
+CONSENT\_MAX\_DATE\_REACHED – consentimento que ultrapassou o tempo limite de compartilhamento.
+
+CONSENT\_TECHNICAL\_ISSUE – consentimento que foi rejeitado devido a um problema técnico que impossibilita seu uso pela instituição receptora, por exemplo: falha associada a troca do AuthCode pelo AccessToken, durante o processo de Hybrid Flow.
+
+INTERNAL\_SECURITY\_REASON – consentimento que foi rejeitado devido as políticas de segurança aplicada pela instituição transmissora.
+
+CONSENT\_MISSING\_INFORMATION - rejeição por falta do nome do usuário PJ no CIBA.
+
+string
+
+CLIENT
+
+Todos exceto 4xx e 5xx
+
+GET
+
+CONSENT\_EXPIRED, CUSTOMER\_MANUALLY\_REJECTED, CUSTOMER\_MANUALLY\_REVOKED, CONSENT\_MAX\_DATE\_REACHED, CONSENT\_TECHNICAL\_ISSUE, INTERNAL\_SECURITY\_REASON, CONSENT\_MISSING\_INFORMATION
+
+/open-banking/consents/v_x_/consents/{consentId}
+
+v3
+
+CONSENT\_EXPIRED
 
 status
 
@@ -278,7 +402,6 @@ v3
 -   Pepper: '\[valor secreto da instituição\]'
     
 
-  
 **Processo**  
 Concatenar: token + pepper  
 Hash SHA256: da string concatenada  

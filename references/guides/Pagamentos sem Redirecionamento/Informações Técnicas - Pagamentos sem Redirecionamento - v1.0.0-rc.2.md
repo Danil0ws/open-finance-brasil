@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/enrollments-1.0.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/enrollments/?urls.primaryName=1.0.0-rc.2)
 
 ## **Especificação em OAS 3.0**
 

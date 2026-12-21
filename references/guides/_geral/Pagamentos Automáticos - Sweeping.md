@@ -127,6 +127,32 @@ Obrigatório
 
 Empresa Exemplo S.A.
 
+panel\_c1wide760
+
+**Sobre o campo accountType**: Indica o tipo de conta bancária utilizada pelo credor (recebedor). Este campo é obrigatório e deve ser consistente com os demais dados da conta (ISPB, agência, número).
+
+**Valores Permitidos (conforme versão 2.2.1 da API do Open Finance Brasil):**
+
+**Valor**
+
+**Descrição**
+
+CACC
+
+Conta Corrente
+
+SVGS
+
+Conta Poupança
+
+TRAN
+
+Conta de Pagamento Pré-Paga
+
+panel\_c1wide760
+
+**Nota**: Contas salário (SLRY) não são permitidas nessa API.
+
 **Modelo de Configuração FVP**
 
 ![att\_0\_for\_2065170903.png](images/att_0_for_2065170903.png)

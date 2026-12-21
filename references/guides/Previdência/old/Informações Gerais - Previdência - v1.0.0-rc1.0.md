@@ -10,7 +10,7 @@ Método para disponibilizar informações de Previdência de Coberturas de Risco
 
 ### **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPensionRiskCoverages_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/draft-openapi/dictionary/getPensionRiskCoverages_v1.csv)
 
 ## **Conjunto de informações de Previdência de Coberturas de Sobrevivência:** (GET /opendata-pension/v1/survival-coverages)
 
@@ -18,4 +18,4 @@ Método para disponibilizar informações de Previdência de Coberturas de Sobre
 
 ### **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-getPensionSurvivalCoverages_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/getPensionSurvivalCoverages_v1.csv)

@@ -11,7 +11,7 @@ A API Financings viabiliza o compartilhamento de informações das Operações d
 
 Obtém dados referentes à operação de crédito de Financiamentos
 
-Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [CPF - Cadastro de Pessoa Física (CPF Number)](data/references/guides/Gloss.md)) e [Financiamento (Financing)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)), [CPF - Cadastro de Pessoa Física (CPF Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CPF---Cadastro-de-Pessoa-F%C3%ADsica-\(CPF-Number\)) e [Financiamento (Financing)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Financiamento-\(Financing\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -31,7 +31,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [CPF - Cadastro de
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-financingsGetContracts_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/financingsGetContracts_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059794/financingsGetContracts.csv?api=v2&download=true)
 
@@ -42,7 +42,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [CPF - Cadastro de
 
 Obtém dados referentes à identificação da operação de crédito de Financiamentos
 
-Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [CPF - Cadastro de Pessoa Física (CPF Number)](data/references/guides/Gloss.md)), [Custo Efetivo Total (CET)](data/references/guides/Gloss.md)), [Encargo (Charge)](data/references/guides/Gloss.md)), [Ente Consignante (CnpjConsignee)](data/references/guides/Gloss.md)), [Financiamento (Financing)](data/references/guides/Gloss.md)), [Identificador Padronizado da Operação de Crédito – Ipoc Code](data/references/guides/Gloss.md), [Indexador (Indexer)](data/references/guides/Gloss.md)), [Sistema de Amortização Constante (SAC)](data/references/guides/Gloss.md)), [Sistema de Amortização Misto (SAM)](data/references/guides/Gloss.md)), [Sistema Francês de Amortização (Price)](data/references/guides/Gloss.md)), [Tarifa (Fee)](data/references/guides/Gloss.md)), [Taxa Efetiva (EffectiveTax)](data/references/guides/Gloss.md)) e [Taxa nominal (NominalTax)](data/references/guides/Gloss.md)).
+Tags: [CNPJ (CNPJ Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CNPJ-\(CNPJ-Number\)), [CPF - Cadastro de Pessoa Física (CPF Number)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#CPF---Cadastro-de-Pessoa-F%C3%ADsica-\(CPF-Number\)), [Custo Efetivo Total (CET)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Custo-Efetivo-Total-\(CET\)), [Encargo (Charge)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Encargo-\(Charge\)), [Ente Consignante (CnpjConsignee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Ente-Consignante-\(CnpjConsignee\)), [Financiamento (Financing)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Financiamento-\(Financing\)), [Identificador Padronizado da Operação de Crédito – Ipoc Code](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Identificador-Padronizado-da-Opera%C3%A7%C3%A3o-de-Cr%C3%A9dito-%E2%80%93-Ipoc-Code), [Indexador (Indexer)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Indexador-\(Indexer\)), [Sistema de Amortização Constante (SAC)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-de-Amortiza%C3%A7%C3%A3o-Constante-\(SAC\)), [Sistema de Amortização Misto (SAM)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-de-Amortiza%C3%A7%C3%A3o-Misto-\(SAM\)), [Sistema Francês de Amortização (Price)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-Franc%C3%AAs-de-Amortiza%C3%A7%C3%A3o-\(Price\)), [Tarifa (Fee)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Tarifa-\(Fee\)), [Taxa Efetiva (EffectiveTax)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Taxa-Efetiva-\(EffectiveTax\)) e [Taxa nominal (NominalTax)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Taxa-nominal-\(NominalTax\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -62,7 +62,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [CPF - Cadastro de
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-financingsGetContractsContractId_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/financingsGetContractsContractId_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059794/financingsGetContractsContractId.csv?api=v2&download=true)
 
@@ -72,7 +72,7 @@ Tags: [CNPJ (CNPJ Number)](data/references/guides/Gloss.md)), [CPF - Cadastro de
 
 Obtém dados referentes às garantias que avalizam a operação de crédito de Financiamentos contratada
 
-Tags: [Financiamento (Financing)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Financiamento-\(Financing\)), [Garantia (Warranty)](data/references/guides/Gloss.md)) e [Sistema de Amortização Misto (SAM)](data/references/guides/Gloss.md)).
+Tags: [Financiamento (Financing)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Financiamento-\(Financing\)), [Garantia (Warranty)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Garantia-\(Warranty\)) e [Sistema de Amortização Misto (SAM)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230/Gloss+rio#Sistema-de-Amortiza%C3%A7%C3%A3o-Misto-\(SAM\)).
 
 **Visão de alto de nível das estruturas de dados**
 
@@ -92,7 +92,7 @@ Tags: [Financiamento (Financing)](https://openfinancebrasil.atlassian.net/wiki/s
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-financingsGetContractsContractIdWarranties_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/financingsGetContractsContractIdWarranties_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059794/financingsGetContractsContractIdWarranties.csv?api=v2&download=true)
 
@@ -123,7 +123,7 @@ Tags: [Encargo (Charge)](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-financingsGetContractsContractIdPayments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/financingsGetContractsContractIdPayments_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059794/financingsGetContractsContractIdPayments.csv?api=v2&download=true)
 
@@ -154,6 +154,6 @@ Tags: [Financiamento (Financing)](https://openfinancebrasil.atlassian.net/wiki/s
 
 **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-financingsGetContractsContractIdScheduledInstalments_v2.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/financingsGetContractsContractIdScheduledInstalments_v2.csv)
 
 [Fazer download dos exemplos](https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059794/financingsGetContractsContractIdScheduledInstalments.csv?api=v2&download=true)

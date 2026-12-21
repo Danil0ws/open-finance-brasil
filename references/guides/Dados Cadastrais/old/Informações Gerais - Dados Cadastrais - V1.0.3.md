@@ -30,7 +30,7 @@ Esta especificação inclui todos os itens relevantes que permitam a ação e o 
 
 ### **Dicionário de dados**
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetPersonalIdentifications_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetPersonalIdentifications_v1.csv)
 
 [Fazer download dos exemplos](https://openbankingbrasil.atlassian.net/wiki/download/attachments/6127799/examples_personal_identification.csv?version=1&modificationDate=1630935173381&cacheVersion=1&api=v2&download=true)
 
@@ -58,7 +58,7 @@ Esta especificação inclui todos os itens relevantes que permitam a ação e o 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetBusinessIdentifications_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetBusinessIdentifications_v1.csv)
 
 [Fazer download dos exemplos](https://openbankingbrasil.atlassian.net/wiki/download/attachments/6127799/examples_business_identification.csv?version=1&modificationDate=1630935244501&cacheVersion=1&api=v2&download=true)
 
@@ -86,7 +86,7 @@ Esta especificação inclui todos os itens relevantes, que permitam as institui�
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetPersonalQualifications_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetPersonalQualifications_v1.csv)
 
 [Fazer download dos exemplos](https://openbankingbrasil.atlassian.net/wiki/download/attachments/6127799/examples_personal_qualification.csv?version=1&modificationDate=1630935313511&cacheVersion=1&api=v2&download=true)
 
@@ -114,7 +114,7 @@ Esta especificação inclui todos os itens relevantes, que permitam as institui�
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetBusinessQualifications_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetBusinessQualifications_v1.csv)
 
 [Fazer download dos exemplos](https://openbankingbrasil.atlassian.net/wiki/download/attachments/6127799/examples_business_qualification.csv?version=1&modificationDate=1630935479511&cacheVersion=1&api=v2&download=true)
 
@@ -142,7 +142,7 @@ Considera-se relacionamento as informações que permitam conhecer desde quando 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetPersonalFinancialRelations_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetPersonalFinancialRelations_v1.csv)
 
 [Fazer download dos exemplos](https://openbankingbrasil.atlassian.net/wiki/download/attachments/6127799/examples_personal_financial_relation.csv?version=1&modificationDate=1630935683522&cacheVersion=1&api=v2&download=true)
 
@@ -170,6 +170,6 @@ Considera-se relacionamento as informações que permitam conhecer desde quando 
 
 ### Dicionário de dados
 
-[Fazer download do dicionário de dados](data/references/openapi/dictionary-customersGetBusinessFinancialRelations_v1.md)
+[Fazer download do dicionário de dados](https://openbanking-brasil.github.io/openapi/dictionary/customersGetBusinessFinancialRelations_v1.csv)
 
 [Fazer download dos exemplos](https://openbankingbrasil.atlassian.net/wiki/download/attachments/6127799/examples_business_financial_relation.csv?version=1&modificationDate=1630935734130&cacheVersion=1&api=v2&download=true)

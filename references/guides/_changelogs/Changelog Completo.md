@@ -20,7 +20,7 @@ Registrar as mudanças realizadas na documentação da PCM.
 
 Índice das páginas
 
-1.00
+1.0.0
 
 11/06/2026
 
@@ -84,7 +84,7 @@ v.1
 
 Lista de endpoints
 
-1.06
+1.0.6
 
 26/08/2025
 
@@ -93,14 +93,16 @@ Lista de endpoints
 
 2026C
 
-1.05
+940 - 26/08/2026
+
+1.0.5
 
 22/06/2026
 
 -   Inclusão do endpoint /open-banking/accounts/v2/accounts/{accountId}/reserved-balances
     
 
-1.04
+1.0.4
 
 21/05/2026
 
@@ -118,7 +120,7 @@ Lista de endpoints
 
 906 - 11/06/2026
 
-1.03
+1.0.3
 
 16/03/2026
 
@@ -129,7 +131,7 @@ Lista de endpoints
 
 859 - 11/03/2026
 
-1.02
+1.0.2
 
 10/11/2025
 
@@ -140,14 +142,14 @@ Lista de endpoints
 
 815 - 18/11/2025
 
-1.01
+1.0.1
 
 12/09/2025
 
 -   Retirada do endpoint /open-banking/credit-portability/v1/credit-operations/{contractId}/portability-eligibility de Portabilidade de Crédito, incluído erronamente.
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -174,7 +176,7 @@ Lista de endpoints
 
 Visão Geral dos Campos da PCM
 
-1.00
+1.0.0
 
 11/06/2026
 
@@ -191,7 +193,7 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.02
+1.0.2
 
 25/06/2026
 
@@ -200,7 +202,9 @@ Opcionais
 
 2026C
 
-1.01
+940 - 26/08/2026
+
+1.0.1
 
 11/06/2026
 
@@ -228,7 +232,7 @@ Opcionais
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -243,7 +247,7 @@ Regras de
 Obrigatoriedade  
 de additionalInfo
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -282,7 +286,7 @@ de additionalInfo
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -296,7 +300,7 @@ de additionalInfo
 Regras de  
 Validação
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -307,7 +311,7 @@ Validação
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -321,7 +325,7 @@ Validação
 Regras de  
 Descarte
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -332,7 +336,7 @@ Descarte
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -349,7 +353,16 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.02
+1.03
+
+17/11/2026
+
+-   Inclusão de regra de preenchimento do campo processTimespan = _"_**_Client:_** _as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;_ **_Server:_** _A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
+    
+
+2026D
+
+1.0.2
 
 25/08/2026
 
@@ -358,7 +371,9 @@ Opcionais
 
 2026C
 
-1.01
+940 - 26/08/2026
+
+1.0.1
 
 11/06/2026
 
@@ -381,7 +396,7 @@ Opcionais
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -396,7 +411,50 @@ Regras de
 Obrigatoriedade  
 de additionalInfo
 
-1.06
+1.0.9 (Consentimentos), 1.0.7 (Dados Cadastrais)
+
+08/12/2026
+
+-   Consentimentos:
+    
+    -   Campo journeyIsLinked - domínio true, false e exemplo false (antes TRUE, FALSE e FALSE)
+        
+    -   Campo journeyIsLinked - regra de preenchimento passa a citar "POST /consents" (Pagamentos Automáticos)
+        
+-   Dados Cadastrais:
+    
+    -   Campo consentId - Http code ajustado de "Todos" para "Todos exceto 4xx e 5xx"
+        
+
+2026D
+
+1.0.7
+
+17/11/2026
+
+-   Inclusão de novos campos para a jornada CIBA em Consentimentos
+    
+    -   authorisationFlowIntent
+        
+    -   expirationDateTime
+        
+    -   rejectedBy
+        
+    -   rejectionReasonCode
+        
+-   Consentimentos - campo status - Retirada da obrigatoriedade do endpoint _/open-banking/payments/v5/consents/{consentId}/pix/payments_
+    
+-   Consentimentos - campo dropReason - ajuste na regra de preenchimento: _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
+    **_NONE:_** _O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._  
+    **_NO\_CREDENTIAL:_** _Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._  
+    **_CREDENTIAL\_UNAVAILABLE:_** _Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._  
+    **_NO\_AUTHORITY:_** _Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    **_NO\_AUTHORITY\_PERSON\_MISMATCH:_** _Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
+    
+
+2026D
+
+1.0.6
 
 25/08/2026
 
@@ -413,7 +471,9 @@ de additionalInfo
 
 2026C
 
-1.05
+940 - 26/08/2026940 - 26/08/2026
+
+1.0.5
 
 11/06/2026
 
@@ -434,7 +494,7 @@ de additionalInfo
 
 906 - 11/06/2026
 
-1.04
+1.0.4
 
 16/03/2026
 
@@ -445,14 +505,14 @@ de additionalInfo
     -   /open-banking/consents/v_x_/consents/{consentId}/extensions
         
 
-1.03
+1.0.3
 
 10/12/2025
 
 -   Ajuste no padrão do campo consentId
     
 
-1.02
+1.0.2
 
 10/11/2025
 
@@ -465,14 +525,14 @@ de additionalInfo
 
 815 - 18/11/2025
 
-1.01
+1.0.1
 
 01/10/2025
 
 -   Melhoria na descrição do campo companyProfileInfo, contemplando os links para pesquisa de CNPJ
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -486,7 +546,33 @@ de additionalInfo
 Regras de  
 Validação
 
-1.04
+1.0.8 (Consentimentos)
+
+08/12/2026
+
+-   Consentimentos (/open-banking/consents/vx/consents): inclusão da validação dos campos da jornada CIBA
+    
+    -   authorisationFlowIntent - nulo, vazio ou diferente de HYBRID\_FLOW e CIBA
+        
+    -   expirationDateTime - nulo ou vazio, nos métodos POST e GET com statusCode diferente de 4xx e 5xx
+        
+    -   rejectedBy - nulo, vazio ou diferente de USER, ASPSP e TPP, quando role CLIENT e status = REJECTED
+        
+    -   rejectionReasonCode - nulo, vazio ou fora do domínio CONSENT\_EXPIRED, CUSTOMER\_MANUALLY\_REJECTED, CUSTOMER\_MANUALLY\_REVOKED, CONSENT\_MAX\_DATE\_REACHED, CONSENT\_TECHNICAL\_ISSUE, INTERNAL\_SECURITY\_REASON e CONSENT\_MISSING\_INFORMATION, quando role CLIENT, método GET e status = REJECTED
+        
+
+2026D
+
+1.0.5
+
+17/11/2026
+
+-   Validação dos novos campos da jornada CIBA
+    
+
+2026D
+
+1.0.4
 
 25/08/2026
 
@@ -499,7 +585,9 @@ Validação
 
 2026C
 
-1.03
+940 - 26/08/2026
+
+1.0.3
 
 11/06/2026
 
@@ -510,7 +598,7 @@ Validação
 
 906 - 11/06/2026
 
-1.02
+1.0.2
 
 16/.03/2026
 
@@ -523,14 +611,14 @@ Validação
 -   Retirada do endpoint %/payments/v_x_/consents, indevido no campo dropReason, pois é um endpoint de pagamentos
     
 
-1.01
+1.0.1
 
 17/12/2025
 
 -   Inclusão da validação do campo companyProfileInfo para Consentimentos, de acordo com a implementação realizada na release 2025C
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -544,7 +632,7 @@ Validação
 Regras de  
 Descarte
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -555,7 +643,7 @@ Descarte
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -572,6 +660,15 @@ Campos
 Obrigatórios e  
 Opcionais
 
+1.03
+
+17/11/2026
+
+-   Inclusão de regra de preenchimento do campo processTimespan = _"_**_Client:_** _as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;_ **_Server:_** _A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
+    
+
+2026D
+
 1.02
 
 25/08/2026
@@ -580,6 +677,8 @@ Opcionais
     
 
 2026C
+
+940 - 26/08/2026
 
 1.01
 
@@ -600,7 +699,7 @@ Opcionais
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -615,7 +714,72 @@ Regras de
 Obrigatoriedade  
 de additionalInfo
 
-1.10
+1.1.3 (Iniciação e Pagamentos Automáticos), 1.1.2 (Sem Redirecionamento)
+
+08/12/2026
+
+-   Todos os produtos:
+    
+    -   Campo errorCodes - obrigatório somente para statusCode 422 (retirada a obrigatoriedade para os demais 4xx e 5xx)
+        
+    -   Campo errorCodes - definição sem o trecho "(série 4xx ou 5xx)"
+        
+    -   Campo errorCodes - regra de preenchimento: _Caso o HTTP Code seja 422, esse campo deve ser preenchido com a string obtida em ".errors\[\].code". Caso a informação esteja em formato de lista, enviar apenas o primeiro item da lista._
+        
+    -   Campo errorCodes - domínios do statusCode 422 apresentados como texto, sem notação de lista (por exemplo, DATA\_PAGAMENTO\_INVALIDA)
+        
+-   Iniciação de Pagamentos:
+    
+    -   Campo errorCodes - exemplo NAO\_INFORMADO
+        
+    -   Campo localInstrument - domínio DICT, INIC, MANU, QRDN, QRES, APDN, APES (retirado AUTO)
+        
+    -   Campo status - retirado o valor REVOKED do domínio de consentimentos
+        
+-   Jornada Sem Redirecionamento:
+    
+    -   Campo errorCodes - retirado o bloco 422ResponseError Create Consent (COMBINACAO\_PERMISSOES\_INCORRETA, DATA\_EXPIRACAO\_INVALIDA, DEPENDE\_MULTIPLA\_ALCADA, ERRO\_NAO\_MAPEADO, ESTADO\_CONSENTIMENTO\_INVALIDO, INFORMACOES\_PJ\_NAO\_INFORMADAS, PERMISSAO\_PF\_PJ\_EM\_CONJUNTO, PERMISSOES\_PJ\_INCORRETAS, SEM\_PERMISSOES\_FUNCIONAIS\_RESTANTES)
+        
+-   Pagamentos Automáticos:
+    
+    -   Campo localInstrument - domínio DICT, INIC, MANU, AUTO (retirados QRDN, QRES, APDN e APES)
+        
+
+2026D
+
+1.1.1
+
+17/11/2026
+
+Todos os produtos:
+
+-   Campo dropReason - ajuste na regra de preenchimento: _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
+    **_NONE:_** _O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._  
+    **_NO\_CREDENTIAL:_** _Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._  
+    **_CREDENTIAL\_UNAVAILABLE:_** _Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._  
+    **_NO\_AUTHORITY:_** _Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    **_NO\_AUTHORITY\_PERSON\_MISMATCH:_** _Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
+    
+-   Campo errorCodes - regra de preenchimento: _Caso o HTTP Code seja 4XX ou 5XX, esse campo deve ser preenchido com a string obtida em ".errors\[\].code". Caso a informação esteja em formato de lista, enviar apenas o primeiro item da lista._
+    
+-   Campo errorCodes - retirada a obrigatoriedade para statusCode 408 (4xx ou 5xx, exceto 422 e 408)
+    
+-   Campo localInstrument - retirada a obrigatoriedade para GET
+    
+-   Campos journeyIsLinked, isRetryAccepted e nfcPayment - alterado o domínio para true ou false
+    
+-   paymentSchedule: ajuste na regra de preenchimento - Deve ser enviado obrigatoriamente nas requisições POST de consentimento (/consents) para os tipos de pagamento (paymentType) SCHEDULED e RECURRENT. Deve ser preenchido com o conteúdo integral de data.payment.schedule da requisição, enviado como string. Mutuamente excludente com o campo paymentDate
+    
+-   Pagamentos Automáticos originalRecurringPaymentId: complemento da regra de preenchimento - No endpoint /open-banking/automatic-payments/vx/pix/recurring-payments/{originalRecurringPaymentId}/retry (método POST), o campo é obrigatório
+    
+-   Pagamentos Automáticos originalRecurringPaymentId: ajuste no Http code - Todos (POST /recurring-payments, PATCH) e Todos menos 4xx e 5xx (POST /retry, GET); a regra "Deve ser preenchido quando paymentType for AUTOMATIC" passa a excluir o endpoint /retry
+    
+-   recurringConsentId: complemento da regra de preenchimento - No endpoint /open-banking/automatic-payments/vx/pix/recurring-payments/{originalRecurringPaymentId}/retry, que não retorna esse campo, preencher com o recurringConsentId do consentimento associado ao pagamento original (originalRecurringPaymentId)
+    
+
+2026D
+
+1.1.0
 
 25/08/2026
 
@@ -654,7 +818,9 @@ de additionalInfo
 
 2026C
 
-1.09
+940 - 26/08/2026
+
+1.0.9
 
 11/06/2026
 
@@ -731,7 +897,7 @@ de additionalInfo
 
 906 - 11/06/2026
 
-1.08
+1.0.8
 
 21/06/2026
 
@@ -743,7 +909,7 @@ de additionalInfo
     /open-banking/payments/v5/pix/payments/{paymentId}
     
 
-1.07
+1.0.7
 
 16/03/2026
 
@@ -758,7 +924,7 @@ de additionalInfo
 -   Em Regras de Obrigatoriedade de addtionalInfo de Pagamentos Automáticos, substituição do consentId por recurringConsentId
     
 
-1.06
+1.0.6
 
 23/01/2026
 
@@ -767,7 +933,7 @@ de additionalInfo
 -   Ajuste na obrigatoriedade de envio dos campos journeyIsLinked e journeyLinkId para PIX Automáticos - retirada da restrição de 4xx e 5xx
     
 
-1.05
+1.0.5
 
 01/12/2025
 
@@ -778,7 +944,7 @@ de additionalInfo
 
 815 - 18/11/2025
 
-1.04
+1.0.4
 
 10/11/2025
 
@@ -803,7 +969,7 @@ de additionalInfo
 
 815 - 18/11/2025
 
-1.03
+1.0.3
 
 01/10/2025
 
@@ -812,7 +978,7 @@ de additionalInfo
 -   Inclusão do domínio do campo status para Pagamento Sem Redirecionamento
     
 
-1.02
+1.0.2
 
 24/09/2025
 
@@ -821,7 +987,7 @@ de additionalInfo
 -   Inclusão de domínio do campo authorisationFlow em Iniciação de Pagamentos e PIX Automático, de acordo com o contrato da API
     
 
-1.01
+1.0.1
 
 12/09/2025
 
@@ -846,7 +1012,7 @@ de additionalInfo
     -   status: ajuste na descrição do campo para Pagamentos Sem Redirecionamento
         
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -856,7 +1022,57 @@ de additionalInfo
 Regras de  
 Validação
 
-1.07
+1.1.0 (Iniciação), 1.0.9 (Sem Redirecionamento), 1.1.1 (Pagamentos Automáticos)
+
+08/12/2026
+
+-   Todos os produtos:
+    
+    -   Campo errorCodes - validação somente para statusCode = 422 (antes: 4xx ou 5xx, exceto 408), com os domínios apresentados como texto, sem notação de lista
+        
+-   Iniciação de Pagamentos:
+    
+    -   Campo localInstrument - DICT, INIC, MANU, QRDN, QRES, APDN ou APES (retirado AUTO)
+        
+    -   Campo status - retirado o valor REVOKED
+        
+-   Jornada Sem Redirecionamento:
+    
+    -   Campo errorCodes - na validação de %/enrollments/vx/consents%, retirados os códigos COMBINACAO\_PERMISSOES\_INCORRETA, DATA\_EXPIRACAO\_INVALIDA, DEPENDE\_MULTIPLA\_ALCADA, ERRO\_NAO\_MAPEADO, ESTADO\_CONSENTIMENTO\_INVALIDO, INFORMACOES\_PJ\_NAO\_INFORMADAS, PERMISSAO\_PF\_PJ\_EM\_CONJUNTO, PERMISSOES\_PJ\_INCORRETAS, SEM\_PERMISSOES\_FUNCIONAIS\_RESTANTES
+        
+-   Pagamentos Automáticos:
+    
+    -   Campo localInstrument - DICT, INIC, MANU ou AUTO (retirados QRDN, QRES, APDN e APES)
+        
+
+2026D
+
+1.0.8
+
+17/11/2026
+
+Todos os produtos
+
+-   errorCodes - retirada da validação para statusCode 408 (4xx ou 5xx, exceto 408)
+    
+-   Iniciação de Pagamentos errorCodes - endpoints sem curinga final (%/payments/vx/consents, %/payments/vx/consents/{consentId}, %/payments/vx/pix/payments, %/payments/vx/pix/payments/{paymentId} e %/payments/vx/consents/{consentId}/pix/payments); o endpoint /consents/{consentId}/pix/payments passa a ser validado com a lista de códigos de PIX Payments
+    
+-   paymentSchedule - validação restrita a nulo, vazio e preenchimento simultâneo com paymentDate; retirada a validação do conteúdo do agendamento (tipos single, daily, weekly, monthly e custom) consentId - endpoint do segundo ramo unificado em %/payments/vx/consents/{consentId}/pix/payments status - retirados do domínio os valores AWAITING\_RISK\_SIGNALS, AWAITING\_ACCOUNT\_HOLDER\_VALIDATION e AWAITING\_ENROLLMENT
+    
+-   Pagamentos Automáticos errorCodes - correção dos endpoints para %/automatic-payments/vx/pix/recurring-payments% e %/automatic-payments/vx/recurring-consents%
+    
+-   rejectionReasonCode - inclusão no domínio de CONTA\_NAO\_PERMITE\_PAGAMENTO, CONTAS\_ORIGEM\_DESTINO\_IGUAIS, FALHA\_INFRAESTRUTURA, FLUXO\_NAO\_SUPORTADO\_PRODUTO, REJEITADO\_USUARIO e TEMPO\_EXPIRADO\_AUTORIZACAO
+    
+-   originalRecurringPaymentId - validação de nulo apenas no endpoint /pix/recurring-payments/{originalRecurringPaymentId}/retry; validação de vazio mantida em todos os endpoints. No /retry, a validação passa a valer para o método POST exceto 4xx e 5xx, sem a condição paymentType = AUTOMATIC (mantida nos endpoints /pix/recurring-payments e /pix/recurring-payments/{recurringPaymentId}).
+    
+-   revocationReasonDetail - correção do endpoint para %/automatic-payments/vx/pix/recurring-payments%
+    
+-   status e tokenId - inclusão do endpoint /pix/recurring-payments/{originalRecurringPaymentId}/retry na validação
+    
+
+2026D
+
+1.0.7
 
 25/08/2026
 
@@ -873,7 +1089,9 @@ Validação
 
 2026C
 
-1.06
+940 - 26/08/2026
+
+1.0.6
 
 11/06/2026
 
@@ -884,14 +1102,14 @@ Validação
 
 906 - 11/06/2026
 
-1.05
+1.0.5
 
 20/02/2026
 
 -   Inclusão das regras de validação de Estados de Pagamento
     
 
-1.04
+1.0.4
 
 09/02/2026
 
@@ -900,7 +1118,7 @@ Validação
 -   Ajustes diversos nas validações
     
 
-1.03
+1.0.3
 
 15/10/2025
 
@@ -909,21 +1127,21 @@ Validação
 -   Inclusão da validação do campo nfcPayment para Jornada Sem Redirecionamento, de acordo com implementação realizada na release 2025B
     
 
-1.02
+1.0.2
 
 09/10/2025
 
 -   Ajuste das regras de validação para refletir alterações feitas nas obrigatoriedades de campos da PCM
     
 
-1.01
+1.0.1
 
 15/09/2025
 
 -   Retirada da regra de validação do additionalInfo authenticatorAttachment devido ao campo não ser obrigatório
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -937,7 +1155,16 @@ Validação
 Regras de  
 Descarte
 
-1.02
+1.0.3
+
+17/11/2026
+
+-   Remoção da seção da API de Estados de Pagamento, que passou a ter página própria (Regras de Descarte - EP)
+    
+
+2026D
+
+1.0.2
 
 11/06/2026
 
@@ -948,14 +1175,14 @@ Descarte
 
 906 - 11/06/2026
 
-1.01
+1.0.1
 
 20/02/2026
 
 -   Inclusão das regras de descarte de Estados de Pagamento
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -968,7 +1195,7 @@ Descarte
 
 Jornada Otimizada
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -981,7 +1208,7 @@ Jornada Otimizada
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 18/11/2025
 
@@ -993,14 +1220,14 @@ Jornada Otimizada
 Funcionalidade  
 e Campos
 
-1.01
+1.0.1
 
 13/10/2025
 
 -   Alteração do status ACCEPTED\_SETTLEMENT\_IN\_PROCESS para ACCEPTED\_SETTLEMENT\_IN\_PROGRESS
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1015,7 +1242,16 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.08
+1.0.9
+
+17/11/2026
+
+-   Inclusão da regra de preenchimento do campo processTimespan = _"_**_Client:_** _as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;_ **_Server:_** _A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
+    
+
+2026D
+
+1.0.8
 
 25/08/2026
 
@@ -1026,7 +1262,9 @@ Opcionais
 
 2026C
 
-1.07
+940 - 26/08/2026
+
+1.0.7
 
 11/06/2026
 
@@ -1041,28 +1279,28 @@ Opcionais
 
 906 - 11/06/2026
 
-1.06
+1.0.6
 
 16/03/2026
 
 -   Inclusão do endpoint /open-banking/credit-portability/v1/credit-operations/{contractId}/portability-eligibility
     
 
-1.05
+1.0.5
 
 02/01/2026
 
 -   Ajuste na visualização dos campos, separando os campos de acordo com a obrigatoriedade de envio no POST e recuperação através de GET na PCM, com o intuito de diferenciar os métodos e endopints exigidos pelas APIs de produtos contra a forma de envio e obtenção dos campos na PCM.
     
 
-1.04
+1.0.4
 
 10/12/2025
 
 -   Ajuste no padrão do campo consentId
     
 
-1.03
+1.0.3
 
 10/11/2025
 
@@ -1079,21 +1317,21 @@ Opcionais
 
 815 - 18/11/2025
 
-1.02
+1.0.2
 
 13/10/2025
 
 -   Alteração do domínio do campo creditPortabilityStatus - de ACCEPTED\_SETTLEMENT\_IN\_PROCESS para ACCEPTED\_SETTLEMENT\_IN\_PROGRESS
     
 
-1.01
+1.0.1
 
 26/09/2025
 
 -   Exclusão do campo Id do Reporte da API Client
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1107,7 +1345,7 @@ Opcionais
 Regras de  
 Validação
 
-1.04
+1.0.4
 
 25/08/2026
 
@@ -1116,7 +1354,9 @@ Validação
 
 2026C
 
-1.03
+940 - 26/08/2026
+
+1.0.3
 
 11/06/2026
 
@@ -1127,14 +1367,14 @@ Validação
 
 906 - 11/06/2026
 
-1.02
+1.0.2
 
 16/03/2026
 
 -   Inclusão do endpoint /open-banking/credit-portability/v1/credit-operations/{contractId}/portability-eligibility
     
 
-1.01
+1.0.1
 
 09/02/2026
 
@@ -1145,7 +1385,7 @@ Validação
 -   Ajustes diversos nas validações
     
 
-1.00
+1.0.0
 
 03/12/2025
 
@@ -1159,7 +1399,16 @@ Validação
 Regras de  
 Descarte
 
-1.,02
+1.0.3
+
+17/11/2026
+
+-   Padronização do formato das regras de descarte: grupos “Informação não enviada” e “Conteúdo inválido”
+    
+
+2026D
+
+1.0.2
 
 11/06/2026
 
@@ -1177,7 +1426,7 @@ Descarte
 -   Inclusão das regras de descarte da API de Estados de Pagamento
     
 
-1.00
+1.0.0
 
 10/11/2025
 
@@ -1194,7 +1443,7 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -1205,7 +1454,7 @@ Opcionais
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1219,7 +1468,16 @@ Opcionais
 Regras de  
 Validação
 
-1.01
+1.0.2
+
+03/11/2026
+
+-   Inclusão da regra de validação dos campos uriAuthorisationEndpoint e uri\_callback, que não estavam sendo validadas
+    
+
+2026D
+
+1.0.1
 
 11/06/2026
 
@@ -1230,7 +1488,7 @@ Validação
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1244,7 +1502,7 @@ Validação
 Regras de  
 Descarte
 
-1.01
+1.0.1
 
 11/06/2026
 
@@ -1255,7 +1513,7 @@ Descarte
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1302,7 +1560,16 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.01
+1.0.2
+
+17/11/2026
+
+-   Inclusão da regra de preenchimento do campo processTimespan = _"_**_Client:_** _as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;_ **_Server:_** _A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
+    
+
+2026D
+
+1.0.1
 
 25/08/2026
 
@@ -1311,7 +1578,9 @@ Opcionais
 
 2026C
 
-1.00
+940 - 26/08/2026
+
+1.0.0
 
 11/06/2025
 
@@ -1326,7 +1595,7 @@ Regras de
 Obrigatoriedade  
 de additionalInfo
 
-1.03
+1.0.3
 
 25/08/2026
 
@@ -1335,16 +1604,16 @@ de additionalInfo
 
 2026C
 
-1.02
+1.0.2
 
 11/06/2025
 
 -   consentId: complemento da regra de preenchimento - _Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”. \*Ao reportar o uso de um endpoint /token, o identificador único de consentimento só será reportado nos casos em que "grant\_type" é do tipo "authorization\_code" ou do tipo "refresh\_token"_
     
 -   grantType: complemento da regra de preenchimento - _Deve ser preenchido com a mesma string enviada no campo ".grant\_type "​_  
-    _**AUTHORIZATION\_CODE:** Utilizado na autorização de acesso a um recurso por meio de login de usuário_  
-    _**REFRESH\_TOKEN:** Utilizado para obter um novo token de acesso quando o token anterior expira_  
-    _**CLIENT\_CREDENTIALS:** Utilizado na autorização de acesso entre aplicações onde não há a figura do usuário_
+    **_AUTHORIZATION\_CODE:_** _Utilizado na autorização de acesso a um recurso por meio de login de usuário_  
+    **_REFRESH\_TOKEN:_** _Utilizado para obter um novo token de acesso quando o token anterior expira_  
+    **_CLIENT\_CREDENTIALS:_** _Utilizado na autorização de acesso entre aplicações onde não há a figura do usuário_
     
 -   webhookEnable: correção na regra de preenchimento; não deve ser enviado um valor booleano TRUE ou FALSE, mas sim uma string contendo ou TRUE ou FALSE.
     
@@ -1353,14 +1622,14 @@ de additionalInfo
 
 906 - 11/06/2026
 
-1.01
+1.0.1
 
 10/12/2025
 
 -   Ajuste no padrão do campo consentId
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1374,7 +1643,7 @@ de additionalInfo
 Regras de  
 Validação
 
-1.03
+1.0.3
 
 25/08/2026
 
@@ -1383,7 +1652,7 @@ Validação
 
 2026C
 
-1.02
+1.0.2
 
 11/06/2025
 
@@ -1394,14 +1663,14 @@ Validação
 
 906 - 11/06/2026
 
-1.01
+1.0.1
 
 05/03/2026
 
 -   Ajuste na regra de validação do campo grantType
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1415,7 +1684,7 @@ Validação
 Regras de  
 Descarte
 
-1.01
+1.0.1
 
 11/06/2025
 
@@ -1426,7 +1695,7 @@ Descarte
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1443,7 +1712,7 @@ Estoque de
 Consentimentos  
 Ativos
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1458,7 +1727,7 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.02
+1.0.2
 
 25/08/2026
 
@@ -1467,7 +1736,9 @@ Opcionais
 
 2026C
 
-1.01
+940 - 26/08/2026
+
+1.0.1
 
 11/06/2025
 
@@ -1478,7 +1749,7 @@ Opcionais
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1492,7 +1763,7 @@ Opcionais
 Regras de  
 Validação
 
-1.01
+1.0.1
 
 09/02/2026
 
@@ -1501,7 +1772,7 @@ Validação
 -   Inclusão da regra de validação dos campos clientOrgId e serverOrgId
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1518,7 +1789,7 @@ Campos
 Obrigatórios e  
 Opcionais
 
-1.04
+1.0.4
 
 25/08/2026
 
@@ -1527,7 +1798,7 @@ Opcionais
 
 2026C
 
-1.03
+1.0.3
 
 11/06/2026
 
@@ -1542,14 +1813,14 @@ Opcionais
 
 906 - 11/06/2026
 
-1.02
+1.0.2
 
 10/12/2025
 
 -   Ajuste no padrão do campo paymentId
     
 
-1.01
+1.0.1
 
 03/10/2025
 
@@ -1558,7 +1829,7 @@ Opcionais
 -   Inclusão do domínio “SCHEDULED” em paymentType
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1572,7 +1843,7 @@ Opcionais
 Regras de  
 Validação
 
-1.01
+1.0.1
 
 25/08/2026
 
@@ -1581,7 +1852,9 @@ Validação
 
 2026C
 
-1.00
+940 - 26/08/2026
+
+1.0.0
 
 20/02/2026
 
@@ -1594,7 +1867,7 @@ Comportamento
 Estados de  
 Pagamento
 
-1.02
+1.0.2
 
 25/08/2026
 
@@ -1603,7 +1876,9 @@ Pagamento
 
 2026C
 
-1.01
+940 - 26/08/2026
+
+1.0.1
 
 11/06/2026
 
@@ -1614,12 +1889,91 @@ Pagamento
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 20/04/2026
 
 -   Versão inicial
     
+
+Regras de  
+Descarte
+
+1.0.0
+
+17/11/2026
+
+-   Versão inicial
+    
+
+2026D
+
+**CIBA**
+
+Campos  
+Obrigatórios e  
+Opcionais
+
+1.0.1
+
+08/12/2026
+
+-   Coluna Versões - v2 em todos os campos (antes v1), em linha com os endpoints /report-api/v2/ciba/...
+    
+-   Inclusão do endpoint /report-api/vx/ciba/server/bc-authorize nos campos authReqId, consentId, error, httpMethod, os, osVersion, platform, serverOrgId, statusCode e timestamp
+    
+-   Campos httpMethod e statusCode - endpoints client/bc-authorize, server/bc-authorize, client/cb e server/cb (retirados server/notification e server/approval)
+    
+-   Campos clientOrgId e serverOrgId - regra de obrigatoriedade: _Quando a instituição mãe reportar em nome de uma instituição filha, deve ser preenchido com o organisationId da instituição filha._
+    
+
+2026D
+
+1.0.0
+
+17/11/2026
+
+-   Versão inicial
+    
+
+2026D
+
+Regras de  
+Validação
+
+1.0.1
+
+08/12/2026
+
+-   Guia de leitura - exemplos de endpoint em v2 (/report-api/v2/ciba/client/bc-authorize e /report-api/v2/ciba/server/cb)
+    
+-   Inclusão de %/server/bc-authorize na condição de endpoint dos campos authReqId, consentId, error, httpMethod, os, osVersion, platform, serverOrgId, statusCode e timestamp
+    
+-   Campos httpMethod e statusCode - validação restrita a %/client/bc-authorize, %/server/bc-authorize, %/client/cb e %/server/cb (retirados %/server/notification e %/server/approval)
+    
+
+2026D
+
+1.0.0
+
+17/11/2026
+
+-   Versão inicial
+    
+
+2026D
+
+Regras de  
+Descarte
+
+1.0.0
+
+17/11/2026
+
+-   Versão inicial
+    
+
+2026D
 
 # **Integração Técnica**
 
@@ -1741,7 +2095,18 @@ v.1
 
 SLA de Envio 95%
 
-1.02
+1.0.4
+
+08/12/2026
+
+-   Campos do arquivo de evidências de Dados Cadastrais, Transacionais e Pagamentos - org\_faltante, nome\_faltante, parent\_orgid, data\_referencia, endpoint, httpmethod, clientorgid, serverorgid, perc\_sla e evidencias\_de\_xfapi (retirados timestamp\_gmt\_date, fapiinteractionid, organisationid, role, status e timestamp)
+    
+-   Inclusão dos arquivos de evidências de Estoque de Consentimentos: \[estoque-de-consentimentos\]-sla-envio (id\_org, organisationname, parent\_orgid, dt\_consent e data\_recebido) e \[estoque-de-consentimentos\]-nunca-reportam (orgid e name)
+    
+
+2026D
+
+1.0.2
 
 10/11/2025
 
@@ -1752,14 +2117,14 @@ SLA de Envio 95%
 
 815 - 18/11/2025
 
-1.01
+1.0.1
 
 10/10/2025
 
 -   Início do envio dos tickets de SLA de Envio de Dados Cadastrais e Transacionais (Fases 2 e 4b)
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1772,7 +2137,24 @@ SLA de Envio 95%
 
 SLA de envio 99%
 
-1.01
+1.0.2
+
+08/12/2026
+
+-   Critério de enviados: reportes PAIRED e reportes PAIRED\_INCONSISTENT de interações com role CLIENT, statusCode = 408 e processTimeSpan igual ou superior a 15.000 ms; nessas interações, tanto o reporte do role CLIENT quanto o do role SERVER são considerados enviados (antes: processTimeSpan inferior a 15.000 ms)
+    
+-   Critério de não pareados: reportes UNPAIRED e reportes PAIRED\_INCONSISTENT enviados contra a organização que não se enquadram no critério acima
+    
+-   Exemplo prático ajustado aos critérios
+    
+-   Campos do arquivo consolidado - inclusão de parent\_orgid; percentual\_sla\_endpoint\_metodo e perc\_unpaired\_inconsistent (antes perc\_sla\_metodo\_endpoint e perc\_unpaired\_inconistent); total\_paired passa a incluir os PAIRED\_INCONSISTENT que atendem ao critério de enviados; total\_paired\_inconsistent passa a considerar somente os que não atendem
+    
+-   Inclusão da descrição dos campos do arquivo de detalhamento
+    
+
+2026D
+
+1.0.1
 
 11/06/2026
 
@@ -1783,17 +2165,39 @@ SLA de envio 99%
 
 906 - 11/06/2026
 
-1.00
+1.0.0
 
 25/03/2026
 
 -   Versão inicial
     
 
+SLA de Envio - Estados de Pagamento
+
+1.0.1
+
+08/12/2026
+
+-   Arquivo de evidências - nome do arquivo \[paymentstatus\]-sla; campos orgid, organisationname, parent\_orgid e evidencias\_reports (até 5 reportId); antes oragnisation\_id, name e evidencias\_reports
+    
+
+2026D
+
 Qualidade de  
 Dados
 
-1.00
+1.0.1
+
+08/12/2026
+
+-   Escopo - inclusão de Portabilidade de Crédito e Estados de Pagamento
+    
+-   Campos do arquivo de evidências reestruturados por arquivo: clients, payments, security, credit-portability e hybridflow (orgid, organisationname, parent\_orgid, ts\_to\_date\_gmt, role, endpoint, httpmethod, statuscode, api\_family, api\_version, clientorgid, serverorgid, message e fapi\_ids); Estados de Pagamento (organisationid, organisationname, parent\_orgid, data\_ref, críticas por campo, evidencias\_consentid\_qtd\_paymentid e evidencias\_reports); Estoque de Consentimentos (id\_org, organisationname, mensagem, data\_referencia, nm\_role, org\_invalida, qtd\_unico e total\_ativo)
+    
+
+2026D
+
+1.0.0
 
 22/08/2025
 
@@ -1807,14 +2211,25 @@ Dados
 Reportes  
 Descartados
 
-1.01
+1.0.2
+
+08/12/2026
+
+-   Escopo - inclusão de Portabilidade de Crédito, Estados de Pagamento e Endpoints Inválidos (Unlisted)
+    
+-   Campos do arquivo de evidências - inclusão de parent\_orgid, status, os e osversion (Hybridflow); error1 a error6 (antes mensagem\_erro\_1 a mensagem\_erro\_4 e campo\_erro\_1 a campo\_erro\_4); evidencias\_de\_fapi\_discarded e evidencias\_de\_reportid\_discarded (antes evidencias\_de\_xfapi); indicação dos campos não gerados em cada domínio
+    
+
+2026D
+
+1.0.1
 
 03/11/2025
 
 -   Início do envio dos tickets de Reportes Descartados de Segurança
     
 
-1.00
+1.0.0
 
 22/08/2025
 
@@ -1828,7 +2243,18 @@ Descartados
 Reportes  
 Não Pareados
 
-1.00
+1.0.1
+
+08/12/2026
+
+-   Escopo - inclusão de Portabilidade de Crédito
+    
+-   Campos do arquivo de evidências - inclusão de parent\_orgid; statuscode retirado da identificação do reporte
+    
+
+2026D
+
+1.0.0
 
 22/08/2025
 
@@ -1841,6 +2267,15 @@ Não Pareados
 
 **FAQ**
 
+v.6
+
+17/11/2026
+
+-   Inclusão de nova seção **Como deve ser feito o envio do additionalInfo companyProfileInfo?**
+    
+
+2026D
+
 v.5
 
 25/08/2026
@@ -1849,6 +2284,8 @@ v.5
     
 
 2026C
+
+940 - 26/08/2026
 
 v.4
 
@@ -1898,7 +2335,7 @@ v.1
 
 Release Notes
 
-1.00
+1.0.0
 
 15/09/2025
 
@@ -1907,7 +2344,7 @@ Release Notes
 
 Release Candidate
 
-1.00
+1.0.0
 
 09/10/2025
 
@@ -1916,7 +2353,16 @@ Release Candidate
 
 Calendário de releases
 
-1.00
+1.0.1
+
+30/11/2026
+
+-   Retirada da seção de 2027
+    
+
+2026D
+
+1.0.0
 
 09/10/2025
 
@@ -1925,12 +2371,12 @@ Calendário de releases
 
 Changelog completo
 
-1.01
+1.0.1
 
 -   Reestruturação do changelog de acordo com a nova árvore de documentação da PCM
     
 
-1.00
+1.0.0
 
 -   Versão inicial
     

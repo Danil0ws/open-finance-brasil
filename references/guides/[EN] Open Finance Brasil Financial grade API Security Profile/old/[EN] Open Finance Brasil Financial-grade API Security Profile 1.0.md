@@ -336,7 +336,7 @@ In addition, the confidential client
 
 ## 6\. Security considerations
 
-Participants shall support all security considerations specified in clause 8 [Financial-grade API Security Profile 1.0 - Part 1: Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) and the [Brazilian Central Bank Open Banking Security Manual](data/references/Instrução_Normativa_BCB_134.md). The Brazilian ICP issues RSA x509 certificates only therefor section removes for simplicity support for EC algorithms and requires that only IANA recommended encryption algorithms be used.
+Participants shall support all security considerations specified in clause 8 [Financial-grade API Security Profile 1.0 - Part 1: Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) and the [Brazilian Central Bank Open Banking Security Manual](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=134). The Brazilian ICP issues RSA x509 certificates only therefor section removes for simplicity support for EC algorithms and requires that only IANA recommended encryption algorithms be used.
 
 ### 6.1. Message Content Signing Considerations (JWS)
 

@@ -26,9 +26,9 @@ A estrutura base do endpoint disponibilizado nesta API é visualizada na Figura 
 
 ## **Dicionário de dados**
 
-[Fazer download do dicionário de dados de previdência de coberturas de risco](data/references/openapi/dictionary-getPensionRiskCoverages_v2.md)
+[Fazer download do dicionário de dados de previdência de coberturas de risco](https://openbanking-brasil.github.io/openapi/dictionary/getPensionRiskCoverages_v2.csv)
 
-[Fazer download do dicionário de dados de previdência de coberturas de sobrevivência](data/references/openapi/dictionary-getPensionSurvivalCoverages_v2.md)
+[Fazer download do dicionário de dados de previdência de coberturas de sobrevivência](https://openbanking-brasil.github.io/openapi/dictionary/getPensionSurvivalCoverages_v2.csv)
 
 ## **Tabela de correspondência das APIs de previdência do Open Finance e Open Insurance**
 

@@ -141,6 +141,28 @@ Obrigatório
 
 12345678901
 
+panel\_c1wide760
+
+**Sobre o campo accountType**: Indica o tipo de conta bancária utilizada pelo credor (recebedor). Este campo é obrigatório e deve ser consistente com os demais dados da conta (ISPB, agência, número).
+
+**Valores Permitidos:**
+
+**Valor**
+
+**Descrição**
+
+CACC
+
+Conta Corrente
+
+SVGS
+
+Conta Poupança
+
+TRAN
+
+Conta de Pagamento Pré-Paga
+
 **Modelo de Configuração FVP**
 
 ![att\_0\_for\_2065039902.png](images/att_0_for_2065039902.png)

@@ -1,6 +1,6 @@
 # Operações de Crédito - Regras de Obrigatoriedade (additionalInfo)
 
-v 1.06
+v 1.0.6
 
 **Guia de leitura**
 
@@ -49,7 +49,7 @@ Adiantamento a Depositantes
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -79,7 +79,7 @@ Direitos Creditórios Descontados
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -109,7 +109,7 @@ Empréstimos
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 
@@ -139,7 +139,7 @@ Financiamentos
 
 O consentId é o identificador único do consentimento e deverá ser um URN - Uniform Resource Name.
 
-Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API "POST /consent”
+Deve ser preenchido com a mesma string obtida no campo .data.consentId retornado após a chamada inicial na API “POST /consents”
 
 string
 

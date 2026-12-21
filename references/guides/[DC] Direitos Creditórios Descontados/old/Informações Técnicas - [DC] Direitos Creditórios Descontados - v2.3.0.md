@@ -2,7 +2,7 @@
 
 ## **Informação Técnica**
 
-[Abrir informação técnica](data/references/openapi/invoice-financings-2.3.0.md)
+[Abrir informação técnica](https://openbanking-brasil.github.io/openapi/swagger-apis/invoice-financings/?urls.primaryName=2.3.0)
 
 ## **Especificação em OAS 3.0**
 

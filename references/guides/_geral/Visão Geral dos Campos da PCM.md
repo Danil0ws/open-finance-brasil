@@ -1,6 +1,6 @@
 # Visão Geral dos Campos da PCM
 
-v 1.00
+v 1.1.0
 
 ![image-20260610-170650.png](images/image-20260610-170650.png)
 
@@ -21,6 +21,8 @@ v 1.00
 **SG**
 
 **CO**
+
+**CIBA**
 
 additionalInfo
 
@@ -45,6 +47,12 @@ authorisationFlow
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 authorisationFlowIntent
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
+authReqId
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -74,9 +82,9 @@ clientOrgId
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
-clientSSId
-
 ![image-20260610-144247.png](images/image-20260610-144247.png)
+
+clientSSId
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -104,7 +112,15 @@ consentId
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 consentsStockList
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
+consentWasApproved
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -122,7 +138,11 @@ correlationId
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 createdAt
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -176,7 +196,11 @@ enrollmentId
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 error
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -189,6 +213,10 @@ errorCodes
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 eventDateTime
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
+expirationDateTime
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -211,6 +239,8 @@ hasMinimumAmount
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 httpMethod
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -248,7 +278,15 @@ localInstrument
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+loginHint
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 nfcPayment
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
+notificationTimeStamp
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -264,7 +302,11 @@ os
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 osVersion
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -300,8 +342,6 @@ paymentStatus
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
-![image-20260610-144247.png](images/image-20260610-144247.png)
-
 paymentType
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
@@ -315,6 +355,8 @@ personType
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 platform
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -358,9 +400,9 @@ rejectedBy
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
-rejectedFrom
-
 ![image-20260610-144247.png](images/image-20260610-144247.png)
+
+rejectedFrom
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -372,11 +414,15 @@ rejectionReasonCode
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 rejectionReasonDetail
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 reportId
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -403,8 +449,6 @@ revocationReasonDetail
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 role
-
-![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -452,6 +496,8 @@ status (Campo obrigatório/opcional)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
+![image-20260610-144247.png](images/image-20260610-144247.png)
+
 status (Additional Info)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
@@ -459,6 +505,8 @@ status (Additional Info)
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 statusCode
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -481,6 +529,8 @@ statusUpdateDateTime
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
 timestamp
+
+![image-20260610-144247.png](images/image-20260610-144247.png)
 
 ![image-20260610-144247.png](images/image-20260610-144247.png)
 
@@ -586,6 +636,14 @@ Iniciação de Pagamentos - Regras de Obrigatoriedade (additionalInfo)
 
 Pagamentos Automáticos - Regras de Obrigatoriedade (additionalInfo)
 
+Consentimento - Regras de Obrigatoriedade (additionalInfo)
+
+authReqId
+
+Campo obrigatório/opcional - POST
+
+Campos Obrigatórios e Opcionais - CIBA
+
 cancellationReason
 
 Additional Info
@@ -610,17 +668,19 @@ Campo obrigatório/opcional - POST
 
 Campos Obrigatórios e Opcionais - DC
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - HF
 
 Campos Obrigatórios e Opcionais - SG
 
-clientSSID
+Campos Obrigatórios e Opcionais - CIBA
+
+clientSSId
 
 Campo obrigatório/opcional - POST
 
@@ -628,7 +688,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 
@@ -664,23 +724,35 @@ Operações de Crédito - Regras de Obrigatoriedade (additionalInfo)
 
 Recursos - Regras de Obrigatoriedade (additionalInfo)
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 Iniciação de Pagamentos - Regras de Obrigatoriedade (additionalInfo)
 
 Iniciação de Pagamentos Sem Redirecionamento - Regras de Obrigatoriedade (additionalInfo)
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - HF
 
 Regras de Obrigatoriedade (additionalInfo) - SG
+
+consentId
+
+Campo obrigatório/opcional - POST
+
+Campos Obrigatórios e Opcionais - CIBA
 
 consentsStockList
 
 Campo obrigatório/opcional - POST
 
 Campos Obrigatórios e Opcionais - CO
+
+consentWasApproved
+
+Campo obrigatório/opcional - POST
+
+Campos Obrigatórios e Opcionais - CIBA
 
 correlationId
 
@@ -692,11 +764,13 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - HF
 
 Campos Obrigatórios e Opcionais - SG
+
+Campos Obrigatórios e Opcionais - CIBA
 
 createdAt
 
@@ -704,11 +778,11 @@ Campo obrigatório/opcional - GET
 
 Campos Obrigatórios e Opcionais - DC
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 
@@ -716,13 +790,13 @@ creationDateTime
 
 Campo obrigatório/opcional - POST
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 creditPortabilityStatus
 
 Campo obrigatório/opcional - POST
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 date
 
@@ -752,7 +826,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 
@@ -764,7 +838,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 
@@ -782,11 +856,13 @@ Campo obrigatório/opcional - POST
 
 Campos Obrigatórios e Opcionais - HF
 
+Campos Obrigatórios e Opcionais - CIBA
+
 errorCode
 
 Campo obrigatório/opcional - POST
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 errorCodes
 
@@ -802,7 +878,13 @@ eventDateTime
 
 Campo obrigatório/opcional - POST
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
+
+expirationDateTime
+
+Additional Info
+
+Consentimento - Regras de Obrigatoriedade (additionalInfo)
 
 fapiInteractionId
 
@@ -812,7 +894,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 
@@ -838,9 +920,11 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
+
+Campos Obrigatórios e Opcionais - CIBA
 
 interval
 
@@ -886,11 +970,23 @@ Iniciação de Pagamentos - Regras de Obrigatoriedade (additionalInfo)
 
 Pagamentos Automáticos - Regras de Obrigatoriedade (additionalInfo)
 
+loginHint
+
+Campo obrigatório/opcional - POST
+
+Campos Obrigatórios e Opcionais - CIBA
+
 nfcPayment
 
 Additional Info
 
 Iniciação de Pagamentos Sem Redirecionamento - Regras de Obrigatoriedade (additionalInfo)
+
+notificationTimeStamp
+
+Campo obrigatório/opcional - POST
+
+Campos Obrigatórios e Opcionais - CIBA
 
 orgId
 
@@ -910,11 +1006,15 @@ Campo obrigatório/opcional - POST
 
 Campos Obrigatórios e Opcionais - HF
 
+Campos Obrigatórios e Opcionais - CIBA
+
 osVersion
 
 Campo obrigatório/opcional - POST
 
 Campos Obrigatórios e Opcionais - HF
+
+Campos Obrigatórios e Opcionais - CIBA
 
 pairedReportId
 
@@ -924,7 +1024,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 paymentDate
 
@@ -936,7 +1036,7 @@ paymentId
 
 Campo obrigatório/opcional - POST
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 paymentList
 
@@ -962,13 +1062,13 @@ paymentStatus
 
 Campo obrigatório/opcional - POST
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 paymentType
 
 Campo obrigatório/opcional - POST
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 Iniciação de Pagamentos - Regras de Obrigatoriedade (additionalInfo)
 
@@ -994,11 +1094,13 @@ Iniciação de Pagamentos Sem Redirecionamento - Regras de Obrigatoriedade (addi
 
 Campos Obrigatórios e Opcionais - HF
 
+Campos Obrigatórios e Opcionais - CIBA
+
 portabilityId
 
 Campo obrigatório/opcional - POST
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 processTimespan
 
@@ -1010,7 +1112,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 
@@ -1046,7 +1148,9 @@ Additional Info
 
 Pagamentos Automáticos - Regras de Obrigatoriedade (additionalInfo)
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
+
+Consentimento - Regras de Obrigatoriedade (additionalInfo)
 
 rejectedFrom
 
@@ -1054,17 +1158,11 @@ Additional Info
 
 Pagamentos Automáticos - Regras de Obrigatoriedade (additionalInfo)
 
-rejectedFrom
-
-Campo obrigatório/opcional - POST
-
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
-
 rejectionReason
 
 Campo obrigatório/opcional - POST
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 rejectionReasonCode
 
@@ -1075,6 +1173,8 @@ Iniciação de Pagamentos - Regras de Obrigatoriedade (additionalInfo)
 Iniciação de Pagamentos Sem Redirecionamento - Regras de Obrigatoriedade (additionalInfo)
 
 Pagamentos Automáticos - Regras de Obrigatoriedade (additionalInfo)
+
+Consentimento - Regras de Obrigatoriedade (additionalInfo)
 
 rejectionReasonDetail
 
@@ -1092,17 +1192,19 @@ Campos Obrigatórios e Opcionais - DA
 
 Campos Obrigatórios e Opcionais - DC
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - HF
 
 Campos Obrigatórios e Opcionais - SG
 
 Campos Obrigatórios e Opcionais - CO
+
+Campos Obrigatórios e Opcionais - CIBA
 
 revocationReasonCode
 
@@ -1154,6 +1256,8 @@ Campos Obrigatórios e Opcionais - HF
 
 Campos Obrigatórios e Opcionais - SG
 
+Campos Obrigatórios e Opcionais - CIBA
+
 status
 
 Campo obrigatório/opcional - response
@@ -1162,17 +1266,19 @@ Campos Obrigatórios e Opcionais - DA
 
 Campos Obrigatórios e Opcionais - DC
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - HF
 
 Campos Obrigatórios e Opcionais - SG
 
 Campos Obrigatórios e Opcionais - CO
+
+Campos Obrigatórios e Opcionais - CIBA
 
 status
 
@@ -1198,11 +1304,13 @@ Campos Obrigatórios e Opcionais - SV
 
 Campos Obrigatórios e Opcionais - SG
 
+Campos Obrigatórios e Opcionais - CIBA
+
 statusReasonCode
 
 Campo obrigatório/opcional - POST
 
-Campos Obrigatórios e Opcionais - Estados de Pagamento - SV
+Campos Obrigatórios e Opcionais - EP
 
 statusSummary
 
@@ -1214,7 +1322,7 @@ statusUpdateDateTime
 
 Campo obrigatório/opcional - POST
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 timestamp
 
@@ -1226,11 +1334,13 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - HF
 
 Campos Obrigatórios e Opcionais - SG
+
+Campos Obrigatórios e Opcionais - CIBA
 
 tokenId
 
@@ -1286,7 +1396,7 @@ Campos Obrigatórios e Opcionais - DC
 
 Campos Obrigatórios e Opcionais - SV
 
-Crédito Pessoal Clean (CPC) - Campos Obrigatórios e Opcionais - PC
+Campos Obrigatórios e Opcionais - PC
 
 Campos Obrigatórios e Opcionais - SG
 

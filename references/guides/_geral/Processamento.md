@@ -14,6 +14,8 @@ Para maiores informações sobre cada status, consulte o tópico Ciclo de vida d
 
 ![Diagrama de atividades do processo de conciliação](images/Open%20Banking%20-%20PCM%20-%20Activity%20conciliac%CC%A7a%CC%83o.jpg)
 
+panel\_c1
+
 **Importante**
 
 Os participantes devem sempre que possível enviar os reportes dos dois lados, seja como server ou como client, mesmo que a chamada não tenha sido bem sucedida, uma vez que elas serão usadas para fins de controle estatístico e de monitoramento do ecossistema (objetivo principal da plataforma), incluindo casos de erros http séries 5xx, 4xx, etc.
