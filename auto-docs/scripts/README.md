@@ -1,165 +1,160 @@
-# Scripts de Automação - Auto-Docs
+# Scripts de Automação — Auto-Docs
 
-Esta pasta contém scripts para executar cada módulo do projeto de forma individual ou sequencial.
+Esta pasta contém os scripts shell e Node.js que executam cada módulo de `auto-docs/` de forma individual ou sequencial.
+
+Para visão geral da arquitetura, variáveis de ambiente e integração com GitHub Actions, veja também [../README.md](../README.md).
+
+---
 
 ## Estrutura dos Scripts
 
-### Scripts de Coleta de Dados
+### Fase 1 — Coleta de Dados
 
 | Script | Módulo | Descrição |
-|--------|--------|-----------|
-| `run-add.sh` | ADD | Baixa páginas do Confluence do Open Finance Brasil |
-| `run-add-python.sh` | ADD | Scripts Python auxiliares (conversão de imagens/PDF) |
+|---|---|---|
+| `run-add.sh` | ADD | Baixa páginas públicas do Confluence (espaço `OF`) e converte para Markdown |
+| `run-add-python.sh` | ADD | Scripts Python auxiliares (conversão de imagens/PDF para Markdown) |
 | `run-bcb.sh` | BCB | Coleta normativos, feed RSS e informes do Open Finance |
-| `run-bcb-python.sh` | BCB | Scripts Python para conversão para Markdown |
-| `run-certification.sh` | Certification | Coleta work items e wikis do GitLab |
-| `run-swagger.sh` | Swagger | Clona repositório e gera documentação OpenAPI |
+| `run-bcb-python.sh` | BCB | Converte arquivos coletados em `bcb/files/` para Markdown em `bcb/markdown/` |
+| `run-certification.sh` | Certification | Coleta `work-items` (padrão) ou `wikis` da API REST do GitLab (requer `GITLAB_TOKEN`) |
+| `run-swagger.sh` | Swagger | Executa `swagger/index.js` dentro de `swagger/`, clona/atualiza `all-services-repo` e gera Markdown + `llms.txt` |
+| `run-participants.sh` | Participants | Coleta diretório de participantes e `/.well-known/openid-configuration` de cada servidor de autorização |
 
-### Scripts de Processamento de Dados
-
-| Script | Descrição |
-|--------|-----------|
-| `run-generate-index.sh` | Gera índice do acervo references/ |
-| `run-map-external-links.sh` | Mapeia links externos nos arquivos markdown |
-| `run-remap-links.sh` | Remapeia links externos para caminhos locais |
-| `run-update-links.sh` | Atualiza links usando mapeamento JSON |
-
-### Script Principal
+### Fase 2 — Consolidação
 
 | Script | Descrição |
-|--------|-----------|
-| `run-all.sh` | Executa **todos** os módulos em sequência |
+|---|---|
+| `run.js` | Copia saídas dos módulos (incluindo `yt/subtitles/`) para `data/references/`, filtrando extensões não-Markdown e sanitizando nomes para compatibilidade com OneDrive/Windows |
 
-## Uso Individual
+### Fase 3 — Processamento e Distribuição
 
-Executar um módulo específico:
+| Script | Node script | Descrição |
+|---|---|---|
+| `run-generate-index.sh` | `generate-index.js` | Gera `data/references/INDEX.md` |
+| `run-map-external-links.sh` | `map-external-links.js` | Mapeia links externos e internos em JSON, MD e CSV |
+| `run-remap-links.sh` | `remap-links.js` | Remapeia URLs externas para caminhos locais |
+| `run-update-links.sh` | `update-links-from-mapping.js` | Atualiza links nos arquivos Markdown com base no mapeamento |
+| `run-copy_skills.sh` | `copy_skills.js` | Copia `data/` para pastas locais do macOS/OneDrive (**ignorado automaticamente** quando `CI=true` ou `GITHUB_ACTIONS=true`) |
 
-```bash
-# Módulos de coleta
-./scripts/run-add.sh          # Confluence → Markdown
-./scripts/run-bcb.sh          # BCB → Normativos + Feed
-./scripts/run-certification.sh work-items   # GitLab work items
-./scripts/run-certification.sh wikis        # GitLab wikis
-./scripts/run-swagger.sh      # OpenAPI → Markdown
+### Orquestrador Principal
 
-# Módulos de processamento
-./scripts/run-generate-index.sh   # Gerar índice
-./scripts/run-map-external-links.sh  # Mapear links
-./scripts/run-remap-links.sh      # Remapear links
-./scripts/run-update-links.sh     # Atualizar links
-```
+| Script | Descrição |
+|---|---|
+| `run-all.sh` | Executa as Fases 1 → 4 em sequência (coleta, consolidação, processamento e geração de `data-YYYY-MM-DD.zip`) |
 
-## Uso Completo
-
-Executar todos os módulos em sequência:
-
-```bash
-# Executar todos os módulos
-./scripts/run-all.sh
-```
-
-Ou via npm:
-
-```bash
-npm run all
-```
+---
 
 ## Fluxo de Execução do `run-all.sh`
 
+```text
+┌────────────────────────────────────────────────────────────────────┐
+│                          run-all.sh                                │
+├────────────────────────────────────────────────────────────────────┤
+│  FASE 1: COLETA DE DADOS (falhas individuais usam `|| true`)       │
+│  ├── 1. run-add.sh            → Confluence OF → Markdown           │
+│  ├── 2. run-bcb.sh            → BCB → Normativos + Feed + Informes │
+│  ├── 3. run-certification.sh  → GitLab → Work Items (padrão)       │
+│  ├── 4. run-swagger.sh        → OpenAPI → Markdown + llms.txt      │
+│  └── 5. run-participants.sh   → Diretório + openid-configuration   │
+├────────────────────────────────────────────────────────────────────┤
+│  FASE 2: CONSOLIDAÇÃO (falha encerra o script)                     │
+│  └── node scripts/run.js      → Copia módulos + yt/ → data/        │
+├────────────────────────────────────────────────────────────────────┤
+│  FASE 3: PROCESSAMENTO (falhas individuais usam `|| true`)         │
+│  ├── run-generate-index.sh    → Gera data/references/INDEX.md      │
+│  ├── run-map-external-links.sh → Mapeia links em JSON/MD/CSV       │
+│  ├── run-remap-links.sh       → Remapeia URLs para paths locais    │
+│  ├── run-update-links.sh      → Atualiza links nos Markdowns       │
+│  └── run-copy_skills.sh       → Copia local (pulado se CI=true)    │
+├────────────────────────────────────────────────────────────────────┤
+│  FASE 4: COMPACTAÇÃO                                               │
+│  └── zip -r -q data-YYYY-MM-DD.zip data -x "*.DS_Store"            │
+└────────────────────────────────────────────────────────────────────┘
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│                      run-all.sh                                  │
-├─────────────────────────────────────────────────────────────────┤
-│  FASE 1: COLETA DE DADOS                                        │
-│  ├── 1. add          → Confluence → Markdown                     │
-│  ├── 2. bcb          → BCB → Normativos + Feed + Informes        │
-│  ├── 3. certification → GitLab → Work Items + Wikis              │
-│  └── 4. swagger      → OpenAPI → Documentação Markdown           │
-├─────────────────────────────────────────────────────────────────┤
-│  FASE 2: CONSOLIDAÇÃO                                           │
-│  └── run.js           → Copia tudo para data/                    │
-├─────────────────────────────────────────────────────────────────┤
-│  FASE 3: PROCESSAMENTO                                          │
-│  ├── generate-index   → Gera INDEX.md do acervo                  │
-│  ├── map-external-links → Mapeia links externos                  │
-│  ├── remap-links      → Substitui URLs por caminhos locais       │
-│  └── update-links     → Atualiza links nos arquivos              │
-└─────────────────────────────────────────────────────────────────┘
-```
 
-## Pré-requisitos
+---
 
-- **Node.js** (v16+)
-- **Python 3** (para scripts auxiliares)
-- **npm** (para instalar dependências dos módulos)
+## Uso Individual
 
-### Variáveis de Ambiente
-
-| Variável | Módulo | Descrição |
-|----------|--------|-----------|
-| `GITLAB_TOKEN` | Certification | Token de acesso à API do GitLab |
-| `CONFLUENCE_USERNAME` | ADD | Usuário do Confluence (se necessário) |
-| `CONFLUENCE_API_TOKEN` | ADD | Token de API do Confluence (se necessário) |
-
-Exemplo de configuração:
+Execute a partir de `auto-docs/`:
 
 ```bash
-# Exportar token do GitLab
-export GITLAB_TOKEN=glpat-xxxxx
+# Coleta
+./scripts/run-add.sh
+./scripts/run-bcb.sh
+./scripts/run-bcb-python.sh
+./scripts/run-certification.sh work-items
+./scripts/run-certification.sh wikis
+./scripts/run-swagger.sh
+./scripts/run-participants.sh
 
-# Exportar credenciais do Confluence (se espaço privado)
-export CONFLUENCE_USERNAME=seu-email@empresa.com
-export CONFLUENCE_API_TOKEN=seu-token-do-confluence
+# Consolidação
+node scripts/run.js
+
+# Processamento
+./scripts/run-generate-index.sh
+./scripts/run-map-external-links.sh
+./scripts/run-remap-links.sh
+./scripts/run-update-links.sh
 ```
 
-## Saídas dos Módulos
-
-### Módulos de Coleta
-
-| Módulo | Diretório de Saída | Formato |
-|--------|-------------------|---------|
-| ADD | `add/openfinance_markdown/` | Markdown + imagens + PDFs |
-| BCB | `bcb/files/ e bcb/markdown/` | Markdown + HTML + JSON |
-| Certification | `certification/data-simple/` | Markdown + JSON + attachments |
-| Swagger | `swagger/docs/` | Markdown + llms.txt |
-
-### Módulos de Processamento
-
-| Módulo | Diretório de Saída | Formato |
-|--------|-------------------|---------|
-| generate-index | `data/references/INDEX.md` | Markdown |
-| map-external-links | `data/link-mapping/` | JSON + MD + CSV |
-| remap-links | `data/link-mapping/` | JSON + MD |
-| update-links | `data/link-mapping/` | JSON + MD |
-
-### Consolidação
-
-| Diretório | Descrição |
-|-----------|-----------|
-| `data/references/openapi/` | Especificações OpenAPI |
-| `data/references/guides/` | Guias do Open Finance |
-| `data/references/` | Normativos do BCB |
-| `data/certification/` | Work items e wikis |
-| `data/link-mapping/` | Relatórios de links |
-
-## Executar via npm (alternativo)
+Ou via `npm` (em `auto-docs/`):
 
 ```bash
-# Executar todos os módulos
 npm run all
-
-# Executar módulos de coleta
 npm run add
+npm run add:python
 npm run bcb
+npm run bcb:python
 npm run certification
+npm run certification:work-items
+npm run certification:wikis
 npm run swagger
-
-# Executar módulo de cópia
+npm run participants
 npm run copy
-
-# Executar módulos de processamento
 npm run generate-index
 npm run map-links
 npm run remap-links
 npm run update-links
 ```
+
+---
+
+## Saídas dos Módulos
+
+### Coleta
+
+| Módulo | Diretório de saída | Formato |
+|---|---|---|
+| ADD | `add/openfinance_markdown/` | Markdown + imagens + PDFs |
+| BCB | `bcb/files/` e `bcb/markdown/` | HTML / JSON / Markdown |
+| Certification | `certification/data-simple/` | Markdown + anexos |
+| Swagger | `swagger/docs/` e `swagger/all-services-repo/` | Markdown + `llms.txt` + `llms-full.txt` + YAML/JSON |
+| Participants | `data/participants/` | JSON bruto + Markdown por participante |
+| YouTube (pré-coletado) | `yt/subtitles/` | Markdown (19 transcrições) |
+
+### Processamento e Consolidação
+
+| Diretório / Arquivo | Descrição |
+|---|---|
+| `data/references/openapi/` | Especificações OpenAPI consolidadas |
+| `data/references/guides/` | Guias técnicos do Confluence |
+| `data/references/certification/` | Work items e wikis de certificação |
+| `data/references/subtitles/` | Transcrições de workshops do YouTube |
+| `data/references/INDEX.md` | Índice do acervo consolidado |
+| `data/participants/` | Participantes e `openid-configuration` |
+| `data/link-mapping/` | `link-mapping.{json,md,csv}`, `mapping-config.json`, `remapping-report.{json,md}`, `links-updated-report.{json,md}` |
+| `data-YYYY-MM-DD.zip` | Pacote compactado da pasta `data/` |
+
+---
+
+## Pré-requisitos e Notas
+
+- **Node.js** 18+ (recomendado **22**) e **npm**
+- **Python 3** (apenas para `run-add-python.sh` e `run-bcb-python.sh`)
+- **`git`** (para `run-swagger.sh`) e **`zip`** (para Fase 4)
+- **Variáveis de ambiente opcionais** (apenas se necessário em execução local):
+  - `GITLAB_TOKEN` — exigida por `certification/scraper-simples.js`.
+  - `CONFLUENCE_USERNAME` / `CONFLUENCE_API_TOKEN` — opcionais para espaços privados do Confluence.
+- **Em CI (`CI=true`):** `run-copy_skills.sh` sai com código `0` sem copiar nada para caminhos locais do macOS/OneDrive.
+- **Correção no `run-swagger.sh`:** o script agora faz `cd "$SWAGGER_DIR"` antes de rodar `node index.js` (anteriormente usava `PROJECT_ROOT` e acabava disparando `scripts/run.js`).
