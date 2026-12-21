@@ -1,8 +1,8 @@
 # Open Finance Brasil — Agentic Skill
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![AgenticSkills](https://img.shields.io/badge/AgenticSkills-Compatible-brightgreen.svg)](https://agenticskills.io)
-[![Category](https://img.shields.io/badge/category-API%20Documentation-informational.svg)](https://agenticskills.io/browse)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![AgenticSkills](https://img.shields.io/badge/AgenticSkills-Compatible-brightgreen.svg)](https://agentskills.io/specification)
+[![Category](https://img.shields.io/badge/category-API%20Documentation-informational.svg)](https://agenticskills.io)
 
 Skill para agentes de IA consultarem especificações OpenAPI/Swagger, guias técnicos, normativos do Banco Central do Brasil (BCB), informes oficiais, segurança (FAPI, DCR, mTLS), certificação/conformidade, participantes e requisitos não-funcionais do **Open Finance Brasil**.
 
@@ -36,7 +36,7 @@ npx skills add Danil0ws/open-finance-brasil -a opencode
 ### Claude Code
 
 ```bash
-npx skills add https://github.com/danil0ws/open-finance-brasil --skill open-finance-brasil
+npx skills add https://github.com/Danil0ws/open-finance-brasil --skill open-finance-brasil
 ```
 
 ### Hermes

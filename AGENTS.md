@@ -15,7 +15,7 @@ Use the `main` branch (contains only the skill and consolidated data; automation
 npx skills add Danil0ws/open-finance-brasil -a opencode
 
 # Claude Code
-npx skills add https://github.com/danil0ws/open-finance-brasil --skill open-finance-brasil
+npx skills add https://github.com/Danil0ws/open-finance-brasil --skill open-finance-brasil
 
 # Hermes
 hermes skills tap add Danil0ws/open-finance-brasil
@@ -166,8 +166,9 @@ Once activated, the skill should:
 
 ## Additional Resources
 
-- **AgenticSkills Specification**: https://agenticskills.io/specification
-- **Skill Directory**: https://agenticskills.io/browse
+- **Agent Skills Specification**: https://agentskills.io/specification
+- **AgenticSkills Directory**: https://agenticskills.io
+- **Skill Repository**: https://github.com/Danil0ws/open-finance-brasil
 - **Open Finance Brasil Portal**: https://openfinancebrasil.atlassian.net/wiki/spaces/OF
 - **OpenAPI Specifications Repo**: https://github.com/OpenBanking-Brasil/all-services-repo
 - **Participants Directory**: https://data.directory.openbankingbrasil.org.br/participants

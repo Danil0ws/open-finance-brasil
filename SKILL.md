@@ -1,15 +1,18 @@
 ---
 name: open-finance-brasil
-description: Consulte especificações OpenAPI/Swagger, guias técnicos, normativos BCB, informes, segurança (FAPI, DCR, mTLS), certificação e requisitos não-funcionais do Open Finance Brasil. Use quando precisar de endpoints, schemas, consentimento, jornada, SLA, homologação, integração ou implementação de APIs financeiras brasileiras.
+description: "Referência técnica do Open Finance Brasil (Open Banking Brasil): especificações OpenAPI/Swagger, guias do Portal do Desenvolvedor, normativos BCB (Resoluções e Instruções Normativas), informes, segurança (FAPI, DCR, mTLS, certificados), certificação (Conformance Suite, FVP, CIBA), participantes e openid-configuration. Use ao consultar endpoints, schemas, consentimento, Pix/pagamentos, jornadas, SLA, homologação ou ao implementar, integrar ou revisar APIs financeiras brasileiras."
 license: Apache-2.0
 compatibility: Funciona em qualquer agente compatível com SKILL.md (Claude Code, Codex, OpenCode, Hermes, Cursor, Gemini CLI, Windsurf, etc). Requer acesso ao diretório references/ local.
 metadata:
-  author: Danil0Ws
+  author: Danil0ws
   version: "2.1.0"
   category: api-documentation
-  tags: open-finance, open-banking, brazil, api, swagger, openapi, fapi, bcb, banking, certification, conformance-suite, homologacao, fvp
-  repository: https://github.com/Danil0Ws/open-finance-brasil
+  tags: open-finance, open-banking, brazil, api, swagger, openapi, fapi, dcr, mtls, pix, bcb, banking, certification, conformance-suite, homologacao, fvp, ciba
+  repository: https://github.com/Danil0ws/open-finance-brasil
   portal: https://openfinancebrasil.atlassian.net/wiki/spaces/OF
+  openapi-repo: https://github.com/OpenBanking-Brasil/all-services-repo
+  participants-directory: https://data.directory.openbankingbrasil.org.br/participants
+  certification-repo: https://gitlab.com/raidiam-conformance/open-finance/certification
   certification-wiki: https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis
 ---
 
