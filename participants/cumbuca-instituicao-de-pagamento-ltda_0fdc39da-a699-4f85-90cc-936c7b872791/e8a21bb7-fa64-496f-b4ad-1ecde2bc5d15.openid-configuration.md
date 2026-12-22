@@ -1,7 +1,7 @@
 # openid-configuration: e8a21bb7-fa64-496f-b4ad-1ecde2bc5d15
 
 - **Fonte:** https://oidc.facio.asproxy.cumbuca.com/.well-known/openid-configuration
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |

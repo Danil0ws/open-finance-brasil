@@ -1,7 +1,7 @@
 # B3 INSTITUICAO DE PAGAMENTO LTDA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |
@@ -29,8 +29,8 @@
 
 ### generated
 
-- Instituicao de Pagamento
 - Habilitada para Iniciação de Pagamento
+- Instituicao de Pagamento
 
 ## OrgDomainClaims
 

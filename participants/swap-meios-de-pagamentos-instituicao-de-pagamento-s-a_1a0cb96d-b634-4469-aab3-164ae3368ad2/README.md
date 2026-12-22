@@ -1,7 +1,7 @@
 # Swap Meios de Pagamentos Instituicao de Pagamento S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,13 @@
 
 ## Flags
 
-### Homologação Pix Tester
-
-- Homologada no Pix Tester
-
 ### Obrigatório no arranjo Pix
 
 - Obrigatório no arranjo Pix
+
+### Homologação Pix Tester
+
+- Homologada no Pix Tester
 
 ### Indíce de disponibilidade do Pix
 

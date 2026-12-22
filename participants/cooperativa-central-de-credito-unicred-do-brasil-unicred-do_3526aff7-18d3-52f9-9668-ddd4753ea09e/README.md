@@ -1,7 +1,7 @@
 # COOPERATIVA CENTRAL DE CREDITO UNICRED DO BRASIL - UNICRED DO BRASIL
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |
@@ -37,8 +37,8 @@
 
 ### generated
 
-- Cooperativas de Crédito Singulares, Centrais e Confederações
 - Habilitada para Iniciação de Pagamento
+- Cooperativas de Crédito Singulares, Centrais e Confederações
 
 ### Indíce de disponibilidade do Pix
 

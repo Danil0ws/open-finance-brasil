@@ -16,8 +16,8 @@
         "Obrigatório no arranjo Pix"
       ],
       "generated": [
-        "Instituições de Pagamento",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituições de Pagamento"
       ],
       "ITP - JSR": [
         "ITP - JSR"
@@ -426,15 +426,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
       ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
+      ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituições de Pagamento"
+        "Instituições de Pagamento",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "Indíce de disponibilidade do Pix": [
         "A"
@@ -1548,11 +1548,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Outras Instituições de Crédito"
@@ -11042,11 +11042,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Habilitada para Iniciação de Pagamento",
@@ -14490,8 +14490,8 @@
     "Tags": null,
     "Flags": {
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituicao de Pagamento"
+        "Instituicao de Pagamento",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "ITP - Pix automático": [
         "ITP - Pix automático"
@@ -14785,11 +14785,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Habilitada para Iniciação de Pagamento",
@@ -15888,15 +15888,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Instituições Bancárias",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituições Bancárias"
       ],
       "ITP - JSR": [
         "ITP - JSR"
@@ -19875,11 +19875,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Habilitada para Iniciação de Pagamento",
@@ -24012,11 +24012,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Outras Instituições de Crédito"
@@ -26299,8 +26299,8 @@
     "Tags": null,
     "Flags": {
       "generated": [
-        "Instituicao de Pagamento",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituicao de Pagamento"
       ]
     },
     "Size": "IP INICIADORA",
@@ -26928,11 +26928,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Cooperativas de Crédito Singulares, Centrais e Confederações",
@@ -27305,11 +27305,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Instituições de Pagamento"
@@ -41306,11 +41306,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Habilitada para Iniciação de Pagamento",
@@ -42041,11 +42041,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Instituições Bancárias",
@@ -44270,11 +44270,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Instituições Bancárias"
@@ -45353,7 +45353,7 @@
         "OrganisationId": "b6a214c7-6332-5a41-8464-a281fb9a4ca0",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
+        "SupportsCiba": true,
         "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2021-01-26T21:33:33.262Z",
@@ -46092,6 +46092,42 @@
             "Status": "Self-Certified"
           },
           {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "695af44a-aed1-400a-9387-174a364d9d0b",
+            "AuthorisationServerId": "612da9a3-ee82-4f9e-9919-fa8ba88800f9",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "0277afc9-d1d2-4eb9-8dda-03dbcaf58844",
+            "AuthorisationServerId": "612da9a3-ee82-4f9e-9919-fa8ba88800f9",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "a7e93f8a-b856-431f-a8f7-78efa153bab4",
+            "AuthorisationServerId": "612da9a3-ee82-4f9e-9919-fa8ba88800f9",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 1,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
             "CertificationStartDate": "23/01/2026",
             "CertificationExpirationDate": "23/01/2027",
             "CertificationId": "3b512c2d-d9d5-45d6-a5bf-975a802d6b16",
@@ -46334,11 +46370,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Juridica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Outras Instituições de Crédito"
@@ -47657,15 +47693,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituições Bancárias"
+        "Instituições Bancárias",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "Indíce de disponibilidade do Pix": [
         "C"
@@ -50268,11 +50304,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Instituições Bancárias"
@@ -51488,8 +51524,8 @@
         "Obrigatório no arranjo Pix"
       ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituições Bancárias"
+        "Instituições Bancárias",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "Indíce de disponibilidade do Pix": [
         "D"
@@ -58183,11 +58219,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Instituições de Pagamento"
@@ -59005,15 +59041,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituicao de Pagamento"
+        "Instituicao de Pagamento",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "ITP - JSR": [
         "ITP - JSR"
@@ -59336,11 +59372,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Instituições de Pagamento",
@@ -63901,10 +63937,10 @@
             "ApiVersion": "2.1.0",
             "ApiFamilyID": "981b6075-5c7f-4e24-9e81-2dbe7b1b1ee2",
             "FamilyComplete": true,
-            "ApiCertificationUri": "https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=z1aETULnqv2OL&public=true",
-            "CertificationStatus": "Rejected",
-            "CertificationStartDate": "16/12/2026",
-            "CertificationExpirationDate": "16/12/2027",
+            "ApiCertificationUri": "https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=jtcfq1cF3y8Yk&public=true",
+            "CertificationStatus": "Self-Certified",
+            "CertificationStartDate": "21/12/2026",
+            "CertificationExpirationDate": "21/12/2027",
             "ApiFamilyType": "channels_banking-agents",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -64698,8 +64734,8 @@
         "Obrigatório no arranjo Pix"
       ],
       "generated": [
-        "Cooperativas de Crédito Singulares, Centrais e Confederações",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Cooperativas de Crédito Singulares, Centrais e Confederações"
       ]
     },
     "Size": "COOP",
@@ -68511,11 +68547,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Habilitada para Iniciação de Pagamento",
@@ -70221,15 +70257,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Cooperativas de Crédito Singulares, Centrais e Confederações"
+        "Cooperativas de Crédito Singulares, Centrais e Confederações",
+        "Habilitada para Iniciação de Pagamento"
       ]
     },
     "Size": "COOP",
@@ -71727,15 +71763,15 @@
     "CompanyRegister": "Cadastro Nacional Da Pessoa Juridica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituições de pagamento"
+        "Instituições de pagamento",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "Em processo de onboarding de ITP": [
         "Em processo de onboarding de ITP"
@@ -72450,11 +72486,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Instituições Bancárias"
@@ -73820,11 +73856,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Instituições Bancárias"
@@ -73913,8 +73949,8 @@
             "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/payments/5.0.0/60889128_V4_payments_payments_v5.0_04-08-2026.json",
             "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "24/07/2026",
-            "CertificationExpirationDate": "24/07/2027",
+            "CertificationStartDate": "04/08/2026",
+            "CertificationExpirationDate": "04/08/2027",
             "ApiFamilyType": "payments-pix",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -74059,8 +74095,8 @@
             "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/payments/5.0.0/60889128_V4_payments_payments_v5.0_04-08-2026.json",
             "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "24/07/2026",
-            "CertificationExpirationDate": "24/07/2027",
+            "CertificationStartDate": "04/08/2026",
+            "CertificationExpirationDate": "04/08/2027",
             "ApiFamilyType": "payments-consents",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -75218,15 +75254,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Instituições Bancárias",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituições Bancárias"
       ],
       "Indíce de disponibilidade do Pix": [
         "A"
@@ -77518,15 +77554,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Habilitada para Iniciação de Pagamento",
-        "Instituições Bancárias"
+        "Instituições Bancárias",
+        "Habilitada para Iniciação de Pagamento"
       ],
       "Indíce de disponibilidade do Pix": [
         "C"
@@ -79346,11 +79382,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Instituições bancárias",
@@ -79693,32 +79729,6 @@
               {
                 "ApiDiscoveryId": "cb214c31-d17f-454f-9207-116111bddd8d",
                 "ApiEndpoint": "https://secure.opf.api.itau/open-banking/exchanges/v1/operations/{operationId}/events"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "8d635b41-2498-4d59-8f4e-8a5a5be1235d",
-            "ApiVersion": "2.3.0",
-            "ApiFamilyID": "56e83c1d-c09a-4383-acdc-9b3346acd4ee",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/raw/main/submissions/functional/business/2.0.1/60701190_Itau%20Unibanco%20Major_business_v2-OL_06-10-2022.zip",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "30/04/2026",
-            "CertificationExpirationDate": "30/04/2027",
-            "ApiFamilyType": "customers-business",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "f6a734c3-dee0-4b11-a90c-d32cbab38f82",
-                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/customers/v2/business/identifications"
-              },
-              {
-                "ApiDiscoveryId": "7b2bfce5-9b34-4636-a774-59dfb2baedb4",
-                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/customers/v2/business/financial-relations"
-              },
-              {
-                "ApiDiscoveryId": "2912599c-c253-4fa5-8460-fecaa15616d3",
-                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/customers/v2/business/qualifications"
               }
             ]
           },
@@ -87480,8 +87490,8 @@
         "Não obrigatório no arranjo Pix"
       ],
       "generated": [
-        "Cooperativas de Crédito Singulares, Centrais e Confederações",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Cooperativas de Crédito Singulares, Centrais e Confederações"
       ],
       "Indíce de disponibilidade do Pix": [
         "D"
@@ -90153,8 +90163,8 @@
         "Obrigatório no arranjo Pix"
       ],
       "generated": [
-        "Instituições de pagamento",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituições de pagamento"
       ],
       "ITP - JSR": [
         "ITP - JSR"
@@ -91438,11 +91448,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Habilitada para Iniciação de Pagamento",
@@ -93496,15 +93506,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Instituições Bancárias",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituições Bancárias"
       ],
       "ITP - JSR": [
         "ITP - JSR"
@@ -93546,7 +93556,7 @@
         "OrganisationId": "0bd0b05e-ce18-5105-bbe9-ddf16a79eff9",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
+        "SupportsCiba": true,
         "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2021-02-01T00:05:32.075Z",
@@ -94420,6 +94430,42 @@
             "Status": "Self-Certified"
           },
           {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "e22f42fc-97f7-4be2-8657-30c1ae769c78",
+            "AuthorisationServerId": "2d641a88-4441-44d9-b39a-a864d1ce8890",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "bb034960-755f-4fb4-a6b8-75ba9ab3e4b3",
+            "AuthorisationServerId": "2d641a88-4441-44d9-b39a-a864d1ce8890",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "b1fc6295-bc3f-491c-9bd6-0397cd5d5772",
+            "AuthorisationServerId": "2d641a88-4441-44d9-b39a-a864d1ce8890",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 1,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
             "CertificationStartDate": "05/01/2026",
             "CertificationExpirationDate": "05/01/2027",
             "CertificationId": "cc1a15c1-191e-4ed0-8b3f-435761fd5db5",
@@ -94558,7 +94604,7 @@
         "OrganisationId": "0bd0b05e-ce18-5105-bbe9-ddf16a79eff9",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
+        "SupportsCiba": true,
         "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2021-02-01T00:08:21.134Z",
@@ -95524,6 +95570,42 @@
             "Status": "Self-Certified"
           },
           {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "a88bc7fe-1abe-4e66-944b-222de08a2ed6",
+            "AuthorisationServerId": "b397dd9c-62b2-4632-bce7-85f56666c083",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "0abdc411-3cd1-4825-8834-2606e76716cc",
+            "AuthorisationServerId": "b397dd9c-62b2-4632-bce7-85f56666c083",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 1,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "c4be55f8-9f2d-4854-9f72-8a5f003a31da",
+            "AuthorisationServerId": "b397dd9c-62b2-4632-bce7-85f56666c083",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
             "CertificationStartDate": "05/01/2026",
             "CertificationExpirationDate": "05/01/2027",
             "CertificationId": "821cc2ae-4513-45e0-85bd-998eb9897c2a",
@@ -95662,7 +95744,7 @@
         "OrganisationId": "0bd0b05e-ce18-5105-bbe9-ddf16a79eff9",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
+        "SupportsCiba": true,
         "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2021-02-01T00:28:42.479Z",
@@ -96519,6 +96601,42 @@
             "Status": "Self-Certified"
           },
           {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "979017d9-0dee-44d5-9dd8-790053f53c74",
+            "AuthorisationServerId": "2caec6e4-9ee2-402d-ad73-465198bd9250",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "247ca772-90b2-4ee8-9820-44aab9148e7f",
+            "AuthorisationServerId": "2caec6e4-9ee2-402d-ad73-465198bd9250",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "dac4bc4f-b257-4a6c-a8f1-ec0d93226428",
+            "AuthorisationServerId": "2caec6e4-9ee2-402d-ad73-465198bd9250",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 1,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
             "CertificationStartDate": "05/01/2026",
             "CertificationExpirationDate": "05/01/2027",
             "CertificationId": "86d13b8f-cb75-4bc8-bd22-f59702d9b9dc",
@@ -96660,7 +96778,7 @@
         "OrganisationId": "0bd0b05e-ce18-5105-bbe9-ddf16a79eff9",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
+        "SupportsCiba": true,
         "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2024-05-08T20:37:17.305Z",
@@ -97053,6 +97171,42 @@
             "Status": "Self-Certified"
           },
           {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "6801728a-b285-4d97-983f-262f06ca7327",
+            "AuthorisationServerId": "6043c568-5ecb-4ee1-a01a-92ad3baf3d05",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "2bfc6db6-28eb-417d-83f2-e21daa70cb2c",
+            "AuthorisationServerId": "6043c568-5ecb-4ee1-a01a-92ad3baf3d05",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 1,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "47b5f33f-7a38-4a5d-b6df-8d5bcf174542",
+            "AuthorisationServerId": "6043c568-5ecb-4ee1-a01a-92ad3baf3d05",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
             "CertificationStartDate": "29/04/2024",
             "CertificationExpirationDate": "29/04/2025",
             "CertificationId": "307158ff-9c05-411b-a865-e79415fc22bd",
@@ -97122,7 +97276,7 @@
         "OrganisationId": "0bd0b05e-ce18-5105-bbe9-ddf16a79eff9",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
+        "SupportsCiba": true,
         "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2024-09-03T18:14:49.706Z",
@@ -97627,6 +97781,42 @@
             "Status": "Self-Certified"
           },
           {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "30b1b2aa-1762-42fb-be86-f7a9d0538a84",
+            "AuthorisationServerId": "c002faf0-e6ba-439a-8079-3299c0026e05",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "d3cf17bc-d407-463d-8edf-bed127342dcc",
+            "AuthorisationServerId": "c002faf0-e6ba-439a-8079-3299c0026e05",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "bccdc8e3-eecb-4c19-b7d5-4bca917a405a",
+            "AuthorisationServerId": "c002faf0-e6ba-439a-8079-3299c0026e05",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 1,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
             "CertificationStartDate": "05/08/2024",
             "CertificationExpirationDate": "05/08/2025",
             "CertificationId": "69d0e908-a337-4b6c-be5e-ca96fbcaa08d",
@@ -97684,8 +97874,8 @@
         "OrganisationId": "0bd0b05e-ce18-5105-bbe9-ddf16a79eff9",
         "NotificationWebhookAddedDate": null,
         "NotificationWebhookStatus": null,
-        "SupportsCiba": false,
-        "SupportsDCR": false,
+        "SupportsCiba": true,
+        "SupportsDCR": true,
         "SupportsRedirect": true,
         "CreatedAt": "2025-09-29T22:23:04.415Z",
         "Status": "Active",
@@ -97812,6 +98002,42 @@
             "ProfileType": "Redirect",
             "ProfileVersion": 2,
             "CertificationURI": "https://openid.net/wp-content/uploads/2026/01/x4ythugxuxyun-openid-certification-of-conformance-btg-investimentos-dcr.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "07e7ad07-a989-40c2-91a8-0c59f8adc52f",
+            "AuthorisationServerId": "91690835-55cc-4f6a-8141-6c7cabd385cf",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
+            "ProfileType": "Redirect",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-kkaedhwkttjk8-btg_br-of-fapi_op-09-dec.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "28/10/2026",
+            "CertificationExpirationDate": "28/10/2027",
+            "CertificationId": "25691024-5482-4108-b7b6-38325bbb4c54",
+            "AuthorisationServerId": "91690835-55cc-4f6a-8141-6c7cabd385cf",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "FAPI-CIBA OP Ping w/ Private Key",
+            "ProfileType": "CIBA",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/11/Banco_BTG_Pactual-BTG_Pactual_Nov_2026-BR_OF_CIBA_OP_Ping_PrivateKey-28-Oct-2026.zip",
+            "Status": "Self-Certified"
+          },
+          {
+            "CertificationStartDate": "09/12/2026",
+            "CertificationExpirationDate": "09/12/2027",
+            "CertificationId": "fd21c9a7-f076-4ce6-ac1d-d487f100fb7b",
+            "AuthorisationServerId": "91690835-55cc-4f6a-8141-6c7cabd385cf",
+            "CertificationStatus": "Self-Certified",
+            "ProfileVariant": "DCR Signed payload - JWT",
+            "ProfileType": "DCR",
+            "ProfileVersion": 2,
+            "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-wgd2okqhdkj2n-btg_br-of-dcr_op-09-dec.zip",
             "Status": "Self-Certified"
           }
         ],
@@ -104085,11 +104311,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Instituições de pagamento"
@@ -104581,11 +104807,11 @@
     "CompanyRegister": "Cadastro Nacional de Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "generated": [
         "Financial institutions"
@@ -104968,8 +105194,8 @@
         "Homologada no Pix Tester"
       ],
       "generated": [
-        "Instituições bancárias",
-        "Outras Instituições de Crédito"
+        "Outras Instituições de Crédito",
+        "Instituições bancárias"
       ],
       "Indíce de disponibilidade do Pix": [
         "C"
@@ -106234,15 +106460,15 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
       ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
+      ],
       "generated": [
-        "Outras Instituições de crédito",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Outras Instituições de crédito"
       ],
       "ITP - TRANSF INTELIGENTES": [
         "ITP - TRANSF INTELIGENTES"
@@ -107513,8 +107739,8 @@
         "Obrigatório no arranjo Pix"
       ],
       "generated": [
-        "Instituições de pagamento",
-        "Habilitada para Iniciação de Pagamento"
+        "Habilitada para Iniciação de Pagamento",
+        "Instituições de pagamento"
       ],
       "ITP - JSR": [
         "ITP - JSR"
@@ -108152,11 +108378,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ],
       "generated": [
         "Instituicao de Pagamento"
@@ -108476,11 +108702,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "Indíce de disponibilidade do Pix": [
         "D"
@@ -109073,11 +109299,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Obrigatório no arranjo Pix": [
-        "Obrigatório no arranjo Pix"
-      ],
       "Homologação Pix Tester": [
         "Homologada no Pix Tester"
+      ],
+      "Obrigatório no arranjo Pix": [
+        "Obrigatório no arranjo Pix"
       ]
     },
     "Size": "IP CRED N S1/S2",
@@ -109654,11 +109880,11 @@
     "CompanyRegister": "Cadastro Nacional da Pessoa Jurídica",
     "Tags": null,
     "Flags": {
-      "Homologação Pix Tester": [
-        "Homologada no Pix Tester"
-      ],
       "Obrigatório no arranjo Pix": [
         "Obrigatório no arranjo Pix"
+      ],
+      "Homologação Pix Tester": [
+        "Homologada no Pix Tester"
       ],
       "Indíce de disponibilidade do Pix": [
         "D"
@@ -114755,7 +114981,7 @@
         "AutoRegistrationSupported": false,
         "AutoRegistrationNotificationWebhook": null,
         "CustomerFriendlyDescription": "Max",
-        "CustomerFriendlyLogoUri": "https://appmax.com.br/media/logo_appmax.svg",
+        "CustomerFriendlyLogoUri": "https://open-finance.max.com.br/brand/max-logo.svg",
         "CustomerFriendlyName": "Max",
         "DeveloperPortalUri": null,
         "TermsOfServiceUri": null,
@@ -114770,7 +114996,7 @@
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "ba779429-554f-439b-bef8-e755a0ed47cd",
         "OrganisationId": "190f6713-a9f6-4edf-b810-b06db05f1bc5",
-        "NotificationWebhookAddedDate": "2026-12-14",
+        "NotificationWebhookAddedDate": "2026-12-21",
         "NotificationWebhookStatus": null,
         "SupportsCiba": false,
         "SupportsDCR": false,

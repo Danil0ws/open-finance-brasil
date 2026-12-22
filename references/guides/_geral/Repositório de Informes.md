@@ -10,6 +10,11 @@ Para receber os Informas assim que forem publicados diretamente no seu e-mail, i
 
 **Data de Envio**
 
+[http://eepurl.com/d8WvG0WkVJ](http://eepurl.com/d8WvG0WkVJ)
+
+-   Ciclo FVP Manual - Cronograma 2027
+    
+
 [http://eepurl.com/7NC0vIMBN-/](http://eepurl.com/7NC0vIMBN-/)
 
 -   Disponibilização da versão estável do motor de conformidade e orientações gerais para a certificação da API Consents v3.4.0 e CIBA v2.1.0

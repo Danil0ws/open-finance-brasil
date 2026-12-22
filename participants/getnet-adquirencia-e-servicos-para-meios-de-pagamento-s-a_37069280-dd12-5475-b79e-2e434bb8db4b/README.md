@@ -1,7 +1,7 @@
 # GETNET ADQUIRENCIA E SERVICOS PARA MEIOS DE PAGAMENTO S A
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |

@@ -1,7 +1,7 @@
 # openid-configuration: 15cacddd-d0f2-4f1e-8baf-85d20eb42b44
 
 - **Fonte:** https://openfinance-contabilizei.dock.tech/.well-known/openid-configuration
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |

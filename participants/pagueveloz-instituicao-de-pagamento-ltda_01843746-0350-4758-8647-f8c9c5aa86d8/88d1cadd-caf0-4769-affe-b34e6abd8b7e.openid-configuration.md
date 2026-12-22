@@ -1,7 +1,7 @@
 # openid-configuration: 88d1cadd-caf0-4769-affe-b34e6abd8b7e
 
 - **Fonte:** https://auth.openfinance.pagueveloz.com.br/of-auth/realms/pagueveloz/.well-known/openid-configuration
-- **Coletado em:** 2026-12-21T17:13:58.270Z
+- **Coletado em:** 2026-12-22T06:18:56.678Z
 
 | Campo | Valor |
 | --- | --- |
