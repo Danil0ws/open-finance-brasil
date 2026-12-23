@@ -19,26 +19,26 @@ jobs:
 
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
           path: main-repo
           fetch-depth: 1
 
       - name: Checkout automatic (auto-docs)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: automatic
           path: automatic-repo
           fetch-depth: 1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -46,9 +46,13 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y zip rsync
 
       - name: Run auto-docs (npm run all)
+        id: auto_docs
+        # A falha de um módulo não impede publicar os demais; o último passo a reporta.
+        continue-on-error: true
         working-directory: automatic-repo/auto-docs
         env:
           CI: "true"
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: npm run all
 
       - name: Sync generated data/ into main root
@@ -100,3 +104,9 @@ jobs:
 
           git commit -m "chore(data): update Open Finance Brasil docs ($(date -u '+%Y-%m-%d'))"
           git push origin main
+
+      - name: Fail if any module failed
+        if: steps.auto_docs.outcome == 'failure'
+        run: |
+          echo "::error::Um ou mais módulos falharam; veja o passo 'Run auto-docs'."
+          exit 1
