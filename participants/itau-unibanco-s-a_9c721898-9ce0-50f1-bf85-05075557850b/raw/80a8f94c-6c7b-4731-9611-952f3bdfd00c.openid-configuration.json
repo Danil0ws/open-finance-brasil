@@ -109,7 +109,12 @@
     "treasure-titles",
     "variable-incomes",
     "bank-fixed-incomes",
-    "credit-fixed-incomes"
+    "credit-fixed-incomes",
+    "invoice-financings",
+    "financings",
+    "loans",
+    "unarranged-accounts-overdraft",
+    "exchanges"
   ],
   "subject_types_supported": [
     "public"

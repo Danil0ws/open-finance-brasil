@@ -1,6 +1,6 @@
 # Regras de Validação - CIBA
 
-v 1.0.1
+v 1.0.2
 
 **Objetivo desta página**
 
@@ -164,25 +164,7 @@ os
 
 **ENTÃO**
 
--   Se o os for nulo, retorna Nulo
-    
--   Se o os for vazio, retorna Vazio
-    
--   Se o os não for ANDROID, IOS, LINUX, MACOS, OTHER, UNIX ou WINDOWS, retorna Invalido
-    
-
-osVersion
-
-**SE**
-
--   Endpoint = %/client/bc-authorize, %/server/bc-authorize, %/client/cb ou %/server/cb
-    
-
-**ENTÃO**
-
--   Se o osVersion for nulo, retorna Nulo
-    
--   Se o osVersion for vazio, retorna Vazio
+-   Se o os vier preenchido e não for ANDROID, IOS, LINUX, MACOS, OTHER, UNIX ou WINDOWS, retorna Invalido
     
 
 platform
@@ -194,11 +176,7 @@ platform
 
 **ENTÃO**
 
--   Se o platform for nulo, retorna Nulo
-    
--   Se o platform for vazio, retorna Vazio
-    
--   Se o platform não for APP ou BROWSER, retorna Invalido
+-   Se o platform vier preenchido e não for APP ou BROWSER, retorna Invalido
     
 
 serverOrgId

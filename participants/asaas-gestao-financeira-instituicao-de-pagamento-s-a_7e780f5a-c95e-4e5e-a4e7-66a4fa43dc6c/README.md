@@ -1,7 +1,7 @@
 # ASAAS GESTAO FINANCEIRA INSTITUICAO DE PAGAMENTO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-22T06:18:56.678Z
+- **Coletado em:** 2026-12-23T06:19:18.644Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,13 @@
 
 ## Flags
 
-### Homologação Pix Tester
-
-- Homologada no Pix Tester
-
 ### Obrigatório no arranjo Pix
 
 - Obrigatório no arranjo Pix
+
+### Homologação Pix Tester
+
+- Homologada no Pix Tester
 
 ### generated
 

@@ -1,12 +1,12 @@
 # Regras de Descarte - CIBA
 
-v 1.0.0
+v 1.0.1
 
 **Objetivo desta página**
 
 Demonstrar funcionalmente as regras de descartes de reportes CIBA realizados na PCM. Estas regras são utilizadas para aberturas de tickets e monitoramento através do dashboard de Monitoramento Operacional.
 
-panel\_c1
+panel\_c1wide4000
 
 Rascunho: as mensagens de descarte seguem o padrão das demais APIs de reporte da PCM e devem ser confirmadas contra a implementação da CIBA API antes da publicação.
 

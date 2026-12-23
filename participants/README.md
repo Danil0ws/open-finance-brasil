@@ -1,7 +1,7 @@
 # Participantes Open Finance Brasil
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-22T06:18:56.678Z
+- **Coletado em:** 2026-12-23T06:19:18.644Z
 - **Participantes:** 104
 - **Servidores de autorização:** 212
 - **openid-configuration coletados:** 181 de 207 com discovery

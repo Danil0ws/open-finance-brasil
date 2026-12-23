@@ -1,7 +1,7 @@
 # DOCK INSTITUICAO DE PAGAMENTO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-22T06:18:56.678Z
+- **Coletado em:** 2026-12-23T06:19:18.644Z
 
 | Campo | Valor |
 | --- | --- |
@@ -37,8 +37,8 @@
 
 ### generated
 
-- Instituições de Pagamento
 - Habilitada para Iniciação de Pagamento
+- Instituições de Pagamento
 
 ### Indíce de disponibilidade do Pix
 

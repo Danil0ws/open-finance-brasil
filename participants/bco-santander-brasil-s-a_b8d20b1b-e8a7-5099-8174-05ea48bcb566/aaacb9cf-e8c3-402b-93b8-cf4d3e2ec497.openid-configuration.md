@@ -1,7 +1,7 @@
 # openid-configuration: aaacb9cf-e8c3-402b-93b8-cf4d3e2ec497
 
 - **Fonte:** https://openbanking.api.santander.com.br/open-banking/security/v2/santander-pf/.well-known/openid-configuration
-- **Coletado em:** 2026-12-22T06:18:56.678Z
+- **Coletado em:** 2026-12-23T06:19:18.644Z
 
 | Campo | Valor |
 | --- | --- |

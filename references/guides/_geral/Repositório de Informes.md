@@ -10,6 +10,11 @@ Para receber os Informas assim que forem publicados diretamente no seu e-mail, i
 
 **Data de Envio**
 
+[http://eepurl.com/PW9RBdygak](http://eepurl.com/PW9RBdygak)
+
+-   Normalização do Service Desk
+    
+
 [http://eepurl.com/d8WvG0WkVJ](http://eepurl.com/d8WvG0WkVJ)
 
 -   Ciclo FVP Manual - Cronograma 2027

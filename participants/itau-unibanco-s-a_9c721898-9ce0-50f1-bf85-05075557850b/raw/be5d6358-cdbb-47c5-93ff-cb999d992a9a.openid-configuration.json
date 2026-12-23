@@ -112,7 +112,13 @@
     "unarranged-accounts-overdraft",
     "payments",
     "recurring-payments",
-    "nrp-consents"
+    "nrp-consents",
+    "bank-fixed-incomes",
+    "credit-fixed-incomes",
+    "variable-incomes",
+    "treasure-titles",
+    "funds",
+    "exchanges"
   ],
   "subject_types_supported": [
     "public"

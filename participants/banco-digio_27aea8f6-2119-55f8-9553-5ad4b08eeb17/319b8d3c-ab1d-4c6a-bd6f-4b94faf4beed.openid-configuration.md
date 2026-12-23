@@ -1,7 +1,7 @@
 # openid-configuration: 319b8d3c-ab1d-4c6a-bd6f-4b94faf4beed
 
 - **Fonte:** https://openbanking-uber.digio.com.br/.well-known/openid-configuration
-- **Coletado em:** 2026-12-22T06:18:56.678Z
+- **Coletado em:** 2026-12-23T06:19:18.644Z
 
 | Campo | Valor |
 | --- | --- |

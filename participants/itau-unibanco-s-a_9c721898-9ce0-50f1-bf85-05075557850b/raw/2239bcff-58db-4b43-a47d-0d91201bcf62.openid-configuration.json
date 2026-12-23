@@ -104,7 +104,17 @@
     "consents",
     "resources",
     "customers",
-    "credit-cards-accounts"
+    "credit-cards-accounts",
+    "invoice-financings",
+    "financings",
+    "loans",
+    "unarranged-accounts-overdraft",
+    "bank-fixed-incomes",
+    "credit-fixed-incomes",
+    "variable-incomes",
+    "treasure-titles",
+    "funds",
+    "exchanges"
   ],
   "subject_types_supported": [
     "public"

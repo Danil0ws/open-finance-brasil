@@ -1,6 +1,6 @@
 # Campos Obrigatórios e Opcionais - CIBA
 
-v 1.0.1
+v 1.0.2
 
 Dica: para rolar a tabela horizontalmente, segure SHIFT e utilize o botão de rolagem do mouse.
 
@@ -209,11 +209,19 @@ urn:bancoex:C1DD33123
 
 notificationTimeStamp
 
-Data/Hora UTC no formato ISO8601 com milissegundos (YYYY-MM-DDTHH:mm:ss.sssZ) do momento em que a transmissora notificou o cliente ou os aprovadores.
+Data/Hora UTC no formato ISO8601 com milissegundos (YYYY-MM-DDTHH:mm:ss.sssZ) do momento em que a transmissora disparou a notificação ao cliente ou aos aprovadores.
 
 Sim
 
 Obrigatório nos endpoints de notification e approval.
+
+Com notificação disparada: informar o momento em que a transmissora disparou a notificação, mesmo que a entrega ao cliente falhe ou que a aprovação seja concluída pela Central Open Finance.
+
+Sem notificação disparada (exceção): no reporte da rota `/server/approval`, informar no `notificationTimeStamp` o mesmo valor do campo `timestamp` desse reporte, idêntico até o milissegundo. Nesse caso, não enviar reporte na rota `/server/notification` para o respectivo `authReqId`.
+
+A obrigação de notificar ativamente o cliente ou os aprovadores ao menos uma vez permanece vigente
+
+Na rota `/server/notification`, enviar um reporte a cada notificação disparada ao cliente ou aos aprovadores. Pode haver mais de um reporte para o mesmo `authReqId`, e o `notificationTimeStamp` de cada reporte deve corresponder ao momento da respectiva notificação.
 
 string <date-time>
 
@@ -234,9 +242,9 @@ os
 
 Sistema Operacional utilizado
 
-Sim
+Não
 
-Obrigatório nos endpoints listados.
+Quando informado, deve seguir o domínio do campo.
 
 enum<string>
 
@@ -259,9 +267,7 @@ osVersion
 
 Versão do Sistema Operacional utilizado
 
-Sim
-
-Obrigatório nos endpoints listados.
+Não
 
 string
 
@@ -282,9 +288,9 @@ platform
 
 Identifica a plataforma utilizada
 
-Sim
+Não
 
-Obrigatório nos endpoints listados.
+Quando informado, deve seguir o domínio do campo.
 
 enum<string>
 

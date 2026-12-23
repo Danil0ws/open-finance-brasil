@@ -1,6 +1,6 @@
 # Reportes CIBA na PCM — Guia de Implementação
 
-panel\_c1
+panel\_c1wide4000
 
 Esta página descreve **como reportar as jornadas CIBA à PCM** — as rotas, os campos e os valores que cada participante deve enviar. Ela não descreve o protocolo CIBA em si; para o protocolo, consulte a _Jornada de Dados do Cliente com CIBA_.
 
@@ -14,7 +14,7 @@ O CIBA (_Client Initiated Backchannel Authentication_) é o protocolo de autenti
 
 Para o monitoramento do ecossistema, a PCM precisa observar essas jornadas. Como no restante do Open Finance, isso é feito por **reporte**: cada ponta (receptora e transmissora) envia à PCM um registro dos eventos observáveis da jornada. Esta página trata exclusivamente dessa camada de reporte.
 
-panel\_c1
+panel\_c1wide4000
 
 **Duas camadas que não se confundem.** O _protocolo_ CIBA (endpoints `/bc-authorize`, `/token`, PING) é o fluxo real entre receptora e transmissora. O _reporte à PCM_ é o que cada ponta envia para a plataforma monitorar. As rotas de reporte descritas nesta página **não são** os endpoints do protocolo — são rotas de reporte da PCM.
 
@@ -62,7 +62,8 @@ Envio, pela transmissora, do callback de notificação PING para a receptora (`b
 
 SERVER
 
-Notificação do cliente ou dos aprovadores do consentimento, interna à transmissora.
+Notificação do cliente ou dos aprovadores do consentimento, interna à transmissora.  
+Enviar um reporte a cada notificação disparada. Pode haver mais de um reporte para o mesmo `authReqId`.
 
 `/ciba/server/approval`
 
@@ -70,7 +71,7 @@ SERVER
 
 Decisão de aprovação ou rejeição do consentimento pelo aprovador, na transmissora.
 
-panel\_c1
+panel\_c1wide4000
 
 `cb` e `notification` são eventos distintos: `cb` é o callback PING _entre instituições_ (transmissora → receptora); `notification` é a notificação aos aprovadores, _interna_ à transmissora. O PING (`cb`) não carrega o desfecho — ele é conhecido quando a receptora troca o `auth_req_id` por tokens no `/token`. Referência: seção 4.7 da _Jornada de Dados do Cliente com CIBA_.
 
@@ -190,7 +191,7 @@ Sim
 
 server/notification, server/approval
 
-Momento em que a transmissora notificou o cliente ou os aprovadores.
+Momento em que a transmissora disparou a notificação ao cliente ou aos aprovadores. Em server/notification, o valor de cada reporte corresponde ao momento da respectiva notificação.
 
 `os`
 
@@ -198,11 +199,12 @@ enum: ANDROID, IOS, LINUX, MACOS, OTHER, UNIX, WINDOWS
 
 CLIENT, SERVER
 
-Sim
+CLIENT: Sim  
+SERVER: Não
 
 client/bc-authorize, server/bc-authorize, client/cb, server/cb
 
-—
+Quando informado, deve seguir o domínio indicado.
 
 `osVersion`
 
@@ -210,11 +212,10 @@ string
 
 CLIENT, SERVER
 
-Sim
+CLIENT: Sim  
+SERVER: Não
 
 client/bc-authorize, server/bc-authorize, client/cb, server/cb
-
-—
 
 `platform`
 
@@ -222,11 +223,12 @@ enum: APP, BROWSER
 
 CLIENT, SERVER
 
-Sim
+CLIENT: Sim  
+SERVER: Não
 
 client/bc-authorize, server/bc-authorize, client/cb, server/cb
 
-—
+Quando informado, deve seguir o domínio indicado.
 
 `serverOrgId`
 
@@ -264,7 +266,7 @@ todas
 
 Momento em que a chamada foi disparada.
 
-panel\_c1
+panel\_c1wide4000
 
 Cada role informa apenas o próprio identificador: `clientOrgId` nas rotas `client/*` e `serverOrgId` nas rotas `server/*`. O detalhamento completo (domínio, tamanho, padrão, exemplo e regras de descarte) está nas Especificações por domínio - CIBA.
 

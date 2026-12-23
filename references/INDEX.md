@@ -1,6 +1,6 @@
 # 📑 Índice do Acervo Local - Open Finance Brasil
 
-> **Última atualização:** 22/12/2026, 06:19:56
+> **Última atualização:** 23/12/2026, 06:20:09
 > **Total de diretórios:** 964
 > **Total de arquivos:** 2591
 
