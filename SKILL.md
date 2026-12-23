@@ -28,6 +28,7 @@ Skill para consultar o acervo local do **Portal do Desenvolvedor do Open Finance
 4. **Preserve versões exatas**: nunca substitua automaticamente versões `rc`, `beta` ou `old` pela versão vigente sem confirmar.
 5. **Valide na fonte oficial**: para cronogramas, comunicados recentes ou vigência normativa, confirme no Portal do Desenvolvedor ou no repositório oficial no GitHub.
 6. **Cite a origem**: sempre indique qual arquivo local (ou URL oficial) fundamentou a resposta.
+7. **Ignore imagens**: o acervo contém apenas texto. Links como `![...](images/...)` nos guias apontam para arquivos não incluídos; não tente abri-los. Se a informação estiver só na imagem, avise e indique a página oficial.
 
 ## Estrutura do acervo local
 
