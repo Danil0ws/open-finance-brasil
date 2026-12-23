@@ -2,79 +2,55 @@
 // Script para remapear links externos para arquivos locais conforme mapeamento do run.js
 const fs = require("fs").promises;
 const path = require("path");
+const { REFERENCES_DIR, normativoTarget, toLocalLink } = require("./local-link");
 
 // Detectar pasta raiz do projeto
 const SCRIPT_DIR = __dirname;
 const PROJECT_ROOT = path.dirname(SCRIPT_DIR);
 
-// Mapeamento de origem -> destino (relativo à raiz)
-const fileMappings = [
-  {
-    source: path.join(PROJECT_ROOT, "swagger/docs"),
-    destination: path.join(PROJECT_ROOT, "data/references/openapi"),
-    description: "Swagger Docs",
-  },
-  {
-    source: path.join(PROJECT_ROOT, "swagger/all-services-repo"),
-    destination: path.join(PROJECT_ROOT, "data/references/openapi"),
-    description: "Swagger All Services",
-  },
-  {
-    source: path.join(PROJECT_ROOT, "bcb/markdown"),
-    destination: path.join(PROJECT_ROOT, "data/references"),
-    description: "Documentação BCB",
-  },
-  {
-    source: path.join(PROJECT_ROOT, "add/openfinance_markdown"),
-    destination: path.join(PROJECT_ROOT, "data/references/guides"),
-    description: "Guias Open Finance",
-  },
-];
-
 // Diretório de saída para relatórios
 const OUTPUT_DIR = path.join(PROJECT_ROOT, "data/link-mapping");
 
-// Padrões de URL específicos para mapeamento (caminhos relativos à raiz)
+// Padrões de URL específicos para mapeamento (destinos relativos a references/)
 const URL_MAPPINGS = [
   // Swagger/OpenAPI
   {
     pattern: /https?:\/\/openbanking-brasil\.github\.io\/openapi\/swagger-apis\/([\w-]+)\/\?urls\.primaryName=([\d.]+)/gi,
     resolve: (match, api, version) => {
-      return path.join(PROJECT_ROOT, `data/references/openapi/${api}-${version}.md`);
+      return `openapi/${api}-${version}.md`;
     },
   },
   {
     pattern: /https?:\/\/openbanking-brasil\.github\.io\/openapi\/swagger-apis\/([\w-]+)\/([\d.]+)\.yml/gi,
     resolve: (match, api, version) => {
-      return path.join(PROJECT_ROOT, `data/references/openapi/${api}-${version}.md`);
+      return `openapi/${api}-${version}.md`;
     },
   },
   {
     pattern: /https?:\/\/openbanking-brasil\.github\.io\/openapi\/dictionary\/([\w-]+)\.csv/gi,
     resolve: (match, dictionary) => {
-      return path.join(PROJECT_ROOT, `data/references/openapi/dictionary-${dictionary}.md`);
+      return `openapi/dictionary-${dictionary}.md`;
     },
   },
   // BCB
   {
     pattern: /https?:\/\/www\.bcb\.gov\.br\/estabilidadefinanceira\/exibenormativo\?tipo=([\w%]+)&numero=(\d+)/gi,
     resolve: (match, tipo, numero) => {
-      const tipoClean = decodeURIComponent(tipo).replace(/\s+/g, "_");
-      return path.join(PROJECT_ROOT, `data/references/${tipoClean}_${numero}.md`);
+      return normativoTarget(tipo, numero);
     },
   },
   // Open Finance Atlassian
   {
     pattern: /https?:\/\/openfinancebrasil\.atlassian\.net\/wiki\/spaces\/OF\/pages\/(\d+)\/([\w-]+)/gi,
     resolve: (match, pageId, pageTitle) => {
-      return path.join(PROJECT_ROOT, `data/references/guides/${pageTitle}.md`);
+      return `guides/${pageTitle}.md`;
     },
   },
   // GitHub Repositórios
   {
     pattern: /https?:\/\/github\.com\/OpenBanking-Brasil\/([\w-]+)\/blob\/([\w-]+)\/([\w-\/.]+)/gi,
     resolve: (match, repo, branch, file) => {
-      return `data/references/openapi/${file.replace(/\//g, "-")}`;
+      return `openapi/${file.replace(/\//g, "-")}`;
     },
   },
   // Exemplos de API (manter como estão)
@@ -112,7 +88,7 @@ class LinkRemapper {
   /**
    * Tenta resolver uma URL para um caminho local
    */
-  resolveToLocal(url) {
+  resolveToLocal(url, filePath) {
     if (!url || typeof url !== 'string') {
       return null;
     }
@@ -123,8 +99,7 @@ class LinkRemapper {
       
       if (match && match.length > 0) {
         try {
-          const localPath = mapping.resolve(...match.slice(1));
-          return localPath;
+          return toLocalLink(filePath, mapping.resolve(...match));
         } catch (resolveError) {
           console.error(`   ⚠️  Erro no resolve para URL ${url}: ${resolveError.message}`);
           return null;
@@ -166,7 +141,7 @@ class LinkRemapper {
           continue;
         }
         
-        const localPath = this.resolveToLocal(url);
+        const localPath = this.resolveToLocal(url, filePath);
         
         linksFound.push({
           text,
@@ -318,11 +293,8 @@ class LinkRemapper {
   async run() {
     console.log("🔄 Iniciando remapeamento de links...\n");
     
-    // Processar cada diretório fonte
-    for (const mapping of fileMappings) {
-      console.log(`📂 Processando: ${mapping.source} (${mapping.description})`);
-      await this.scanDirectory(mapping.source);
-    }
+    console.log(`📂 Processando: ${REFERENCES_DIR}`);
+    await this.scanDirectory(REFERENCES_DIR);
     
     console.log("\n✅ Remapeamento concluído!");
     console.log(`📊 Estatísticas:`);

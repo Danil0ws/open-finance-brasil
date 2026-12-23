@@ -2,30 +2,11 @@
 // Script que usa o mapeamento JSON gerado para substituir links
 const fs = require("fs").promises;
 const path = require("path");
+const { REFERENCES_DIR, normativoTarget, toLocalLink } = require("./local-link");
 
 // Detectar pasta raiz do projeto
 const SCRIPT_DIR = __dirname;
 const PROJECT_ROOT = path.dirname(SCRIPT_DIR);
-
-// Mapeamento de origem -> destino (relativo à raiz)
-const FILE_MAPPINGS = [
-  {
-    source: path.join(PROJECT_ROOT, "swagger/docs"),
-    destination: path.join(PROJECT_ROOT, "data/references/openapi"),
-  },
-  {
-    source: path.join(PROJECT_ROOT, "swagger/all-services-repo"),
-    destination: path.join(PROJECT_ROOT, "data/references/openapi"),
-  },
-  {
-    source: path.join(PROJECT_ROOT, "bcb/markdown"),
-    destination: path.join(PROJECT_ROOT, "data/references"),
-  },
-  {
-    source: path.join(PROJECT_ROOT, "add/openfinance_markdown"),
-    destination: path.join(PROJECT_ROOT, "data/references/guides"),
-  },
-];
 
 // Diretório de saída para relatórios
 const OUTPUT_DIR = path.join(PROJECT_ROOT, "data/link-mapping");
@@ -44,36 +25,33 @@ class LinkUpdater {
   /**
    * Converte URL para caminho local
    */
-  urlToLocalPath(url) {
+  urlToLocalPath(url, filePath) {
     // Padrões específicos de URL
     const patterns = [
       // Swagger API com versão
       {
         regex: /https?:\/\/openbanking-brasil\.github\.io\/(draft-)?openapi\/swagger-apis\/([\w-]+)\/\?urls\.primaryName=([\d.]+)/i,
-        build: (match) => `data/references/openapi/${match[2]}-${match[3]}.md`,
+        build: (match) => `openapi/${match[2]}-${match[3]}.md`,
       },
       // Swagger YAML
       {
         regex: /https?:\/\/openbanking-brasil\.github\.io\/(draft-)?openapi\/swagger-apis\/([\w-]+)\/([\d.]+)\.yml/i,
-        build: (match) => `data/references/openapi/${match[2]}-${match[3]}.md`,
+        build: (match) => `openapi/${match[2]}-${match[3]}.md`,
       },
       // Dicionário de dados CSV
       {
         regex: /https?:\/\/openbanking-brasil\.github\.io\/(draft-)?openapi\/dictionary\/([\w-]+)\.csv/i,
-        build: (match) => `data/references/openapi/dictionary-${match[2]}.md`,
+        build: (match) => `openapi/dictionary-${match[2]}.md`,
       },
       // BCB Normativo
       {
         regex: /https?:\/\/www\.bcb\.gov\.br\/estabilidadefinanceira\/exibenormativo\?tipo=([^&]+)&numero=(\d+)/i,
-        build: (match) => {
-          const tipo = decodeURIComponent(match[1]).replace(/\s+/g, "_");
-          return `data/references/${tipo}_${match[2]}.md`;
-        },
+        build: (match) => normativoTarget(match[1], match[2]),
       },
       // Open Finance Atlassian
       {
         regex: /https?:\/\/openfinancebrasil\.atlassian\.net\/wiki\/spaces\/OF\/pages\/(\d+)\/([\w-]+)/i,
-        build: (match) => `data/references/guides/${match[2]}.md`,
+        build: (match) => `guides/${match[2]}.md`,
       },
       // RFCs e especificações - manter externo
       {
@@ -96,7 +74,7 @@ class LinkUpdater {
       pattern.regex.lastIndex = 0;
       const match = pattern.regex.exec(url);
       if (match) {
-        return pattern.build(match);
+        return toLocalLink(filePath, pattern.build(match));
       }
     }
 
@@ -123,7 +101,7 @@ class LinkUpdater {
       
       while ((match = linkRegex.exec(content)) !== null) {
         const [fullMatch, text, url] = match;
-        const localPath = this.urlToLocalPath(url);
+        const localPath = this.urlToLocalPath(url, filePath);
         
         if (localPath) {
           replacements.set(fullMatch, {
@@ -253,11 +231,8 @@ class LinkUpdater {
   async run() {
     console.log("🔄 Atualizando links nos arquivos markdown...\n");
     
-    // Processar cada diretório
-    for (const mapping of FILE_MAPPINGS) {
-      console.log(`📂 Processando: ${mapping.source}`);
-      await this.processDirectory(mapping.source);
-    }
+    console.log(`📂 Processando: ${REFERENCES_DIR}`);
+    await this.processDirectory(REFERENCES_DIR);
     
     console.log("\n✅ Atualização concluída!");
     console.log(`📊 Estatísticas:`);

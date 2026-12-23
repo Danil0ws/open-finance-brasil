@@ -19,6 +19,13 @@ fi
 
 cd "$PROJECT_ROOT"
 
+# No CI, data/ começa vazia: usa a última coleta publicada na main (checkout em
+# main-repo/) como base, para manter a data de coleta do que não mudou.
+PUBLISHED_DIR="$PROJECT_ROOT/../../main-repo/participants"
+if [ -d "$PUBLISHED_DIR" ] && [ ! -d data/participants ]; then
+    cp -R "$PUBLISHED_DIR" data/participants
+fi
+
 echo "🔄 Coletando participantes e openid-configuration..."
 node participants/index.js
 

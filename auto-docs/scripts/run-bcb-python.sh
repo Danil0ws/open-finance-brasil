@@ -31,19 +31,21 @@ fi
 # Instalar dependências se necessário
 if [ -f "requirements.txt" ]; then
     echo "📦 Verificando dependências Python..."
-    pip install -r requirements.txt 2>/dev/null || true
+    pip install -r requirements.txt || echo "⚠️  Falha ao instalar dependências Python; a conversão pode falhar."
 fi
 
 # Executar conversão para Markdown
 if [ -f "src/convert_to_markdown.py" ]; then
     echo "🔄 Convertendo arquivos para Markdown..."
-    python3 src/convert_to_markdown.py
+    python3 src/convert_to_markdown.py --recursive
 else
     echo "⚠️  Script convert_to_markdown.py não encontrado"
 fi
 
-# Executar conversão para Markdown
-if [ -f "src/image_ocr.py" ]; then
+# Executar OCR das imagens (opcional)
+if ! python3 -c "import pytesseract, PIL" 2> /dev/null; then
+    echo "⏭️  Pulando OCR de imagens (pytesseract/Pillow não instalados)."
+elif [ -f "src/image_ocr.py" ]; then
     echo "🔄 Convertendo imagens para Markdown..."
     python3 src/image_ocr.py
 else

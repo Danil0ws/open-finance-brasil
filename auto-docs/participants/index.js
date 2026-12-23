@@ -145,7 +145,37 @@ function toMarkdown({ title, source, fetchedAt, data, extraSections = [] }) {
 
 // ---------- escrita ----------
 
+const sortKeys = (obj) =>
+  Object.fromEntries(Object.keys(obj).sort().map((k) => [k, obj[k]]));
+
+// A API devolve as listas e as chaves de Flags em ordem aleatória; ordenar
+// evita diferenças falsas.
+function normalizeOrder(value) {
+  if (Array.isArray(value)) {
+    return value
+      .map(normalizeOrder)
+      .map((v) => [JSON.stringify(v), v])
+      .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+      .map(([, v]) => v);
+  }
+  if (value === null || typeof value !== "object") return value;
+  return Object.fromEntries(
+    Object.entries(value).map(([k, v]) => {
+      const item = normalizeOrder(v);
+      return [k, k === "Flags" && item ? sortKeys(item) : item];
+    })
+  );
+}
+
+const withoutDate = (text) => text.replace(/^- \*\*Coletado em:\*\* .*$/m, "");
+
+// Mantém o arquivo (e a data da coleta) quando nada além da data mudou.
 async function writeFile(file, content) {
+  const previous = await fs.readFile(file, "utf8").catch((err) => {
+    if (err.code === "ENOENT") return null;
+    throw err;
+  });
+  if (previous !== null && withoutDate(previous) === withoutDate(content)) return;
   await fs.mkdir(path.dirname(file), { recursive: true });
   await fs.writeFile(file, content, "utf8");
 }
@@ -160,7 +190,7 @@ async function main() {
   console.log("🚀 Módulo: Participantes Open Finance Brasil");
   console.log(`📥 Baixando ${PARTICIPANTS_URL}`);
 
-  const participants = await fetchJson(PARTICIPANTS_URL);
+  const participants = normalizeOrder(await fetchJson(PARTICIPANTS_URL));
   if (!Array.isArray(participants)) {
     throw new Error("Resposta inesperada: esperado uma lista de participantes");
   }
@@ -311,7 +341,11 @@ async function main() {
   console.log(`📁 Saída: ${path.relative(PROJECT_ROOT, OUTPUT_DIR)}/`);
 }
 
-main().catch((err) => {
-  console.error("❌ Erro:", err.message);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((err) => {
+    console.error("❌ Erro:", err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { normalizeOrder, toMarkdown, writeFile };

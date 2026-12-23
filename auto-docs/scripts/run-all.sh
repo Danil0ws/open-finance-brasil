@@ -22,6 +22,9 @@ log_warn() { echo -e "${YELLOW}⚠️  $1${NC}"; }
 log_error() { echo -e "${RED}❌ $1${NC}"; }
 log_step() { echo -e "\n${BLUE}━━━ $1 ━━━${NC}\n"; }
 
+# Módulos com falha; a execução continua, mas termina com erro no final
+FAILED=()
+
 # Função para executar um script e tratar erros
 run_script() {
     local script="$1"
@@ -36,10 +39,12 @@ run_script() {
             return 0
         else
             log_error "Falha em: $description"
+            FAILED+=("$description")
             return 1
         fi
     else
         log_error "Script não encontrado: $script"
+        FAILED+=("$description")
         return 1
     fi
 }
@@ -78,6 +83,7 @@ echo "════════════════════════�
 COLLECT_MODULES=(
     "add"
     "bcb"
+    "bcb-python"
     "certification"
     "swagger"
     "participants"
@@ -92,6 +98,9 @@ for module in "${COLLECT_MODULES[@]}"; do
             ;;
         "bcb")
             run_script "$module_script" "Módulo BCB (Banco Central)" || true
+            ;;
+        "bcb-python")
+            run_script "$module_script" "Conversão BCB (HTML/PDF → Markdown)" || true
             ;;
         "certification")
             run_script "$module_script" "Módulo Certification (GitLab)" || true
@@ -218,4 +227,12 @@ echo ""
 echo "📦 Pacote compactado:"
 echo "   • ${ZIP_NAME}                     - Conteúdo da pasta data/"
 echo ""
+if [ ${#FAILED[@]} -gt 0 ]; then
+    for name in "${FAILED[@]}"; do
+        log_error "Falhou: $name"
+        if [ -n "$GITHUB_ACTIONS" ]; then echo "::error::Falha em: $name"; fi
+    done
+    exit 1
+fi
+
 log_success "Todos os módulos foram executados!"

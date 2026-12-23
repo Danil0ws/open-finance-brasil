@@ -273,7 +273,12 @@ function toMarkdownImagePath(targetDir, imagePath) {
 
 function getAttachmentDownloadUrl(attachment) {
   const downloadPath = attachment?._links?.download;
-  if (downloadPath) return resolveConfluenceUrl(downloadPath);
+  if (downloadPath) {
+    const url = new URL(resolveConfluenceUrl(downloadPath));
+    // Sem este parâmetro, anexos de páginas arquivadas respondem 404.
+    if (attachment.status === 'archived') url.searchParams.set('status', 'archived');
+    return url.toString();
+  }
 
   if (!attachment?.id || !attachment?.title) return null;
   return `${CONFLUENCE_URL}/download/attachments/${attachment.id}/${encodeURIComponent(attachment.title)}`;

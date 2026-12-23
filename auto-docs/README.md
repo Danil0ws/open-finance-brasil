@@ -118,19 +118,19 @@ npm run generate-index
 ### Comportamento em ambiente de CI (`CI=true`)
 
 - `scripts/run-copy_skills.sh` detecta `CI=true` ou `GITHUB_ACTIONS=true` e **pula** `copy_skills.js` (que copia para diretórios locais do macOS/OneDrive).
-- `scripts/run-all.sh` continua executando os módulos subsequentes mesmo se um coletor individual falhar (`|| true`).
+- `scripts/run-all.sh` continua executando os módulos subsequentes mesmo se um coletor individual falhar, mas lista as falhas e termina com código `1`.
 
 ---
 
 ## Variáveis de ambiente (opcionais)
 
-O workflow no GitHub Actions roda **sem secrets configurados**. Para execução local com autenticação adicional, use arquivos `.env` locais (já ignorados pelo git):
+O workflow no GitHub Actions usa apenas o secret `GITLAB_TOKEN`. Para execução local com autenticação adicional, use arquivos `.env` locais (já ignorados pelo git):
 
 | Variável | Módulo | Obrigatoriedade | Observação |
 |---|---|---|---|
 | `CONFLUENCE_USERNAME` | `add` | Opcional | Espaço `OF` é público; necessário apenas para espaços privados |
 | `CONFLUENCE_API_TOKEN` | `add` | Opcional | Usado junto com `CONFLUENCE_USERNAME` |
-| `GITLAB_TOKEN` | `certification` | Obrigatória para o scraper GitLab | Sem ela, `scraper-simples.js` encerra com código `1` (mas `run-all.sh` prossegue via `|| true`) |
+| `GITLAB_TOKEN` | `certification` | Obrigatória para o scraper GitLab | Sem ela, `scraper-simples.js` encerra com código `1` (`run-all.sh` prossegue e termina com erro) |
 | `DEBUG` | `certification` | Opcional | Ativa logs detalhados (`DEBUG=1`) |
 
 > **Segurança:** nunca commite arquivos `.env` nem tokens reais em exemplos ou READMEs. O `.gitignore` de `auto-docs/`, `add/` e `certification/` já bloqueia `.env`.
@@ -162,15 +162,15 @@ O workflow `.github/workflows/auto-docs.yml` reside na branch padrão **`main`**
 | `yt/subtitles` | `data/references/subtitles` |
 
 Extensões ignoradas na consolidação: `.png`, `.jpg`, `.jpeg`, `.gif`, `.svg`, `.webp`, `.pdf`, `.json`.
-Caminhos ignorados: `.git`, `.gitignore`, `node_modules`, `.DS_Store`, `.env`, `.venv`.
+Caminhos ignorados: `.git`, `.gitignore`, `node_modules`, `.DS_Store`, `.env`, `.venv`, `.gitkeep`, `UI`.
 
 ---
 
 ## Pontos de atenção e limitações conhecidas
 
-1. **Módulo `certification` sem `GITLAB_TOKEN`:** no Actions atual (sem tokens), `run-certification.sh` registra erro e `run-all.sh` prossegue. Os arquivos existentes de `references/certification/` na `main` permanecem intactos.
+1. **Módulo `certification` sem `GITLAB_TOKEN`:** `run-certification.sh` registra erro, `run-all.sh` prossegue e o job termina vermelho depois de publicar o restante. Os arquivos existentes de `references/certification/` na `main` permanecem intactos.
 2. **Módulo `certification` (wikis):** `run-all.sh` chama `run-certification.sh` sem argumento, o que executa apenas `work-items`. Para baixar wikis manualmente, rode `npm run certification:wikis`.
-3. **Módulo `bcb` (Markdown):** `run-all.sh` executa `run-bcb.sh` (salva em `bcb/files/`), mas não executa `run-bcb-python.sh` (que gera `bcb/markdown/`). Para converter manualmente, rode `npm run bcb:python` antes de `npm run copy`.
+3. **Módulo `bcb` (Markdown):** `run-all.sh` executa `run-bcb.sh` (salva em `bcb/files/`) e `run-bcb-python.sh` (gera `bcb/markdown/`). O OCR de imagens só roda se `pytesseract` e `Pillow` estiverem instalados.
 4. **Módulo `swagger`:** o bug em `scripts/run-swagger.sh` (que rodava `node index.js` na raiz em vez de `swagger/`) foi corrigido para executar corretamente `swagger/index.js`.
 5. **Módulo `yt`:** `run-all.sh` não baixa novas legendas; ele consolida os 19 arquivos já presentes em `yt/subtitles/`. Para atualizar legendas manualmente, use `yt/fetch_youtube_subtitles.sh` e `yt/subtitles_to_markdown.sh`.
 

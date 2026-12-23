@@ -26,6 +26,8 @@ const IGNORED_PATHS = new Set([
   ".DS_Store",
   ".env",
   ".venv",
+  ".gitkeep",
+  "UI", // site do swagger-ui em all-services-repo
 ]);
 
 // Mapeamento de origem -> destino (relativo à pasta raiz do projeto)
@@ -164,6 +166,7 @@ async function copyFiles() {
           return;
         }
 
+        await fs.mkdir(destDir, { recursive: true });
         const entries = await fs.readdir(srcDir, { withFileTypes: true });
         if (entries.length === 0) {
           console.log(`   ℹ️  Pasta vazia: ${srcDir}`);

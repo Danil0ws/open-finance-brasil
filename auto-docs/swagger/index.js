@@ -245,7 +245,7 @@ function buildLlmsTxt(apis, categories) {
     lines.push("");
     for (const api of catApis) {
       const slug = slugify(`${api.title}-v${api.version}`);
-      const mdFile = `docs/${slug}.md`;
+      const mdFile = `${slug}.md`;
       const shortDesc = firstSentence(api.description) || `v${api.version}`;
       lines.push(`- [${api.title} v${api.version}](${mdFile}): ${shortDesc}`);
     }
@@ -295,7 +295,7 @@ function buildLlmsFullTxt(apis, categories) {
 
     for (const api of catApis) {
       const slug = slugify(`${api.title}-v${api.version}`);
-      const mdFile = `docs/${slug}.md`;
+      const mdFile = `${slug}.md`;
       const content = buildApiMarkdown(api);
 
       lines.push(`<doc url="${mdFile}">`);
