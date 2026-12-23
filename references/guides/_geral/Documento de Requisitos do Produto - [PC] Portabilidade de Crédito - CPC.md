@@ -381,7 +381,7 @@ Além da exibição da tela comparativa, é necessário garantir o cumprimento d
 -   O fluxograma detalhado está apresentado na imagem abaixo.
     
 
-![Portabilidade\_Credito\_v1 (1).png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1183023105/child/attachment/att1183023125/download)
+![Portabilidade\_Credito\_v1 (1).png](images/Portabilidade_Credito_v1%20-1-.png)
 
 **Abandono e Retomada da jornada:**
 

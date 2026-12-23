@@ -1,7 +1,7 @@
 # REVOLUT SOCIEDADE DE CREDITO DIRETO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,6 +31,10 @@
 
 - Homologada no Pix Tester
 
+### ITP - TRANSF INTELIGENTES
+
+- ITP - TRANSF INTELIGENTES
+
 ### Obrigatório no arranjo Pix
 
 - Obrigatório no arranjo Pix
@@ -39,10 +43,6 @@
 
 - Habilitada para Iniciação de Pagamento
 - Outras Instituições de crédito
-
-### ITP - TRANSF INTELIGENTES
-
-- ITP - TRANSF INTELIGENTES
 
 ## OrgDomainClaims
 

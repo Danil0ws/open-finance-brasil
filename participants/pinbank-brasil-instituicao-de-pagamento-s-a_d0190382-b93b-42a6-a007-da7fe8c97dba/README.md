@@ -1,7 +1,7 @@
 # PINBANK BRASIL INSTITUICAO DE PAGAMENTO S/A
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,13 +31,13 @@
 
 - Homologada no Pix Tester
 
-### generated
-
-- Instituicao de Pagamento
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### generated
+
+- Instituicao de Pagamento
 
 ## OrgDomainClaims
 

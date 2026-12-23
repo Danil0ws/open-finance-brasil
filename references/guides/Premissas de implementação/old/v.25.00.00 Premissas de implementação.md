@@ -30,7 +30,7 @@ Além disso, uma instituição pode representar um grupo de participantes, no qu
 
 Em uma situação fictícia, a marca **Wiscredi** também integra a instituição **GOOP**, relação que pode não ser evidente para o usuário. Ao apresentar o nome das marcas de forma associada às suas instituições participantes, o processo se torna mais claro e transparente.
 
-![Diagrama relação Instituição x Marca](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420517/child/attachment/att2172420533/download)
+![Diagrama relação Instituição x Marca](images/Diagrama%20relacao%20marca%20e%20instituicao.png)
 
 Outro exemplo ocorre quando a instituição participante utiliza uma marca de terceiro, não pertencente ao seu conglomerado, para identificação no Open Finance.
 

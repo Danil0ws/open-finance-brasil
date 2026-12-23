@@ -1,7 +1,7 @@
 # BCO CREFISA S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,13 @@
 
 ## Flags
 
-### generated
-
-- Instituições Bancárias
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### generated
+
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -55,9 +55,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
-| Role | CONTA |
-| RegistrationId | 61033106-OBB-CONTA |
+| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
+| Role | CCORR |
+| RegistrationId | 61033106-OBB-CCORR |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -77,9 +77,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
-| Role | CCORR |
-| RegistrationId | 61033106-OBB-CCORR |
+| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
+| Role | CONTA |
+| RegistrationId | 61033106-OBB-CONTA |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |

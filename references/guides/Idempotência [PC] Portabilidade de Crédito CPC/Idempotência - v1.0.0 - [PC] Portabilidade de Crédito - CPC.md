@@ -33,4 +33,4 @@
     A validação de idempotência deve ser realizada no escopo de cada endpoint individualmente, ou seja, a reutilização de uma mesma chave x-idempotency-key entre endpoints diferentes deve ser permitida pela instituição credora.
     
 
-![image-20250716-220053.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1141637260/child/attachment/att1141637272/download)
+![image-20250716-220053.png](images/image-20250716-220053.png)

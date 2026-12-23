@@ -1,7 +1,7 @@
 # COOPERATIVA DE CREDITO SICOOB UNI SUL MS
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,13 @@
 
 ## Flags
 
-### generated
-
-- Cooperativas de Crédito Singulares, Centrais e Confederações
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### generated
+
+- Cooperativas de Crédito Singulares, Centrais e Confederações
 
 ## OrgDomainClaims
 

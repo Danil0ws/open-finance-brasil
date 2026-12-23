@@ -15,7 +15,7 @@ A jornada de Transferências Inteligentes com Pix ocorre quando:
 5.  Por fim, a ITP informa o status da solicitação de pagamento, concluindo a jornada.
     
 
-![image-20260112-174505.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436502/download)
+![image-20260112-174505.png](images/image-20260112-174505.png)
 
 * * *
 
@@ -32,7 +32,7 @@ true100%600
 
 ## Fluxo de telas
 
-![image-20260623-174131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436076/download)
+![image-20260623-174131.png](images/image-20260623-174131.png)
 
 * * *
 
@@ -102,11 +102,11 @@ A Instituição Iniciadora de Transação de Pagamento (ITP) deve:
 
 REQ.PG-00100 a 00200true
 
-![image-20260623-183948.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436079/download)
+![image-20260623-183948.png](images/image-20260623-183948.png)
 
 REQ.PG-00300 a 00700true
 
-![image-20260623-144327.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436202/download)
+![image-20260623-144327.png](images/image-20260623-144327.png)
 
 REQ.PG-00800true
 
@@ -133,7 +133,7 @@ REQ.PG-00802
 -   `REQ.PG-00802` Para as transferências realizadas sem a presença do usuário no ambiente da ITP, ou seja, transferências automáticas, informar o usuário que as movimentações acontecerão automaticamente dentro dos parâmetros e limites estabelecidos para atender o caso de uso informado.
     
 
-![image-20260623-184038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436082/download)
+![image-20260623-184038.png](images/image-20260623-184038.png)
 
 REQ.PG-00803
 
@@ -147,7 +147,7 @@ REQ.PG-00803
 **Nota**  
 O momento de definição das informações da instituição e das contas recebedoras fica a critério da ITP, com a possibilidade de utilização de chave Pix ou inserção manual dos dados transacionais da conta recebedora.
 
-![image-20260623-144930.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436184/download)REQ.PG-00804
+![image-20260623-144930.png](images/image-20260623-144930.png)REQ.PG-00804
 
 -   `REQ.PG-00804` Permitir a definição de limites por transferência, por autorização e/ou por períodos (Diário, Semanal, Mensal ou Anual).
     
@@ -173,7 +173,7 @@ REQ.PG-00807
     Ex.: Os limites definidos aqui estão sujeitos aos limites da sua conta.
     
 
-![image-20260623-145033.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436187/download)
+![image-20260623-145033.png](images/image-20260623-145033.png)
 
 REQ.PG-00808
 
@@ -181,7 +181,7 @@ REQ.PG-00808
     Ex.: Gestão Financeira Inteligente.
     
 
-![image-20260623-145248.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436190/download)
+![image-20260623-145248.png](images/image-20260623-145248.png)
 
 REQ.PG-00809
 
@@ -194,12 +194,12 @@ REQ.PG-00810
     Ex.: Essa autorização irá expirar quando este valor/número de transferências for atingido.
     
 
-![image-20260623-145351.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436175/download)REQ.PG-00811
+![image-20260623-145351.png](images/image-20260623-145351.png)REQ.PG-00811
 
 -   `REQ.PG-00811` Para casos de uso que prevejam transferências em datas específicas, informar ao usuário que pagamentos agendados para datas inexistentes (Ex.: Dias 29, 30 e 31 de determinados meses) poderão ser efetivados em data anterior ou posterior à data agendada.
     
 
-![image-20260623-145423.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436178/download)REQ.PG-00812
+![image-20260623-145423.png](images/image-20260623-145423.png)REQ.PG-00812
 
 -   `REQ.PG-00812` Se a ITP limitar o número de transferências diárias, informar este limite ao usuário de forma clara.
     
@@ -212,17 +212,17 @@ REQ.PG-01900true
 
 REQ.PG-02000true
 
-![image-20260623-184154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436067/download)
+![image-20260623-184154.png](images/image-20260623-184154.png)
 
 REQ.PG-02200 a 02400true
 
 REQ.PG-02500true
 
-![image-20260623-150650.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436169/download)
+![image-20260623-150650.png](images/image-20260623-150650.png)
 
 REC.PG-00100true
 
-![image-20260623-161626.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436172/download)
+![image-20260623-161626.png](images/image-20260623-161626.png)
 
 **Cenário: Onboarding**
 
@@ -232,11 +232,11 @@ REC.PG-00300 a 00500true
 
 REC.PG-00600true
 
-![image-20260623-174049.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436091/download)
+![image-20260623-174049.png](images/image-20260623-174049.png)
 
 REC.PG-00800 a 00900true
 
-![image-20260623-161834.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436157/download)
+![image-20260623-161834.png](images/image-20260623-161834.png)
 
 REC.PG-01000true
 
@@ -244,7 +244,7 @@ REC.PG-01200true
 
 REC.PG-01300true
 
-![image-20260623-171223.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436109/download)
+![image-20260623-171223.png](images/image-20260623-171223.png)
 
 * * *
 
@@ -274,7 +274,7 @@ REQ.PG-03401true
 
 REQ.PG-03600true
 
-![image-20260623-162446.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436163/download)
+![image-20260623-162446.png](images/image-20260623-162446.png)
 
 wide760#F4F5F7
 
@@ -286,7 +286,7 @@ REC.PG-01400true
 
 REC.PG-01500true
 
-![image-20260623-162655.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436148/download)
+![image-20260623-162655.png](images/image-20260623-162655.png)
 
 * * *
 
@@ -322,15 +322,15 @@ A ID deve:
 -   Enviar notificações ao usuário e aos demais aprovadores nos cenários de múltiplos aprovadores.
     
 
-![image-20260623-204701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436070/download)
+![image-20260623-204701.png](images/image-20260623-204701.png)
 
 REQ.PG-03700 a 03900true
 
-![image-20260615-180041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436151/download)
+![image-20260615-180041.png](images/image-20260615-180041.png)
 
 REQ.PG-04000 a 04500true
 
-![image-20260623-164310.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436136/download)
+![image-20260623-164310.png](images/image-20260623-164310.png)
 
 Fluxograma ITP > IDtrue
 
@@ -348,7 +348,7 @@ REQ.PG-04603
 -   `REQ.PG-04603` Exibir a data de início e a data de validade da autorização de acordo com o parâmetro definido pelo usuário, seja por uma data específica, por prazo indeterminado ou pela condição de atingimento de um limite previamente estabelecido.
     
 
-![image-20260624-143715.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436061/download)
+![image-20260624-143715.png](images/image-20260624-143715.png)
 
 REQ.PG-04604 a 04605
 
@@ -360,7 +360,7 @@ REQ.PG-04604 a 04605
     Ex.: Você não possui saldo suficiente na sua conta. Adicione saldo até a data programada para garantir a transferência.
     
 
-![image-20260623-163823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436130/download)
+![image-20260623-163823.png](images/image-20260623-163823.png)
 
 REQ.PG-04702true
 
@@ -377,17 +377,17 @@ REQ.PG-05801
 -   `REQ.PG-05801` Impossibilitar a alteração de parâmetros da autorização configurados na ITP.
     
 
-![image-20260623-164209.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436133/download)
+![image-20260623-164209.png](images/image-20260623-164209.png)
 
 REC.PG-01600true
 
 REC.PG-01700true
 
-![image-20260623-164508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436121/download)
+![image-20260623-164508.png](images/image-20260623-164508.png)
 
 REC.PG-01800 a 01900true
 
-![image-20260623-165022.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436112/download)
+![image-20260623-165022.png](images/image-20260623-165022.png)
 
 * * *
 
@@ -415,11 +415,11 @@ REQ.PG-06700true
 
 REQ.PG-06800true
 
-![image-20260623-165243.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436115/download)
+![image-20260623-165243.png](images/image-20260623-165243.png)
 
 REC.PG-02000true
 
-![image-20260624-193452.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436064/download)
+![image-20260624-193452.png](images/image-20260624-193452.png)
 
 * * *
 
@@ -441,7 +441,7 @@ A ITP deve:
 -   Se houver erros ou pendências, como solicitações com múltiplos aprovadores ou indisponibilidade momentânea dos sistemas, exibir mensagens claras e orientativas.
     
 
-![image-20260623-205224.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436073/download)
+![image-20260623-205224.png](images/image-20260623-205224.png)
 
 REQ.PG-06900true
 
@@ -503,7 +503,7 @@ REQ.PG-07812true
 
 REQ.PG-07810true
 
-![image-20260826-190717.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436571/download)
+![image-20260826-190717.png](images/image-20260826-190717.png)
 
 **Cenário: Interrupção da jornada**
 
@@ -511,7 +511,7 @@ REQ.PG-07900true
 
 REQ.PG-08000true
 
-![image-20260623-170837.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436106/download)
+![image-20260623-170837.png](images/image-20260623-170837.png)
 
 REC.PG-02100true
 
@@ -519,7 +519,7 @@ REC.PG-02102true
 
 Ex.: Você pode cancelar essa autorização a qualquer momento.
 
-![image-20260826-190841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436577/download)
+![image-20260826-190841.png](images/image-20260826-190841.png)
 
 * * *
 

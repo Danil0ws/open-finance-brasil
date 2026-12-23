@@ -20,7 +20,7 @@ A forma de envio da notificação é de livre escolha do participante.
 -   `REQ.PG-10800` Notificar o usuário sobre o sucesso ou o insucesso da autorização do agendamento, informando o motivo em caso de insucesso, conforme as regras do arranjo de pagamento.
     
 
-![image-20260623-184447.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430516/download)
+![image-20260623-184447.png](images/image-20260623-184447.png)
 
 * * *
 
@@ -29,7 +29,7 @@ A forma de envio da notificação é de livre escolha do participante.
 REQ.PG-09000true  
 Ex.: O Pix Agendado no valor de R$100,00 foi enviado para João Rodrigues da Silva CPF \*\*\*.345.678-\*\*.
 
-![image-20260623-174012.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430519/download)
+![image-20260623-174012.png](images/image-20260623-174012.png)
 
 REQ.PG-09001
 
@@ -38,7 +38,7 @@ REQ.PG-09001
 
 Ex.: O Pix Agendado para João Rodrigues (R$ 100,00) não foi realizado porque a conta do recebedor foi encerrada. Altere a conta na Área de Gestão.
 
-![image-20260623-174046.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430522/download)
+![image-20260623-174046.png](images/image-20260623-174046.png)
 
 wide760#F4F5F7
 
@@ -53,7 +53,7 @@ A forma de envio da notificação é de livre escolha do participante.
 
 Ex.: O Pix Agendado para João Rodrigues (R$ 100,00) não foi realizado porque a conta do recebedor foi encerrada. Altere a conta na Área de Gestão.
 
-![image-20260623-183131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430525/download)
+![image-20260623-183131.png](images/image-20260623-183131.png)
 
 * * *
 

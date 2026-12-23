@@ -20,7 +20,7 @@ REQ.PG-10704-   `REQ.PG-10704` Informar ao usuário se a solicitação de Transf
     
     -   **Ações para prosseguir:** orientar o usuário conforme estratégia da instituição. 
         
-    -   **Exemplo de mensagem: Falha no compartilhamento de saldo e limite.** A autorização de Transferências Inteligentes foi criada, mas o compartilhamento de saldo e limite falhou**.** ![image-20251125-221213.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440846/download)
+    -   **Exemplo de mensagem: Falha no compartilhamento de saldo e limite.** A autorização de Transferências Inteligentes foi criada, mas o compartilhamento de saldo e limite falhou**.** ![image-20251125-221213.png](images/image-20251125-221213.png)
 
 # Gestão na ITP
 
@@ -39,7 +39,7 @@ REQ.PG-11003
 -   **Exemplo de mensagem: Falha no cancelamento.** Tivemos um problema com o cancelamento do compartilhamento de saldo e limite. Tente novamente.
     
 
-![image-20260624-143204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440843/download)
+![image-20260624-143204.png](images/image-20260624-143204.png)
 
 # Gestão na ID
 
@@ -49,7 +49,7 @@ REQ.PG-11003
 
 REQ.PG-11003true
 
-![image-20260624-143134.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440849/download)
+![image-20260624-143134.png](images/image-20260624-143134.png)
 
 true
 

@@ -53,13 +53,13 @@ REQ.PG-15600
 -   `REQ.PG-15600` Enquanto estiver em análise, permitir que o usuário cancele a solicitação.
     
 
-![image-20260624-164651.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440060/child/attachment/att2172440092/download) REC.PG-04700#F4F5F7
+![image-20260624-164651.png](images/image-20260624-164651.png) REC.PG-04700#F4F5F7
 
 ## Recomendações - ITP
 
 **Cenário: Efetivação da solicitação de pagamento em análise**
 
--   `REC.PG-04700` Exibir, quando disponível, o tempo máximo para análise adicional definido pela ID.![image-20251124-185801.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440060/child/attachment/att2172440089/download)
+-   `REC.PG-04700` Exibir, quando disponível, o tempo máximo para análise adicional definido pela ID.![image-20251124-185801.png](images/image-20251124-185801.png)
 
 * * *
 

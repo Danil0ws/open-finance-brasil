@@ -41,7 +41,7 @@ Nas interfaces ilustrativas, a Instituição Iniciadora de Transação de Pagame
 
 #### Jornada Otimizada em Transferências Inteligentes
 
-![image-20260826-194429.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440780/download)
+![image-20260826-194429.png](images/image-20260826-194429.png)
 
 # Requisitos e recomendações
 
@@ -114,7 +114,7 @@ REQ.PG-02501 a 02503#F4F5F7
 -   `REQ.PG-02503` Permitir que o usuário avance sem obrigá-lo a aceitar o compartilhamento do saldo e limite da conta pagadora através da Jornada Otimizada.
     
 
-![image-20260623-172238.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440747/download)REQ.PG-02504 a 02506
+![image-20260623-172238.png](images/image-20260623-172238.png)REQ.PG-02504 a 02506
 
 -   `REQ.PG-02504` Informar, na tela de solicitação, que o saldo e o limite estão sendo compartilhados.
     
@@ -123,7 +123,7 @@ REQ.PG-02501 a 02503#F4F5F7
 -   `REQ.PG-02506` Não exibir qualquer aspecto que desvie o foco do usuário em concluir o compartilhamento de saldo e limite da conta pagadora através da Jornada Otimizada, como, por exemplo link, botão, imagem, texto, entre outros.
     
 
-![image-20260623-172409.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440741/download)
+![image-20260623-172409.png](images/image-20260623-172409.png)
 
 * * *
 
@@ -170,7 +170,7 @@ REQ.PG-05802 a 05803#F4F5F7
 -   `REQ.PG-05803` Exibir, na tela de confirmação, o escopo dos dados compartilhados.​
     
 
-![image-20260623-172530.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440744/download)
+![image-20260623-172530.png](images/image-20260623-172530.png)
 
 * * *
 
@@ -210,7 +210,7 @@ REQ.PG-07805
     Ex.: Acesse a área de gestão para encerrar o compartilhamento do saldo e limite a qualquer momento e manter a autorização ativa.
     
 
-![image-20260826-191155.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440783/download)true
+![image-20260826-191155.png](images/image-20260826-191155.png)true
 
 Liste as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

@@ -659,7 +659,7 @@ Para assinatura de mensagens e comunicação segura com APIs usadas para os comp
 
 O conhecimento prévio nos documentos, padrões e legislações listados abaixo são recomendados para a correta execução e análise proposta por este guia:
 
--   Instrução Normativa BCB n° 305 de 15/9/2022 - [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305)
+-   Instrução Normativa BCB n° 305 de 15/9/2022 - [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305](../../../regulatory/Instrucao_Normativa_BCB_305.md)
     
 -   Guia de Operação do Diretório Central - Guia de Operação do Diretório Central
     

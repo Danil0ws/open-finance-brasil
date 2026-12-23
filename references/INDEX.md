@@ -1,8 +1,8 @@
 # 📑 Índice do Acervo Local - Open Finance Brasil
 
-> **Última atualização:** 23/12/2026, 06:20:09
-> **Total de diretórios:** 964
-> **Total de arquivos:** 2591
+> **Última atualização:** 23/12/2026, 13:14:23
+> **Total de diretórios:** 1011
+> **Total de arquivos:** 3593
 
 Este índice lista todos os diretórios disponíveis em `references/`.
 
@@ -10,10 +10,11 @@ Este índice lista todos os diretórios disponíveis em `references/`.
 
 | Categoria | Diretórios | Arquivos |
 |-----------|------------|----------|
+| Outros | 1007 | 19 |
 | Guias | 1 | 2591 |
-| Outros | 962 | 0 |
-| Informes | 1 | 0 |
-| **Total** | **964** | **2591** |
+| Informes | 2 | 845 |
+| OpenAPI | 1 | 56 |
+| **Total** | **1011** | **3593** |
 
 ## 📁 Estrutura Principal
 
@@ -30,6 +31,7 @@ references/
 
 ## 📂 Lista Completa de Diretórios
 
+- 📄 `certification/`
 - 📂 `guides/`
   - 📂 `API Admin/`
     - 📄 `images/`
@@ -129,40 +131,48 @@ references/
   - 📂 `Casos de erro na Vinculação de Conta (JSR)/`
     - 📄 `images/`
     - 📂 `old/`
-  - 📄 `Cenário 1- credit portability_api_core_test module CPC/`
+  - 📂 `Cenário 1- credit portability_api_core_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 1- credit portability_api_core_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 1- payroll credit portability_api_contract invalid status_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 10- credit portability_api_x fapi_test module CPC/`
+  - 📂 `Cenário 10- credit portability_api_x fapi_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 10- credit portability_api_x fapi_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 10- payroll credit portability_api_creditor rejected portability_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 11- credit portability_api_expired consent_test module CPC/`
+  - 📂 `Cenário 11- credit portability_api_expired consent_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 11- credit portability_api_expired consent_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 11- payroll credit portability_api_creditor rejected payment nofound_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 12- credit portability_api_invalid token_test module CPC/`
+  - 📂 `Cenário 12- credit portability_api_invalid token_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 12- credit portability_api_invalid token_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 12- payroll credit portability_api_creditor rejected payment error_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 13- credit portability_api_invalid consent_test module CPC/`
+  - 📂 `Cenário 13- credit portability_api_invalid consent_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 13- credit portability_api_invalid consent_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 13- payroll credit portability_api_proposer rejected discharged_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 14- credit portability_api_portability idempotency_test module CPC/`
+  - 📂 `Cenário 14- credit portability_api_portability idempotency_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 14- credit portability_api_portability idempotency_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
-  - 📄 `Cenário 15- credit portability_api_portability invalid payment_test module CPC/`
+  - 📂 `Cenário 15- credit portability_api_portability invalid payment_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 15- credit portability_api_portability invalid payment_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 15- payroll credit portability_api_proposer rejected_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 16- credit portability_api_portability patch unhappy_test module CPC/`
+  - 📂 `Cenário 16- credit portability_api_portability patch unhappy_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 16- credit portability_api_portability patch unhappy_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 16- payroll credit portability_api_portability_completed_test module CF/`
@@ -173,7 +183,8 @@ references/
     - 📄 `images/`
   - 📂 `Cenário 19- payroll credit portability_api_expired consent_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 2- credit portability_api_invalid status_test module CPC/`
+  - 📂 `Cenário 2- credit portability_api_invalid status_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 2- credit portability_api_invalid status_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 2- payroll credit portability_api_contract invalid terms_test module CF/`
@@ -184,37 +195,44 @@ references/
     - 📄 `images/`
   - 📂 `Cenário 22- payroll credit portability_api_portability idempotency_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 3- credit portability_api_contract term_test module CPC/`
+  - 📂 `Cenário 3- credit portability_api_contract term_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 3- credit portability_api_contract term_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 3- payroll credit portability_api_contract no sign_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 4- credit portability_api_invalid contract terms_test module CPC/`
+  - 📂 `Cenário 4- credit portability_api_invalid contract terms_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 4- credit portability_api_invalid contract terms_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 4- payroll credit portability_api_user create portability_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 5- credit portability_api_negative_test module CPC/`
+  - 📂 `Cenário 5- credit portability_api_negative_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 5- credit portability_api_negative_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 5- payroll credit portability_api_user cancelled portability_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 6- credit portability_api_accepted_settlement_test module CPC/`
+  - 📂 `Cenário 6- credit portability_api_accepted_settlement_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 6- credit portability_api_accepted_settlement_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 6- payroll credit portability_api_user cancelled counteroffer_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 7- credit portability_api_rejected portability_test module CPC/`
+  - 📂 `Cenário 7- credit portability_api_rejected portability_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 7- credit portability_api_rejected portability_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 7- payroll credit portability_api_user cancelled counteroffer progress_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 8- credit portability_api_cancelled portability_test module CPC/`
+  - 📂 `Cenário 8- credit portability_api_cancelled portability_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 8- credit portability_api_cancelled portability_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 8- payroll credit portability_api_user accepted counteroffer_test module CF/`
     - 📄 `images/`
-  - 📄 `Cenário 9- credit portability_api_portability payment_core_test module CPC/`
+  - 📂 `Cenário 9- credit portability_api_portability payment_core_test module CPC/`
+    - 📄 `images/`
   - 📂 `Cenário 9- credit portability_api_portability payment_core_test module Crédito Pessoal sem Consignação/`
     - 📄 `images/`
   - 📂 `Cenário 9- payroll credit portability_api_user cancelled settlement completed_test module CF/`
@@ -250,6 +268,7 @@ references/
   - 📂 `Compartilhamento de Dados PJ/`
     - 📄 `old/`
   - 📂 `Compartilhamento de Dados PJ com múltiplos aprovadores/`
+    - 📄 `images/`
     - 📂 `old/`
   - 📂 `Compartilhamento de Dados PJ via CIBA/`
     - 📄 `images/`
@@ -406,7 +425,8 @@ references/
     - 📄 `old/`
   - 📂 `Idempotência [PC] Portabilidade de Crédito CF/`
     - 📄 `images/`
-  - 📄 `Idempotência [PC] Portabilidade de Crédito CPC/`
+  - 📂 `Idempotência [PC] Portabilidade de Crédito CPC/`
+    - 📄 `images/`
   - 📂 `Idempotência [SV] Pagamentos/`
     - 📄 `old/`
   - 📂 `Idempotência [SV] Pagamentos Automáticos/`
@@ -854,6 +874,34 @@ references/
   - 📂 `e Resiliência de APIs/`
     - 📄 `images/`
   - 📄 `sem-contexto/`
+- 📂 `openapi/`
+  - 📄 `api_accounts_-_open_finance_brasil/`
+  - 📄 `api_acquiring_services_-_open_finance_brasil/`
+  - 📄 `api_automatic_payments_-_open_finance_brasil/`
+  - 📄 `api_capitalization-bonds_-_open_finance_brasil/`
+  - 📄 `api_consents_-_open_finance_brasil/`
+  - 📄 `api_contas_de_dados_abertos_do_open_finance_brasil/`
+  - 📄 `api_credit-cards-accounts_-_open_finance_brasil/`
+  - 📄 `api_credit_portability_-_open_finance_brasil/`
+  - 📄 `api_customers_-_open_finance_brasil/`
+  - 📄 `api_enrollments_for_payment_initiation_-_open_finance_brasil/`
+  - 📄 `api_exchange_-_open_finance_brasil/`
+  - 📄 `api_exchanges_-_open_finance_brasil/`
+  - 📄 `api_investments_-_open_finance_brasil/`
+  - 📄 `api_loans_-_open_finance_brasil/`
+  - 📄 `api_opendata_channels_do_open_finance_brasil/`
+  - 📄 `api_opendata_credit_cards_do_open_finance_brasil/`
+  - 📄 `api_opendata_financings_do_open_finance_brasil/`
+  - 📄 `api_opendata_invoice_financings_do_open_finance_brasil/`
+  - 📄 `api_opendata_loans_do_open_finance_brasil/`
+  - 📄 `api_opendata_unarranged_account_overdraft_do_open_finance_brasil​/`
+  - 📄 `api_payment_initiation_-_open_finance_brasil/`
+  - 📄 `api_payroll_credit_portability_-_open_finance_brasil/`
+  - 📄 `api_pension_-_open_finance_brasil/`
+  - 📄 `api_seguros_-_open_finance_brasil/`
+  - 📄 `api_webhook_-_open_finance_brasil/`
+- 📄 `reports/`
+- 📄 `subtitles/`
 
 ---
 

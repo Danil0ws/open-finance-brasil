@@ -10,4 +10,4 @@ Nota.Regulamentação e Arranjotrue
 
 REQ.PG-09000true
 
-![image-20260320-132840.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428186/child/attachment/att2172428213/download)
+![image-20260320-132840.png](images/image-20260320-132840.png)

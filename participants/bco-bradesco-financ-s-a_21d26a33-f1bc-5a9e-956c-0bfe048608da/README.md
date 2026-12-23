@@ -1,7 +1,7 @@
 # BCO BRADESCO FINANC. S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -51,11 +51,11 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 07207996-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
+| Role | CCORR |
+| RegistrationId | 07207996-OBB-CCORR |
 | UniqueTechnicalIdentifiers | — |
-| Status | Active |
+| Status | Inactive |
 | RoleType | Federation |
 | Exclusive | false |
 
@@ -73,11 +73,11 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
-| Role | CCORR |
-| RegistrationId | 07207996-OBB-CCORR |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 07207996-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
-| Status | Inactive |
+| Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
 

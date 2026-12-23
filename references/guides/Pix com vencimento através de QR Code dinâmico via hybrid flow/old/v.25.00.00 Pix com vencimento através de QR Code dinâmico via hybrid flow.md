@@ -30,7 +30,7 @@ Nas interfaces ilustrativas, a Instituição Iniciadora de Transação de Pagame
 
 ## Fluxo de telas
 
-![image-20260331-203615.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427349/download)
+![image-20260331-203615.png](images/image-20260331-203615.png)
 
 * * *
 
@@ -68,7 +68,7 @@ Nota.Regulamentação e Arranjotrue
 
 # Etapa 1: Solicitação
 
-![image-20260331-203832.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427346/download)1011Resumo
+![image-20260331-203832.png](images/image-20260331-203832.png)1011Resumo
 
 Nesta etapa, o usuário:
 
@@ -96,11 +96,11 @@ A Instituição Iniciadora de Transação de Pagamento (ITP) deve:
 
 REQ.PG-00100 a 00200true
 
-![image-20260616-202307.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427343/download)
+![image-20260616-202307.png](images/image-20260616-202307.png)
 
 REQ.PG-00300 a 00700true
 
-![image-20260616-202525.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427352/download)
+![image-20260616-202525.png](images/image-20260616-202525.png)
 
 REQ.PG-00800true
 
@@ -147,11 +147,11 @@ REQ.PG-02200 a 02400true
 
 REQ.PG-02500true
 
-![image-20260625-123224.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427358/download)
+![image-20260625-123224.png](images/image-20260625-123224.png)
 
 REC.PG-00100true
 
-![image-20260616-203412.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427355/download)
+![image-20260616-203412.png](images/image-20260616-203412.png)
 
 **Cenário: Onboarding**
 
@@ -161,11 +161,11 @@ REC.PG-00300 a 00500true
 
 REC.PG-00600true
 
-![image-20260616-204145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427367/download)
+![image-20260616-204145.png](images/image-20260616-204145.png)
 
 REC.PG-00700true
 
-![image-20260616-204328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427364/download)
+![image-20260616-204328.png](images/image-20260616-204328.png)
 
 REC.PG-00800 a 00900true
 
@@ -177,7 +177,7 @@ REC.PG-01200true
 
 REC.PG-01300true
 
-![image-20260617-185903.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427361/download)
+![image-20260617-185903.png](images/image-20260617-185903.png)
 
 * * *
 
@@ -207,7 +207,7 @@ REQ.PG-03500true
 
 REQ.PG-03600true
 
-![image-20260616-205143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427376/download)
+![image-20260616-205143.png](images/image-20260616-205143.png)
 
 wide760#F4F5F7
 
@@ -219,7 +219,7 @@ REC.PG-01400true
 
 REC.PG-01500true
 
-![image-20260616-205333.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427373/download)
+![image-20260616-205333.png](images/image-20260616-205333.png)
 
 * * *
 
@@ -257,11 +257,11 @@ A ID deve:
 
 REQ.PG-03700 a 03900true
 
-![image-20260617-134519.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427370/download)
+![image-20260617-134519.png](images/image-20260617-134519.png)
 
 REQ.PG-04000 a 04500true
 
-![image-20260617-134645.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427385/download)
+![image-20260617-134645.png](images/image-20260617-134645.png)
 
 Fluxograma ITP > IDtrue
 
@@ -283,25 +283,25 @@ REQ.PG-05200true
 
 REQ.PG-05300 a 05800true
 
-![image-20260625-123630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427379/download)
+![image-20260625-123630.png](images/image-20260625-123630.png)
 
 REQ.PG-05900 a 06000true
 
 REQ.PG-06100 a 06200true
 
-![image-20260617-140504.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427394/download)
+![image-20260617-140504.png](images/image-20260617-140504.png)
 
 REC.PG-01600true
 
-![image-20260617-140912.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427391/download)
+![image-20260617-140912.png](images/image-20260617-140912.png)
 
 REC.PG-01700true
 
-![image-20260617-141036.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427388/download)
+![image-20260617-141036.png](images/image-20260617-141036.png)
 
 REC.PG-01800 a 01900true
 
-![image-20260617-141219.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427403/download)
+![image-20260617-141219.png](images/image-20260617-141219.png)
 
 * * *
 
@@ -335,11 +335,11 @@ REQ.PG-06700true
 
 REQ.PG-06800true
 
-![image-20260617-141317.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427400/download)
+![image-20260617-141317.png](images/image-20260617-141317.png)
 
 REC.PG-02000true
 
-![image-20260617-141352.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427397/download)
+![image-20260617-141352.png](images/image-20260617-141352.png)
 
 * * *
 
@@ -387,7 +387,7 @@ REQ.PG-07800true
 
 Nota.ITPtrue
 
-![image-20260617-141704.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427409/download)
+![image-20260617-141704.png](images/image-20260617-141704.png)
 
 **Cenário: Interrupção da jornada**
 
@@ -395,11 +395,11 @@ REQ.PG-07900true
 
 REQ.PG-08000true
 
-![image-20260617-142103.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427406/download)
+![image-20260617-142103.png](images/image-20260617-142103.png)
 
 REC.PG-02100true
 
-![image-20260625-123759.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427412/download)
+![image-20260625-123759.png](images/image-20260625-123759.png)
 
 * * *
 

@@ -137,4 +137,4 @@ Fim do teste
 
 ## Diagrama de sequência
 
-![ct9DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299741/child/attachment/att1329299758/download)
+![ct9DS.svg](images/ct9DS.svg)

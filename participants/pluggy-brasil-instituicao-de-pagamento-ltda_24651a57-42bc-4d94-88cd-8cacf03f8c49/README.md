@@ -1,7 +1,7 @@
 # PLUGGY BRASIL INSTITUICAO DE PAGAMENTO LTDA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,22 +27,22 @@
 
 ## Flags
 
+### ITP - JO - JSR
+
+- ITP - JO - JSR
+
 ### ITP - JO - TRANSF INTELIGENTES
 
 - ITP - JO - TRANSF INTELIGENTES
-
-### generated
-
-- Instituições de Pagamento
-- Habilitada para Iniciação de Pagamento
 
 ### ITP - Pix automático
 
 - ITP - Pix automático
 
-### ITP - JO - JSR
+### generated
 
-- ITP - JO - JSR
+- Habilitada para Iniciação de Pagamento
+- Instituições de Pagamento
 
 ## OrgDomainClaims
 
@@ -64,13 +64,16 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 37943755-OBB-DADOS |
-| UniqueTechnicalIdentifiers | — |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 37943755-OBB-PAGTO |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
+
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
 
 #### Authorisations
 
@@ -86,16 +89,13 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 37943755-OBB-PAGTO |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 37943755-OBB-DADOS |
+| UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
-
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
 
 #### Authorisations
 

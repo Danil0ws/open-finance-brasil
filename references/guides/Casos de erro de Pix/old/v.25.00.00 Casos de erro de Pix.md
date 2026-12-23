@@ -65,7 +65,7 @@ REQ.PG-09100#F4F5F7
 -   `REQ.PG-09100` Informar ao usuário sobre erros na ITP e orientá-lo sobre como prosseguir.
     
 
-![image-20260615-210814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426869/download)
+![image-20260615-210814.png](images/image-20260615-210814.png)
 
 * * *
 
@@ -84,7 +84,7 @@ REQ.PG-09200#F4F5F7
     -   **Exemplo de mensagem: QR Code inválido.** O QR Code informado é inválido ou não pôde ser lido corretamente.
         
 
-![image-20260615-211003.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426866/download)
+![image-20260615-211003.png](images/image-20260615-211003.png)
 
 * * *
 
@@ -103,7 +103,7 @@ REQ.PG-09300#F4F5F7
     -   **Exemplo de mensagem:** Não foi possível te direcionar para a \[Detentora\] para confirmar a transação**.** Você pode tentar novamente.
         
 
-![image-20260615-211322.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426881/download)
+![image-20260615-211322.png](images/image-20260615-211322.png)
 
 * * *
 
@@ -118,7 +118,7 @@ REQ.PG-09400#F4F5F7
 -   `REQ.PG-09400` Informar ao usuário sobre erros na ID e orientá-lo sobre como prosseguir.
     
 
-![image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426878/download)REQ.PG-09500
+![image-20251120-183955.png](images/image-20251120-183955.png)REQ.PG-09500
 
 **Cenário: Erros na autenticação/confirmação**
 
@@ -129,7 +129,7 @@ REQ.PG-09400#F4F5F7
     -   **Exemplo de mensagem:  Tivemos um problema com sua autenticação.** Tente novamente mais tarde.
         
 
-![image-20251123-175846.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426926/download)
+![image-20251123-175846.png](images/image-20251123-175846.png)
 
 REQ.PG-09600
 
@@ -140,11 +140,11 @@ REQ.PG-09600
     -   **Exemplo de mensagem:** Não foi possível prosseguir com a solicitação. Os dados informados não coincidem com os registrados na sua instituição. Verifique e tente novamente com as informações corretas. 
         
 
-![image-20260615-211639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426887/download)REQ.PG-09700-   `REQ.PG-09700` Se a conta do usuário estiver indisponível, impedir que a conta seja selecionada para a solicitação. Ex.: desabilitar a seleção da conta.
+![image-20260615-211639.png](images/image-20260615-211639.png)REQ.PG-09700-   `REQ.PG-09700` Se a conta do usuário estiver indisponível, impedir que a conta seja selecionada para a solicitação. Ex.: desabilitar a seleção da conta.
     
     -   **Ações para prosseguir:** tentar novamente com outra conta de origem ou outra ID. 
         
-    -   **Exemplo de mensagem:** Conta indisponível. (Ex.: tag) ![image-20260615-211748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426884/download)
+    -   **Exemplo de mensagem:** Conta indisponível. (Ex.: tag) ![image-20260615-211748.png](images/image-20260615-211748.png)
 
 REQ.PG-09800
 
@@ -155,7 +155,7 @@ REQ.PG-09800
     -   **Exemplo de mensagem:** **Saldo insuficiente!** Não foi possívei concluir o pagamento via Pix, pois a conta selecionada não possui saldo suficiente. Tente escolher outra conta ou transfira recursos para esta conta antes de continuar.
         
 
-![image-20260615-211917.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426890/download)REQ.PG-09900
+![image-20260615-211917.png](images/image-20260615-211917.png)REQ.PG-09900
 
 -   `REQ.PG-09900` Informar ao usuário se o valor da solicitação ultrapassar o limite transacional disponível da conta selecionada e impedir a confirmação da solicitação.
     
@@ -164,7 +164,7 @@ REQ.PG-09800
     -   **Exemplo de mensagem:** **Limite excedido.** Ajuste o valor da transação e tente novamente.
         
 
-![image-20260615-212038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426899/download)REQ.PG-10000
+![image-20260615-212038.png](images/image-20260615-212038.png)REQ.PG-10000
 
 -   `REQ.PG-10000` Informar ao usuário se o valor exibido na ID for diferente do valor informado na ITP e impedir a confirmação da solicitação.
     
@@ -173,7 +173,7 @@ REQ.PG-09800
     -   **Exemplo de mensagem: Valor divergente.** Não podemos prosseguir com a solicitação pois o valor informado na \[Iniciadora\] está divergente. Tente novamente.
         
 
-![image-20260615-212145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426896/download)
+![image-20260615-212145.png](images/image-20260615-212145.png)
 
 REQ.PG-10100
 
@@ -184,7 +184,7 @@ REQ.PG-10100
     -   **Exemplo de mensagem: Sessão expirada.** A solicitação não foi realizada pois o tempo expirou. Tente novamente. 
         
 
-![image-20260616-140642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426893/download)
+![image-20260616-140642.png](images/image-20260616-140642.png)
 
 REQ.PG-10200
 
@@ -195,7 +195,7 @@ REQ.PG-10200
     -   **Exemplo de mensagem: Você não tem autorização para concluir essa ação.** Entre em contato conosco ou com o titular principal da conta para mais informações.
         
 
-![image-20260616-140752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426908/download)
+![image-20260616-140752.png](images/image-20260616-140752.png)
 
 REQ.PG-10300
 
@@ -207,7 +207,7 @@ REQ.PG-10300
         A conta de débito do pagamento não pode ser a mesma que a conta destino. Escolha outra conta para prosseguir.
         
 
-![image-20260616-141015.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426905/download)REQ.PG-10400
+![image-20260616-141015.png](images/image-20260616-141015.png)REQ.PG-10400
 
 **Cenário: Tratativa de erro pós-cancelamento por parte do usuário** 
 
@@ -218,7 +218,7 @@ REQ.PG-10300
     -   **Exemplo de mensagem:** \-
         
 
-![image-20260616-141346.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426902/download)
+![image-20260616-141346.png](images/image-20260616-141346.png)
 
 REQ.PG-10500
 
@@ -231,7 +231,7 @@ REQ.PG-10500
     -   **Exemplo de mensagem: Falha na solicitação.** Sua solicitação falhou devido a problemas internos na \[Iniciadora\]. Tente novamente.
         
 
-![image-20260616-142011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426917/download)
+![image-20260616-142011.png](images/image-20260616-142011.png)
 
 * * *
 
@@ -250,7 +250,7 @@ REQ.PG-10600#F4F5F7
     -   **Exemplo de mensagem:** \-
         
 
-![image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426914/download)
+![image-20260323-165706.png](images/image-20260323-165706.png)
 
 * * *
 
@@ -269,7 +269,7 @@ REQ.PG-10700#F4F5F7
     -   **Exemplo de mensagem: Sistema indisponível.** Verifique na sua instituição se a solicitação foi concluída. Caso não tenha sido, tente novamente mais tarde.
         
 
-![image-20260616-142127.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426911/download)REC.PG-02600#F4F5F7
+![image-20260616-142127.png](images/image-20260616-142127.png)REC.PG-02600#F4F5F7
 
 ## Recomendações - ITP
 
@@ -278,7 +278,7 @@ REQ.PG-10700#F4F5F7
 -   `REC.PG-02600` Ao receber o usuário de volta após a identificação do erro, otimizar a nova solicitação, mantendo os dados corretos já preenchidos e indicando a alteração apenas da informação que causou o erro.
     
 
-![image-20260616-142234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426920/download)
+![image-20260616-142234.png](images/image-20260616-142234.png)
 
 * * *
 
@@ -298,7 +298,7 @@ REC.PG-02700#F4F5F7
     
     -   **Ações para prosseguir:** ajustar o valor do pagamento e tentar novamente. / Tentar novamente com outro vínculo de conta que possua limite disponível. 
         
-    -   **Exemplo de mensagem: Limite do vínculo excedido.** O valor da transação excede o limite diário/por transação definido para este vínculo de conta. Altere o valor da transação ou use outra conta para concluir o pagamento. ![image-20260616-142418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426923/download)
+    -   **Exemplo de mensagem: Limite do vínculo excedido.** O valor da transação excede o limite diário/por transação definido para este vínculo de conta. Altere o valor da transação ou use outra conta para concluir o pagamento. ![image-20260616-142418.png](images/image-20260616-142418.png)
 
 * * *
 

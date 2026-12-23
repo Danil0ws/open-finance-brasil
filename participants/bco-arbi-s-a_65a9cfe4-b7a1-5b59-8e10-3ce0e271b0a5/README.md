@@ -1,7 +1,7 @@
 # BCO ARBI S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,6 +27,10 @@
 
 ## Flags
 
+### Em processo de onboarding de ITP
+
+- Em processo de onboarding de ITP
+
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
@@ -34,10 +38,6 @@
 ### Não obrigatório no arranjo Pix
 
 - Não obrigatório no arranjo Pix
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
 
 ## OrgDomainClaims
 
@@ -59,6 +59,28 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 54403563-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
+| Status | Active |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+_(vazio)_
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [2]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
 | AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
 | Role | CONTA |
 | RegistrationId | 54403563-OBB-CONTA |
@@ -75,28 +97,6 @@
 | --- | --- |
 | Status | Active |
 | MemberState | BR |
-
-#### Metadata
-
-_(vazio)_
-
-### OrgDomainRoleClaims [2]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 54403563-OBB-PAGTO |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-_(vazio)_
 
 #### Metadata
 

@@ -12,7 +12,7 @@ Esta seção reúne os requisitos e recomendações para gestão de vínculos de
 
 ## Gestão dos vínculos de conta na ITP
 
-![image-20260423-180255.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442291/download)#F4F5F7panel\_c1
+![image-20260423-180255.png](images/image-20260423-180255.png)#F4F5F7panel\_c1
 
 ## Requisitos - ITP
 
@@ -23,7 +23,7 @@ REQ.VC-07500
 -   `REQ.VC-07500` Disponibilizar acesso ao ambiente Open Finance nos seus canais, incluindo-o no primeiro nível do menu principal, para garantir acesso rápido e fácil ao usuário.
     
 
-![image-20260611-174146.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442258/download)
+![image-20260611-174146.png](images/image-20260611-174146.png)
 
 REQ.VC-07600
 
@@ -32,14 +32,14 @@ REQ.VC-07600
 -   `REQ.VC-07600` Conforme regulação vigente, comunicar o resultado de todas as ações ao usuário, inclusive em caso de falha.
     
 
-![image-20260611-174247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442243/download)REQ.VC-07700
+![image-20260611-174247.png](images/image-20260611-174247.png)REQ.VC-07700
 
 **Cenário: Gestão dos vínculos de conta ativos**
 
 -   `REQ.VC-07700` Disponibilizar funcionalidade de consulta e cancelamento dos vínculos de conta ativos.
     
 
-![image-20260611-175644.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442222/download)
+![image-20260611-175644.png](images/image-20260611-175644.png)
 
 REQ.VC-07800
 
@@ -53,7 +53,7 @@ REQ.VC-07900
 -   `REQ.VC-07900` No comprovante, exibir nome da ID, número da agência e conta da conta vinculada.
     
 
-![image-20260615-144545.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442135/download)
+![image-20260615-144545.png](images/image-20260615-144545.png)
 
 REQ.VC-08200
 
@@ -62,7 +62,7 @@ REQ.VC-08200
 -   `REQ.VC-08200` Nos casos de vinculações de conta com status como Não concluído, Cancelado, Expirado, Rejeitado, Em análise, exibir o status com clareza e os campos aplicáveis, de acordo com a disponibilidade de informações no momento.
     
 
-![image-20260611-175559.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442231/download)
+![image-20260611-175559.png](images/image-20260611-175559.png)
 
 REQ.VC-08300
 
@@ -72,7 +72,7 @@ REQ.VC-08300
     Ex.: Ativo, Não concluído, Cancelado, Expirado, Rejeitado.
     
 
-![image-20260611-175809.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442219/download)wide760#F4F5F7panel\_c1
+![image-20260611-175809.png](images/image-20260611-175809.png)wide760#F4F5F7panel\_c1
 
 ## Requisitos - ITP
 
@@ -91,7 +91,7 @@ REQ.VC-08500 a 08900
 -   `REQ.VC-08900` Ao optar pelo cancelamento do vínculo de conta que possua uma autorização de Pix Automático atrelada, informar que pagamentos já enviados serão mantidos.
     
 
-![image-20260615-145013.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442129/download)
+![image-20260615-145013.png](images/image-20260615-145013.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -107,7 +107,7 @@ REC.VC-01800
     \- De áreas dedicadas aos produtos, no canal da instituição.
     
 
-![image-20260611-183040.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442204/download)
+![image-20260611-183040.png](images/image-20260611-183040.png)
 
 REC.VC-01900
 
@@ -116,7 +116,7 @@ REC.VC-01900
 -   `REC.VC-01900` Exibir a data de validade do vínculo de conta
     
 
-![image-20260611-183131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442189/download)
+![image-20260611-183131.png](images/image-20260611-183131.png)
 
 REC.VC-02000 a 02100
 
@@ -127,7 +127,7 @@ REC.VC-02000 a 02100
 -   `REC.VC-02100` No histórico, exibir primeiramente os que estiverem próximos de expirar.
     
 
-![image-20260615-145221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442117/download)
+![image-20260615-145221.png](images/image-20260615-145221.png)
 
 REC.VC-02200 a 02400
 
@@ -143,7 +143,7 @@ REC.VC-02200 a 02400
     Ex.: Tem certeza que deseja cancelar o vínculo? Essa ação é irreversível \[e encerra o compartilhamento do saldo e limite e a autorização de Pix Automático atrelada. Os pagamentos agendados serão mantidos, mas novos agendamentos não poderão ser feitos\].
     
 
-![image-20260611-183505.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442192/download)
+![image-20260611-183505.png](images/image-20260611-183505.png)
 
 * * *
 
@@ -169,7 +169,7 @@ REQ.VC-08400
     Ex.: tag “Saldo e limite compartilhados”
     
 
-![image-20260611-175909.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442210/download)REQ.VC-08000 a 08100
+![image-20260611-175909.png](images/image-20260611-175909.png)REQ.VC-08000 a 08100
 
 **Cenário: Comprovante dos vínculos de conta com compartilhamento de saldo e limite via Jornada Otimizada**
 
@@ -185,7 +185,7 @@ REQ.VC-09000
 -   `REQ.VC-09000` Ao optar pelo cancelamento da vinculação de conta, informar o usuário que o compartilhamento de saldo e limite da conta pagadora também será cancelado.​
     
 
-![image-20260611-180651.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442114/download)REQ.VC-09100 a 09200
+![image-20260611-180651.png](images/image-20260611-180651.png)REQ.VC-09100 a 09200
 
 **Cenário: Cancelamento do compartilhamento de saldo e limite da conta via Jornada Otimizada**
 
@@ -194,7 +194,7 @@ REQ.VC-09000
 -   `REQ.VC-09200` Ao optar pelo cancelamento do compartilhamento de saldo e limite da conta pagadora concedido via Jornada Otimizada, informar o usuário de que o vínculo de conta se mantém ativo.
     
 
-![image-20260611-183643.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442195/download)
+![image-20260611-183643.png](images/image-20260611-183643.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -207,7 +207,7 @@ REC.VC-02499
 -   `REC.VC-02499` Na tela inicial da área de gestão do Open Finance, exibir opções como “O que é o Open Finance?” e “Ler Termos de Uso” facilitando o acesso a informações essenciais sobre o funcionamento e os direitos do usuário no Open Finance.
     
 
-![image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442093/download)REC.VC-02500 a 02600
+![image-20260624-215716.png](images/image-20260624-215716.png)REC.VC-02500 a 02600
 
 **Cenário: Cancelamento do compartilhamento de saldo e limite da conta via Jornada Otimizada**
 
@@ -216,7 +216,7 @@ REC.VC-02499
 -   `REC.VC-02600` Incluir informação adicional sobre o compartilhamento de saldo e limite da conta pagadora através da Jornada Otimizada por meio de link, botão, imagem, texto etc.
     
 
-![image-20260611-185227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442183/download)
+![image-20260611-185227.png](images/image-20260611-185227.png)
 
 * * *
 
@@ -228,7 +228,7 @@ Esta seção reúne os requisitos e recomendações para gestão dos vínculos d
 
 ## Gestão dos vínculos de conta na ID
 
-![image-20260611-194952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442186/download)
+![image-20260611-194952.png](images/image-20260611-194952.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -236,16 +236,16 @@ wide760#F4F5F7panel\_c1
 
 REQ.VC-07500true
 
-![image-20260612-201018.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442180/download)REQ.VC-07501
+![image-20260612-201018.png](images/image-20260612-201018.png)REQ.VC-07501
 
 -   `REQ.VC-07501` Se apresentar Termos e Condições, exibi-los somente na área de gestão Open Finance.
     
 
-![image-20260624-221924.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442090/download)
+![image-20260624-221924.png](images/image-20260624-221924.png)
 
 REQ.VC-07600true
 
-![image-20260612-201154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442171/download)
+![image-20260612-201154.png](images/image-20260612-201154.png)
 
 **Cenário: Gestão dos vínculos de conta ativos**
 
@@ -254,7 +254,7 @@ REQ.VC-07601
 -   `REQ.VC-07601` Disponibilizar funcionalidade de consulta, alteração e cancelamento dos vínculos de conta ativos.
     
 
-![image-20260612-201358.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442177/download)
+![image-20260612-201358.png](images/image-20260612-201358.png)
 
 REQ.VC-07800true
 
@@ -267,15 +267,15 @@ REQ.VC-07801 a 07803
 -   `REQ.VC-07803` No comprovante, exibir o prazo de validade do vínculo de conta.
     
 
-![image-20260612-201653.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442162/download)
+![image-20260612-201653.png](images/image-20260612-201653.png)
 
 REQ.VC-08200true
 
-![image-20260612-202956.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442168/download)
+![image-20260612-202956.png](images/image-20260612-202956.png)
 
 REQ.VC-08300true
 
-![image-20260713-180257.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442627/download)
+![image-20260713-180257.png](images/image-20260713-180257.png)
 
 REQ.VC-08401 a 08402
 
@@ -288,7 +288,7 @@ REQ.VC-08401 a 08402
     Ex.: **Prazo alterado com sucesso**. Pagamentos agendados serão mantidos, mas novos agendamentos não serão feitos após a nova data.
     
 
-![image-20261008-141913.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442636/download)
+![image-20261008-141913.png](images/image-20261008-141913.png)
 
 REQ.VC-08403 a 08408
 
@@ -304,7 +304,7 @@ REQ.VC-08403 a 08408
 -   `REQ.VC-08408` Seguir a regulação vigente para efetivação da alteração.
     
 
-![image-20261007-140157.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442630/download)
+![image-20261007-140157.png](images/image-20261007-140157.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -312,7 +312,7 @@ wide760#F4F5F7panel\_c1
 
 REQ.VC-08500 a 08900true
 
-![image-20260615-143647.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442144/download)
+![image-20260615-143647.png](images/image-20260615-143647.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -320,7 +320,7 @@ wide760#F4F5F7panel\_c1
 
 REC.VC-01800true
 
-![image-20260615-143941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442138/download)
+![image-20260615-143941.png](images/image-20260615-143941.png)
 
 REC.VC-01801
 
@@ -329,7 +329,7 @@ REC.VC-01801
 -   `REC.VC-01801` Exibir o nome/apelido do dispositivo autorizado, se definido pelo usuário.
     
 
-![image-20260615-144106.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442141/download)
+![image-20260615-144106.png](images/image-20260615-144106.png)
 
 REC.VC-02101 a 02102
 
@@ -341,11 +341,11 @@ REC.VC-02101 a 02102
     Ex.: Se o parâmetro alterado for de limites, os demais campos podem vir pré-preenchidos.
     
 
-![image-20260624-172844.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442099/download)
+![image-20260624-172844.png](images/image-20260624-172844.png)
 
 REC.VC-02200 a 02400true
 
-![image-20260320-181119.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442252/download)
+![image-20260320-181119.png](images/image-20260320-181119.png)
 
 * * *
 
@@ -365,26 +365,26 @@ Consulte a página **Gestão de compartilhamento de dados** para mais informaç�
 
 REQ.VC-08400true
 
-![image-20260624-174000.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442102/download)
+![image-20260624-174000.png](images/image-20260624-174000.png)
 
 REQ.VC-08000 a 08100true
 
-![image-20260612-202625.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442165/download)REQ.VC-08409
+![image-20260612-202625.png](images/image-20260612-202625.png)REQ.VC-08409
 
 **Cenário: Alteração dos vínculos de conta ativos com compartilhamento de saldo e limite via Jornada Otimizada**
 
 -   `REQ.VC-08409` Ao alterar o prazo do vínculo de conta, informar que o prazo do compartilhamento de saldo e limite concedido via Jornada Otimizada será automaticamente atualizado conforme o novo prazo do vínculo de conta.
     
 
-![image-20260615-142842.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442150/download)
+![image-20260615-142842.png](images/image-20260615-142842.png)
 
 REQ.VC-09000true
 
-![image-20260616-143119.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442111/download)
+![image-20260616-143119.png](images/image-20260616-143119.png)
 
 REQ.VC-09100 a 09200true
 
-![image-20260615-145415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442120/download)
+![image-20260615-145415.png](images/image-20260615-145415.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -392,11 +392,11 @@ wide760#F4F5F7panel\_c1
 
 REC.VC-02499true
 
-![image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442096/download)
+![image-20260624-215939.png](images/image-20260624-215939.png)
 
 REC.VC-02500 a 02600true
 
-![image-20260615-145513.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442123/download)true
+![image-20260615-145513.png](images/image-20260615-145513.png)true
 
 Liste as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

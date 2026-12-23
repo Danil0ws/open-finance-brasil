@@ -1,7 +1,7 @@
 # CRESOL CONFEDERACAO
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,21 +27,21 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
-
-- Cooperativas de Crédito Singulares, Centrais e Confederações
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Cooperativas de Crédito Singulares, Centrais e Confederações
 
 ## OrgDomainClaims
 
@@ -63,6 +63,28 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 10398952-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
+| Status | Inactive |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+_(vazio)_
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [2]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
 | AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
 | Role | CONTA |
 | RegistrationId | 10398952-OBB-CONTA |
@@ -79,28 +101,6 @@
 | --- | --- |
 | Status | Inactive |
 | MemberState | BR |
-
-#### Metadata
-
-_(vazio)_
-
-### OrgDomainRoleClaims [2]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 10398952-OBB-PAGTO |
-| UniqueTechnicalIdentifiers | — |
-| Status | Inactive |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-_(vazio)_
 
 #### Metadata
 

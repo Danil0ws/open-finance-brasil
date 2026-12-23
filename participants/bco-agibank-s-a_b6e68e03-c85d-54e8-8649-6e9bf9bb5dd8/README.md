@@ -1,7 +1,7 @@
 # BCO AGIBANK S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,21 +27,21 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
-
-- Instituições Bancárias
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -63,20 +63,22 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 10664513-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
+| Role | CCORR |
+| RegistrationId | 10664513-OBB-CCORR |
+| UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
 
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
-
 #### Authorisations
 
-_(vazio)_
+##### Authorisations [1]
+
+| Campo | Valor |
+| --- | --- |
+| Status | Active |
+| MemberState | BR |
 
 #### Metadata
 
@@ -115,22 +117,20 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
-| Role | CCORR |
-| RegistrationId | 10664513-OBB-CCORR |
-| UniqueTechnicalIdentifiers | — |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 10664513-OBB-DADOS |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
 
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
+
 #### Authorisations
 
-##### Authorisations [1]
-
-| Campo | Valor |
-| --- | --- |
-| Status | Active |
-| MemberState | BR |
+_(vazio)_
 
 #### Metadata
 

@@ -14,27 +14,27 @@ Esta seção reúne os requisitos e recomendações para gestão de pagamentos c
 
 ## Gestão dos pagamentos na ITP
 
-![image-20260625-124142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427862/download)
+![image-20260625-124142.png](images/image-20260625-124142.png)
 
 REQ.PG-08200true
 
-![image-20260617-203701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427955/download)
+![image-20260617-203701.png](images/image-20260617-203701.png)
 
 REQ.PG-08300 a 08500true
 
 REQ.PG-08600true
 
-![image-20260617-203752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427943/download)
+![image-20260617-203752.png](images/image-20260617-203752.png)
 
 REQ.PG-08700true
 
-![image-20260625-124932.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427841/download)
+![image-20260625-124932.png](images/image-20260625-124932.png)
 
 REQ.PG-08701 a 08702true
 
 REQ.PG-08703true
 
-![image-20260625-124902.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427838/download)
+![image-20260625-124902.png](images/image-20260625-124902.png)
 
 REQ.PG-08800true
 
@@ -58,11 +58,11 @@ REQ.PG-07600true
 
 REQ.PG-07700true
 
-![image-20260617-205418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427925/download)
+![image-20260617-205418.png](images/image-20260617-205418.png)
 
 REQ.PG-08900true
 
-![image-20260617-205731.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427922/download)
+![image-20260617-205731.png](images/image-20260617-205731.png)
 
 wide760#F4F5F7
 
@@ -70,19 +70,19 @@ wide760#F4F5F7
 
 REC.PG-02200 a 02300true
 
-![image-20260617-205914.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427907/download)
+![image-20260617-205914.png](images/image-20260617-205914.png)
 
 REC.PG-02301true
 
-![image-20260625-131234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427832/download)
+![image-20260625-131234.png](images/image-20260625-131234.png)
 
 REC.PG-02400true
 
-![image-20260617-205944.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427910/download)
+![image-20260617-205944.png](images/image-20260617-205944.png)
 
 REC.PG-02500true
 
-![image-20260625-124816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427835/download)
+![image-20260625-124816.png](images/image-20260625-124816.png)
 
 * * *
 
@@ -94,7 +94,7 @@ Esta seção reúne os requisitos e recomendações para gestão de pagamentos c
 
 ## Gestão dos pagamentos na ID
 
-![image-20260625-124747.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427850/download)
+![image-20260625-124747.png](images/image-20260625-124747.png)
 
 wide760#F4F5F7
 
@@ -102,15 +102,15 @@ wide760#F4F5F7
 
 REQ.PG-08200true
 
-![image-20260618-133857.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427898/download)
+![image-20260618-133857.png](images/image-20260618-133857.png)
 
 REQ.PG-08201 a 08202true
 
-![image-20260618-133946.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427901/download)
+![image-20260618-133946.png](images/image-20260618-133946.png)
 
 REQ.PG-08700true
 
-![image-20260625-124529.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427844/download)
+![image-20260625-124529.png](images/image-20260625-124529.png)
 
 REQ.PG-08701 a 08702true
 
@@ -118,7 +118,7 @@ REQ.PG-08703true
 
 REQ.PG-08704true
 
-![image-20260625-124453.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427856/download)
+![image-20260625-124453.png](images/image-20260625-124453.png)
 
 REQ.PG-08800true
 
@@ -146,27 +146,27 @@ REQ.PG-07800true
 
 REQ.PG-07700true
 
-![image-20260625-124406.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427853/download)
+![image-20260625-124406.png](images/image-20260625-124406.png)
 
 REQ.PG-08900true
 
-![image-20260618-134752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427880/download)
+![image-20260618-134752.png](images/image-20260618-134752.png)
 
 REC.PG-02200 a 02300true
 
-![image-20260618-142734.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427883/download)
+![image-20260618-142734.png](images/image-20260618-142734.png)
 
 REC.PG-02301true
 
-![image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427865/download)
+![image-20260624-215939.png](images/image-20260624-215939.png)
 
 REC.PG-02400true
 
-![image-20260618-142812.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427886/download)
+![image-20260618-142812.png](images/image-20260618-142812.png)
 
 REC.PG-02500true
 
-![image-20260625-124639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427847/download)
+![image-20260625-124639.png](images/image-20260625-124639.png)
 
 * * *
 

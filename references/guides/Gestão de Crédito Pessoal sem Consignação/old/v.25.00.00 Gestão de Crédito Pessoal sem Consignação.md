@@ -19,7 +19,7 @@ wide760#F4F5F7
 
 `REQ.PC-04200` No item de exibição, indicar o tipo de contrato associado a cada pedido: **Consignado Federal** ou **Crédito Pessoal sem Consignação.**
 
-![image-20260824-182242.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444724/download)
+![image-20260824-182242.png](images/image-20260824-182242.png)
 
 **Cenário: Pedido em análise**
 
@@ -49,7 +49,7 @@ wide760#F4F5F7
 
 `REQ.PC-04700` No caso de jornada assíncrona, na tela de detalhes do status **Pedido em análise**, informar prazo estimado para finalização da análise do pedido.
 
-![image-20260826-133431.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444769/download)
+![image-20260826-133431.png](images/image-20260826-133431.png)
 
 **Cenário: Sem proposta disponível**
 
@@ -62,7 +62,7 @@ wide760#F4F5F7
 -   Ex.: Não encontramos uma oferta para o seu perfil.
     
 
-![image-20260824-182507.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444733/download)
+![image-20260824-182507.png](images/image-20260824-182507.png)
 
 **Cenário: Proposta disponível**
 
@@ -105,7 +105,7 @@ wide760#F4F5F7
 
 `REQ.PC-05301` Na tela de detalhes do status **Proposta disponível**, informar ao usuário que eventuais garantias vinculadas ao contrato original não são transferidas na portabilidade.
 
-![image-20260826-133529.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444766/download)
+![image-20260826-133529.png](images/image-20260826-133529.png)
 
 **Cenário: Portabilidade em andamento**
 
@@ -156,7 +156,7 @@ wide760#F4F5F7
 
 `REQ.PC-06000` Caso a portabilidade entre em fase de liquidação, desabilitar a opção de cancelamento do pedido.
 
-![image-20260826-133639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444778/download)
+![image-20260826-133639.png](images/image-20260826-133639.png)
 
 **Cenário: Portabilidade cancelada**
 
@@ -210,7 +210,7 @@ wide760#F4F5F7
 -   Data da última parcela do novo contrato
     
 
-![image-20260824-182920.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444742/download)
+![image-20260824-182920.png](images/image-20260824-182920.png)
 
 **Cenário: Portabilidade concluída**
 
@@ -255,7 +255,7 @@ wide760#F4F5F7
 
 `REQ.PC-06800` No status **Portabilidade concluída**, possibilitar que o usuário baixe o contrato assinado da proposta.
 
-![image-20260826-133727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444775/download)
+![image-20260826-133727.png](images/image-20260826-133727.png)
 
 wide760#F4F5F7
 
@@ -269,7 +269,7 @@ wide760#F4F5F7
 
 `REQ.PC-07100` No item de exibição, indicar o tipo de contrato associado a cada pedido: **Consignado Federal** ou **Crédito Pessoal sem Consignação.**
 
-![image-20260824-183500.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444751/download)
+![image-20260824-183500.png](images/image-20260824-183500.png)
 
 **Cenário: Portabilidade em andamento**
 
@@ -331,7 +331,7 @@ wide760#F4F5F7
 
 `REQ.PC-07800` Caso a portabilidade entre em fase de liquidação, desabilitar a opção de cancelamento do pedido.
 
-![image-20260826-133839.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444781/download)
+![image-20260826-133839.png](images/image-20260826-133839.png)
 
 **Cenário: Portabilidade cancelada**
 
@@ -361,7 +361,7 @@ wide760#F4F5F7
 -   Número do contrato
     
 
-![image-20260824-183640.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444754/download)
+![image-20260824-183640.png](images/image-20260824-183640.png)
 
 `REQ.PC-08300` Na tela de detalhes do status **Portabilidade cancelada**, quando o motivo do cancelamento for o aceite da contraproposta, exibir o comparativo entre a contraproposta aceita e proposta da IP com os seguintes itens:
 
@@ -417,7 +417,7 @@ wide760#F4F5F7
 
 `REQ.PC-08601` Na tela de detalhes do status **Portabilidade concluída**, informar ao usuário que eventuais garantias vinculadas ao contrato original não foram transferidas na portabilidade.
 
-![image-20260826-133936.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444790/download)
+![image-20260826-133936.png](images/image-20260826-133936.png)
 
 #F4F5F7
 
@@ -427,19 +427,19 @@ wide760#F4F5F7
 
 `REC.PC-01700` Exibir representação gráfica do andamento do pedido, com indicadores visuais simples e sequenciais (ex.: linha de progresso ou etapas conectadas), para indicar de forma clara a etapa atual e as próximas fases.
 
-![image-20260622-194056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444787/download)
+![image-20260622-194056.png](images/image-20260622-194056.png)
 
 **Cenário: Portabilidade em andamento**
 
 `REC.PC-01800` Exibir representação gráfica do andamento da portabilidade, com indicadores visuais simples e sequenciais (ex.: linha de progresso ou etapas conectadas), para indicar de forma clara as etapas concluídas, a etapa atual e as próximas fases.
 
-![image-20260824-183823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444784/download)
+![image-20260824-183823.png](images/image-20260824-183823.png)
 
 **Cenário: Portabilidade concluída**
 
 `REC.PC-01900` Exibir representação gráfica do andamento da portabilidade, com indicadores visuais simples e sequenciais (ex.: linha de progresso ou etapas conectadas), para indicar de forma clara as etapas concluídas.
 
-![image-20260824-183941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444796/download)
+![image-20260824-183941.png](images/image-20260824-183941.png)
 
 **Cenário: Sem proposta disponível**
 
@@ -460,7 +460,7 @@ wide760#F4F5F7
 
 `REC.PC-02200` Possibilitar que o usuário faça um novo pedido de Portabilidade de Crédito.
 
-![image-20260824-184154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444793/download)
+![image-20260824-184154.png](images/image-20260824-184154.png)
 
 **Cenário: Portabilidade cancelada**
 
@@ -468,4 +468,4 @@ wide760#F4F5F7
 
 `REC.PC-02400` Para pedidos de portabilidade que tenham sido cancelados pelo usuário ou pela Proponente, possibilitar que o usuário faça um novo pedido de Portabilidade de Crédito.
 
-![da18ef22-e8b9-4d12-b7f2-92fcde56f408.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444799/download)
+![da18ef22-e8b9-4d12-b7f2-92fcde56f408.png](images/da18ef22-e8b9-4d12-b7f2-92fcde56f408.png)

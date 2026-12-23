@@ -8,7 +8,7 @@ wide760#F4F5F7
 
 REQ.PG-08200true
 
-![image-20260615-200221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439220/download)REQ.PG-13000 a 13600
+![image-20260615-200221.png](images/image-20260615-200221.png)REQ.PG-13000 a 13600
 
 **Cenário: Contas salvas via CIBA**
 
@@ -27,7 +27,7 @@ REQ.PG-08200true
 -   `REQ.PG-13600` Exibir os status das contas salvas. Ex.: Ativo, Expirado, Cancelado.
     
 
-![image-20251124-161228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439223/download)
+![image-20251124-161228.png](images/image-20251124-161228.png)
 
 REC.PG-04000 a 04400#F4F5F7
 
@@ -46,7 +46,7 @@ REC.PG-04000 a 04400#F4F5F7
 -   `REC.PG-04400` Na lista de contas salvas ativas, exibir primeiramente as que estiverem próximas de expirar.
     
 
-![image-20251124-162500.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439229/download)
+![image-20251124-162500.png](images/image-20251124-162500.png)
 
 * * *
 

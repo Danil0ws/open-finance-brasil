@@ -1,6 +1,6 @@
 # 📊 Mapeamento de Links Externos - Documentação Open Finance
 
-**Gerado em:** 23/12/2026, 06:20:11
+**Gerado em:** 23/12/2026, 13:14:24
 
 ## 📈 Estatísticas Gerais
 
@@ -8,8 +8,8 @@
 |---------|-------|
 | Total de Arquivos | 2592 |
 | Total de Links | 22527 |
-| Links Externos | 13214 |
-| Links Internos | 9313 |
+| Links Externos | 11997 |
+| Links Internos | 10530 |
 
 ## 🔗 Links Externos Mais Referenciados
 
@@ -532,15 +532,15 @@
 
 #### v.25.00.00 Acesso e gestão do Open Finance.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260825-120250.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421060/download) (Linha 12)
-- [image-20260825-120522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421057/download) (Linha 23)
-- [image-20251123-201418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421045/download) (Linha 75)
-- [image-20251123-201545.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421048/download) (Linha 84)
+- [image-20260825-120250.png](images/image-20260825-120250.png) (Linha 12)
+- [image-20260825-120522.png](images/image-20260825-120522.png) (Linha 23)
+- [image-20251123-201418.png](images/image-20251123-201418.png) (Linha 75)
+- [image-20251123-201545.png](images/image-20251123-201545.png) (Linha 84)
 
 ### 📂 add/openfinance_markdown/Adaptações para Consultas de Recursos na API Pagamentos entre Versões e
 
@@ -1308,18 +1308,18 @@
 
 #### v.25.00.00 Boas práticas para desktop.md
 
-- **Links Externos:** 7
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 7
 
-**Links Externos:**
+**Links Internos:**
 
-- [Versão mobile](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420641/download) (Linha 11)
-- [Versão desktop](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420647/download) (Linha 11)
-- [Hierarquia e Escaneabilidade.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420650/download) (Linha 45)
-- [Uso de Espaço e Layout](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420644/download) (Linha 56)
-- [Navegação e Localização](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420656/download) (Linha 67)
-- [Versão mobile](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420659/download) (Linha 76)
-- [Versão desktop](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420653/download) (Linha 76)
+- [Versão mobile](images/Vesa%CC%83o%20mobile.png) (Linha 11)
+- [Versão desktop](images/Versa%CC%83o%20desktop.png) (Linha 11)
+- [Hierarquia e Escaneabilidade.png](images/Hierarquia%20e%20Escaneabilidade.png) (Linha 45)
+- [Uso de Espaço e Layout](images/Uso%20de%20Espac%CC%A7o%20e%20Layout.png) (Linha 56)
+- [Navegação e Localização](images/Navegac%CC%A7a%CC%83o%20e%20Localizac%CC%A7a%CC%83o.png) (Linha 67)
+- [Versão mobile](images/Consiste%CC%82ncia%20Multiplataforma_vesa%CC%83o%20mobile.png) (Linha 76)
+- [Versão desktop](images/Consiste%CC%82ncia%20Multiplataforma_versa%CC%83o%20desktop.png) (Linha 76)
 
 ### 📂 add/openfinance_markdown/CIBA BR Guia de Implantação/old
 
@@ -2081,14 +2081,14 @@
 
 #### v.25.00.00 Casos de erro da Jornada Otimizada na Vinculação de Conta.md
 
-- **Links Externos:** 3
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 3
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260615-171038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442053/download) (Linha 67)
-- [image-20260615-173724.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442056/download) (Linha 86)
-- [image-20260624-172348.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442059/download) (Linha 98)
+- [image-20260615-171038.png](images/image-20260615-171038.png) (Linha 67)
+- [image-20260615-173724.png](images/image-20260615-173724.png) (Linha 86)
+- [image-20260624-172348.png](images/image-20260624-172348.png) (Linha 98)
 
 ### 📂 add/openfinance_markdown/Casos de erro de Compartilhamento de Dados PF
 
@@ -2260,31 +2260,31 @@
 
 #### v.25.00.00 Casos de erro de Pix Agendado.md
 
-- **Links Externos:** 20
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 20
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251120-185401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430735/download) (Linha 64)
-- [image-20251120-185748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430777/download) (Linha 72)
-- [image-20251123-175537.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430786/download) (Linha 80)
-- [image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430759/download) (Linha 88)
-- [image-20251123-175846.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430657/download) (Linha 92)
-- [image-20251121-195418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430660/download) (Linha 97)
-- [07c27401-3170-4d65-8669-cfd5519af92b.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430798/download) (Linha 101)
-- [image-20251121-191632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430804/download) (Linha 105)
-- [image-20251121-141915.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430675/download) (Linha 109)
-- [image-20251121-144823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430576/download) (Linha 113)
-- [image-20251124-171202.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430807/download) (Linha 117)
-- [image-20260323-170003.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430594/download) (Linha 121)
-- [image-20251124-184027.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430633/download) (Linha 127)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430789/download) (Linha 135)
-- [image-20251120-185316.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430732/download) (Linha 143)
-- [image-20251125-215521.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430810/download) (Linha 147)
-- [image-20251121-192636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430780/download) (Linha 168)
-- [image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430783/download) (Linha 177)
-- [image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430783/download) (Linha 191)
-- [image-20251125-221528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430612/download) (Linha 203)
+- [image-20251120-185401.png](images/image-20251120-185401.png) (Linha 64)
+- [image-20251120-185748.png](images/image-20251120-185748.png) (Linha 72)
+- [image-20251123-175537.png](images/image-20251123-175537.png) (Linha 80)
+- [image-20251120-183955.png](images/image-20251120-183955.png) (Linha 88)
+- [image-20251123-175846.png](images/image-20251123-175846.png) (Linha 92)
+- [image-20251121-195418.png](images/image-20251121-195418.png) (Linha 97)
+- [07c27401-3170-4d65-8669-cfd5519af92b.png](images/07c27401-3170-4d65-8669-cfd5519af92b.png) (Linha 101)
+- [image-20251121-191632.png](images/image-20251121-191632.png) (Linha 105)
+- [image-20251121-141915.png](images/image-20251121-141915.png) (Linha 109)
+- [image-20251121-144823.png](images/image-20251121-144823.png) (Linha 113)
+- [image-20251124-171202.png](images/image-20251124-171202.png) (Linha 117)
+- [image-20260323-170003.png](images/image-20260323-170003.png) (Linha 121)
+- [image-20251124-184027.png](images/image-20251124-184027.png) (Linha 127)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 135)
+- [image-20251120-185316.png](images/image-20251120-185316.png) (Linha 143)
+- [image-20251125-215521.png](images/image-20251125-215521.png) (Linha 147)
+- [image-20251121-192636.png](images/image-20251121-192636.png) (Linha 168)
+- [image-20251126-201508.png](images/image-20251126-201508.png) (Linha 177)
+- [image-20251126-201508.png](images/image-20251126-201508.png) (Linha 191)
+- [image-20251125-221528.png](images/image-20251125-221528.png) (Linha 203)
 
 ### 📂 add/openfinance_markdown/Casos de erro de Pix Automático
 
@@ -2390,36 +2390,36 @@
 
 #### v.25.00.00 Casos de erro de Pix Automático.md
 
-- **Links Externos:** 25
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 25
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251120-185401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433920/download) (Linha 68)
-- [image-20251120-185748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433917/download) (Linha 87)
-- [image-20251124-182440.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433932/download) (Linha 96)
-- [image-20260615-211322.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433929/download) (Linha 115)
-- [image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433926/download) (Linha 130)
-- [image-20251123-175846.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433938/download) (Linha 141)
-- [image-20260615-211639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433935/download) (Linha 150)
-- [image-20260615-211748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433941/download) (Linha 159)
-- [image-20260615-212038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433989/download) (Linha 168)
-- [image-20260615-212145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433947/download) (Linha 177)
-- [image-20260616-140642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433944/download) (Linha 186)
-- [image-20260616-140752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433959/download) (Linha 195)
-- [image-20260616-141346.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433956/download) (Linha 206)
-- [image-20260616-142011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433953/download) (Linha 217)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433968/download) (Linha 236)
-- [image-20260616-142127.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433965/download) (Linha 255)
-- [image-20251120-194355.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433962/download) (Linha 264)
-- [image-20260616-142234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433977/download) (Linha 275)
-- [image-20251121-192636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433974/download) (Linha 294)
-- [image-20260625-132528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433971/download) (Linha 303)
-- [image-20260625-132619.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433986/download) (Linha 307)
-- [image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433983/download) (Linha 324)
-- [image-20251126-201853.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433980/download) (Linha 333)
-- [image-20251120-194639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433995/download) (Linha 346)
-- [image-20251125-221528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433992/download) (Linha 369)
+- [image-20251120-185401.png](images/image-20251120-185401.png) (Linha 68)
+- [image-20251120-185748.png](images/image-20251120-185748.png) (Linha 87)
+- [image-20251124-182440.png](images/image-20251124-182440.png) (Linha 96)
+- [image-20260615-211322.png](images/image-20260615-211322.png) (Linha 115)
+- [image-20251120-183955.png](images/image-20251120-183955.png) (Linha 130)
+- [image-20251123-175846.png](images/image-20251123-175846.png) (Linha 141)
+- [image-20260615-211639.png](images/image-20260615-211639.png) (Linha 150)
+- [image-20260615-211748.png](images/image-20260615-211748.png) (Linha 159)
+- [image-20260615-212038.png](images/image-20260615-212038.png) (Linha 168)
+- [image-20260615-212145.png](images/image-20260615-212145.png) (Linha 177)
+- [image-20260616-140642.png](images/image-20260616-140642.png) (Linha 186)
+- [image-20260616-140752.png](images/image-20260616-140752.png) (Linha 195)
+- [image-20260616-141346.png](images/image-20260616-141346.png) (Linha 206)
+- [image-20260616-142011.png](images/image-20260616-142011.png) (Linha 217)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 236)
+- [image-20260616-142127.png](images/image-20260616-142127.png) (Linha 255)
+- [image-20251120-194355.png](images/image-20251120-194355.png) (Linha 264)
+- [image-20260616-142234.png](images/image-20260616-142234.png) (Linha 275)
+- [image-20251121-192636.png](images/image-20251121-192636.png) (Linha 294)
+- [image-20260625-132528.png](images/image-20260625-132528.png) (Linha 303)
+- [image-20260625-132619.png](images/image-20260625-132619.png) (Linha 307)
+- [image-20251126-201508.png](images/image-20251126-201508.png) (Linha 324)
+- [image-20251126-201853.png](images/image-20251126-201853.png) (Linha 333)
+- [image-20251120-194639.png](images/image-20251120-194639.png) (Linha 346)
+- [image-20251125-221528.png](images/image-20251125-221528.png) (Linha 369)
 
 ### 📂 add/openfinance_markdown/Casos de erro de Pix Saque e Pix Troco
 
@@ -2520,34 +2520,34 @@
 
 #### v.25.00.00 Casos de erro de Pix Saque e Pix Troco.md
 
-- **Links Externos:** 23
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 23
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251120-185401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435471/download) (Linha 15)
-- [image-20251120-185748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435438/download) (Linha 23)
-- [image-20251123-175537.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435666/download) (Linha 31)
-- [image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435444/download) (Linha 39)
-- [image-20251123-175846.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435567/download) (Linha 43)
-- [image-20251121-195418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435564/download) (Linha 48)
-- [image-20251120-193343.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435507/download) (Linha 52)
-- [image-20251124-175319.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435426/download) (Linha 56)
-- [image-20251120-193636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435423/download) (Linha 56)
-- [image-20251121-191400.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435435/download) (Linha 60)
-- [image-20251121-191632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435429/download) (Linha 64)
-- [image-20251121-141915.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435537/download) (Linha 68)
-- [image-20251121-144823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435543/download) (Linha 72)
-- [image-20260323-170003.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435642/download) (Linha 87)
-- [image-20251124-184027.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435579/download) (Linha 93)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435660/download) (Linha 101)
-- [image-20251120-185316.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435483/download) (Linha 109)
-- [image-20260622-203458.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435417/download) (Linha 124)
-- [image-20251125-215521.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435594/download) (Linha 128)
-- [image-20260622-203927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435411/download) (Linha 140)
-- [image-20260622-203607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435420/download) (Linha 170)
-- [image-20260622-203703.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435408/download) (Linha 188)
-- [image-20251125-221528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435609/download) (Linha 192)
+- [image-20251120-185401.png](images/image-20251120-185401.png) (Linha 15)
+- [image-20251120-185748.png](images/image-20251120-185748.png) (Linha 23)
+- [image-20251123-175537.png](images/image-20251123-175537.png) (Linha 31)
+- [image-20251120-183955.png](images/image-20251120-183955.png) (Linha 39)
+- [image-20251123-175846.png](images/image-20251123-175846.png) (Linha 43)
+- [image-20251121-195418.png](images/image-20251121-195418.png) (Linha 48)
+- [image-20251120-193343.png](images/image-20251120-193343.png) (Linha 52)
+- [image-20251124-175319.png](images/image-20251124-175319.png) (Linha 56)
+- [image-20251120-193636.png](images/image-20251120-193636.png) (Linha 56)
+- [image-20251121-191400.png](images/image-20251121-191400.png) (Linha 60)
+- [image-20251121-191632.png](images/image-20251121-191632.png) (Linha 64)
+- [image-20251121-141915.png](images/image-20251121-141915.png) (Linha 68)
+- [image-20251121-144823.png](images/image-20251121-144823.png) (Linha 72)
+- [image-20260323-170003.png](images/image-20260323-170003.png) (Linha 87)
+- [image-20251124-184027.png](images/image-20251124-184027.png) (Linha 93)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 101)
+- [image-20251120-185316.png](images/image-20251120-185316.png) (Linha 109)
+- [image-20260622-203458.png](images/image-20260622-203458.png) (Linha 124)
+- [image-20251125-215521.png](images/image-20251125-215521.png) (Linha 128)
+- [image-20260622-203927.png](images/image-20260622-203927.png) (Linha 140)
+- [image-20260622-203607.png](images/image-20260622-203607.png) (Linha 170)
+- [image-20260622-203703.png](images/image-20260622-203703.png) (Linha 188)
+- [image-20251125-221528.png](images/image-20251125-221528.png) (Linha 192)
 
 ### 📂 add/openfinance_markdown/Casos de erro de Pix com vencimento através de QR Code dinâmico
 
@@ -2636,30 +2636,30 @@
 
 #### v.25.00.00 Casos de erro de Pix com vencimento através de QR Code dinâmico.md
 
-- **Links Externos:** 19
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 19
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260618-181703.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428309/download) (Linha 15)
-- [image-20260618-181727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428312/download) (Linha 23)
-- [image-20260618-182227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428306/download) (Linha 34)
-- [image-20260619-204323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428249/download) (Linha 45)
-- [image-20260618-182630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428300/download) (Linha 53)
-- [image-20260618-183152.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428303/download) (Linha 61)
-- [image-20260618-183238.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428291/download) (Linha 65)
-- [image-20260618-183323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428294/download) (Linha 69)
-- [image-20260618-183457.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428288/download) (Linha 73)
-- [image-20260618-183822.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428279/download) (Linha 77)
-- [image-20260618-183857.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428282/download) (Linha 81)
-- [image-20260618-184052.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428273/download) (Linha 85)
-- [image-20260618-184117.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428261/download) (Linha 89)
-- [image-20260618-184147.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428264/download) (Linha 93)
-- [image-20260618-184408.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428267/download) (Linha 97)
-- [image-20260618-184441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428252/download) (Linha 103)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428543/download) (Linha 111)
-- [image-20260618-184534.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428255/download) (Linha 119)
-- [image-20260618-184607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428258/download) (Linha 133)
+- [image-20260618-181703.png](images/image-20260618-181703.png) (Linha 15)
+- [image-20260618-181727.png](images/image-20260618-181727.png) (Linha 23)
+- [image-20260618-182227.png](images/image-20260618-182227.png) (Linha 34)
+- [image-20260619-204323.png](images/image-20260619-204323.png) (Linha 45)
+- [image-20260618-182630.png](images/image-20260618-182630.png) (Linha 53)
+- [image-20260618-183152.png](images/image-20260618-183152.png) (Linha 61)
+- [image-20260618-183238.png](images/image-20260618-183238.png) (Linha 65)
+- [image-20260618-183323.png](images/image-20260618-183323.png) (Linha 69)
+- [image-20260618-183457.png](images/image-20260618-183457.png) (Linha 73)
+- [image-20260618-183822.png](images/image-20260618-183822.png) (Linha 77)
+- [image-20260618-183857.png](images/image-20260618-183857.png) (Linha 81)
+- [image-20260618-184052.png](images/image-20260618-184052.png) (Linha 85)
+- [image-20260618-184117.png](images/image-20260618-184117.png) (Linha 89)
+- [image-20260618-184147.png](images/image-20260618-184147.png) (Linha 93)
+- [image-20260618-184408.png](images/image-20260618-184408.png) (Linha 97)
+- [image-20260618-184441.png](images/image-20260618-184441.png) (Linha 103)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 111)
+- [image-20260618-184534.png](images/image-20260618-184534.png) (Linha 119)
+- [image-20260618-184607.png](images/image-20260618-184607.png) (Linha 133)
 
 ### 📂 add/openfinance_markdown/Casos de erro de Pix/old
 
@@ -2719,30 +2719,30 @@
 
 #### v.25.00.00 Casos de erro de Pix.md
 
-- **Links Externos:** 19
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 19
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260615-210814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426869/download) (Linha 68)
-- [image-20260615-211003.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426866/download) (Linha 87)
-- [image-20260615-211322.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426881/download) (Linha 106)
-- [image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426878/download) (Linha 121)
-- [image-20251123-175846.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426926/download) (Linha 132)
-- [image-20260615-211639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426887/download) (Linha 143)
-- [image-20260615-211748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426884/download) (Linha 147)
-- [image-20260615-211917.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426890/download) (Linha 158)
-- [image-20260615-212038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426899/download) (Linha 167)
-- [image-20260615-212145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426896/download) (Linha 176)
-- [image-20260616-140642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426893/download) (Linha 187)
-- [image-20260616-140752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426908/download) (Linha 198)
-- [image-20260616-141015.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426905/download) (Linha 210)
-- [image-20260616-141346.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426902/download) (Linha 221)
-- [image-20260616-142011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426917/download) (Linha 234)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426914/download) (Linha 253)
-- [image-20260616-142127.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426911/download) (Linha 272)
-- [image-20260616-142234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426920/download) (Linha 281)
-- [image-20260616-142418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426923/download) (Linha 301)
+- [image-20260615-210814.png](images/image-20260615-210814.png) (Linha 68)
+- [image-20260615-211003.png](images/image-20260615-211003.png) (Linha 87)
+- [image-20260615-211322.png](images/image-20260615-211322.png) (Linha 106)
+- [image-20251120-183955.png](images/image-20251120-183955.png) (Linha 121)
+- [image-20251123-175846.png](images/image-20251123-175846.png) (Linha 132)
+- [image-20260615-211639.png](images/image-20260615-211639.png) (Linha 143)
+- [image-20260615-211748.png](images/image-20260615-211748.png) (Linha 147)
+- [image-20260615-211917.png](images/image-20260615-211917.png) (Linha 158)
+- [image-20260615-212038.png](images/image-20260615-212038.png) (Linha 167)
+- [image-20260615-212145.png](images/image-20260615-212145.png) (Linha 176)
+- [image-20260616-140642.png](images/image-20260616-140642.png) (Linha 187)
+- [image-20260616-140752.png](images/image-20260616-140752.png) (Linha 198)
+- [image-20260616-141015.png](images/image-20260616-141015.png) (Linha 210)
+- [image-20260616-141346.png](images/image-20260616-141346.png) (Linha 221)
+- [image-20260616-142011.png](images/image-20260616-142011.png) (Linha 234)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 253)
+- [image-20260616-142127.png](images/image-20260616-142127.png) (Linha 272)
+- [image-20260616-142234.png](images/image-20260616-142234.png) (Linha 281)
+- [image-20260616-142418.png](images/image-20260616-142418.png) (Linha 301)
 
 ### 📂 add/openfinance_markdown/Casos de erro de Transferências Inteligentes
 
@@ -2834,31 +2834,31 @@
 
 #### v.25.00.00 Casos de erro de Transferências Inteligentes.md
 
-- **Links Externos:** 20
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 20
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260615-210814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438503/download) (Linha 13)
-- [image-20260615-211322.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438506/download) (Linha 21)
-- [image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438554/download) (Linha 29)
-- [image-20260615-211542.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438509/download) (Linha 33)
-- [image-20260615-211639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438500/download) (Linha 38)
-- [image-20260615-211748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438494/download) (Linha 42)
-- [image-20260615-212038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438497/download) (Linha 46)
-- [image-20260615-212145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438491/download) (Linha 50)
-- [image-20260616-140642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438485/download) (Linha 54)
-- [image-20260616-140752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438488/download) (Linha 58)
-- [image-20260616-141015.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438476/download) (Linha 62)
-- [image-20260616-141346.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438479/download) (Linha 66)
-- [image-20260616-142011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438482/download) (Linha 70)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438743/download) (Linha 78)
-- [image-20260616-142127.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438473/download) (Linha 86)
-- [image-20251125-215521.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438689/download) (Linha 90)
-- [image-20251121-192636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438638/download) (Linha 98)
-- [image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438707/download) (Linha 102)
-- [image-20251126-201853.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438710/download) (Linha 106)
-- [image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438707/download) (Linha 120)
+- [image-20260615-210814.png](images/image-20260615-210814.png) (Linha 13)
+- [image-20260615-211322.png](images/image-20260615-211322.png) (Linha 21)
+- [image-20251120-183955.png](images/image-20251120-183955.png) (Linha 29)
+- [image-20260615-211542.png](images/image-20260615-211542.png) (Linha 33)
+- [image-20260615-211639.png](images/image-20260615-211639.png) (Linha 38)
+- [image-20260615-211748.png](images/image-20260615-211748.png) (Linha 42)
+- [image-20260615-212038.png](images/image-20260615-212038.png) (Linha 46)
+- [image-20260615-212145.png](images/image-20260615-212145.png) (Linha 50)
+- [image-20260616-140642.png](images/image-20260616-140642.png) (Linha 54)
+- [image-20260616-140752.png](images/image-20260616-140752.png) (Linha 58)
+- [image-20260616-141015.png](images/image-20260616-141015.png) (Linha 62)
+- [image-20260616-141346.png](images/image-20260616-141346.png) (Linha 66)
+- [image-20260616-142011.png](images/image-20260616-142011.png) (Linha 70)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 78)
+- [image-20260616-142127.png](images/image-20260616-142127.png) (Linha 86)
+- [image-20251125-215521.png](images/image-20251125-215521.png) (Linha 90)
+- [image-20251121-192636.png](images/image-20251121-192636.png) (Linha 98)
+- [image-20251126-201508.png](images/image-20251126-201508.png) (Linha 102)
+- [image-20251126-201853.png](images/image-20251126-201853.png) (Linha 106)
+- [image-20251126-201508.png](images/image-20251126-201508.png) (Linha 120)
 
 ### 📂 add/openfinance_markdown/Casos de erro na Jornada Otimizada em Transferências Inteligentes
 
@@ -2899,14 +2899,14 @@
 
 #### v.25.00.00 Casos de erro na Jornada Otimizada em Transferências Inteligentes.md
 
-- **Links Externos:** 3
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 3
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251125-221213.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440846/download) (Linha 23)
-- [image-20260624-143204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440843/download) (Linha 42)
-- [image-20260624-143134.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440849/download) (Linha 52)
+- [image-20251125-221213.png](images/image-20251125-221213.png) (Linha 23)
+- [image-20260624-143204.png](images/image-20260624-143204.png) (Linha 42)
+- [image-20260624-143134.png](images/image-20260624-143134.png) (Linha 52)
 
 ### 📂 add/openfinance_markdown/Casos de erro na Vinculação de Conta (JSR)
 
@@ -2983,38 +2983,41 @@
 
 #### v.25.00.00 Casos de erro na Vinculação de Conta (JSR).md
 
-- **Links Externos:** 15
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 15
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260615-150318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443366/download) (Linha 70)
-- [image-20260615-150634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443381/download) (Linha 84)
-- [image-20260615-170210.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443378/download) (Linha 99)
-- [image-20260729-200017.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443411/download) (Linha 112)
-- [image-20260615-151034.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443390/download) (Linha 123)
-- [image-20260615-151539.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443387/download) (Linha 132)
-- [image-20260615-151631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443384/download) (Linha 143)
-- [image-20260624-175141.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443393/download) (Linha 156)
-- [image-20260615-170317.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443399/download) (Linha 169)
-- [image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443396/download) (Linha 188)
-- [image-20260615-170858.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443408/download) (Linha 207)
-- [image-20260624-175338.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443405/download) (Linha 218)
-- [image-20260615-173528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443402/download) (Linha 239)
-- [image-20260615-173352.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443417/download) (Linha 251)
-- [image-20260624-175520.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443414/download) (Linha 262)
+- [image-20260615-150318.png](images/image-20260615-150318.png) (Linha 70)
+- [image-20260615-150634.png](images/image-20260615-150634.png) (Linha 84)
+- [image-20260615-170210.png](images/image-20260615-170210.png) (Linha 99)
+- [image-20260729-200017.png](images/image-20260729-200017.png) (Linha 112)
+- [image-20260615-151034.png](images/image-20260615-151034.png) (Linha 123)
+- [image-20260615-151539.png](images/image-20260615-151539.png) (Linha 132)
+- [image-20260615-151631.png](images/image-20260615-151631.png) (Linha 143)
+- [image-20260624-175141.png](images/image-20260624-175141.png) (Linha 156)
+- [image-20260615-170317.png](images/image-20260615-170317.png) (Linha 169)
+- [image-20260323-165706.png](images/image-20260323-165706.png) (Linha 188)
+- [image-20260615-170858.png](images/image-20260615-170858.png) (Linha 207)
+- [image-20260624-175338.png](images/image-20260624-175338.png) (Linha 218)
+- [image-20260615-173528.png](images/image-20260615-173528.png) (Linha 239)
+- [image-20260615-173352.png](images/image-20260615-173352.png) (Linha 251)
+- [image-20260624-175520.png](images/image-20260624-175520.png) (Linha 262)
 
 ### 📂 add/openfinance_markdown/Cenário 1- credit portability_api_core_test module CPC
 
 #### Cenário 1- credit-portability_api_core_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 24)
-- [ct1DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299499/child/attachment/att1329299516/download) (Linha 101)
+
+**Links Internos:**
+
+- [ct1DS.svg](images/ct1DS.svg) (Linha 101)
 
 ### 📂 add/openfinance_markdown/Cenário 1- credit portability_api_core_test module Crédito Pessoal sem Consignação
 
@@ -3050,13 +3053,16 @@
 
 #### Cenário 10- credit-portability_api_x-fapi_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct10DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299770/child/attachment/att1329299784/download) (Linha 165)
+
+**Links Internos:**
+
+- [ct10DS.svg](images/ct10DS.svg) (Linha 165)
 
 ### 📂 add/openfinance_markdown/Cenário 10- credit portability_api_x fapi_test module Crédito Pessoal sem Consignação
 
@@ -3092,13 +3098,16 @@
 
 #### Cenário 11- credit-portability_api_expired-consent_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct11DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299799/child/attachment/att1329299816/download) (Linha 101)
+
+**Links Internos:**
+
+- [ct11DS.svg](images/ct11DS.svg) (Linha 101)
 
 ### 📂 add/openfinance_markdown/Cenário 11- credit portability_api_expired consent_test module Crédito Pessoal sem Consignação
 
@@ -3134,13 +3143,16 @@
 
 #### Cenário 12- credit-portability_api_invalid-token_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct12DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299828/child/attachment/att1329299845/download) (Linha 133)
+
+**Links Internos:**
+
+- [ct12DS.svg](images/ct12DS.svg) (Linha 133)
 
 ### 📂 add/openfinance_markdown/Cenário 12- credit portability_api_invalid token_test module Crédito Pessoal sem Consignação
 
@@ -3176,13 +3188,16 @@
 
 #### Cenário 13- credit-portability_api_invalid-consent_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct13DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299857/child/attachment/att1329299874/download) (Linha 164)
+
+**Links Internos:**
+
+- [ct13DS.svg](images/ct13DS.svg) (Linha 164)
 
 ### 📂 add/openfinance_markdown/Cenário 13- credit portability_api_invalid consent_test module Crédito Pessoal sem Consignação
 
@@ -3218,13 +3233,16 @@
 
 #### Cenário 14- credit-portability_api_portability-idempotency_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct14DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299886/child/attachment/att1329299903/download) (Linha 102)
+
+**Links Internos:**
+
+- [ct14DS.svg](images/ct14DS.svg) (Linha 102)
 
 ### 📂 add/openfinance_markdown/Cenário 14- credit portability_api_portability idempotency_test module Crédito Pessoal sem Consignação
 
@@ -3245,13 +3263,16 @@
 
 #### Cenário 15- credit-portability_api_portability-invalid-payment_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct15DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299915/child/attachment/att1329299932/download) (Linha 137)
+
+**Links Internos:**
+
+- [ct15DS.svg](images/ct15DS.svg) (Linha 137)
 
 ### 📂 add/openfinance_markdown/Cenário 15- credit portability_api_portability invalid payment_test module Crédito Pessoal sem Consignação
 
@@ -3287,13 +3308,16 @@
 
 #### Cenário 16- credit-portability_api_portability-patch-unhappy_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 26)
-- [ct16DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299944/child/attachment/att1329299958/download) (Linha 145)
+
+**Links Internos:**
+
+- [ct16DS.svg](images/ct16DS.svg) (Linha 145)
 
 ### 📂 add/openfinance_markdown/Cenário 16- credit portability_api_portability patch unhappy_test module Crédito Pessoal sem Consignação
 
@@ -3375,13 +3399,16 @@
 
 #### Cenário 2- credit-portability_api_invalid-status_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 26)
-- [ct2DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299528/child/attachment/att1329299551/download) (Linha 139)
+
+**Links Internos:**
+
+- [ct2DS.svg](images/ct2DS.svg) (Linha 139)
 
 ### 📂 add/openfinance_markdown/Cenário 2- credit portability_api_invalid status_test module Crédito Pessoal sem Consignação
 
@@ -3462,13 +3489,16 @@
 
 #### Cenário 3- credit-portability_api_contract-term_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct3DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299567/child/attachment/att1329299584/download) (Linha 100)
+
+**Links Internos:**
+
+- [ct3DS.svg](images/ct3DS.svg) (Linha 100)
 
 ### 📂 add/openfinance_markdown/Cenário 3- credit portability_api_contract term_test module Crédito Pessoal sem Consignação
 
@@ -3504,13 +3534,16 @@
 
 #### Cenário 4- credit-portability_api_invalid-contract-terms_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct4DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299596/child/attachment/att1329299613/download) (Linha 130)
+
+**Links Internos:**
+
+- [ct4DS.svg](images/ct4DS.svg) (Linha 130)
 
 ### 📂 add/openfinance_markdown/Cenário 4- credit portability_api_invalid contract terms_test module Crédito Pessoal sem Consignação
 
@@ -3546,13 +3579,16 @@
 
 #### Cenário 5- credit-portability_api_negative_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 23)
-- [ct5DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299625/child/attachment/att1329299642/download) (Linha 100)
+
+**Links Internos:**
+
+- [ct5DS.svg](images/ct5DS.svg) (Linha 100)
 
 ### 📂 add/openfinance_markdown/Cenário 5- credit portability_api_negative_test module Crédito Pessoal sem Consignação
 
@@ -3588,13 +3624,16 @@
 
 #### Cenário 6- credit-portability_api_accepted_settlement_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 26)
-- [ct6DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299654/child/attachment/att1329299671/download) (Linha 111)
+
+**Links Internos:**
+
+- [ct6DS.svg](images/ct6DS.svg) (Linha 111)
 
 ### 📂 add/openfinance_markdown/Cenário 6- credit portability_api_accepted_settlement_test module Crédito Pessoal sem Consignação
 
@@ -3630,13 +3669,16 @@
 
 #### Cenário 7- credit-portability_api_rejected-portability_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 26)
-- [ct7DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299683/child/attachment/att1329299697/download) (Linha 111)
+
+**Links Internos:**
+
+- [ct7DS.svg](images/ct7DS.svg) (Linha 111)
 
 ### 📂 add/openfinance_markdown/Cenário 7- credit portability_api_rejected portability_test module Crédito Pessoal sem Consignação
 
@@ -3672,13 +3714,16 @@
 
 #### Cenário 8- credit-portability_api_cancelled-portability_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 26)
-- [ct8DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299712/child/attachment/att1329299729/download) (Linha 117)
+
+**Links Internos:**
+
+- [ct8DS.svg](images/ct8DS.svg) (Linha 117)
 
 ### 📂 add/openfinance_markdown/Cenário 8- credit portability_api_cancelled portability_test module Crédito Pessoal sem Consignação
 
@@ -3714,13 +3759,16 @@
 
 #### Cenário 9- credit-portability_api_portability-payment_core_test-module_v1 - CPC.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [WIKI](https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API) (Linha 24)
-- [ct9DS.svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299741/child/attachment/att1329299758/download) (Linha 140)
+
+**Links Internos:**
+
+- [ct9DS.svg](images/ct9DS.svg) (Linha 140)
 
 ### 📂 add/openfinance_markdown/Cenário 9- credit portability_api_portability payment_core_test module Crédito Pessoal sem Consignação
 
@@ -4432,36 +4480,39 @@
 
 #### v.25.00.00 Compartilhamento de Dados PF com fallback.md
 
-- **Links Externos:** 25
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 24
 
 **Links Externos:**
 
-- [image-20260728-133932.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422294/download) (Linha 21)
-- [image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422243/download) (Linha 65)
-- [image-20260825-190941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422285/download) (Linha 84)
-- [image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422252/download) (Linha 98)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422249/download) (Linha 116)
-- [image-20260728-130833.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422303/download) (Linha 140)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422246/download) (Linha 156)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422261/download) (Linha 175)
-- [image-20260623-015632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422258/download) (Linha 213)
-- [image-20251118-131123.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422255/download) (Linha 232)
-- [image-20260728-173516.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422300/download) (Linha 269)
-- [image-20260728-211508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422306/download) (Linha 297)
-- [image-20260824-194906.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422309/download) (Linha 337)
-- [image-20260728-004728.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422315/download) (Linha 349)
-- [image-20260728-004854.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422312/download) (Linha 363)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422270/download) (Linha 397)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422267/download) (Linha 409)
-- [image-20260728-010004.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422264/download) (Linha 439)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 463)
-- [image-20260728-010457.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422273/download) (Linha 465)
-- [image-20260728-010623.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422279/download) (Linha 485)
-- [image-20260728-010815.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422276/download) (Linha 499)
-- [image-20260728-010930.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422288/download) (Linha 505)
-- [image-20260728-011221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422282/download) (Linha 551)
-- [image-20260728-011423.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422297/download) (Linha 561)
+
+**Links Internos:**
+
+- [image-20260728-133932.png](images/image-20260728-133932.png) (Linha 21)
+- [image-20260728-125712.png](images/image-20260728-125712.png) (Linha 65)
+- [image-20260825-190941.png](images/image-20260825-190941.png) (Linha 84)
+- [image-20260623-014323.png](images/image-20260623-014323.png) (Linha 98)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 116)
+- [image-20260728-130833.png](images/image-20260728-130833.png) (Linha 140)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 156)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 175)
+- [image-20260623-015632.png](images/image-20260623-015632.png) (Linha 213)
+- [image-20251118-131123.png](images/image-20251118-131123.png) (Linha 232)
+- [image-20260728-173516.png](images/image-20260728-173516.png) (Linha 269)
+- [image-20260728-211508.png](images/image-20260728-211508.png) (Linha 297)
+- [image-20260824-194906.png](images/image-20260824-194906.png) (Linha 337)
+- [image-20260728-004728.png](images/image-20260728-004728.png) (Linha 349)
+- [image-20260728-004854.png](images/image-20260728-004854.png) (Linha 363)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 397)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 409)
+- [image-20260728-010004.png](images/image-20260728-010004.png) (Linha 439)
+- [image-20260728-010457.png](images/image-20260728-010457.png) (Linha 465)
+- [image-20260728-010623.png](images/image-20260728-010623.png) (Linha 485)
+- [image-20260728-010815.png](images/image-20260728-010815.png) (Linha 499)
+- [image-20260728-010930.png](images/image-20260728-010930.png) (Linha 505)
+- [image-20260728-011221.png](images/image-20260728-011221.png) (Linha 551)
+- [image-20260728-011423.png](images/image-20260728-011423.png) (Linha 561)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PF via CIBA
 
@@ -4577,36 +4628,39 @@
 
 #### v.25.00.00 Compartilhamento de Dados PF via CIBA.md
 
-- **Links Externos:** 25
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 24
 
 **Links Externos:**
 
-- [image-20260727-172759.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422145/download) (Linha 13)
-- [image-20260727-182524.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422142/download) (Linha 25)
-- [image-20260727-183325.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422067/download) (Linha 73)
-- [image-20260825-184739.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422139/download) (Linha 98)
-- [image-20260728-003221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422073/download) (Linha 114)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422058/download) (Linha 132)
-- [image-20260728-003621.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422070/download) (Linha 156)
-- [image-20260728-003817.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422085/download) (Linha 178)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422055/download) (Linha 194)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422064/download) (Linha 213)
-- [image-20260728-004100.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422082/download) (Linha 227)
-- [image-20260728-004435.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422079/download) (Linha 237)
-- [image-20260824-194906.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422094/download) (Linha 273)
-- [image-20260728-004728.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422091/download) (Linha 285)
-- [image-20260728-004854.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422088/download) (Linha 299)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422103/download) (Linha 329)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422100/download) (Linha 341)
-- [image-20260728-010004.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422115/download) (Linha 367)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 393)
-- [image-20260728-010457.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422130/download) (Linha 395)
-- [image-20260728-010623.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422127/download) (Linha 415)
-- [image-20260728-010815.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422124/download) (Linha 429)
-- [image-20260728-010930.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422133/download) (Linha 435)
-- [image-20260728-011221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422136/download) (Linha 477)
-- [image-20260728-011423.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422148/download) (Linha 487)
+
+**Links Internos:**
+
+- [image-20260727-172759.png](images/image-20260727-172759.png) (Linha 13)
+- [image-20260727-182524.png](images/image-20260727-182524.png) (Linha 25)
+- [image-20260727-183325.png](images/image-20260727-183325.png) (Linha 73)
+- [image-20260825-184739.png](images/image-20260825-184739.png) (Linha 98)
+- [image-20260728-003221.png](images/image-20260728-003221.png) (Linha 114)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 132)
+- [image-20260728-003621.png](images/image-20260728-003621.png) (Linha 156)
+- [image-20260728-003817.png](images/image-20260728-003817.png) (Linha 178)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 194)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 213)
+- [image-20260728-004100.png](images/image-20260728-004100.png) (Linha 227)
+- [image-20260728-004435.png](images/image-20260728-004435.png) (Linha 237)
+- [image-20260824-194906.png](images/image-20260824-194906.png) (Linha 273)
+- [image-20260728-004728.png](images/image-20260728-004728.png) (Linha 285)
+- [image-20260728-004854.png](images/image-20260728-004854.png) (Linha 299)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 329)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 341)
+- [image-20260728-010004.png](images/image-20260728-010004.png) (Linha 367)
+- [image-20260728-010457.png](images/image-20260728-010457.png) (Linha 395)
+- [image-20260728-010623.png](images/image-20260728-010623.png) (Linha 415)
+- [image-20260728-010815.png](images/image-20260728-010815.png) (Linha 429)
+- [image-20260728-010930.png](images/image-20260728-010930.png) (Linha 435)
+- [image-20260728-011221.png](images/image-20260728-011221.png) (Linha 477)
+- [image-20260728-011423.png](images/image-20260728-011423.png) (Linha 487)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PF via hybrid flow
 
@@ -4757,35 +4811,38 @@
 
 #### v.25.00.00 Compartilhamento de Dados PF via hybrid flow com hand-off.md
 
-- **Links Externos:** 24
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 23
 
 **Links Externos:**
 
-- [image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421894/download) (Linha 49)
-- [image-20260825-175728.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421951/download) (Linha 68)
-- [image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421888/download) (Linha 82)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421897/download) (Linha 100)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421900/download) (Linha 138)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421912/download) (Linha 157)
-- [image-20260623-024627.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421921/download) (Linha 185)
-- [image-20260121-182142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421918/download) (Linha 193)
-- [image-20260623-024814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421915/download) (Linha 217)
-- [image-20260623-024814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421915/download) (Linha 231)
-- [image-20260121-182919.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421930/download) (Linha 247)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421924/download) (Linha 271)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421939/download) (Linha 283)
-- [image-20260623-020952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421936/download) (Linha 309)
-- [image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421933/download) (Linha 323)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 335)
-- [image-20260623-021800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421948/download) (Linha 337)
-- [image-20260623-021927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421945/download) (Linha 357)
-- [image-20260623-022142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421942/download) (Linha 371)
-- [image-20260623-022304.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421954/download) (Linha 379)
-- [image-20251120-165216.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421963/download) (Linha 429)
-- [image-20260319-171227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421960/download) (Linha 443)
-- [image-20260825-143602.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421927/download) (Linha 469)
-- [image-20260623-023828.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421882/download) (Linha 490)
+
+**Links Internos:**
+
+- [image-20260728-125712.png](images/image-20260728-125712.png) (Linha 49)
+- [image-20260825-175728.png](images/image-20260825-175728.png) (Linha 68)
+- [image-20260623-014323.png](images/image-20260623-014323.png) (Linha 82)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 100)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 138)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 157)
+- [image-20260623-024627.png](images/image-20260623-024627.png) (Linha 185)
+- [image-20260121-182142.png](images/image-20260121-182142.png) (Linha 193)
+- [image-20260623-024814.png](images/image-20260623-024814.png) (Linha 217)
+- [image-20260623-024814.png](images/image-20260623-024814.png) (Linha 231)
+- [image-20260121-182919.png](images/image-20260121-182919.png) (Linha 247)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 271)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 283)
+- [image-20260623-020952.png](images/image-20260623-020952.png) (Linha 309)
+- [image-20260623-021550.png](images/image-20260623-021550.png) (Linha 323)
+- [image-20260623-021800.png](images/image-20260623-021800.png) (Linha 337)
+- [image-20260623-021927.png](images/image-20260623-021927.png) (Linha 357)
+- [image-20260623-022142.png](images/image-20260623-022142.png) (Linha 371)
+- [image-20260623-022304.png](images/image-20260623-022304.png) (Linha 379)
+- [image-20251120-165216.png](images/image-20251120-165216.png) (Linha 429)
+- [image-20260319-171227.png](images/image-20260319-171227.png) (Linha 443)
+- [image-20260825-143602.png](images/image-20260825-143602.png) (Linha 469)
+- [image-20260623-023828.png](images/image-20260623-023828.png) (Linha 490)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PF via hybrid flow/old
 
@@ -4861,35 +4918,38 @@
 
 #### v.25.00.00 Compartilhamento de Dados PF via hybrid flow.md
 
-- **Links Externos:** 24
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 23
 
 **Links Externos:**
 
-- [image-20251031-182654.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421545/download) (Linha 11)
-- [image-20260825-171219.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421566/download) (Linha 23)
-- [image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421554/download) (Linha 63)
-- [image-20260825-175136.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421572/download) (Linha 82)
-- [image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421227/download) (Linha 94)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421548/download) (Linha 112)
-- [image-20260728-130833.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421539/download) (Linha 136)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421215/download) (Linha 152)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421218/download) (Linha 171)
-- [image-20260623-015632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421212/download) (Linha 205)
-- [image-20251118-131123.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421341/download) (Linha 224)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421443/download) (Linha 254)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421197/download) (Linha 266)
-- [image-20260623-020952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421188/download) (Linha 292)
-- [image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421191/download) (Linha 306)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 318)
-- [image-20260623-021800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421179/download) (Linha 320)
-- [image-20260623-021927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421182/download) (Linha 340)
-- [image-20260623-022142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421176/download) (Linha 354)
-- [image-20260623-022304.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421173/download) (Linha 362)
-- [image-20260818-185441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421563/download) (Linha 421)
-- [image-20260818-184204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421560/download) (Linha 433)
-- [image-20260825-140426.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421569/download) (Linha 459)
-- [image-20260623-023828.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421158/download) (Linha 480)
+
+**Links Internos:**
+
+- [image-20251031-182654.png](images/image-20251031-182654.png) (Linha 11)
+- [image-20260825-171219.png](images/image-20260825-171219.png) (Linha 23)
+- [image-20260728-125712.png](images/image-20260728-125712.png) (Linha 63)
+- [image-20260825-175136.png](images/image-20260825-175136.png) (Linha 82)
+- [image-20260623-014323.png](images/image-20260623-014323.png) (Linha 94)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 112)
+- [image-20260728-130833.png](images/image-20260728-130833.png) (Linha 136)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 152)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 171)
+- [image-20260623-015632.png](images/image-20260623-015632.png) (Linha 205)
+- [image-20251118-131123.png](images/image-20251118-131123.png) (Linha 224)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 254)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 266)
+- [image-20260623-020952.png](images/image-20260623-020952.png) (Linha 292)
+- [image-20260623-021550.png](images/image-20260623-021550.png) (Linha 306)
+- [image-20260623-021800.png](images/image-20260623-021800.png) (Linha 320)
+- [image-20260623-021927.png](images/image-20260623-021927.png) (Linha 340)
+- [image-20260623-022142.png](images/image-20260623-022142.png) (Linha 354)
+- [image-20260623-022304.png](images/image-20260623-022304.png) (Linha 362)
+- [image-20260818-185441.png](images/image-20260818-185441.png) (Linha 421)
+- [image-20260818-184204.png](images/image-20260818-184204.png) (Linha 433)
+- [image-20260825-140426.png](images/image-20260825-140426.png) (Linha 459)
+- [image-20260623-023828.png](images/image-20260623-023828.png) (Linha 480)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PF/old
 
@@ -4919,32 +4979,35 @@
 
 #### v.25.00.00 Compartilhamento de Dados PJ com múltiplos aprovadores.md
 
-- **Links Externos:** 21
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 20
 
 **Links Externos:**
 
-- [image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423466/download) (Linha 51)
-- [image-20260825-204506.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423532/download) (Linha 70)
-- [image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423475/download) (Linha 82)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423481/download) (Linha 100)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423487/download) (Linha 124)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423484/download) (Linha 143)
-- [image-20260623-015632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423499/download) (Linha 177)
-- [image-20251118-131123.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423496/download) (Linha 196)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423493/download) (Linha 226)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423502/download) (Linha 238)
-- [image-20260623-020952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423508/download) (Linha 260)
-- [image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423505/download) (Linha 274)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 286)
-- [image-20260623-021800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423517/download) (Linha 288)
-- [image-20260623-021927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423514/download) (Linha 308)
-- [image-20260623-025841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423523/download) (Linha 340)
-- [image-20260623-030050.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423520/download) (Linha 361)
-- [image-20260818-185441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423529/download) (Linha 428)
-- [image-20260818-184204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423535/download) (Linha 440)
-- [image-20260623-030450.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423460/download) (Linha 476)
-- [image-20260623-030646.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423457/download) (Linha 492)
+
+**Links Internos:**
+
+- [image-20260728-125712.png](images/image-20260728-125712.png) (Linha 51)
+- [image-20260825-204506.png](images/image-20260825-204506.png) (Linha 70)
+- [image-20260623-014323.png](images/image-20260623-014323.png) (Linha 82)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 100)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 124)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 143)
+- [image-20260623-015632.png](images/image-20260623-015632.png) (Linha 177)
+- [image-20251118-131123.png](images/image-20251118-131123.png) (Linha 196)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 226)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 238)
+- [image-20260623-020952.png](images/image-20260623-020952.png) (Linha 260)
+- [image-20260623-021550.png](images/image-20260623-021550.png) (Linha 274)
+- [image-20260623-021800.png](images/image-20260623-021800.png) (Linha 288)
+- [image-20260623-021927.png](images/image-20260623-021927.png) (Linha 308)
+- [image-20260623-025841.png](images/image-20260623-025841.png) (Linha 340)
+- [image-20260623-030050.png](images/image-20260623-030050.png) (Linha 361)
+- [image-20260818-185441.png](images/image-20260818-185441.png) (Linha 428)
+- [image-20260818-184204.png](images/image-20260818-184204.png) (Linha 440)
+- [image-20260623-030450.png](images/image-20260623-030450.png) (Linha 476)
+- [image-20260623-030646.png](images/image-20260623-030646.png) (Linha 492)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PJ com múltiplos aprovadores/old
 
@@ -5304,35 +5367,38 @@
 
 #### v.25.00.00 Compartilhamento de Dados PJ via hybrid flow com hand-off.md
 
-- **Links Externos:** 24
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 23
 
 **Links Externos:**
 
-- [image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423308/download) (Linha 49)
-- [image-20260825-195324.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423368/download) (Linha 68)
-- [image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423320/download) (Linha 82)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423317/download) (Linha 100)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423329/download) (Linha 124)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423326/download) (Linha 143)
-- [image-20260623-024627.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423323/download) (Linha 171)
-- [image-20260121-182142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423338/download) (Linha 179)
-- [image-20260623-024814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423332/download) (Linha 203)
-- [image-20260623-024814.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423332/download) (Linha 217)
-- [image-20260121-182919.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423335/download) (Linha 233)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423347/download) (Linha 257)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423344/download) (Linha 269)
-- [image-20260623-020952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423341/download) (Linha 295)
-- [image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423353/download) (Linha 309)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 321)
-- [image-20260623-021800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423350/download) (Linha 323)
-- [image-20260623-021927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423356/download) (Linha 343)
-- [image-20260623-022142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423365/download) (Linha 357)
-- [image-20260623-022304.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423362/download) (Linha 365)
-- [image-20251120-165216.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423359/download) (Linha 415)
-- [image-20260319-171227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423371/download) (Linha 429)
-- [image-20260825-201929.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423374/download) (Linha 455)
-- [image-20260623-023828.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423311/download) (Linha 476)
+
+**Links Internos:**
+
+- [image-20260728-125712.png](images/image-20260728-125712.png) (Linha 49)
+- [image-20260825-195324.png](images/image-20260825-195324.png) (Linha 68)
+- [image-20260623-014323.png](images/image-20260623-014323.png) (Linha 82)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 100)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 124)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 143)
+- [image-20260623-024627.png](images/image-20260623-024627.png) (Linha 171)
+- [image-20260121-182142.png](images/image-20260121-182142.png) (Linha 179)
+- [image-20260623-024814.png](images/image-20260623-024814.png) (Linha 203)
+- [image-20260623-024814.png](images/image-20260623-024814.png) (Linha 217)
+- [image-20260121-182919.png](images/image-20260121-182919.png) (Linha 233)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 257)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 269)
+- [image-20260623-020952.png](images/image-20260623-020952.png) (Linha 295)
+- [image-20260623-021550.png](images/image-20260623-021550.png) (Linha 309)
+- [image-20260623-021800.png](images/image-20260623-021800.png) (Linha 323)
+- [image-20260623-021927.png](images/image-20260623-021927.png) (Linha 343)
+- [image-20260623-022142.png](images/image-20260623-022142.png) (Linha 357)
+- [image-20260623-022304.png](images/image-20260623-022304.png) (Linha 365)
+- [image-20251120-165216.png](images/image-20251120-165216.png) (Linha 415)
+- [image-20260319-171227.png](images/image-20260319-171227.png) (Linha 429)
+- [image-20260825-201929.png](images/image-20260825-201929.png) (Linha 455)
+- [image-20260623-023828.png](images/image-20260623-023828.png) (Linha 476)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PJ via hybrid flow/old
 
@@ -5406,34 +5472,37 @@
 
 #### v.25.00.00 Compartilhamento de Dados PJ via hybrid flow.md
 
-- **Links Externos:** 23
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 22
 
 **Links Externos:**
 
-- [image-20251031-182654.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422578/download) (Linha 11)
-- [image-20260825-192639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422989/download) (Linha 23)
-- [image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422923/download) (Linha 63)
-- [image-20260825-193305.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422986/download) (Linha 82)
-- [image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422935/download) (Linha 94)
-- [image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422932/download) (Linha 112)
-- [image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422944/download) (Linha 136)
-- [image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422941/download) (Linha 155)
-- [image-20260623-015632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422956/download) (Linha 189)
-- [image-20251118-131123.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422953/download) (Linha 208)
-- [image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422950/download) (Linha 238)
-- [image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422965/download) (Linha 250)
-- [image-20260623-020952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422962/download) (Linha 276)
-- [image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422959/download) (Linha 290)
 - [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1) (Linha 302)
-- [image-20260623-021800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422971/download) (Linha 304)
-- [image-20260623-021927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422968/download) (Linha 324)
-- [image-20260623-022142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422974/download) (Linha 338)
-- [image-20260623-022304.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422983/download) (Linha 346)
-- [image-20260818-185441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422980/download) (Linha 405)
-- [image-20260818-184204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422977/download) (Linha 417)
-- [image-20260825-194024.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422992/download) (Linha 443)
-- [image-20260623-023828.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422926/download) (Linha 464)
+
+**Links Internos:**
+
+- [image-20251031-182654.png](images/image-20251031-182654.png) (Linha 11)
+- [image-20260825-192639.png](images/image-20260825-192639.png) (Linha 23)
+- [image-20260728-125712.png](images/image-20260728-125712.png) (Linha 63)
+- [image-20260825-193305.png](images/image-20260825-193305.png) (Linha 82)
+- [image-20260623-014323.png](images/image-20260623-014323.png) (Linha 94)
+- [image-20260728-130227.png](images/image-20260728-130227.png) (Linha 112)
+- [image-20260623-014941.png](images/image-20260623-014941.png) (Linha 136)
+- [image-20260623-015249.png](images/image-20260623-015249.png) (Linha 155)
+- [image-20260623-015632.png](images/image-20260623-015632.png) (Linha 189)
+- [image-20251118-131123.png](images/image-20251118-131123.png) (Linha 208)
+- [image-20260120-135745.png](images/image-20260120-135745.png) (Linha 238)
+- [image-20260623-020631.png](images/image-20260623-020631.png) (Linha 250)
+- [image-20260623-020952.png](images/image-20260623-020952.png) (Linha 276)
+- [image-20260623-021550.png](images/image-20260623-021550.png) (Linha 290)
+- [image-20260623-021800.png](images/image-20260623-021800.png) (Linha 304)
+- [image-20260623-021927.png](images/image-20260623-021927.png) (Linha 324)
+- [image-20260623-022142.png](images/image-20260623-022142.png) (Linha 338)
+- [image-20260623-022304.png](images/image-20260623-022304.png) (Linha 346)
+- [image-20260818-185441.png](images/image-20260818-185441.png) (Linha 405)
+- [image-20260818-184204.png](images/image-20260818-184204.png) (Linha 417)
+- [image-20260825-194024.png](images/image-20260825-194024.png) (Linha 443)
+- [image-20260623-023828.png](images/image-20260623-023828.png) (Linha 464)
 
 ### 📂 add/openfinance_markdown/Compartilhamento de Dados PJ/old
 
@@ -7138,12 +7207,12 @@
 
 #### v.25.00.00 Diferenciação entre -marca- e -instituição- para o usuário.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [Exemplo de diferenciação entre marca e instituição](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420547/child/attachment/att2172420589/download) (Linha 39)
+- [Exemplo de diferenciação entre marca e instituição](images/Diferenciac%CC%A7a%CC%83o%20de%20Marca%20e%20Instituic%CC%A7a%CC%83o%20para%20o%20Usua%CC%81rio.png) (Linha 39)
 
 ### 📂 add/openfinance_markdown/Direitos Creditórios Descontados
 
@@ -9183,26 +9252,26 @@
 
 #### v.25.00.00 Gestão de Compartilhamento de Dados PF.md
 
-- **Links Externos:** 15
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 15
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260727-185835.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422438/download) (Linha 11)
-- [image-20260727-185945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422435/download) (Linha 23)
-- [image-20260727-191011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422432/download) (Linha 57)
-- [image-20260727-191750.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422441/download) (Linha 78)
-- [image-20260826-140754.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422453/download) (Linha 98)
-- [image-20260622-035642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422399/download) (Linha 150)
-- [image-20260622-035746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422396/download) (Linha 194)
-- [image-20260826-142905.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422450/download) (Linha 202)
-- [image-20260826-143300.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422465/download) (Linha 206)
-- [image-20260826-145106.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422462/download) (Linha 228)
-- [image-20260818-194210.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422447/download) (Linha 258)
-- [image-20260727-204605.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422444/download) (Linha 294)
-- [image-20260622-040104.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422417/download) (Linha 308)
-- [image-20260727-205519.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422456/download) (Linha 340)
-- [image-20260826-151906.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422459/download) (Linha 360)
+- [image-20260727-185835.png](images/image-20260727-185835.png) (Linha 11)
+- [image-20260727-185945.png](images/image-20260727-185945.png) (Linha 23)
+- [image-20260727-191011.png](images/image-20260727-191011.png) (Linha 57)
+- [image-20260727-191750.png](images/image-20260727-191750.png) (Linha 78)
+- [image-20260826-140754.png](images/image-20260826-140754.png) (Linha 98)
+- [image-20260622-035642.png](images/image-20260622-035642.png) (Linha 150)
+- [image-20260622-035746.png](images/image-20260622-035746.png) (Linha 194)
+- [image-20260826-142905.png](images/image-20260826-142905.png) (Linha 202)
+- [image-20260826-143300.png](images/image-20260826-143300.png) (Linha 206)
+- [image-20260826-145106.png](images/image-20260826-145106.png) (Linha 228)
+- [image-20260818-194210.png](images/image-20260818-194210.png) (Linha 258)
+- [image-20260727-204605.png](images/image-20260727-204605.png) (Linha 294)
+- [image-20260622-040104.png](images/image-20260622-040104.png) (Linha 308)
+- [image-20260727-205519.png](images/image-20260727-205519.png) (Linha 340)
+- [image-20260826-151906.png](images/image-20260826-151906.png) (Linha 360)
 
 ### 📂 add/openfinance_markdown/Gestão de Compartilhamento de Dados PJ
 
@@ -9284,24 +9353,24 @@
 
 #### v.25.00.00 Gestão de Compartilhamento de Dados PJ.md
 
-- **Links Externos:** 13
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 13
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260826-165222.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423827/download) (Linha 11)
-- [image-20260826-152404.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423830/download) (Linha 25)
-- [image-20260622-035441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423800/download) (Linha 47)
-- [image-20260622-035551.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423815/download) (Linha 67)
-- [image-20260622-035642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423641/download) (Linha 89)
-- [image-20260622-035746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423632/download) (Linha 105)
-- [image-20260826-143114.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423824/download) (Linha 113)
-- [image-20260826-143413.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423821/download) (Linha 117)
-- [image-20260826-150939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423833/download) (Linha 173)
-- [image-20260121-172143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423623/download) (Linha 197)
-- [image-20260826-151725.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423818/download) (Linha 213)
-- [image-20260121-172407.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423620/download) (Linha 229)
-- [image-20260121-172443.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423626/download) (Linha 671)
+- [image-20260826-165222.png](images/image-20260826-165222.png) (Linha 11)
+- [image-20260826-152404.png](images/image-20260826-152404.png) (Linha 25)
+- [image-20260622-035441.png](images/image-20260622-035441.png) (Linha 47)
+- [image-20260622-035551.png](images/image-20260622-035551.png) (Linha 67)
+- [image-20260622-035642.png](images/image-20260622-035642.png) (Linha 89)
+- [image-20260622-035746.png](images/image-20260622-035746.png) (Linha 105)
+- [image-20260826-143114.png](images/image-20260826-143114.png) (Linha 113)
+- [image-20260826-143413.png](images/image-20260826-143413.png) (Linha 117)
+- [image-20260826-150939.png](images/image-20260826-150939.png) (Linha 173)
+- [image-20260121-172143.png](images/image-20260121-172143.png) (Linha 197)
+- [image-20260826-151725.png](images/image-20260826-151725.png) (Linha 213)
+- [image-20260121-172407.png](images/image-20260121-172407.png) (Linha 229)
+- [image-20260121-172443.png](images/image-20260121-172443.png) (Linha 671)
 
 ### 📂 add/openfinance_markdown/Gestão de Consignado Federal
 
@@ -9376,27 +9445,27 @@
 
 #### v.25.00.00 Gestão de Consignado Federal.md
 
-- **Links Externos:** 16
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 16
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260615-204405.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445266/download) (Linha 22)
-- [image-20260615-204514.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445278/download) (Linha 52)
-- [image-20260615-205447.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445275/download) (Linha 65)
-- [image-20260615-204608.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445281/download) (Linha 106)
-- [image-20260615-204717.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445290/download) (Linha 155)
-- [image-20260615-204810.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445287/download) (Linha 209)
-- [image-20260615-204859.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445284/download) (Linha 252)
-- [image-20260615-205048.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445299/download) (Linha 266)
-- [image-20260615-205154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445296/download) (Linha 326)
-- [image-20260615-205233.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445293/download) (Linha 356)
-- [image-20260615-205316.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445308/download) (Linha 410)
-- [image-20260622-194056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445305/download) (Linha 420)
-- [image-20260824-183823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445302/download) (Linha 426)
-- [image-20260824-183941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445314/download) (Linha 432)
-- [image-20260824-184154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445311/download) (Linha 453)
-- [da18ef22-e8b9-4d12-b7f2-92fcde56f408.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445317/download) (Linha 461)
+- [image-20260615-204405.png](images/image-20260615-204405.png) (Linha 22)
+- [image-20260615-204514.png](images/image-20260615-204514.png) (Linha 52)
+- [image-20260615-205447.png](images/image-20260615-205447.png) (Linha 65)
+- [image-20260615-204608.png](images/image-20260615-204608.png) (Linha 106)
+- [image-20260615-204717.png](images/image-20260615-204717.png) (Linha 155)
+- [image-20260615-204810.png](images/image-20260615-204810.png) (Linha 209)
+- [image-20260615-204859.png](images/image-20260615-204859.png) (Linha 252)
+- [image-20260615-205048.png](images/image-20260615-205048.png) (Linha 266)
+- [image-20260615-205154.png](images/image-20260615-205154.png) (Linha 326)
+- [image-20260615-205233.png](images/image-20260615-205233.png) (Linha 356)
+- [image-20260615-205316.png](images/image-20260615-205316.png) (Linha 410)
+- [image-20260622-194056.png](images/image-20260622-194056.png) (Linha 420)
+- [image-20260824-183823.png](images/image-20260824-183823.png) (Linha 426)
+- [image-20260824-183941.png](images/image-20260824-183941.png) (Linha 432)
+- [image-20260824-184154.png](images/image-20260824-184154.png) (Linha 453)
+- [da18ef22-e8b9-4d12-b7f2-92fcde56f408.png](images/da18ef22-e8b9-4d12-b7f2-92fcde56f408.png) (Linha 461)
 
 ### 📂 add/openfinance_markdown/Gestão de Contas Salvas via CIBA
 
@@ -9437,14 +9506,14 @@
 
 #### v.25.00.00 Gestão de Contas Salvas via CIBA.md
 
-- **Links Externos:** 3
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 3
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260615-200221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439220/download) (Linha 11)
-- [image-20251124-161228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439223/download) (Linha 30)
-- [image-20251124-162500.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439229/download) (Linha 49)
+- [image-20260615-200221.png](images/image-20260615-200221.png) (Linha 11)
+- [image-20251124-161228.png](images/image-20251124-161228.png) (Linha 30)
+- [image-20251124-162500.png](images/image-20251124-162500.png) (Linha 49)
 
 ### 📂 add/openfinance_markdown/Gestão de Crédito Pessoal sem Consignação
 
@@ -9524,27 +9593,27 @@
 
 #### v.25.00.00 Gestão de Crédito Pessoal sem Consignação.md
 
-- **Links Externos:** 16
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 16
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260824-182242.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444724/download) (Linha 22)
-- [image-20260826-133431.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444769/download) (Linha 52)
-- [image-20260824-182507.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444733/download) (Linha 65)
-- [image-20260826-133529.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444766/download) (Linha 108)
-- [image-20260826-133639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444778/download) (Linha 159)
-- [image-20260824-182920.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444742/download) (Linha 213)
-- [image-20260826-133727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444775/download) (Linha 258)
-- [image-20260824-183500.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444751/download) (Linha 272)
-- [image-20260826-133839.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444781/download) (Linha 334)
-- [image-20260824-183640.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444754/download) (Linha 364)
-- [image-20260826-133936.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444790/download) (Linha 420)
-- [image-20260622-194056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444787/download) (Linha 430)
-- [image-20260824-183823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444784/download) (Linha 436)
-- [image-20260824-183941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444796/download) (Linha 442)
-- [image-20260824-184154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444793/download) (Linha 463)
-- [da18ef22-e8b9-4d12-b7f2-92fcde56f408.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444799/download) (Linha 471)
+- [image-20260824-182242.png](images/image-20260824-182242.png) (Linha 22)
+- [image-20260826-133431.png](images/image-20260826-133431.png) (Linha 52)
+- [image-20260824-182507.png](images/image-20260824-182507.png) (Linha 65)
+- [image-20260826-133529.png](images/image-20260826-133529.png) (Linha 108)
+- [image-20260826-133639.png](images/image-20260826-133639.png) (Linha 159)
+- [image-20260824-182920.png](images/image-20260824-182920.png) (Linha 213)
+- [image-20260826-133727.png](images/image-20260826-133727.png) (Linha 258)
+- [image-20260824-183500.png](images/image-20260824-183500.png) (Linha 272)
+- [image-20260826-133839.png](images/image-20260826-133839.png) (Linha 334)
+- [image-20260824-183640.png](images/image-20260824-183640.png) (Linha 364)
+- [image-20260826-133936.png](images/image-20260826-133936.png) (Linha 420)
+- [image-20260622-194056.png](images/image-20260622-194056.png) (Linha 430)
+- [image-20260824-183823.png](images/image-20260824-183823.png) (Linha 436)
+- [image-20260824-183941.png](images/image-20260824-183941.png) (Linha 442)
+- [image-20260824-184154.png](images/image-20260824-184154.png) (Linha 463)
+- [da18ef22-e8b9-4d12-b7f2-92fcde56f408.png](images/da18ef22-e8b9-4d12-b7f2-92fcde56f408.png) (Linha 471)
 
 ### 📂 add/openfinance_markdown/Gestão de Pix
 
@@ -9750,59 +9819,59 @@
 
 #### v.25.00.00 Gestão de Pix Agendado.md
 
-- **Links Externos:** 48
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 48
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260622-191510.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429913/download) (Linha 17)
-- [image-20260622-133223.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172430021/download) (Linha 21)
-- [image-20260622-125637.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172430042/download) (Linha 25)
-- [image-20260623-131331.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429778/download) (Linha 34)
-- [image-20260622-133441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172430009/download) (Linha 40)
-- [image-20260622-170359.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429976/download) (Linha 49)
-- [image-20260622-170451.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429979/download) (Linha 58)
-- [image-20260622-170603.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429964/download) (Linha 80)
-- [image-20260623-131533.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429781/download) (Linha 84)
-- [image-20260622-170734.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429967/download) (Linha 98)
-- [image-20260622-171032.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429970/download) (Linha 116)
-- [image-20260622-171302.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429955/download) (Linha 124)
-- [image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429709/download) (Linha 128)
-- [image-20260622-171427.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429958/download) (Linha 132)
-- [image-20260622-171747.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429961/download) (Linha 141)
-- [image-20260622-171949.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429952/download) (Linha 150)
-- [image-20260622-172136.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429946/download) (Linha 158)
-- [image-20260623-132130.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429766/download) (Linha 164)
-- [image-20260623-132508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429757/download) (Linha 172)
-- [image-20260623-132700.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429760/download) (Linha 178)
-- [image-20260623-132908.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429763/download) (Linha 198)
-- [image-20260622-174548.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429922/download) (Linha 202)
-- [image-20260622-174940.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429925/download) (Linha 211)
-- [image-20260623-133011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429751/download) (Linha 219)
-- [image-20260622-175750.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429910/download) (Linha 235)
-- [image-20260622-191801.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429916/download) (Linha 247)
-- [image-20260622-191949.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429901/download) (Linha 251)
-- [image-20260622-192220.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429904/download) (Linha 255)
-- [image-20260622-192610.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429907/download) (Linha 259)
-- [image-20260622-192853.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429892/download) (Linha 267)
-- [image-20260623-133258.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429754/download) (Linha 271)
-- [image-20260623-133414.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429748/download) (Linha 275)
-- [image-20260623-133541.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429739/download) (Linha 297)
-- [image-20260623-133745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429745/download) (Linha 301)
-- [image-20260623-133831.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429730/download) (Linha 311)
-- [image-20260622-200942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429829/download) (Linha 319)
-- [image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429712/download) (Linha 323)
-- [image-20260622-201037.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429832/download) (Linha 327)
-- [image-20260622-201137.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429835/download) (Linha 331)
-- [image-20260623-133919.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429733/download) (Linha 337)
-- [image-20260623-134023.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429736/download) (Linha 343)
-- [image-20260623-134137.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429724/download) (Linha 351)
-- [image-20260623-134406.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429727/download) (Linha 359)
-- [image-20260622-203339.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429805/download) (Linha 381)
-- [image-20260623-123711.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429784/download) (Linha 385)
-- [image-20260623-123753.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429787/download) (Linha 391)
-- [image-20260623-134528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429718/download) (Linha 399)
-- [image-20260622-203712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429796/download) (Linha 407)
+- [image-20260622-191510.png](images/image-20260622-191510.png) (Linha 17)
+- [image-20260622-133223.png](images/image-20260622-133223.png) (Linha 21)
+- [image-20260622-125637.png](images/image-20260622-125637.png) (Linha 25)
+- [image-20260623-131331.png](images/image-20260623-131331.png) (Linha 34)
+- [image-20260622-133441.png](images/image-20260622-133441.png) (Linha 40)
+- [image-20260622-170359.png](images/image-20260622-170359.png) (Linha 49)
+- [image-20260622-170451.png](images/image-20260622-170451.png) (Linha 58)
+- [image-20260622-170603.png](images/image-20260622-170603.png) (Linha 80)
+- [image-20260623-131533.png](images/image-20260623-131533.png) (Linha 84)
+- [image-20260622-170734.png](images/image-20260622-170734.png) (Linha 98)
+- [image-20260622-171032.png](images/image-20260622-171032.png) (Linha 116)
+- [image-20260622-171302.png](images/image-20260622-171302.png) (Linha 124)
+- [image-20260624-215716.png](images/image-20260624-215716.png) (Linha 128)
+- [image-20260622-171427.png](images/image-20260622-171427.png) (Linha 132)
+- [image-20260622-171747.png](images/image-20260622-171747.png) (Linha 141)
+- [image-20260622-171949.png](images/image-20260622-171949.png) (Linha 150)
+- [image-20260622-172136.png](images/image-20260622-172136.png) (Linha 158)
+- [image-20260623-132130.png](images/image-20260623-132130.png) (Linha 164)
+- [image-20260623-132508.png](images/image-20260623-132508.png) (Linha 172)
+- [image-20260623-132700.png](images/image-20260623-132700.png) (Linha 178)
+- [image-20260623-132908.png](images/image-20260623-132908.png) (Linha 198)
+- [image-20260622-174548.png](images/image-20260622-174548.png) (Linha 202)
+- [image-20260622-174940.png](images/image-20260622-174940.png) (Linha 211)
+- [image-20260623-133011.png](images/image-20260623-133011.png) (Linha 219)
+- [image-20260622-175750.png](images/image-20260622-175750.png) (Linha 235)
+- [image-20260622-191801.png](images/image-20260622-191801.png) (Linha 247)
+- [image-20260622-191949.png](images/image-20260622-191949.png) (Linha 251)
+- [image-20260622-192220.png](images/image-20260622-192220.png) (Linha 255)
+- [image-20260622-192610.png](images/image-20260622-192610.png) (Linha 259)
+- [image-20260622-192853.png](images/image-20260622-192853.png) (Linha 267)
+- [image-20260623-133258.png](images/image-20260623-133258.png) (Linha 271)
+- [image-20260623-133414.png](images/image-20260623-133414.png) (Linha 275)
+- [image-20260623-133541.png](images/image-20260623-133541.png) (Linha 297)
+- [image-20260623-133745.png](images/image-20260623-133745.png) (Linha 301)
+- [image-20260623-133831.png](images/image-20260623-133831.png) (Linha 311)
+- [image-20260622-200942.png](images/image-20260622-200942.png) (Linha 319)
+- [image-20260624-215939.png](images/image-20260624-215939.png) (Linha 323)
+- [image-20260622-201037.png](images/image-20260622-201037.png) (Linha 327)
+- [image-20260622-201137.png](images/image-20260622-201137.png) (Linha 331)
+- [image-20260623-133919.png](images/image-20260623-133919.png) (Linha 337)
+- [image-20260623-134023.png](images/image-20260623-134023.png) (Linha 343)
+- [image-20260623-134137.png](images/image-20260623-134137.png) (Linha 351)
+- [image-20260623-134406.png](images/image-20260623-134406.png) (Linha 359)
+- [image-20260622-203339.png](images/image-20260622-203339.png) (Linha 381)
+- [image-20260623-123711.png](images/image-20260623-123711.png) (Linha 385)
+- [image-20260623-123753.png](images/image-20260623-123753.png) (Linha 391)
+- [image-20260623-134528.png](images/image-20260623-134528.png) (Linha 399)
+- [image-20260622-203712.png](images/image-20260622-203712.png) (Linha 407)
 
 ### 📂 add/openfinance_markdown/Gestão de Pix Automático
 
@@ -9989,62 +10058,62 @@
 
 #### v.25.00.00 Gestão de Pix Automático.md
 
-- **Links Externos:** 51
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 51
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260625-132634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432556/download) (Linha 17)
-- [image-20260624-195607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432724/download) (Linha 21)
-- [image-20260622-125637.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432712/download) (Linha 25)
-- [image-20260625-132841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432550/download) (Linha 29)
-- [image-20260625-132913.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432553/download) (Linha 35)
-- [image-20260625-133202.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432541/download) (Linha 44)
-- [image-20260625-133246.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432544/download) (Linha 76)
-- [image-20260625-135935.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432469/download) (Linha 87)
-- [image-20260625-133403.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432547/download) (Linha 106)
-- [image-20260624-202300.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432700/download) (Linha 117)
-- [image-20260625-133523.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432538/download) (Linha 125)
-- [image-20260616-190415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432574/download) (Linha 133)
-- [image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432559/download) (Linha 137)
-- [image-20260624-202734.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432688/download) (Linha 141)
-- [image-20260625-133622.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432532/download) (Linha 145)
-- [image-20260624-202941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432682/download) (Linha 154)
-- [image-20260624-203043.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432676/download) (Linha 161)
-- [image-20260625-133726.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432535/download) (Linha 173)
-- [image-20260625-134053.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432523/download) (Linha 179)
-- [image-20260625-134107.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432526/download) (Linha 186)
-- [image-20260625-134133.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432529/download) (Linha 192)
-- [image-20260625-141115.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432439/download) (Linha 224)
-- [image-20260625-134531.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432505/download) (Linha 234)
-- [image-20260625-135030.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432499/download) (Linha 250)
-- [image-20260625-134824.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432496/download) (Linha 265)
-- [image-20260625-135225.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432493/download) (Linha 277)
-- [image-20260624-205657.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432646/download) (Linha 285)
-- [image-20260624-205802.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432640/download) (Linha 289)
-- [image-20260625-135308.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432487/download) (Linha 293)
-- [image-20260625-135325.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432490/download) (Linha 301)
-- [image-20260625-135432.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432478/download) (Linha 305)
-- [image-20261001-153023.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172433147/download) (Linha 340)
-- [image-20260625-135906.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432475/download) (Linha 351)
-- [image-20260625-135531.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432484/download) (Linha 365)
-- [image-20260625-143328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432421/download) (Linha 373)
-- [image-20260615-204630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432562/download) (Linha 381)
-- [image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432565/download) (Linha 385)
-- [image-20260624-212011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432619/download) (Linha 389)
-- [image-20260625-140417.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432466/download) (Linha 393)
-- [image-20260624-212208.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432607/download) (Linha 397)
-- [image-20260624-212252.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432610/download) (Linha 401)
-- [image-20260624-212401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432595/download) (Linha 408)
-- [image-20260625-143437.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432412/download) (Linha 415)
-- [image-20260625-140646.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432457/download) (Linha 421)
-- [image-20260625-140730.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432445/download) (Linha 429)
-- [image-20260625-140752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432448/download) (Linha 437)
-- [image-20260625-140953.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432442/download) (Linha 469)
-- [image-20260625-141314.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432433/download) (Linha 480)
-- [image-20260625-143618.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432409/download) (Linha 492)
-- [image-20260625-141808.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432430/download) (Linha 500)
-- [image-20260625-141930.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432415/download) (Linha 507)
+- [image-20260625-132634.png](images/image-20260625-132634.png) (Linha 17)
+- [image-20260624-195607.png](images/image-20260624-195607.png) (Linha 21)
+- [image-20260622-125637.png](images/image-20260622-125637.png) (Linha 25)
+- [image-20260625-132841.png](images/image-20260625-132841.png) (Linha 29)
+- [image-20260625-132913.png](images/image-20260625-132913.png) (Linha 35)
+- [image-20260625-133202.png](images/image-20260625-133202.png) (Linha 44)
+- [image-20260625-133246.png](images/image-20260625-133246.png) (Linha 76)
+- [image-20260625-135935.png](images/image-20260625-135935.png) (Linha 87)
+- [image-20260625-133403.png](images/image-20260625-133403.png) (Linha 106)
+- [image-20260624-202300.png](images/image-20260624-202300.png) (Linha 117)
+- [image-20260625-133523.png](images/image-20260625-133523.png) (Linha 125)
+- [image-20260616-190415.png](images/image-20260616-190415.png) (Linha 133)
+- [image-20260624-215716.png](images/image-20260624-215716.png) (Linha 137)
+- [image-20260624-202734.png](images/image-20260624-202734.png) (Linha 141)
+- [image-20260625-133622.png](images/image-20260625-133622.png) (Linha 145)
+- [image-20260624-202941.png](images/image-20260624-202941.png) (Linha 154)
+- [image-20260624-203043.png](images/image-20260624-203043.png) (Linha 161)
+- [image-20260625-133726.png](images/image-20260625-133726.png) (Linha 173)
+- [image-20260625-134053.png](images/image-20260625-134053.png) (Linha 179)
+- [image-20260625-134107.png](images/image-20260625-134107.png) (Linha 186)
+- [image-20260625-134133.png](images/image-20260625-134133.png) (Linha 192)
+- [image-20260625-141115.png](images/image-20260625-141115.png) (Linha 224)
+- [image-20260625-134531.png](images/image-20260625-134531.png) (Linha 234)
+- [image-20260625-135030.png](images/image-20260625-135030.png) (Linha 250)
+- [image-20260625-134824.png](images/image-20260625-134824.png) (Linha 265)
+- [image-20260625-135225.png](images/image-20260625-135225.png) (Linha 277)
+- [image-20260624-205657.png](images/image-20260624-205657.png) (Linha 285)
+- [image-20260624-205802.png](images/image-20260624-205802.png) (Linha 289)
+- [image-20260625-135308.png](images/image-20260625-135308.png) (Linha 293)
+- [image-20260625-135325.png](images/image-20260625-135325.png) (Linha 301)
+- [image-20260625-135432.png](images/image-20260625-135432.png) (Linha 305)
+- [image-20261001-153023.png](images/image-20261001-153023.png) (Linha 340)
+- [image-20260625-135906.png](images/image-20260625-135906.png) (Linha 351)
+- [image-20260625-135531.png](images/image-20260625-135531.png) (Linha 365)
+- [image-20260625-143328.png](images/image-20260625-143328.png) (Linha 373)
+- [image-20260615-204630.png](images/image-20260615-204630.png) (Linha 381)
+- [image-20260624-215939.png](images/image-20260624-215939.png) (Linha 385)
+- [image-20260624-212011.png](images/image-20260624-212011.png) (Linha 389)
+- [image-20260625-140417.png](images/image-20260625-140417.png) (Linha 393)
+- [image-20260624-212208.png](images/image-20260624-212208.png) (Linha 397)
+- [image-20260624-212252.png](images/image-20260624-212252.png) (Linha 401)
+- [image-20260624-212401.png](images/image-20260624-212401.png) (Linha 408)
+- [image-20260625-143437.png](images/image-20260625-143437.png) (Linha 415)
+- [image-20260625-140646.png](images/image-20260625-140646.png) (Linha 421)
+- [image-20260625-140730.png](images/image-20260625-140730.png) (Linha 429)
+- [image-20260625-140752.png](images/image-20260625-140752.png) (Linha 437)
+- [image-20260625-140953.png](images/image-20260625-140953.png) (Linha 469)
+- [image-20260625-141314.png](images/image-20260625-141314.png) (Linha 480)
+- [image-20260625-143618.png](images/image-20260625-143618.png) (Linha 492)
+- [image-20260625-141808.png](images/image-20260625-141808.png) (Linha 500)
+- [image-20260625-141930.png](images/image-20260625-141930.png) (Linha 507)
 
 ### 📂 add/openfinance_markdown/Gestão de Pix Saque e Pix Troco
 
@@ -10148,35 +10217,35 @@
 
 #### v.25.00.00 Gestão de Pix Saque e Pix Troco.md
 
-- **Links Externos:** 24
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 24
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260623-140623.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435137/download) (Linha 16)
-- [image-20260615-200221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435188/download) (Linha 20)
-- [image-20260615-200442.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435209/download) (Linha 24)
-- [image-20260623-123441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435176/download) (Linha 30)
-- [image-20260623-123550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435179/download) (Linha 34)
-- [image-20260623-124337.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435173/download) (Linha 54)
-- [image-20260623-124539.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435164/download) (Linha 58)
-- [image-20260616-190415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435203/download) (Linha 66)
-- [image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435128/download) (Linha 70)
-- [image-20260615-202302.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435194/download) (Linha 74)
-- [image-20260623-124927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435158/download) (Linha 78)
-- [image-20260623-125128.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435161/download) (Linha 84)
-- [image-20260623-131211.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435134/download) (Linha 98)
-- [image-20260615-202641.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435197/download) (Linha 102)
-- [image-20260615-202836.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435131/download) (Linha 106)
-- [image-20260623-123614.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435182/download) (Linha 110)
-- [image-20260623-123643.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435167/download) (Linha 116)
-- [image-20260623-125328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435149/download) (Linha 138)
-- [image-20260623-125446.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435155/download) (Linha 142)
-- [image-20260615-204630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435200/download) (Linha 150)
-- [image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435125/download) (Linha 154)
-- [image-20260615-204746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435185/download) (Linha 158)
-- [image-20260623-125646.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435140/download) (Linha 162)
-- [image-20260623-130317.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435146/download) (Linha 171)
+- [image-20260623-140623.png](images/image-20260623-140623.png) (Linha 16)
+- [image-20260615-200221.png](images/image-20260615-200221.png) (Linha 20)
+- [image-20260615-200442.png](images/image-20260615-200442.png) (Linha 24)
+- [image-20260623-123441.png](images/image-20260623-123441.png) (Linha 30)
+- [image-20260623-123550.png](images/image-20260623-123550.png) (Linha 34)
+- [image-20260623-124337.png](images/image-20260623-124337.png) (Linha 54)
+- [image-20260623-124539.png](images/image-20260623-124539.png) (Linha 58)
+- [image-20260616-190415.png](images/image-20260616-190415.png) (Linha 66)
+- [image-20260624-215716.png](images/image-20260624-215716.png) (Linha 70)
+- [image-20260615-202302.png](images/image-20260615-202302.png) (Linha 74)
+- [image-20260623-124927.png](images/image-20260623-124927.png) (Linha 78)
+- [image-20260623-125128.png](images/image-20260623-125128.png) (Linha 84)
+- [image-20260623-131211.png](images/image-20260623-131211.png) (Linha 98)
+- [image-20260615-202641.png](images/image-20260615-202641.png) (Linha 102)
+- [image-20260615-202836.png](images/image-20260615-202836.png) (Linha 106)
+- [image-20260623-123614.png](images/image-20260623-123614.png) (Linha 110)
+- [image-20260623-123643.png](images/image-20260623-123643.png) (Linha 116)
+- [image-20260623-125328.png](images/image-20260623-125328.png) (Linha 138)
+- [image-20260623-125446.png](images/image-20260623-125446.png) (Linha 142)
+- [image-20260615-204630.png](images/image-20260615-204630.png) (Linha 150)
+- [image-20260624-215939.png](images/image-20260624-215939.png) (Linha 154)
+- [image-20260615-204746.png](images/image-20260615-204746.png) (Linha 158)
+- [image-20260623-125646.png](images/image-20260623-125646.png) (Linha 162)
+- [image-20260623-130317.png](images/image-20260623-130317.png) (Linha 171)
 
 ### 📂 add/openfinance_markdown/Gestão de Pix com vencimento através de QR Code dinâmico
 
@@ -10274,33 +10343,33 @@
 
 #### v.25.00.00 Gestão de Pix com vencimento através de QR Code dinâmico.md
 
-- **Links Externos:** 22
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 22
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260625-124142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427862/download) (Linha 17)
-- [image-20260617-203701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427955/download) (Linha 21)
-- [image-20260617-203752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427943/download) (Linha 27)
-- [image-20260625-124932.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427841/download) (Linha 31)
-- [image-20260625-124902.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427838/download) (Linha 37)
-- [image-20260617-205418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427925/download) (Linha 61)
-- [image-20260617-205731.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427922/download) (Linha 65)
-- [image-20260617-205914.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427907/download) (Linha 73)
-- [image-20260625-131234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427832/download) (Linha 77)
-- [image-20260617-205944.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427910/download) (Linha 81)
-- [image-20260625-124816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427835/download) (Linha 85)
-- [image-20260625-124747.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427850/download) (Linha 97)
-- [image-20260618-133857.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427898/download) (Linha 105)
-- [image-20260618-133946.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427901/download) (Linha 109)
-- [image-20260625-124529.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427844/download) (Linha 113)
-- [image-20260625-124453.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427856/download) (Linha 121)
-- [image-20260625-124406.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427853/download) (Linha 149)
-- [image-20260618-134752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427880/download) (Linha 153)
-- [image-20260618-142734.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427883/download) (Linha 157)
-- [image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427865/download) (Linha 161)
-- [image-20260618-142812.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427886/download) (Linha 165)
-- [image-20260625-124639.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427847/download) (Linha 169)
+- [image-20260625-124142.png](images/image-20260625-124142.png) (Linha 17)
+- [image-20260617-203701.png](images/image-20260617-203701.png) (Linha 21)
+- [image-20260617-203752.png](images/image-20260617-203752.png) (Linha 27)
+- [image-20260625-124932.png](images/image-20260625-124932.png) (Linha 31)
+- [image-20260625-124902.png](images/image-20260625-124902.png) (Linha 37)
+- [image-20260617-205418.png](images/image-20260617-205418.png) (Linha 61)
+- [image-20260617-205731.png](images/image-20260617-205731.png) (Linha 65)
+- [image-20260617-205914.png](images/image-20260617-205914.png) (Linha 73)
+- [image-20260625-131234.png](images/image-20260625-131234.png) (Linha 77)
+- [image-20260617-205944.png](images/image-20260617-205944.png) (Linha 81)
+- [image-20260625-124816.png](images/image-20260625-124816.png) (Linha 85)
+- [image-20260625-124747.png](images/image-20260625-124747.png) (Linha 97)
+- [image-20260618-133857.png](images/image-20260618-133857.png) (Linha 105)
+- [image-20260618-133946.png](images/image-20260618-133946.png) (Linha 109)
+- [image-20260625-124529.png](images/image-20260625-124529.png) (Linha 113)
+- [image-20260625-124453.png](images/image-20260625-124453.png) (Linha 121)
+- [image-20260625-124406.png](images/image-20260625-124406.png) (Linha 149)
+- [image-20260618-134752.png](images/image-20260618-134752.png) (Linha 153)
+- [image-20260618-142734.png](images/image-20260618-142734.png) (Linha 157)
+- [image-20260624-215939.png](images/image-20260624-215939.png) (Linha 161)
+- [image-20260618-142812.png](images/image-20260618-142812.png) (Linha 165)
+- [image-20260625-124639.png](images/image-20260625-124639.png) (Linha 169)
 
 ### 📂 add/openfinance_markdown/Gestão de Pix/old
 
@@ -10362,30 +10431,30 @@
 
 #### v.25.00.00 Gestão de Pix.md
 
-- **Links Externos:** 19
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 19
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260616-191143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426174/download) (Linha 15)
-- [image-20260615-200221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426249/download) (Linha 28)
-- [image-20260615-200442.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426252/download) (Linha 41)
-- [image-20260615-203226.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426222/download) (Linha 70)
-- [image-20260616-190257.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426189/download) (Linha 95)
-- [image-20260616-190327.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426192/download) (Linha 102)
-- [image-20260616-190415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426183/download) (Linha 117)
-- [image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426168/download) (Linha 124)
-- [image-20260615-202302.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426231/download) (Linha 133)
-- [image-20260615-203307.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426213/download) (Linha 142)
-- [image-20260616-190811.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426177/download) (Linha 154)
-- [image-20260615-202641.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426237/download) (Linha 162)
-- [image-20260615-202836.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426228/download) (Linha 173)
-- [image-20260615-203634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426216/download) (Linha 186)
-- [image-20260616-190914.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426180/download) (Linha 208)
-- [image-20260616-190945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426171/download) (Linha 212)
-- [image-20260615-204630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426210/download) (Linha 220)
-- [image-20260615-204746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426198/download) (Linha 224)
-- [image-20260615-204903.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426201/download) (Linha 228)
+- [image-20260616-191143.png](images/image-20260616-191143.png) (Linha 15)
+- [image-20260615-200221.png](images/image-20260615-200221.png) (Linha 28)
+- [image-20260615-200442.png](images/image-20260615-200442.png) (Linha 41)
+- [image-20260615-203226.png](images/image-20260615-203226.png) (Linha 70)
+- [image-20260616-190257.png](images/image-20260616-190257.png) (Linha 95)
+- [image-20260616-190327.png](images/image-20260616-190327.png) (Linha 102)
+- [image-20260616-190415.png](images/image-20260616-190415.png) (Linha 117)
+- [image-20260624-215716.png](images/image-20260624-215716.png) (Linha 124)
+- [image-20260615-202302.png](images/image-20260615-202302.png) (Linha 133)
+- [image-20260615-203307.png](images/image-20260615-203307.png) (Linha 142)
+- [image-20260616-190811.png](images/image-20260616-190811.png) (Linha 154)
+- [image-20260615-202641.png](images/image-20260615-202641.png) (Linha 162)
+- [image-20260615-202836.png](images/image-20260615-202836.png) (Linha 173)
+- [image-20260615-203634.png](images/image-20260615-203634.png) (Linha 186)
+- [image-20260616-190914.png](images/image-20260616-190914.png) (Linha 208)
+- [image-20260616-190945.png](images/image-20260616-190945.png) (Linha 212)
+- [image-20260615-204630.png](images/image-20260615-204630.png) (Linha 220)
+- [image-20260615-204746.png](images/image-20260615-204746.png) (Linha 224)
+- [image-20260615-204903.png](images/image-20260615-204903.png) (Linha 228)
 
 ### 📂 add/openfinance_markdown/Gestão de Transações Temporizadas
 
@@ -10438,18 +10507,18 @@
 
 #### v.25.00.00 Gestão de Transações Temporizadas.md
 
-- **Links Externos:** 7
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 7
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-170631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440606/download) (Linha 11)
-- [image-20260624-170657.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440594/download) (Linha 21)
-- [image-20260624-170039.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440609/download) (Linha 29)
-- [image-20260624-170337.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440603/download) (Linha 34)
-- [image-20260422-193419.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440645/download) (Linha 42)
-- [image-20260624-170815.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440597/download) (Linha 54)
-- [image-20260624-171318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440591/download) (Linha 62)
+- [image-20260624-170631.png](images/image-20260624-170631.png) (Linha 11)
+- [image-20260624-170657.png](images/image-20260624-170657.png) (Linha 21)
+- [image-20260624-170039.png](images/image-20260624-170039.png) (Linha 29)
+- [image-20260624-170337.png](images/image-20260624-170337.png) (Linha 34)
+- [image-20260422-193419.png](images/image-20260422-193419.png) (Linha 42)
+- [image-20260624-170815.png](images/image-20260624-170815.png) (Linha 54)
+- [image-20260624-171318.png](images/image-20260624-171318.png) (Linha 62)
 
 ### 📂 add/openfinance_markdown/Gestão de Transferências Inteligentes
 
@@ -10637,63 +10706,63 @@
 
 #### v.25.00.00 Gestão de Transferências Inteligentes.md
 
-- **Links Externos:** 52
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 52
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-140328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436968/download) (Linha 17)
-- [image-20260615-200221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437127/download) (Linha 21)
-- [image-20260615-200442.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437130/download) (Linha 25)
-- [image-20260623-185917.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437088/download) (Linha 29)
-- [image-20260623-185938.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437082/download) (Linha 35)
-- [image-20260623-175734.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437118/download) (Linha 39)
-- [image-20260623-180237.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437121/download) (Linha 79)
-- [image-20260623-184417.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437109/download) (Linha 88)
-- [image-20260624-130553.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437049/download) (Linha 92)
-- [image-20260623-184609.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437112/download) (Linha 102)
-- [image-20260623-184831.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437115/download) (Linha 110)
-- [image-20260616-190415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437064/download) (Linha 114)
-- [image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436971/download) (Linha 118)
-- [image-20260615-202302.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437067/download) (Linha 122)
-- [image-20260623-185015.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437100/download) (Linha 126)
-- [image-20260623-185054.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437103/download) (Linha 130)
-- [image-20260623-185140.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437106/download) (Linha 136)
-- [image-20260623-185326.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437097/download) (Linha 143)
-- [image-20260623-185631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437094/download) (Linha 169)
-- [image-20260623-190206.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437085/download) (Linha 180)
-- [image-20260623-190340.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437073/download) (Linha 187)
-- [image-20260623-190543.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437076/download) (Linha 196)
-- [image-20260623-190641.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437079/download) (Linha 209)
-- [image-20260624-125050.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437070/download) (Linha 225)
-- [image-20260930-194748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437909/download) (Linha 250)
-- [image-20260624-130314.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437061/download) (Linha 254)
-- [image-20260422-142340.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437888/download) (Linha 258)
-- [image-20260624-133712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437025/download) (Linha 270)
-- [image-20260615-202641.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437179/download) (Linha 276)
-- [image-20260615-202836.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437142/download) (Linha 280)
-- [image-20260624-131008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437046/download) (Linha 284)
-- [image-20260624-131131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437037/download) (Linha 292)
-- [image-20260624-131405.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437040/download) (Linha 296)
-- [image-20261001-153319.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437918/download) (Linha 318)
-- [image-20260624-132201.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437034/download) (Linha 326)
-- [image-20260615-204630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437145/download) (Linha 330)
-- [image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436962/download) (Linha 334)
-- [image-20260615-204746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437173/download) (Linha 338)
-- [image-20260624-132716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437028/download) (Linha 342)
-- [image-20260624-133352.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437031/download) (Linha 348)
-- [image-20260624-133434.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437019/download) (Linha 352)
-- [image-20260624-133603.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437022/download) (Linha 359)
-- [image-20260624-133744.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437010/download) (Linha 373)
-- [image-20260624-134036.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437013/download) (Linha 381)
-- [image-20260624-134206.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437016/download) (Linha 385)
-- [image-20260624-134340.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437001/download) (Linha 389)
-- [image-20260624-134610.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437004/download) (Linha 397)
-- [image-20260624-135013.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437007/download) (Linha 409)
-- [image-20260624-135102.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436995/download) (Linha 417)
-- [image-20260624-140218.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436980/download) (Linha 437)
-- [image-20260624-140152.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436977/download) (Linha 441)
-- [image-20260624-135955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436986/download) (Linha 445)
+- [image-20260624-140328.png](images/image-20260624-140328.png) (Linha 17)
+- [image-20260615-200221.png](images/image-20260615-200221.png) (Linha 21)
+- [image-20260615-200442.png](images/image-20260615-200442.png) (Linha 25)
+- [image-20260623-185917.png](images/image-20260623-185917.png) (Linha 29)
+- [image-20260623-185938.png](images/image-20260623-185938.png) (Linha 35)
+- [image-20260623-175734.png](images/image-20260623-175734.png) (Linha 39)
+- [image-20260623-180237.png](images/image-20260623-180237.png) (Linha 79)
+- [image-20260623-184417.png](images/image-20260623-184417.png) (Linha 88)
+- [image-20260624-130553.png](images/image-20260624-130553.png) (Linha 92)
+- [image-20260623-184609.png](images/image-20260623-184609.png) (Linha 102)
+- [image-20260623-184831.png](images/image-20260623-184831.png) (Linha 110)
+- [image-20260616-190415.png](images/image-20260616-190415.png) (Linha 114)
+- [image-20260624-215716.png](images/image-20260624-215716.png) (Linha 118)
+- [image-20260615-202302.png](images/image-20260615-202302.png) (Linha 122)
+- [image-20260623-185015.png](images/image-20260623-185015.png) (Linha 126)
+- [image-20260623-185054.png](images/image-20260623-185054.png) (Linha 130)
+- [image-20260623-185140.png](images/image-20260623-185140.png) (Linha 136)
+- [image-20260623-185326.png](images/image-20260623-185326.png) (Linha 143)
+- [image-20260623-185631.png](images/image-20260623-185631.png) (Linha 169)
+- [image-20260623-190206.png](images/image-20260623-190206.png) (Linha 180)
+- [image-20260623-190340.png](images/image-20260623-190340.png) (Linha 187)
+- [image-20260623-190543.png](images/image-20260623-190543.png) (Linha 196)
+- [image-20260623-190641.png](images/image-20260623-190641.png) (Linha 209)
+- [image-20260624-125050.png](images/image-20260624-125050.png) (Linha 225)
+- [image-20260930-194748.png](images/image-20260930-194748.png) (Linha 250)
+- [image-20260624-130314.png](images/image-20260624-130314.png) (Linha 254)
+- [image-20260422-142340.png](images/image-20260422-142340.png) (Linha 258)
+- [image-20260624-133712.png](images/image-20260624-133712.png) (Linha 270)
+- [image-20260615-202641.png](images/image-20260615-202641.png) (Linha 276)
+- [image-20260615-202836.png](images/image-20260615-202836.png) (Linha 280)
+- [image-20260624-131008.png](images/image-20260624-131008.png) (Linha 284)
+- [image-20260624-131131.png](images/image-20260624-131131.png) (Linha 292)
+- [image-20260624-131405.png](images/image-20260624-131405.png) (Linha 296)
+- [image-20261001-153319.png](images/image-20261001-153319.png) (Linha 318)
+- [image-20260624-132201.png](images/image-20260624-132201.png) (Linha 326)
+- [image-20260615-204630.png](images/image-20260615-204630.png) (Linha 330)
+- [image-20260624-215939.png](images/image-20260624-215939.png) (Linha 334)
+- [image-20260615-204746.png](images/image-20260615-204746.png) (Linha 338)
+- [image-20260624-132716.png](images/image-20260624-132716.png) (Linha 342)
+- [image-20260624-133352.png](images/image-20260624-133352.png) (Linha 348)
+- [image-20260624-133434.png](images/image-20260624-133434.png) (Linha 352)
+- [image-20260624-133603.png](images/image-20260624-133603.png) (Linha 359)
+- [image-20260624-133744.png](images/image-20260624-133744.png) (Linha 373)
+- [image-20260624-134036.png](images/image-20260624-134036.png) (Linha 381)
+- [image-20260624-134206.png](images/image-20260624-134206.png) (Linha 385)
+- [image-20260624-134340.png](images/image-20260624-134340.png) (Linha 389)
+- [image-20260624-134610.png](images/image-20260624-134610.png) (Linha 397)
+- [image-20260624-135013.png](images/image-20260624-135013.png) (Linha 409)
+- [image-20260624-135102.png](images/image-20260624-135102.png) (Linha 417)
+- [image-20260624-140218.png](images/image-20260624-140218.png) (Linha 437)
+- [image-20260624-140152.png](images/image-20260624-140152.png) (Linha 441)
+- [image-20260624-135955.png](images/image-20260624-135955.png) (Linha 445)
 
 ### 📂 add/openfinance_markdown/Gestão de Vinculação de Conta (JSR)
 
@@ -10842,50 +10911,50 @@
 
 #### v.25.00.00 Gestão de Vinculação de Conta (JSR).md
 
-- **Links Externos:** 39
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 39
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260423-180255.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442291/download) (Linha 15)
-- [image-20260611-174146.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442258/download) (Linha 26)
-- [image-20260611-174247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442243/download) (Linha 35)
-- [image-20260611-175644.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442222/download) (Linha 42)
-- [image-20260615-144545.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442135/download) (Linha 56)
-- [image-20260611-175559.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442231/download) (Linha 65)
-- [image-20260611-175809.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442219/download) (Linha 75)
-- [image-20260615-145013.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442129/download) (Linha 94)
-- [image-20260611-183040.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442204/download) (Linha 110)
-- [image-20260611-183131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442189/download) (Linha 119)
-- [image-20260615-145221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442117/download) (Linha 130)
-- [image-20260611-183505.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442192/download) (Linha 146)
-- [image-20260611-175909.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442210/download) (Linha 172)
-- [image-20260611-180651.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442114/download) (Linha 188)
-- [image-20260611-183643.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442195/download) (Linha 197)
-- [image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442093/download) (Linha 210)
-- [image-20260611-185227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442183/download) (Linha 219)
-- [image-20260611-194952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442186/download) (Linha 231)
-- [image-20260612-201018.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442180/download) (Linha 239)
-- [image-20260624-221924.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442090/download) (Linha 244)
-- [image-20260612-201154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442171/download) (Linha 248)
-- [image-20260612-201358.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442177/download) (Linha 257)
-- [image-20260612-201653.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442162/download) (Linha 270)
-- [image-20260612-202956.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442168/download) (Linha 274)
-- [image-20260713-180257.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442627/download) (Linha 278)
-- [image-20261008-141913.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442636/download) (Linha 291)
-- [image-20261007-140157.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442630/download) (Linha 307)
-- [image-20260615-143647.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442144/download) (Linha 315)
-- [image-20260615-143941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442138/download) (Linha 323)
-- [image-20260615-144106.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442141/download) (Linha 332)
-- [image-20260624-172844.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442099/download) (Linha 344)
-- [image-20260320-181119.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442252/download) (Linha 348)
-- [image-20260624-174000.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442102/download) (Linha 368)
-- [image-20260612-202625.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442165/download) (Linha 372)
-- [image-20260615-142842.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442150/download) (Linha 379)
-- [image-20260616-143119.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442111/download) (Linha 383)
-- [image-20260615-145415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442120/download) (Linha 387)
-- [image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442096/download) (Linha 395)
-- [image-20260615-145513.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442123/download) (Linha 399)
+- [image-20260423-180255.png](images/image-20260423-180255.png) (Linha 15)
+- [image-20260611-174146.png](images/image-20260611-174146.png) (Linha 26)
+- [image-20260611-174247.png](images/image-20260611-174247.png) (Linha 35)
+- [image-20260611-175644.png](images/image-20260611-175644.png) (Linha 42)
+- [image-20260615-144545.png](images/image-20260615-144545.png) (Linha 56)
+- [image-20260611-175559.png](images/image-20260611-175559.png) (Linha 65)
+- [image-20260611-175809.png](images/image-20260611-175809.png) (Linha 75)
+- [image-20260615-145013.png](images/image-20260615-145013.png) (Linha 94)
+- [image-20260611-183040.png](images/image-20260611-183040.png) (Linha 110)
+- [image-20260611-183131.png](images/image-20260611-183131.png) (Linha 119)
+- [image-20260615-145221.png](images/image-20260615-145221.png) (Linha 130)
+- [image-20260611-183505.png](images/image-20260611-183505.png) (Linha 146)
+- [image-20260611-175909.png](images/image-20260611-175909.png) (Linha 172)
+- [image-20260611-180651.png](images/image-20260611-180651.png) (Linha 188)
+- [image-20260611-183643.png](images/image-20260611-183643.png) (Linha 197)
+- [image-20260624-215716.png](images/image-20260624-215716.png) (Linha 210)
+- [image-20260611-185227.png](images/image-20260611-185227.png) (Linha 219)
+- [image-20260611-194952.png](images/image-20260611-194952.png) (Linha 231)
+- [image-20260612-201018.png](images/image-20260612-201018.png) (Linha 239)
+- [image-20260624-221924.png](images/image-20260624-221924.png) (Linha 244)
+- [image-20260612-201154.png](images/image-20260612-201154.png) (Linha 248)
+- [image-20260612-201358.png](images/image-20260612-201358.png) (Linha 257)
+- [image-20260612-201653.png](images/image-20260612-201653.png) (Linha 270)
+- [image-20260612-202956.png](images/image-20260612-202956.png) (Linha 274)
+- [image-20260713-180257.png](images/image-20260713-180257.png) (Linha 278)
+- [image-20261008-141913.png](images/image-20261008-141913.png) (Linha 291)
+- [image-20261007-140157.png](images/image-20261007-140157.png) (Linha 307)
+- [image-20260615-143647.png](images/image-20260615-143647.png) (Linha 315)
+- [image-20260615-143941.png](images/image-20260615-143941.png) (Linha 323)
+- [image-20260615-144106.png](images/image-20260615-144106.png) (Linha 332)
+- [image-20260624-172844.png](images/image-20260624-172844.png) (Linha 344)
+- [image-20260320-181119.png](images/image-20260320-181119.png) (Linha 348)
+- [image-20260624-174000.png](images/image-20260624-174000.png) (Linha 368)
+- [image-20260612-202625.png](images/image-20260612-202625.png) (Linha 372)
+- [image-20260615-142842.png](images/image-20260615-142842.png) (Linha 379)
+- [image-20260616-143119.png](images/image-20260616-143119.png) (Linha 383)
+- [image-20260615-145415.png](images/image-20260615-145415.png) (Linha 387)
+- [image-20260624-215939.png](images/image-20260624-215939.png) (Linha 395)
+- [image-20260615-145513.png](images/image-20260615-145513.png) (Linha 399)
 
 ### 📂 add/openfinance_markdown/Glossário
 
@@ -11116,12 +11185,12 @@
 
 #### Idempotência - v1.0.0 - [PC] Portabilidade de Crédito - CPC.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20250716-220053.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1141637260/child/attachment/att1141637272/download) (Linha 36)
+- [image-20250716-220053.png](images/image-20250716-220053.png) (Linha 36)
 
 ### 📂 add/openfinance_markdown/Idempotência [SV] Pagamentos
 
@@ -11343,16 +11412,16 @@
 
 #### v.25.00.00 Jornada Otimizada em Transferências Inteligentes.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 5
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260826-194429.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440780/download) (Linha 44)
-- [image-20260623-172238.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440747/download) (Linha 117)
-- [image-20260623-172409.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440741/download) (Linha 126)
-- [image-20260623-172530.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440744/download) (Linha 173)
-- [image-20260826-191155.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440783/download) (Linha 213)
+- [image-20260826-194429.png](images/image-20260826-194429.png) (Linha 44)
+- [image-20260623-172238.png](images/image-20260623-172238.png) (Linha 117)
+- [image-20260623-172409.png](images/image-20260623-172409.png) (Linha 126)
+- [image-20260623-172530.png](images/image-20260623-172530.png) (Linha 173)
+- [image-20260826-191155.png](images/image-20260826-191155.png) (Linha 213)
 
 ### 📂 add/openfinance_markdown/Jornada Otimizada em Vinculação de Conta (JSR)
 
@@ -11396,15 +11465,15 @@
 
 #### v.25.00.00 Jornada Otimizada em Vinculação de Conta (JSR).md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260220-205450.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441996/download) (Linha 44)
-- [image-20260610-184136.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441999/download) (Linha 125)
-- [image-20260713-173200.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172442008/download) (Linha 170)
-- [image-20260624-171913.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441993/download) (Linha 205)
+- [image-20260220-205450.png](images/image-20260220-205450.png) (Linha 44)
+- [image-20260610-184136.png](images/image-20260610-184136.png) (Linha 125)
+- [image-20260713-173200.png](images/image-20260713-173200.png) (Linha 170)
+- [image-20260624-171913.png](images/image-20260624-171913.png) (Linha 205)
 
 ### 📂 add/openfinance_markdown/Jornada de Consignado Federal
 
@@ -11492,34 +11561,34 @@
 
 #### v.25.00.00 Jornada de Consignado Federal.md
 
-- **Links Externos:** 23
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 23
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260308-150357.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445074/download) (Linha 15)
-- [image-20260615-182342.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445110/download) (Linha 38)
-- [image-20260824-184855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445116/download) (Linha 62)
-- [image-20260824-184959.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445113/download) (Linha 68)
-- [image-20260615-182515.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445080/download) (Linha 112)
-- [image-20260622-193312.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445050/download) (Linha 126)
-- [image-20260824-185228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445125/download) (Linha 138)
-- [image-20260824-185258.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445122/download) (Linha 142)
-- [image-20260622-193540.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445053/download) (Linha 150)
-- [image-20260615-182747.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445089/download) (Linha 176)
-- [image-20260615-183016.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445086/download) (Linha 190)
-- [image-20260824-185400.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445119/download) (Linha 203)
-- [image-20260714-130528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445098/download) (Linha 263)
-- [image-20260714-130634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445095/download) (Linha 274)
-- [image-20260824-180713.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445134/download) (Linha 312)
-- [image-20260223-203128.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445104/download) (Linha 330)
-- [image-20260615-183627.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445107/download) (Linha 343)
-- [image-20260824-180927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445101/download) (Linha 349)
-- [image-20260824-185543.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445131/download) (Linha 361)
-- [image-20260824-185636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445128/download) (Linha 371)
-- [image-20260824-185712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445143/download) (Linha 384)
-- [image-20260824-185741.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445140/download) (Linha 392)
-- [image-20251125-130522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445137/download) (Linha 409)
+- [image-20260308-150357.png](images/image-20260308-150357.png) (Linha 15)
+- [image-20260615-182342.png](images/image-20260615-182342.png) (Linha 38)
+- [image-20260824-184855.png](images/image-20260824-184855.png) (Linha 62)
+- [image-20260824-184959.png](images/image-20260824-184959.png) (Linha 68)
+- [image-20260615-182515.png](images/image-20260615-182515.png) (Linha 112)
+- [image-20260622-193312.png](images/image-20260622-193312.png) (Linha 126)
+- [image-20260824-185228.png](images/image-20260824-185228.png) (Linha 138)
+- [image-20260824-185258.png](images/image-20260824-185258.png) (Linha 142)
+- [image-20260622-193540.png](images/image-20260622-193540.png) (Linha 150)
+- [image-20260615-182747.png](images/image-20260615-182747.png) (Linha 176)
+- [image-20260615-183016.png](images/image-20260615-183016.png) (Linha 190)
+- [image-20260824-185400.png](images/image-20260824-185400.png) (Linha 203)
+- [image-20260714-130528.png](images/image-20260714-130528.png) (Linha 263)
+- [image-20260714-130634.png](images/image-20260714-130634.png) (Linha 274)
+- [image-20260824-180713.png](images/image-20260824-180713.png) (Linha 312)
+- [image-20260223-203128.png](images/image-20260223-203128.png) (Linha 330)
+- [image-20260615-183627.png](images/image-20260615-183627.png) (Linha 343)
+- [image-20260824-180927.png](images/image-20260824-180927.png) (Linha 349)
+- [image-20260824-185543.png](images/image-20260824-185543.png) (Linha 361)
+- [image-20260824-185636.png](images/image-20260824-185636.png) (Linha 371)
+- [image-20260824-185712.png](images/image-20260824-185712.png) (Linha 384)
+- [image-20260824-185741.png](images/image-20260824-185741.png) (Linha 392)
+- [image-20251125-130522.png](images/image-20251125-130522.png) (Linha 409)
 
 ### 📂 add/openfinance_markdown/Jornada de Crédito Pessoal sem Consignação
 
@@ -11614,32 +11683,32 @@
 
 #### v.25.00.00 Jornada de Crédito Pessoal sem Consignação.md
 
-- **Links Externos:** 21
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 21
 
-**Links Externos:**
+**Links Internos:**
 
-- [Jornada de Portabilidade do Crédito Pessoal sem Consignação](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172443991/download) (Linha 9)
-- [image-20260615-182342.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172443985/download) (Linha 46)
-- [image-20260824-184855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444135/download) (Linha 68)
-- [image-20260824-184959.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444141/download) (Linha 74)
-- [image-20260824-165400.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444060/download) (Linha 118)
-- [image-20260824-185228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444150/download) (Linha 130)
-- [image-20260824-185258.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444147/download) (Linha 134)
-- [image-20260824-180231.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444069/download) (Linha 160)
-- [image-20260826-133246.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444117/download) (Linha 174)
-- [image-20260824-185400.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444144/download) (Linha 185)
-- [image-20260922-151747.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444168/download) (Linha 247)
-- [image-20260824-180633.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444078/download) (Linha 258)
-- [image-20260824-180713.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444075/download) (Linha 296)
-- [image-20260824-180759.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444072/download) (Linha 314)
-- [image-20260922-152152.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444165/download) (Linha 362)
-- [image-20260917-145120.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444132/download) (Linha 381)
-- [image-20260824-185543.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444159/download) (Linha 391)
-- [image-20260824-185636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444156/download) (Linha 401)
-- [image-20260824-185712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444153/download) (Linha 414)
-- [image-20260824-185741.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444162/download) (Linha 422)
-- [image-20251125-130522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172443745/download) (Linha 439)
+- [Jornada de Portabilidade do Crédito Pessoal sem Consignação](images/Jornada%20de%20Portabilidade%20de%20Cre%CC%81dito-20251020-150705.png) (Linha 9)
+- [image-20260615-182342.png](images/image-20260615-182342.png) (Linha 46)
+- [image-20260824-184855.png](images/image-20260824-184855.png) (Linha 68)
+- [image-20260824-184959.png](images/image-20260824-184959.png) (Linha 74)
+- [image-20260824-165400.png](images/image-20260824-165400.png) (Linha 118)
+- [image-20260824-185228.png](images/image-20260824-185228.png) (Linha 130)
+- [image-20260824-185258.png](images/image-20260824-185258.png) (Linha 134)
+- [image-20260824-180231.png](images/image-20260824-180231.png) (Linha 160)
+- [image-20260826-133246.png](images/image-20260826-133246.png) (Linha 174)
+- [image-20260824-185400.png](images/image-20260824-185400.png) (Linha 185)
+- [image-20260922-151747.png](images/image-20260922-151747.png) (Linha 247)
+- [image-20260824-180633.png](images/image-20260824-180633.png) (Linha 258)
+- [image-20260824-180713.png](images/image-20260824-180713.png) (Linha 296)
+- [image-20260824-180759.png](images/image-20260824-180759.png) (Linha 314)
+- [image-20260922-152152.png](images/image-20260922-152152.png) (Linha 362)
+- [image-20260917-145120.png](images/image-20260917-145120.png) (Linha 381)
+- [image-20260824-185543.png](images/image-20260824-185543.png) (Linha 391)
+- [image-20260824-185636.png](images/image-20260824-185636.png) (Linha 401)
+- [image-20260824-185712.png](images/image-20260824-185712.png) (Linha 414)
+- [image-20260824-185741.png](images/image-20260824-185741.png) (Linha 422)
+- [image-20251125-130522.png](images/image-20251125-130522_2.png) (Linha 439)
 
 ### 📂 add/openfinance_markdown/Jornada de Dados do Cliente com CIBA
 
@@ -11702,14 +11771,14 @@
 
 #### v.25.00.00 Jornada de Iniciação de Pagamento Whitelabel.md
 
-- **Links Externos:** 3
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 3
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251204-224204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445486/child/attachment/att2172445514/download) (Linha 5)
-- [image-20251217-192615.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445486/child/attachment/att2172445505/download) (Linha 5)
-- [image-20251217-192701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445486/child/attachment/att2172445499/download) (Linha 5)
+- [image-20251204-224204.png](images/image-20251204-224204.png) (Linha 5)
+- [image-20251217-192615.png](images/image-20251217-192615.png) (Linha 5)
+- [image-20251217-192701.png](images/image-20251217-192701.png) (Linha 5)
 
 ### 📂 add/openfinance_markdown/Jornada sem Redirecionamento [JO] Jornada Otimizada
 
@@ -11828,31 +11897,34 @@
 
 #### v.25.00.00 Manual de uso da marca Open Finance Brasil.md
 
-- **Links Externos:** 20
-- **Links Internos:** 0
+- **Links Externos:** 11
+- **Links Internos:** 9
 
 **Links Externos:**
 
-- [Screenshot 2025-09-25 at 11.40.05.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420878/download) (Linha 23)
 - [Baixar a versão colorida em SVG](https://ob-public-files.s3.amazonaws.com/marca_open_finance.ai) (Linha 25)
 - [Baixar a versão colorida em JPEG](https://ob-public-files.s3.amazonaws.com/marca_colorida_open_finance.JPEG.jpg) (Linha 27)
-- [Screenshot 2025-09-25 at 11.39.21.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420881/download) (Linha 33)
 - [Baixar a versão positiva em SVG](https://ob-public-files.s3.amazonaws.com/marca_positiva_open_finance.svg) (Linha 35)
 - [Baixar a versão negativa em SVG](https://ob-public-files.s3.amazonaws.com/marca_negativa_open_finance.svg) (Linha 37)
-- [Screenshot 2025-09-25 at 11.38.43.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420869/download) (Linha 45)
-- [Screenshot 2025-09-25 at 11.40.58.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420884/download) (Linha 51)
-- [Screenshot 2025-09-25 at 11.42.27.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420893/download) (Linha 63)
 - [Baixar a versão colorida em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_open_finance.HTML.svg) (Linha 65)
 - [Baixar a versão negativa em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_negativo_open_finance.HTML.svg) (Linha 67)
-- [Screenshot 2025-09-25 at 11.44.04.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420890/download) (Linha 73)
-- [Screenshot 2025-09-25 at 11.45.19.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420896/download) (Linha 79)
-- [Screenshot 2025-09-25 at 11.49.02.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420902/download) (Linha 91)
 - [Baixar a versão colorida em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_contorno_open_finance.svg) (Linha 93)
 - [Baixar a versão positiva em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_contorno_positivo_open_finance.svg) (Linha 95)
 - [Baixar a versão negativa em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_contorno_negativo_open_finance.svg) (Linha 97)
 - [Baixar a versão azul claro em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_contorno_azul_claro_open_finance.svg) (Linha 99)
 - [Baixar a versão grafite em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_contorno_grafite_open_finance.svg) (Linha 101)
-- [Screenshot 2025-09-25 at 11.48.43.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420899/download) (Linha 121)
+
+**Links Internos:**
+
+- [Screenshot 2025-09-25 at 11.40.05.png](images/Screenshot%202025-09-25%20at%2011.40.05.png) (Linha 23)
+- [Screenshot 2025-09-25 at 11.39.21.png](images/Screenshot%202025-09-25%20at%2011.39.21.png) (Linha 33)
+- [Screenshot 2025-09-25 at 11.38.43.png](images/Screenshot%202025-09-25%20at%2011.38.43.png) (Linha 45)
+- [Screenshot 2025-09-25 at 11.40.58.png](images/Screenshot%202025-09-25%20at%2011.40.58.png) (Linha 51)
+- [Screenshot 2025-09-25 at 11.42.27.png](images/Screenshot%202025-09-25%20at%2011.42.27.png) (Linha 63)
+- [Screenshot 2025-09-25 at 11.44.04.png](images/Screenshot%202025-09-25%20at%2011.44.04.png) (Linha 73)
+- [Screenshot 2025-09-25 at 11.45.19.png](images/Screenshot%202025-09-25%20at%2011.45.19.png) (Linha 79)
+- [Screenshot 2025-09-25 at 11.49.02.png](images/Screenshot%202025-09-25%20at%2011.49.02.png) (Linha 91)
+- [Screenshot 2025-09-25 at 11.48.43.png](images/Screenshot%202025-09-25%20at%2011.48.43.png) (Linha 121)
 
 ### 📂 add/openfinance_markdown/Modalidades de Crédito
 
@@ -12538,15 +12610,15 @@
 
 #### v.25.00.00 Notificações de Consignado Federal.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251127-174951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445229/download) (Linha 31)
-- [image-20251127-175051.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445235/download) (Linha 42)
-- [image-20251127-175256.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445238/download) (Linha 55)
-- [image-20251127-175153.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445232/download) (Linha 70)
+- [image-20251127-174951.png](images/image-20251127-174951.png) (Linha 31)
+- [image-20251127-175051.png](images/image-20251127-175051.png) (Linha 42)
+- [image-20251127-175256.png](images/image-20251127-175256.png) (Linha 55)
+- [image-20251127-175153.png](images/image-20251127-175153.png) (Linha 70)
 
 ### 📂 add/openfinance_markdown/Notificações de Crédito Pessoal sem Consignação
 
@@ -12590,15 +12662,15 @@
 
 #### v.25.00.00 Notificações de Crédito Pessoal sem Consignação.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251127-174951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444478/download) (Linha 31)
-- [image-20251127-175051.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444484/download) (Linha 42)
-- [image-20251127-175153.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444481/download) (Linha 59)
-- [image-20251127-175256.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444487/download) (Linha 72)
+- [image-20251127-174951.png](images/image-20251127-174951.png) (Linha 31)
+- [image-20251127-175051.png](images/image-20251127-175051.png) (Linha 42)
+- [image-20251127-175153.png](images/image-20251127-175153.png) (Linha 59)
+- [image-20251127-175256.png](images/image-20251127-175256.png) (Linha 72)
 
 ### 📂 add/openfinance_markdown/Notificações de Pagamentos com Múltiplos Aprovadores
 
@@ -12636,13 +12708,13 @@
 
 #### v.25.00.00 Notificações de Pagamentos com Múltiplos Aprovadores.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 2
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251123-173818.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439974/child/attachment/att2172439994/download) (Linha 22)
-- [image-20251123-173607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439974/child/attachment/att2172439988/download) (Linha 31)
+- [image-20251123-173818.png](images/image-20251123-173818.png) (Linha 22)
+- [image-20251123-173607.png](images/image-20251123-173607.png) (Linha 31)
 
 ### 📂 add/openfinance_markdown/Notificações de Pix
 
@@ -12697,15 +12769,15 @@
 
 #### v.25.00.00 Notificações de Pix Agendado.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260623-184447.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430516/download) (Linha 23)
-- [image-20260623-174012.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430519/download) (Linha 32)
-- [image-20260623-174046.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430522/download) (Linha 41)
-- [image-20260623-183131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430525/download) (Linha 56)
+- [image-20260623-184447.png](images/image-20260623-184447.png) (Linha 23)
+- [image-20260623-174012.png](images/image-20260623-174012.png) (Linha 32)
+- [image-20260623-174046.png](images/image-20260623-174046.png) (Linha 41)
+- [image-20260623-183131.png](images/image-20260623-183131.png) (Linha 56)
 
 ### 📂 add/openfinance_markdown/Notificações de Pix Automático
 
@@ -12749,15 +12821,15 @@
 
 #### v.25.00.00 Notificações de Pix Automático.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251123-160743.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433671/download) (Linha 23)
-- [image-20251123-161822.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433677/download) (Linha 39)
-- [image-20251123-160944.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433680/download) (Linha 51)
-- [image-20251123-162116.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433683/download) (Linha 55)
+- [image-20251123-160743.png](images/image-20251123-160743.png) (Linha 23)
+- [image-20251123-161822.png](images/image-20251123-161822.png) (Linha 39)
+- [image-20251123-160944.png](images/image-20251123-160944.png) (Linha 51)
+- [image-20251123-162116.png](images/image-20251123-162116.png) (Linha 55)
 
 ### 📂 add/openfinance_markdown/Notificações de Pix Saque e Pix Troco
 
@@ -12792,12 +12864,12 @@
 
 #### v.25.00.00 Notificações de Pix Saque e Pix Troco.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260324-201931.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435364/child/attachment/att2172435380/download) (Linha 19)
+- [image-20260324-201931.png](images/image-20260324-201931.png) (Linha 19)
 
 ### 📂 add/openfinance_markdown/Notificações de Pix com vencimento através de QR Code dinâmico
 
@@ -12832,12 +12904,12 @@
 
 #### v.25.00.00 Notificações de Pix com vencimento através de QR Code dinâmico.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260320-132840.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428186/child/attachment/att2172428213/download) (Linha 13)
+- [image-20260320-132840.png](images/image-20260320-132840.png) (Linha 13)
 
 ### 📂 add/openfinance_markdown/Notificações de Pix/old
 
@@ -12861,12 +12933,12 @@
 
 #### v.25.00.00 Notificações de Pix.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251122-194806.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426534/child/attachment/att2172426574/download) (Linha 23)
+- [image-20251122-194806.png](images/image-20251122-194806.png) (Linha 23)
 
 ### 📂 add/openfinance_markdown/Notificações de Transações Temporizadas
 
@@ -12901,12 +12973,12 @@
 
 #### v.25.00.00 Notificações de Transações Temporizadas.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251123-175242.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440692/child/attachment/att2172440706/download) (Linha 17)
+- [image-20251123-175242.png](images/image-20251123-175242.png) (Linha 17)
 
 ### 📂 add/openfinance_markdown/Notificações de Transferências Inteligentes
 
@@ -12947,14 +13019,14 @@
 
 #### v.25.00.00 Notificações de Transferências Inteligentes.md
 
-- **Links Externos:** 3
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 3
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251123-165918.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438429/download) (Linha 15)
-- [image-20251123-170112.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438438/download) (Linha 25)
-- [image-20260108-154432.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438435/download) (Linha 37)
+- [image-20251123-165918.png](images/image-20251123-165918.png) (Linha 15)
+- [image-20251123-170112.png](images/image-20251123-170112.png) (Linha 25)
+- [image-20260108-154432.png](images/image-20260108-154432.png) (Linha 37)
 
 ### 📂 add/openfinance_markdown/Notificações de Vinculação de Conta (JSR)
 
@@ -13001,16 +13073,16 @@
 
 #### v.25.00.00 Notificações de Vinculação de Conta (JSR).md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 5
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-174654.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443047/download) (Linha 16)
-- [image-20260611-202618.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443044/download) (Linha 23)
-- [image-20260619-204145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443056/download) (Linha 34)
-- [image-20260611-202844.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443053/download) (Linha 42)
-- [image-20260624-174430.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443059/download) (Linha 46)
+- [image-20260624-174654.png](images/image-20260624-174654.png) (Linha 16)
+- [image-20260611-202618.png](images/image-20260611-202618.png) (Linha 23)
+- [image-20260619-204145.png](images/image-20260619-204145.png) (Linha 34)
+- [image-20260611-202844.png](images/image-20260611-202844.png) (Linha 42)
+- [image-20260624-174430.png](images/image-20260624-174430.png) (Linha 46)
 
 ### 📂 add/openfinance_markdown/Open Finance Brasil
 
@@ -13511,20 +13583,23 @@
 
 #### Pagamentos automáticos - Webhook - v1.3.0-rc.1.md
 
-- **Links Externos:** 9
-- **Links Internos:** 0
+- **Links Externos:** 3
+- **Links Internos:** 6
 
 **Links Externos:**
 
-- [image-20231108-183025.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884791/download) (Linha 38)
-- [image-20231107-205942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884803/download) (Linha 55)
-- [Exemplo de consulta de consentimento](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884836/download) (Linha 76)
-- [Exemplo de consulta de pagamento](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884797/download) (Linha 80)
-- [Exemplo de URI do consentimento de longa duração](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884806/download) (Linha 99)
-- [Exemplo de URI do pagamento automático](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884809/download) (Linha 99)
 - [Cabeçalhos HTTP | Cabeçalho de requisição](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377351/Cabe+alhos+HTTP#Cabe%C3%A7alho-de-requisi%C3%A7%C3%A3o) (Linha 128)
 - [Cabeçalhos HTTP | Cabeçalho de resposta](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377351/Cabe+alhos+HTTP#Cabe%C3%A7alho-de-resposta) (Linha 130)
 - [Códigos de Resposta HTTP | Códigos de resposta HTTP](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377374/C+digos+de+Resposta+HTTP#C%C3%B3digos-de-resposta-HTTP) (Linha 137)
+
+**Links Internos:**
+
+- [image-20231108-183025.png](images/image-20231108-183025.png) (Linha 38)
+- [image-20231107-205942.png](images/image-20231107-205942.png) (Linha 55)
+- [Exemplo de consulta de consentimento](images/image-20231024-210259.png) (Linha 76)
+- [Exemplo de consulta de pagamento](images/image-20231108-182255.png) (Linha 80)
+- [Exemplo de URI do consentimento de longa duração](images/image-20231108-181639.png) (Linha 99)
+- [Exemplo de URI do pagamento automático](images/image-20231108-181835.png) (Linha 99)
 
 ### 📂 add/openfinance_markdown/Pagamentos com Múltiplos Aprovadores
 
@@ -13579,15 +13654,15 @@
 
 #### v.25.00.00 Pagamentos com Múltiplos Aprovadores via JSR.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 4
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-163818.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439528/download) (Linha 70)
-- [image-20260624-163839.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439531/download) (Linha 74)
-- [image-20260624-163247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439513/download) (Linha 91)
-- [image-20260624-164500.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439510/download) (Linha 104)
+- [image-20260624-163818.png](images/image-20260624-163818.png) (Linha 70)
+- [image-20260624-163839.png](images/image-20260624-163839.png) (Linha 74)
+- [image-20260624-163247.png](images/image-20260624-163247.png) (Linha 91)
+- [image-20260624-164500.png](images/image-20260624-164500.png) (Linha 104)
 
 ### 📂 add/openfinance_markdown/Pagamentos com Múltiplos Aprovadores via hybrid flow
 
@@ -13640,18 +13715,18 @@
 
 #### v.25.00.00 Pagamentos com Múltiplos Aprovadores via hybrid flow.md
 
-- **Links Externos:** 7
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 7
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-162649.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439364/download) (Linha 78)
-- [image-20260624-162742.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439367/download) (Linha 85)
-- [image-20260304-184823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439403/download) (Linha 90)
-- [image-20260624-163022.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439352/download) (Linha 107)
-- [image-20251123-172809.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439379/download) (Linha 112)
-- [image-20260624-163136.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439355/download) (Linha 123)
-- [image-20260624-163247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439358/download) (Linha 147)
+- [image-20260624-162649.png](images/image-20260624-162649.png) (Linha 78)
+- [image-20260624-162742.png](images/image-20260624-162742.png) (Linha 85)
+- [image-20260304-184823.png](images/image-20260304-184823.png) (Linha 90)
+- [image-20260624-163022.png](images/image-20260624-163022.png) (Linha 107)
+- [image-20251123-172809.png](images/image-20251123-172809.png) (Linha 112)
+- [image-20260624-163136.png](images/image-20260624-163136.png) (Linha 123)
+- [image-20260624-163247.png](images/image-20260624-163247.png) (Linha 147)
 
 ### 📂 add/openfinance_markdown/Pagamentos com Múltiplos Aprovadores/old
 
@@ -13675,12 +13750,12 @@
 
 #### v.25.00.00 Pagamentos com Múltiplos Aprovadores.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-171211.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439246/child/attachment/att2172439287/download) (Linha 25)
+- [image-20260112-171211.png](images/image-20260112-171211.png) (Linha 25)
 
 ### 📂 add/openfinance_markdown/Pagamentos sem Redirecionamento
 
@@ -13827,20 +13902,20 @@
 
 #### v.25.00.00 Pagamentos via CIBA.md
 
-- **Links Externos:** 9
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 9
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251022-202414.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439140/download) (Linha 11)
-- [image-20260624-144430.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439137/download) (Linha 72)
-- [image-20260624-145210.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439134/download) (Linha 87)
-- [image-20260624-145039.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439149/download) (Linha 96)
-- [image-20260624-145318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439146/download) (Linha 105)
-- [image-20260624-150140.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439143/download) (Linha 124)
-- [image-20260624-150247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439155/download) (Linha 134)
-- [image-20260624-150457.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439152/download) (Linha 141)
-- [image-20260624-150427.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439158/download) (Linha 146)
+- [image-20251022-202414.png](images/image-20251022-202414.png) (Linha 11)
+- [image-20260624-144430.png](images/image-20260624-144430.png) (Linha 72)
+- [image-20260624-145210.png](images/image-20260624-145210.png) (Linha 87)
+- [image-20260624-145039.png](images/image-20260624-145039.png) (Linha 96)
+- [image-20260624-145318.png](images/image-20260624-145318.png) (Linha 105)
+- [image-20260624-150140.png](images/image-20260624-150140.png) (Linha 124)
+- [image-20260624-150247.png](images/image-20260624-150247.png) (Linha 134)
+- [image-20260624-150457.png](images/image-20260624-150457.png) (Linha 141)
+- [image-20260624-150427.png](images/image-20260624-150427.png) (Linha 146)
 
 ### 📂 add/openfinance_markdown/Pagamentos via hybrid flow com hand off
 
@@ -13890,17 +13965,17 @@
 
 #### v.25.00.00 Pagamentos via hybrid flow com hand-off.md
 
-- **Links Externos:** 6
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 6
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-175014.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439043/download) (Linha 11)
-- [image-20251123-170315.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439049/download) (Linha 67)
-- [image-20251123-170436.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439046/download) (Linha 76)
-- [image-20251123-170806.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439052/download) (Linha 105)
-- [image-20251123-171103.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439055/download) (Linha 133)
-- [image-20251123-171345.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439058/download) (Linha 142)
+- [image-20260112-175014.png](images/image-20260112-175014.png) (Linha 11)
+- [image-20251123-170315.png](images/image-20251123-170315.png) (Linha 67)
+- [image-20251123-170436.png](images/image-20251123-170436.png) (Linha 76)
+- [image-20251123-170806.png](images/image-20251123-170806.png) (Linha 105)
+- [image-20251123-171103.png](images/image-20251123-171103.png) (Linha 133)
+- [image-20251123-171345.png](images/image-20251123-171345.png) (Linha 142)
 
 ### 📂 add/openfinance_markdown/Pagamentos/old
 
@@ -14352,28 +14427,28 @@
 
 #### v.25.00.00 Pix Agendado via JSR.md
 
-- **Links Externos:** 17
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 17
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429503/download) (Linha 14)
-- [image-20260619-195817.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429509/download) (Linha 24)
-- [image-20260319-194816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429506/download) (Linha 83)
-- [image-20260619-195942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429494/download) (Linha 87)
-- [image-20260619-200118.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429497/download) (Linha 91)
-- [image-20260619-200421.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429500/download) (Linha 105)
-- [image-20260619-200556.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429491/download) (Linha 109)
-- [image-20260827-123609.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429584/download) (Linha 113)
-- [image-20260827-124007.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429590/download) (Linha 137)
-- [image-20260619-201838.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429476/download) (Linha 141)
-- [image-20260619-201901.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429479/download) (Linha 151)
-- [image-20260827-124107.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429587/download) (Linha 161)
-- [image-20260619-202226.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429470/download) (Linha 180)
-- [image-20260619-202433.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429473/download) (Linha 184)
-- [image-20260826-135544.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429581/download) (Linha 246)
-- [image-20260619-203021.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429461/download) (Linha 250)
-- [image-20260826-135448.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429575/download) (Linha 258)
+- [image-20260112-181558.png](images/image-20260112-181558.png) (Linha 14)
+- [image-20260619-195817.png](images/image-20260619-195817.png) (Linha 24)
+- [image-20260319-194816.png](images/image-20260319-194816.png) (Linha 83)
+- [image-20260619-195942.png](images/image-20260619-195942.png) (Linha 87)
+- [image-20260619-200118.png](images/image-20260619-200118.png) (Linha 91)
+- [image-20260619-200421.png](images/image-20260619-200421.png) (Linha 105)
+- [image-20260619-200556.png](images/image-20260619-200556.png) (Linha 109)
+- [image-20260827-123609.png](images/image-20260827-123609.png) (Linha 113)
+- [image-20260827-124007.png](images/image-20260827-124007.png) (Linha 137)
+- [image-20260619-201838.png](images/image-20260619-201838.png) (Linha 141)
+- [image-20260619-201901.png](images/image-20260619-201901.png) (Linha 151)
+- [image-20260827-124107.png](images/image-20260827-124107.png) (Linha 161)
+- [image-20260619-202226.png](images/image-20260619-202226.png) (Linha 180)
+- [image-20260619-202433.png](images/image-20260619-202433.png) (Linha 184)
+- [image-20260826-135544.png](images/image-20260826-135544.png) (Linha 246)
+- [image-20260619-203021.png](images/image-20260619-203021.png) (Linha 250)
+- [image-20260826-135448.png](images/image-20260826-135448.png) (Linha 258)
 
 ### 📂 add/openfinance_markdown/Pix Agendado via hybrid flow
 
@@ -14492,40 +14567,40 @@
 
 #### v.25.00.00 Pix Agendado via hybrid flow.md
 
-- **Links Externos:** 29
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 29
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-173259.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429142/download) (Linha 18)
-- [image-20260413-140843.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429184/download) (Linha 36)
-- [image-20260319-194816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429019/download) (Linha 103)
-- [image-20260618-202536.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429007/download) (Linha 107)
-- [image-20260618-202944.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429010/download) (Linha 111)
-- [image-20260618-203551.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429013/download) (Linha 130)
-- [image-20260618-203749.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429004/download) (Linha 142)
-- [image-20260827-133039.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429220/download) (Linha 160)
-- [image-20260827-133139.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429217/download) (Linha 320)
-- [image-20260619-142156.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428989/download) (Linha 324)
-- [image-20260619-142423.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428992/download) (Linha 334)
-- [image-20260619-142631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428980/download) (Linha 338)
-- [image-20260827-133425.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429214/download) (Linha 350)
-- [image-20260619-143041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428986/download) (Linha 380)
-- [image-20260619-143156.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428974/download) (Linha 392)
-- [image-20260827-133750.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429223/download) (Linha 428)
-- [image-20260619-144006.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428971/download) (Linha 432)
-- [image-20260619-144108.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428962/download) (Linha 436)
-- [image-20260827-134417.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429226/download) (Linha 476)
-- [image-20260619-181939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428968/download) (Linha 482)
-- [image-20260619-182020.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428959/download) (Linha 486)
-- [image-20260619-182602.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428953/download) (Linha 490)
-- [image-20260619-183248.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428956/download) (Linha 502)
-- [image-20260619-183756.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428944/download) (Linha 506)
-- [image-20260619-185033.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428947/download) (Linha 540)
-- [image-20260619-185151.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428950/download) (Linha 544)
-- [image-20260826-135107.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429208/download) (Linha 630)
-- [image-20260619-190302.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428938/download) (Linha 638)
-- [image-20260826-135312.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429205/download) (Linha 652)
+- [image-20260112-173259.png](images/image-20260112-173259.png) (Linha 18)
+- [image-20260413-140843.png](images/image-20260413-140843.png) (Linha 36)
+- [image-20260319-194816.png](images/image-20260319-194816.png) (Linha 103)
+- [image-20260618-202536.png](images/image-20260618-202536.png) (Linha 107)
+- [image-20260618-202944.png](images/image-20260618-202944.png) (Linha 111)
+- [image-20260618-203551.png](images/image-20260618-203551.png) (Linha 130)
+- [image-20260618-203749.png](images/image-20260618-203749.png) (Linha 142)
+- [image-20260827-133039.png](images/image-20260827-133039.png) (Linha 160)
+- [image-20260827-133139.png](images/image-20260827-133139.png) (Linha 320)
+- [image-20260619-142156.png](images/image-20260619-142156.png) (Linha 324)
+- [image-20260619-142423.png](images/image-20260619-142423.png) (Linha 334)
+- [image-20260619-142631.png](images/image-20260619-142631.png) (Linha 338)
+- [image-20260827-133425.png](images/image-20260827-133425.png) (Linha 350)
+- [image-20260619-143041.png](images/image-20260619-143041.png) (Linha 380)
+- [image-20260619-143156.png](images/image-20260619-143156.png) (Linha 392)
+- [image-20260827-133750.png](images/image-20260827-133750.png) (Linha 428)
+- [image-20260619-144006.png](images/image-20260619-144006.png) (Linha 432)
+- [image-20260619-144108.png](images/image-20260619-144108.png) (Linha 436)
+- [image-20260827-134417.png](images/image-20260827-134417.png) (Linha 476)
+- [image-20260619-181939.png](images/image-20260619-181939.png) (Linha 482)
+- [image-20260619-182020.png](images/image-20260619-182020.png) (Linha 486)
+- [image-20260619-182602.png](images/image-20260619-182602.png) (Linha 490)
+- [image-20260619-183248.png](images/image-20260619-183248.png) (Linha 502)
+- [image-20260619-183756.png](images/image-20260619-183756.png) (Linha 506)
+- [image-20260619-185033.png](images/image-20260619-185033.png) (Linha 540)
+- [image-20260619-185151.png](images/image-20260619-185151.png) (Linha 544)
+- [image-20260826-135107.png](images/image-20260826-135107.png) (Linha 630)
+- [image-20260619-190302.png](images/image-20260619-190302.png) (Linha 638)
+- [image-20260826-135312.png](images/image-20260826-135312.png) (Linha 652)
 
 ### 📂 add/openfinance_markdown/Pix Agendado/old
 
@@ -14652,28 +14727,28 @@
 
 #### v.25.00.00 Pix Automático via JSR.md
 
-- **Links Externos:** 17
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 17
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432232/download) (Linha 14)
-- [image-20260521-175605.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432241/download) (Linha 32)
-- [image-20260527-190430.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432238/download) (Linha 88)
-- [image-20260624-192020.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432124/download) (Linha 94)
-- [image-20260624-192056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432109/download) (Linha 98)
-- [image-20260625-130012.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432064/download) (Linha 126)
-- [image-20260625-130432.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432067/download) (Linha 132)
-- [image-20260624-194235.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432103/download) (Linha 158)
-- [image-20260624-194313.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432106/download) (Linha 162)
-- [image-20260623-204411.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432091/download) (Linha 170)
-- [image-20260623-205008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432097/download) (Linha 176)
-- [image-20260625-130605.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432070/download) (Linha 180)
-- [image-20260624-194743.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432085/download) (Linha 202)
-- [image-20260624-194916.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432088/download) (Linha 206)
-- [image-20260929-180744.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432244/download) (Linha 294)
-- [image-20260624-174843.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432073/download) (Linha 298)
-- [image-20260826-134813.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432250/download) (Linha 306)
+- [image-20260112-181558.png](images/image-20260112-181558.png) (Linha 14)
+- [image-20260521-175605.png](images/image-20260521-175605.png) (Linha 32)
+- [image-20260527-190430.png](images/image-20260527-190430.png) (Linha 88)
+- [image-20260624-192020.png](images/image-20260624-192020.png) (Linha 94)
+- [image-20260624-192056.png](images/image-20260624-192056.png) (Linha 98)
+- [image-20260625-130012.png](images/image-20260625-130012.png) (Linha 126)
+- [image-20260625-130432.png](images/image-20260625-130432.png) (Linha 132)
+- [image-20260624-194235.png](images/image-20260624-194235.png) (Linha 158)
+- [image-20260624-194313.png](images/image-20260624-194313.png) (Linha 162)
+- [image-20260623-204411.png](images/image-20260623-204411.png) (Linha 170)
+- [image-20260623-205008.png](images/image-20260623-205008.png) (Linha 176)
+- [image-20260625-130605.png](images/image-20260625-130605.png) (Linha 180)
+- [image-20260624-194743.png](images/image-20260624-194743.png) (Linha 202)
+- [image-20260624-194916.png](images/image-20260624-194916.png) (Linha 206)
+- [image-20260929-180744.png](images/image-20260929-180744.png) (Linha 294)
+- [image-20260624-174843.png](images/image-20260624-174843.png) (Linha 298)
+- [image-20260826-134813.png](images/image-20260826-134813.png) (Linha 306)
 
 ### 📂 add/openfinance_markdown/Pix Automático via hybrid flow
 
@@ -14795,41 +14870,41 @@
 
 #### v.25.00.00 Pix Automático via hybrid flow.md
 
-- **Links Externos:** 30
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 30
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260118-141144.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431665/download) (Linha 18)
-- [image-20260518-175345.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431674/download) (Linha 36)
-- [image-20260623-194138.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431350/download) (Linha 100)
-- [image-20260623-201100.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431347/download) (Linha 106)
-- [image-20260623-201217.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431332/download) (Linha 130)
-- [image-20260623-195402.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431341/download) (Linha 154)
-- [image-20260917-194714.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431701/download) (Linha 195)
-- [image-20260625-125205.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431263/download) (Linha 208)
-- [image-20260623-202354.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431323/download) (Linha 244)
-- [image-20260623-203813.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431320/download) (Linha 248)
-- [image-20260623-204411.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431314/download) (Linha 256)
-- [image-20260518-193320.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431680/download) (Linha 260)
-- [image-20260623-205008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431317/download) (Linha 266)
-- [image-20260623-205143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431305/download) (Linha 270)
-- [image-20260623-205255.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431308/download) (Linha 274)
-- [image-20260624-140649.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431311/download) (Linha 308)
-- [image-20260518-181854.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431677/download) (Linha 352)
-- [image-20260624-140841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431302/download) (Linha 356)
-- [image-20260624-141631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431296/download) (Linha 360)
-- [image-20260624-144141.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431299/download) (Linha 450)
-- [image-20260624-150810.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431281/download) (Linha 458)
-- [image-20260624-145200.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431293/download) (Linha 462)
-- [image-20260624-145121.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431290/download) (Linha 466)
-- [image-20260930-205749.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431716/download) (Linha 477)
-- [image-20260624-150737.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431278/download) (Linha 481)
-- [image-20260624-151041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431284/download) (Linha 509)
-- [image-20260624-151119.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431269/download) (Linha 513)
-- [image-20260929-180744.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431713/download) (Linha 642)
-- [image-20260624-174843.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431266/download) (Linha 650)
-- [image-20260826-134556.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431683/download) (Linha 658)
+- [image-20260118-141144.png](images/image-20260118-141144.png) (Linha 18)
+- [image-20260518-175345.png](images/image-20260518-175345.png) (Linha 36)
+- [image-20260623-194138.png](images/image-20260623-194138.png) (Linha 100)
+- [image-20260623-201100.png](images/image-20260623-201100.png) (Linha 106)
+- [image-20260623-201217.png](images/image-20260623-201217.png) (Linha 130)
+- [image-20260623-195402.png](images/image-20260623-195402.png) (Linha 154)
+- [image-20260917-194714.png](images/image-20260917-194714.png) (Linha 195)
+- [image-20260625-125205.png](images/image-20260625-125205.png) (Linha 208)
+- [image-20260623-202354.png](images/image-20260623-202354.png) (Linha 244)
+- [image-20260623-203813.png](images/image-20260623-203813.png) (Linha 248)
+- [image-20260623-204411.png](images/image-20260623-204411.png) (Linha 256)
+- [image-20260518-193320.png](images/image-20260518-193320.png) (Linha 260)
+- [image-20260623-205008.png](images/image-20260623-205008.png) (Linha 266)
+- [image-20260623-205143.png](images/image-20260623-205143.png) (Linha 270)
+- [image-20260623-205255.png](images/image-20260623-205255.png) (Linha 274)
+- [image-20260624-140649.png](images/image-20260624-140649.png) (Linha 308)
+- [image-20260518-181854.png](images/image-20260518-181854.png) (Linha 352)
+- [image-20260624-140841.png](images/image-20260624-140841.png) (Linha 356)
+- [image-20260624-141631.png](images/image-20260624-141631.png) (Linha 360)
+- [image-20260624-144141.png](images/image-20260624-144141.png) (Linha 450)
+- [image-20260624-150810.png](images/image-20260624-150810.png) (Linha 458)
+- [image-20260624-145200.png](images/image-20260624-145200.png) (Linha 462)
+- [image-20260624-145121.png](images/image-20260624-145121.png) (Linha 466)
+- [image-20260930-205749.png](images/image-20260930-205749.png) (Linha 477)
+- [image-20260624-150737.png](images/image-20260624-150737.png) (Linha 481)
+- [image-20260624-151041.png](images/image-20260624-151041.png) (Linha 509)
+- [image-20260624-151119.png](images/image-20260624-151119.png) (Linha 513)
+- [image-20260929-180744.png](images/image-20260929-180744.png) (Linha 642)
+- [image-20260624-174843.png](images/image-20260624-174843.png) (Linha 650)
+- [image-20260826-134556.png](images/image-20260826-134556.png) (Linha 658)
 
 ### 📂 add/openfinance_markdown/Pix Automático/old
 
@@ -14948,32 +15023,32 @@
 
 #### v.25.00.00 Pix Saque e Pix Troco via JSR.md
 
-- **Links Externos:** 21
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 21
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434934/download) (Linha 14)
-- [image-20260623-142727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434796/download) (Linha 78)
-- [image-20260622-204554.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434799/download) (Linha 82)
-- [image-20260622-201431.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434847/download) (Linha 86)
-- [image-20260622-181612.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434802/download) (Linha 90)
-- [image-20260622-181833.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434787/download) (Linha 94)
-- [image-20260622-181700.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434790/download) (Linha 102)
-- [image-20260622-182733.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434793/download) (Linha 110)
-- [image-20260622-182951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434784/download) (Linha 118)
-- [image-20260622-183032.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434778/download) (Linha 124)
-- [image-20260930-184231.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434961/download) (Linha 132)
-- [image-20260622-183829.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434781/download) (Linha 144)
-- [image-20260622-184017.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434769/download) (Linha 148)
-- [image-20260306-175413.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434859/download) (Linha 152)
-- [image-20260622-184855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434772/download) (Linha 156)
-- [image-20260622-202328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434814/download) (Linha 166)
-- [image-20260622-202708.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434817/download) (Linha 188)
-- [image-20260622-202834.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434820/download) (Linha 192)
-- [image-20260623-142008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434775/download) (Linha 236)
-- [image-20260622-202946.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434808/download) (Linha 240)
-- [image-20260622-201144.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434766/download) (Linha 246)
+- [image-20260112-181558.png](images/image-20260112-181558.png) (Linha 14)
+- [image-20260623-142727.png](images/image-20260623-142727.png) (Linha 78)
+- [image-20260622-204554.png](images/image-20260622-204554.png) (Linha 82)
+- [image-20260622-201431.png](images/image-20260622-201431.png) (Linha 86)
+- [image-20260622-181612.png](images/image-20260622-181612.png) (Linha 90)
+- [image-20260622-181833.png](images/image-20260622-181833.png) (Linha 94)
+- [image-20260622-181700.png](images/image-20260622-181700.png) (Linha 102)
+- [image-20260622-182733.png](images/image-20260622-182733.png) (Linha 110)
+- [image-20260622-182951.png](images/image-20260622-182951.png) (Linha 118)
+- [image-20260622-183032.png](images/image-20260622-183032.png) (Linha 124)
+- [image-20260930-184231.png](images/image-20260930-184231.png) (Linha 132)
+- [image-20260622-183829.png](images/image-20260622-183829.png) (Linha 144)
+- [image-20260622-184017.png](images/image-20260622-184017.png) (Linha 148)
+- [image-20260306-175413.png](images/image-20260306-175413.png) (Linha 152)
+- [image-20260622-184855.png](images/image-20260622-184855.png) (Linha 156)
+- [image-20260622-202328.png](images/image-20260622-202328.png) (Linha 166)
+- [image-20260622-202708.png](images/image-20260622-202708.png) (Linha 188)
+- [image-20260622-202834.png](images/image-20260622-202834.png) (Linha 192)
+- [image-20260623-142008.png](images/image-20260623-142008.png) (Linha 236)
+- [image-20260622-202946.png](images/image-20260622-202946.png) (Linha 240)
+- [image-20260622-201144.png](images/image-20260622-201144.png) (Linha 246)
 
 ### 📂 add/openfinance_markdown/Pix Saque e Pix Troco via hybrid flow
 
@@ -15125,51 +15200,51 @@
 
 #### v.25.00.00 Pix Saque e Pix Troco via hybrid flow.md
 
-- **Links Externos:** 40
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 40
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260306-134434.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434539/download) (Linha 18)
-- [image-20260623-142153.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434311/download) (Linha 35)
-- [image-20260623-142233.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434314/download) (Linha 35)
-- [image-20260306-135435.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434533/download) (Linha 80)
-- [image-20260622-204554.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434329/download) (Linha 110)
-- [image-20260622-204757.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434332/download) (Linha 114)
-- [image-20260622-181612.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434458/download) (Linha 120)
-- [image-20260622-181833.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434446/download) (Linha 127)
-- [image-20260622-181700.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434443/download) (Linha 136)
-- [image-20260622-182733.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434449/download) (Linha 144)
-- [image-20260622-182951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434437/download) (Linha 152)
-- [image-20260622-183032.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434440/download) (Linha 158)
-- [image-20260930-184231.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434557/download) (Linha 170)
-- [image-20260622-183533.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434428/download) (Linha 174)
-- [image-20260622-183829.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434431/download) (Linha 193)
-- [image-20260622-184017.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434416/download) (Linha 197)
-- [image-20260622-184120.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434422/download) (Linha 205)
-- [image-20260622-184855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434407/download) (Linha 228)
-- [image-20260624-181233.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434305/download) (Linha 232)
-- [image-20260622-185150.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434410/download) (Linha 240)
-- [image-20260623-171626.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434299/download) (Linha 244)
-- [image-20260622-185350.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434404/download) (Linha 248)
-- [image-20260622-185911.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434401/download) (Linha 278)
-- [image-20260622-190053.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434395/download) (Linha 290)
-- [image-20260622-193616.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434386/download) (Linha 326)
-- [image-20260615-180041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434317/download) (Linha 330)
-- [image-20260622-193337.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434392/download) (Linha 334)
-- [image-20260622-193821.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434371/download) (Linha 350)
-- [image-20260622-194007.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434374/download) (Linha 358)
-- [image-20260622-194110.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434377/download) (Linha 362)
-- [image-20260615-182239.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434320/download) (Linha 368)
-- [image-20260622-194327.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434362/download) (Linha 372)
-- [image-20260622-194938.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434365/download) (Linha 396)
-- [image-20260624-181635.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434296/download) (Linha 400)
-- [image-20260622-195354.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434368/download) (Linha 434)
-- [image-20260622-195428.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434353/download) (Linha 438)
-- [image-20260623-210656.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434302/download) (Linha 460)
-- [image-20260623-142008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434308/download) (Linha 491)
-- [image-20260622-200313.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434341/download) (Linha 499)
-- [image-20260622-201144.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434335/download) (Linha 510)
+- [image-20260306-134434.png](images/image-20260306-134434.png) (Linha 18)
+- [image-20260623-142153.png](images/image-20260623-142153.png) (Linha 35)
+- [image-20260623-142233.png](images/image-20260623-142233.png) (Linha 35)
+- [image-20260306-135435.png](images/image-20260306-135435.png) (Linha 80)
+- [image-20260622-204554.png](images/image-20260622-204554.png) (Linha 110)
+- [image-20260622-204757.png](images/image-20260622-204757.png) (Linha 114)
+- [image-20260622-181612.png](images/image-20260622-181612.png) (Linha 120)
+- [image-20260622-181833.png](images/image-20260622-181833.png) (Linha 127)
+- [image-20260622-181700.png](images/image-20260622-181700.png) (Linha 136)
+- [image-20260622-182733.png](images/image-20260622-182733.png) (Linha 144)
+- [image-20260622-182951.png](images/image-20260622-182951.png) (Linha 152)
+- [image-20260622-183032.png](images/image-20260622-183032.png) (Linha 158)
+- [image-20260930-184231.png](images/image-20260930-184231.png) (Linha 170)
+- [image-20260622-183533.png](images/image-20260622-183533.png) (Linha 174)
+- [image-20260622-183829.png](images/image-20260622-183829.png) (Linha 193)
+- [image-20260622-184017.png](images/image-20260622-184017.png) (Linha 197)
+- [image-20260622-184120.png](images/image-20260622-184120.png) (Linha 205)
+- [image-20260622-184855.png](images/image-20260622-184855.png) (Linha 228)
+- [image-20260624-181233.png](images/image-20260624-181233.png) (Linha 232)
+- [image-20260622-185150.png](images/image-20260622-185150.png) (Linha 240)
+- [image-20260623-171626.png](images/image-20260623-171626.png) (Linha 244)
+- [image-20260622-185350.png](images/image-20260622-185350.png) (Linha 248)
+- [image-20260622-185911.png](images/image-20260622-185911.png) (Linha 278)
+- [image-20260622-190053.png](images/image-20260622-190053.png) (Linha 290)
+- [image-20260622-193616.png](images/image-20260622-193616.png) (Linha 326)
+- [image-20260615-180041.png](images/image-20260615-180041.png) (Linha 330)
+- [image-20260622-193337.png](images/image-20260622-193337.png) (Linha 334)
+- [image-20260622-193821.png](images/image-20260622-193821.png) (Linha 350)
+- [image-20260622-194007.png](images/image-20260622-194007.png) (Linha 358)
+- [image-20260622-194110.png](images/image-20260622-194110.png) (Linha 362)
+- [image-20260615-182239.png](images/image-20260615-182239.png) (Linha 368)
+- [image-20260622-194327.png](images/image-20260622-194327.png) (Linha 372)
+- [image-20260622-194938.png](images/image-20260622-194938.png) (Linha 396)
+- [image-20260624-181635.png](images/image-20260624-181635.png) (Linha 400)
+- [image-20260622-195354.png](images/image-20260622-195354.png) (Linha 434)
+- [image-20260622-195428.png](images/image-20260622-195428.png) (Linha 438)
+- [image-20260623-210656.png](images/image-20260623-210656.png) (Linha 460)
+- [image-20260623-142008.png](images/image-20260623-142008.png) (Linha 491)
+- [image-20260622-200313.png](images/image-20260622-200313.png) (Linha 499)
+- [image-20260622-201144.png](images/image-20260622-201144.png) (Linha 510)
 
 ### 📂 add/openfinance_markdown/Pix Saque e Pix Troco/old
 
@@ -15264,24 +15339,24 @@
 
 #### v.25.00.00 Pix com vencimento através de QR Code dinâmico via JSR.md
 
-- **Links Externos:** 13
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 13
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427710/download) (Linha 14)
-- [image-20260427-144149.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427713/download) (Linha 46)
-- [image-20260617-175832.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427644/download) (Linha 72)
-- [image-20260617-180031.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427647/download) (Linha 76)
-- [image-20260617-185508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427638/download) (Linha 112)
-- [image-20260617-185601.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427623/download) (Linha 116)
-- [image-20260617-185701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427626/download) (Linha 126)
-- [image-20260617-190028.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427614/download) (Linha 138)
-- [image-20260617-190212.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427617/download) (Linha 157)
-- [image-20260617-190354.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427620/download) (Linha 161)
-- [image-20260617-190714.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427608/download) (Linha 206)
-- [image-20260625-123941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427593/download) (Linha 210)
-- [image-20260617-191002.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427599/download) (Linha 214)
+- [image-20260112-181558.png](images/image-20260112-181558.png) (Linha 14)
+- [image-20260427-144149.png](images/image-20260427-144149.png) (Linha 46)
+- [image-20260617-175832.png](images/image-20260617-175832.png) (Linha 72)
+- [image-20260617-180031.png](images/image-20260617-180031.png) (Linha 76)
+- [image-20260617-185508.png](images/image-20260617-185508.png) (Linha 112)
+- [image-20260617-185601.png](images/image-20260617-185601.png) (Linha 116)
+- [image-20260617-185701.png](images/image-20260617-185701.png) (Linha 126)
+- [image-20260617-190028.png](images/image-20260617-190028.png) (Linha 138)
+- [image-20260617-190212.png](images/image-20260617-190212.png) (Linha 157)
+- [image-20260617-190354.png](images/image-20260617-190354.png) (Linha 161)
+- [image-20260617-190714.png](images/image-20260617-190714.png) (Linha 206)
+- [image-20260625-123941.png](images/image-20260625-123941.png) (Linha 210)
+- [image-20260617-191002.png](images/image-20260617-191002.png) (Linha 214)
 
 ### 📂 add/openfinance_markdown/Pix com vencimento através de QR Code dinâmico via hybrid flow
 
@@ -15382,34 +15457,34 @@
 
 #### v.25.00.00 Pix com vencimento através de QR Code dinâmico via hybrid flow.md
 
-- **Links Externos:** 23
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 23
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260331-203615.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427349/download) (Linha 33)
-- [image-20260331-203832.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427346/download) (Linha 71)
-- [image-20260616-202307.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427343/download) (Linha 99)
-- [image-20260616-202525.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427352/download) (Linha 103)
-- [image-20260625-123224.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427358/download) (Linha 150)
-- [image-20260616-203412.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427355/download) (Linha 154)
-- [image-20260616-204145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427367/download) (Linha 164)
-- [image-20260616-204328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427364/download) (Linha 168)
-- [image-20260617-185903.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427361/download) (Linha 180)
-- [image-20260616-205143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427376/download) (Linha 210)
-- [image-20260616-205333.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427373/download) (Linha 222)
-- [image-20260617-134519.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427370/download) (Linha 260)
-- [image-20260617-134645.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427385/download) (Linha 264)
-- [image-20260625-123630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427379/download) (Linha 286)
-- [image-20260617-140504.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427394/download) (Linha 292)
-- [image-20260617-140912.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427391/download) (Linha 296)
-- [image-20260617-141036.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427388/download) (Linha 300)
-- [image-20260617-141219.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427403/download) (Linha 304)
-- [image-20260617-141317.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427400/download) (Linha 338)
-- [image-20260617-141352.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427397/download) (Linha 342)
-- [image-20260617-141704.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427409/download) (Linha 390)
-- [image-20260617-142103.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427406/download) (Linha 398)
-- [image-20260625-123759.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427412/download) (Linha 402)
+- [image-20260331-203615.png](images/image-20260331-203615.png) (Linha 33)
+- [image-20260331-203832.png](images/image-20260331-203832.png) (Linha 71)
+- [image-20260616-202307.png](images/image-20260616-202307.png) (Linha 99)
+- [image-20260616-202525.png](images/image-20260616-202525.png) (Linha 103)
+- [image-20260625-123224.png](images/image-20260625-123224.png) (Linha 150)
+- [image-20260616-203412.png](images/image-20260616-203412.png) (Linha 154)
+- [image-20260616-204145.png](images/image-20260616-204145.png) (Linha 164)
+- [image-20260616-204328.png](images/image-20260616-204328.png) (Linha 168)
+- [image-20260617-185903.png](images/image-20260617-185903.png) (Linha 180)
+- [image-20260616-205143.png](images/image-20260616-205143.png) (Linha 210)
+- [image-20260616-205333.png](images/image-20260616-205333.png) (Linha 222)
+- [image-20260617-134519.png](images/image-20260617-134519.png) (Linha 260)
+- [image-20260617-134645.png](images/image-20260617-134645.png) (Linha 264)
+- [image-20260625-123630.png](images/image-20260625-123630.png) (Linha 286)
+- [image-20260617-140504.png](images/image-20260617-140504.png) (Linha 292)
+- [image-20260617-140912.png](images/image-20260617-140912.png) (Linha 296)
+- [image-20260617-141036.png](images/image-20260617-141036.png) (Linha 300)
+- [image-20260617-141219.png](images/image-20260617-141219.png) (Linha 304)
+- [image-20260617-141317.png](images/image-20260617-141317.png) (Linha 338)
+- [image-20260617-141352.png](images/image-20260617-141352.png) (Linha 342)
+- [image-20260617-141704.png](images/image-20260617-141704.png) (Linha 390)
+- [image-20260617-142103.png](images/image-20260617-142103.png) (Linha 398)
+- [image-20260625-123759.png](images/image-20260625-123759.png) (Linha 402)
 
 ### 📂 add/openfinance_markdown/Pix com vencimento através de QR Code dinâmico/old
 
@@ -15500,25 +15575,25 @@
 
 #### v.25.00.00 Pix via JSR.md
 
-- **Links Externos:** 14
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 14
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172425992/download) (Linha 14)
-- [image-20260417-135810.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172425998/download) (Linha 32)
-- [image-20260417-135827.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426007/download) (Linha 90)
-- [image-20260615-183300.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426004/download) (Linha 94)
-- [image-20260615-183417.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426001/download) (Linha 105)
-- [image-20260616-185719.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426016/download) (Linha 145)
-- [image-20260615-184224.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426013/download) (Linha 149)
-- [image-20260615-184603.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426010/download) (Linha 157)
-- [image-20260615-184743.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426025/download) (Linha 165)
-- [image-20260616-185813.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426022/download) (Linha 191)
-- [image-20260615-184945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426019/download) (Linha 195)
-- [image-20260615-194121.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426028/download) (Linha 237)
-- [image-20260615-194842.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426034/download) (Linha 244)
-- [image-20260615-195530.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426031/download) (Linha 248)
+- [image-20260112-181558.png](images/image-20260112-181558.png) (Linha 14)
+- [image-20260417-135810.png](images/image-20260417-135810.png) (Linha 32)
+- [image-20260417-135827.png](images/image-20260417-135827.png) (Linha 90)
+- [image-20260615-183300.png](images/image-20260615-183300.png) (Linha 94)
+- [image-20260615-183417.png](images/image-20260615-183417.png) (Linha 105)
+- [image-20260616-185719.png](images/image-20260616-185719.png) (Linha 145)
+- [image-20260615-184224.png](images/image-20260615-184224.png) (Linha 149)
+- [image-20260615-184603.png](images/image-20260615-184603.png) (Linha 157)
+- [image-20260615-184743.png](images/image-20260615-184743.png) (Linha 165)
+- [image-20260616-185813.png](images/image-20260616-185813.png) (Linha 191)
+- [image-20260615-184945.png](images/image-20260615-184945.png) (Linha 195)
+- [image-20260615-194121.png](images/image-20260615-194121.png) (Linha 237)
+- [image-20260615-194842.png](images/image-20260615-194842.png) (Linha 244)
+- [image-20260615-195530.png](images/image-20260615-195530.png) (Linha 248)
 
 ### 📂 add/openfinance_markdown/Pix via hybrid flow
 
@@ -15658,44 +15733,47 @@
 
 #### v.25.00.00 Pix via hybrid flow.md
 
-- **Links Externos:** 33
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 32
 
 **Links Externos:**
 
-- [image-20260112-172705.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425300/download) (Linha 18)
-- [image-20260616-185145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424613/download) (Linha 38)
-- [image-20260331-182228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425258/download) (Linha 110)
-- [image-20260319-194816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425201/download) (Linha 115)
-- [image-20260609-125710.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424760/download) (Linha 129)
-- [image-20260609-125751.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424763/download) (Linha 146)
-- [image-20260609-134035.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424766/download) (Linha 167)
-- [image-20260615-175141.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424667/download) (Linha 192)
-- [image-20260615-175214.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424661/download) (Linha 199)
-- [image-20260615-175401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424664/download) (Linha 206)
-- [image-20260615-175727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424658/download) (Linha 259)
 - [teste de usabilidade feito pelo GT UX](https://ob-public-files.s3.amazonaws.com/20221024_Teste+de+etiquetas.pdf) (Linha 279)
-- [image-20260609-140122.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424733/download) (Linha 281)
-- [image-20260609-140454.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424736/download) (Linha 304)
-- [image-20260624-181828.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424610/download) (Linha 315)
-- [image-20260609-141056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424724/download) (Linha 344)
-- [image-20260625-121935.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424598/download) (Linha 409)
-- [image-20260609-141507.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424730/download) (Linha 429)
-- [image-20260616-184640.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424631/download) (Linha 465)
-- [image-20260615-180041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424655/download) (Linha 480)
-- [image-20260615-175951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424652/download) (Linha 500)
-- [image-20251010-134700.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425042/download) (Linha 504)
-- [image-20260929-125545.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425342/download) (Linha 568)
-- [image-20260616-184821.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424628/download) (Linha 586)
-- [image-20260615-182239.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424649/download) (Linha 597)
-- [image-20260616-184854.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424616/download) (Linha 606)
-- [image-20260616-184943.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424619/download) (Linha 616)
-- [image-20260617-175249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424607/download) (Linha 666)
-- [image-20260609-173932.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424685/download) (Linha 675)
-- [image-20260316-144316.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425198/download) (Linha 697)
-- [image-20260615-182701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424637/download) (Linha 756)
-- [image-20260316-144804.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425192/download) (Linha 770)
-- [image-20260625-122631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424595/download) (Linha 779)
+
+**Links Internos:**
+
+- [image-20260112-172705.png](images/image-20260112-172705.png) (Linha 18)
+- [image-20260616-185145.png](images/image-20260616-185145.png) (Linha 38)
+- [image-20260331-182228.png](images/image-20260331-182228.png) (Linha 110)
+- [image-20260319-194816.png](images/image-20260319-194816.png) (Linha 115)
+- [image-20260609-125710.png](images/image-20260609-125710.png) (Linha 129)
+- [image-20260609-125751.png](images/image-20260609-125751.png) (Linha 146)
+- [image-20260609-134035.png](images/image-20260609-134035.png) (Linha 167)
+- [image-20260615-175141.png](images/image-20260615-175141.png) (Linha 192)
+- [image-20260615-175214.png](images/image-20260615-175214.png) (Linha 199)
+- [image-20260615-175401.png](images/image-20260615-175401.png) (Linha 206)
+- [image-20260615-175727.png](images/image-20260615-175727.png) (Linha 259)
+- [image-20260609-140122.png](images/image-20260609-140122.png) (Linha 281)
+- [image-20260609-140454.png](images/image-20260609-140454.png) (Linha 304)
+- [image-20260624-181828.png](images/image-20260624-181828.png) (Linha 315)
+- [image-20260609-141056.png](images/image-20260609-141056.png) (Linha 344)
+- [image-20260625-121935.png](images/image-20260625-121935.png) (Linha 409)
+- [image-20260609-141507.png](images/image-20260609-141507.png) (Linha 429)
+- [image-20260616-184640.png](images/image-20260616-184640.png) (Linha 465)
+- [image-20260615-180041.png](images/image-20260615-180041.png) (Linha 480)
+- [image-20260615-175951.png](images/image-20260615-175951.png) (Linha 500)
+- [image-20251010-134700.png](images/image-20251010-134700.png) (Linha 504)
+- [image-20260929-125545.png](images/image-20260929-125545.png) (Linha 568)
+- [image-20260616-184821.png](images/image-20260616-184821.png) (Linha 586)
+- [image-20260615-182239.png](images/image-20260615-182239.png) (Linha 597)
+- [image-20260616-184854.png](images/image-20260616-184854.png) (Linha 606)
+- [image-20260616-184943.png](images/image-20260616-184943.png) (Linha 616)
+- [image-20260617-175249.png](images/image-20260617-175249.png) (Linha 666)
+- [image-20260609-173932.png](images/image-20260609-173932.png) (Linha 675)
+- [image-20260316-144316.png](images/image-20260316-144316.png) (Linha 697)
+- [image-20260615-182701.png](images/image-20260615-182701.png) (Linha 756)
+- [image-20260316-144804.png](images/image-20260316-144804.png) (Linha 770)
+- [image-20260625-122631.png](images/image-20260625-122631.png) (Linha 779)
 
 ### 📂 add/openfinance_markdown/Pix/old
 
@@ -15790,12 +15868,12 @@
 
 #### v.25.00.00 Premissas de implementação.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [Diagrama relação Instituição x Marca](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420517/child/attachment/att2172420533/download) (Linha 33)
+- [Diagrama relação Instituição x Marca](images/Diagrama%20relacao%20marca%20e%20instituicao.png) (Linha 33)
 
 ### 📂 add/openfinance_markdown/Previdência
 
@@ -16000,17 +16078,17 @@
 
 #### v.25.00.00 Proto-personas e Casos de uso.md
 
-- **Links Externos:** 6
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 6
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20251204-122916.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445427/download) (Linha 16)
-- [image-20251204-121958.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445433/download) (Linha 45)
-- [image-20251204-124610.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445421/download) (Linha 207)
-- [image-20251204-172546.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445424/download) (Linha 273)
-- [image-20251217-184730.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445415/download) (Linha 342)
-- [image-20251204-175234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445409/download) (Linha 408)
+- [image-20251204-122916.png](images/image-20251204-122916.png) (Linha 16)
+- [image-20251204-121958.png](images/image-20251204-121958.png) (Linha 45)
+- [image-20251204-124610.png](images/image-20251204-124610.png) (Linha 207)
+- [image-20251204-172546.png](images/image-20251204-172546.png) (Linha 273)
+- [image-20251217-184730.png](images/image-20251217-184730.png) (Linha 342)
+- [image-20251204-175234.png](images/image-20251204-175234.png) (Linha 408)
 
 ### 📂 add/openfinance_markdown/Recomendação Uso de Polling e Controle de Acesso Pagamentos
 
@@ -17106,13 +17184,13 @@
 
 #### v.25.00.00 Requisitos para uso e disponibilização de logotipos.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 2
 
-**Links Externos:**
+**Links Internos:**
 
-- [Aplicações corretas](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420955/child/attachment/att2172420995/download) (Linha 56)
-- [Aplicações incorretas](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420955/child/attachment/att2172420992/download) (Linha 67)
+- [Aplicações corretas](images/Aplicac%CC%A7a%CC%83o%20correta%20logotipo.png) (Linha 56)
+- [Aplicações incorretas](images/Aplicac%CC%A7a%CC%83o%20incorreta%20logotipo.png) (Linha 67)
 
 ### 📂 add/openfinance_markdown/Requisitos, recomendações, telas ilustrativas e instituições fictícias
 
@@ -17759,13 +17837,13 @@
 
 #### v.25.00.00 Transações Temporizadas via JSR.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 2
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-164722.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440105/child/attachment/att2172440137/download) (Linha 52)
-- [image-20251124-185801.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440105/child/attachment/att2172440389/download) (Linha 56)
+- [image-20260624-164722.png](images/image-20260624-164722.png) (Linha 52)
+- [image-20251124-185801.png](images/image-20251124-185801.png) (Linha 56)
 
 ### 📂 add/openfinance_markdown/Transações Temporizadas via hybrid flow
 
@@ -17803,13 +17881,13 @@
 
 #### v.25.00.00 Transações Temporizadas via hybrid flow.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 2
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260624-164651.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440060/child/attachment/att2172440092/download) (Linha 56)
-- [image-20251124-185801.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440060/child/attachment/att2172440089/download) (Linha 62)
+- [image-20260624-164651.png](images/image-20260624-164651.png) (Linha 56)
+- [image-20251124-185801.png](images/image-20251124-185801.png) (Linha 62)
 
 ### 📂 add/openfinance_markdown/Transações Temporizadas/old
 
@@ -17833,12 +17911,12 @@
 
 #### v.25.00.00 Transações Temporizadas.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-172607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440007/child/attachment/att2172440036/download) (Linha 10)
+- [image-20260112-172607.png](images/image-20260112-172607.png) (Linha 10)
 
 ### 📂 add/openfinance_markdown/Transferências Inteligentes
 
@@ -17980,43 +18058,43 @@
 
 #### v.25.00.00 Transferências Inteligentes via hybrid flow.md
 
-- **Links Externos:** 32
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 32
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-174505.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436502/download) (Linha 18)
-- [image-20260623-174131.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436076/download) (Linha 35)
-- [image-20260623-183948.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436079/download) (Linha 105)
-- [image-20260623-144327.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436202/download) (Linha 109)
-- [image-20260623-184038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436082/download) (Linha 136)
-- [image-20260623-144930.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436184/download) (Linha 150)
-- [image-20260623-145033.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436187/download) (Linha 176)
-- [image-20260623-145248.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436190/download) (Linha 184)
-- [image-20260623-145351.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436175/download) (Linha 197)
-- [image-20260623-145423.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436178/download) (Linha 202)
-- [image-20260623-184154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436067/download) (Linha 215)
-- [image-20260623-150650.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436169/download) (Linha 221)
-- [image-20260623-161626.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436172/download) (Linha 225)
-- [image-20260623-174049.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436091/download) (Linha 235)
-- [image-20260623-161834.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436157/download) (Linha 239)
-- [image-20260623-171223.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436109/download) (Linha 247)
-- [image-20260623-162446.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436163/download) (Linha 277)
-- [image-20260623-162655.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436148/download) (Linha 289)
-- [image-20260623-204701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436070/download) (Linha 325)
-- [image-20260615-180041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436151/download) (Linha 329)
-- [image-20260623-164310.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436136/download) (Linha 333)
-- [image-20260624-143715.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436061/download) (Linha 351)
-- [image-20260623-163823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436130/download) (Linha 363)
-- [image-20260623-164209.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436133/download) (Linha 380)
-- [image-20260623-164508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436121/download) (Linha 386)
-- [image-20260623-165022.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436112/download) (Linha 390)
-- [image-20260623-165243.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436115/download) (Linha 418)
-- [image-20260624-193452.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436064/download) (Linha 422)
-- [image-20260623-205224.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436073/download) (Linha 444)
-- [image-20260826-190717.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436571/download) (Linha 506)
-- [image-20260623-170837.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436106/download) (Linha 514)
-- [image-20260826-190841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436577/download) (Linha 522)
+- [image-20260112-174505.png](images/image-20260112-174505.png) (Linha 18)
+- [image-20260623-174131.png](images/image-20260623-174131.png) (Linha 35)
+- [image-20260623-183948.png](images/image-20260623-183948.png) (Linha 105)
+- [image-20260623-144327.png](images/image-20260623-144327.png) (Linha 109)
+- [image-20260623-184038.png](images/image-20260623-184038.png) (Linha 136)
+- [image-20260623-144930.png](images/image-20260623-144930.png) (Linha 150)
+- [image-20260623-145033.png](images/image-20260623-145033.png) (Linha 176)
+- [image-20260623-145248.png](images/image-20260623-145248.png) (Linha 184)
+- [image-20260623-145351.png](images/image-20260623-145351.png) (Linha 197)
+- [image-20260623-145423.png](images/image-20260623-145423.png) (Linha 202)
+- [image-20260623-184154.png](images/image-20260623-184154.png) (Linha 215)
+- [image-20260623-150650.png](images/image-20260623-150650.png) (Linha 221)
+- [image-20260623-161626.png](images/image-20260623-161626.png) (Linha 225)
+- [image-20260623-174049.png](images/image-20260623-174049.png) (Linha 235)
+- [image-20260623-161834.png](images/image-20260623-161834.png) (Linha 239)
+- [image-20260623-171223.png](images/image-20260623-171223.png) (Linha 247)
+- [image-20260623-162446.png](images/image-20260623-162446.png) (Linha 277)
+- [image-20260623-162655.png](images/image-20260623-162655.png) (Linha 289)
+- [image-20260623-204701.png](images/image-20260623-204701.png) (Linha 325)
+- [image-20260615-180041.png](images/image-20260615-180041.png) (Linha 329)
+- [image-20260623-164310.png](images/image-20260623-164310.png) (Linha 333)
+- [image-20260624-143715.png](images/image-20260624-143715.png) (Linha 351)
+- [image-20260623-163823.png](images/image-20260623-163823.png) (Linha 363)
+- [image-20260623-164209.png](images/image-20260623-164209.png) (Linha 380)
+- [image-20260623-164508.png](images/image-20260623-164508.png) (Linha 386)
+- [image-20260623-165022.png](images/image-20260623-165022.png) (Linha 390)
+- [image-20260623-165243.png](images/image-20260623-165243.png) (Linha 418)
+- [image-20260624-193452.png](images/image-20260624-193452.png) (Linha 422)
+- [image-20260623-205224.png](images/image-20260623-205224.png) (Linha 444)
+- [image-20260826-190717.png](images/image-20260826-190717.png) (Linha 506)
+- [image-20260623-170837.png](images/image-20260623-170837.png) (Linha 514)
+- [image-20260826-190841.png](images/image-20260826-190841.png) (Linha 522)
 
 ### 📂 add/openfinance_markdown/Transferências Inteligentes/old
 
@@ -18571,17 +18649,17 @@
 
 #### v.25.00.00 Vinculação de Conta (JSR) via hybrid flow com hand-off.md
 
-- **Links Externos:** 6
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 6
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260112-175014.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441912/download) (Linha 11)
-- [image-20260611-170904.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441870/download) (Linha 53)
-- [image-20260611-170945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441873/download) (Linha 62)
-- [image-20260415-135610.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441882/download) (Linha 81)
-- [image-20260611-171800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441876/download) (Linha 111)
-- [image-20260611-172042.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441867/download) (Linha 115)
+- [image-20260112-175014.png](images/image-20260112-175014.png) (Linha 11)
+- [image-20260611-170904.png](images/image-20260611-170904.png) (Linha 53)
+- [image-20260611-170945.png](images/image-20260611-170945.png) (Linha 62)
+- [image-20260415-135610.png](images/image-20260415-135610.png) (Linha 81)
+- [image-20260611-171800.png](images/image-20260611-171800.png) (Linha 111)
+- [image-20260611-172042.png](images/image-20260611-172042.png) (Linha 115)
 
 ### 📂 add/openfinance_markdown/Vinculação de Conta (JSR) via hybrid flow/old
 
@@ -18645,32 +18723,32 @@
 
 #### v.25.00.00 Vinculação de Conta (JSR) via hybrid flow.md
 
-- **Links Externos:** 21
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 21
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20260713-143447.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441550/download) (Linha 23)
-- [image-20260713-143731.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441565/download) (Linha 43)
-- [image-20260610-183710.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441562/download) (Linha 123)
-- [image-20260610-184522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441559/download) (Linha 142)
-- [image-20260610-184929.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441571/download) (Linha 163)
-- [image-20260610-185248.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441568/download) (Linha 176)
-- [image-20260610-185619.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441574/download) (Linha 238)
-- [image-20260716-195220.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441628/download) (Linha 251)
-- [image-20260610-185916.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441580/download) (Linha 297)
-- [image-20260616-143702.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441577/download) (Linha 318)
-- [image-20260713-145052.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441586/download) (Linha 341)
-- [image-20260713-145956.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441595/download) (Linha 369)
-- [image-20260616-143923.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441601/download) (Linha 384)
-- [image-20260610-201803.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441610/download) (Linha 393)
-- [image-20260616-143942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441607/download) (Linha 400)
-- [image-20260616-143959.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441604/download) (Linha 403)
-- [image-20260611-143857.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441616/download) (Linha 452)
-- [image-20260611-144209.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441613/download) (Linha 463)
-- [image-20260611-145108.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441619/download) (Linha 499)
-- [image-20260611-145618.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441625/download) (Linha 508)
-- [image-20260611-150033.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441622/download) (Linha 522)
+- [image-20260713-143447.png](images/image-20260713-143447.png) (Linha 23)
+- [image-20260713-143731.png](images/image-20260713-143731.png) (Linha 43)
+- [image-20260610-183710.png](images/image-20260610-183710.png) (Linha 123)
+- [image-20260610-184522.png](images/image-20260610-184522.png) (Linha 142)
+- [image-20260610-184929.png](images/image-20260610-184929.png) (Linha 163)
+- [image-20260610-185248.png](images/image-20260610-185248.png) (Linha 176)
+- [image-20260610-185619.png](images/image-20260610-185619.png) (Linha 238)
+- [image-20260716-195220.png](images/image-20260716-195220.png) (Linha 251)
+- [image-20260610-185916.png](images/image-20260610-185916.png) (Linha 297)
+- [image-20260616-143702.png](images/image-20260616-143702.png) (Linha 318)
+- [image-20260713-145052.png](images/image-20260713-145052.png) (Linha 341)
+- [image-20260713-145956.png](images/image-20260713-145956.png) (Linha 369)
+- [image-20260616-143923.png](images/image-20260616-143923.png) (Linha 384)
+- [image-20260610-201803.png](images/image-20260610-201803.png) (Linha 393)
+- [image-20260616-143942.png](images/image-20260616-143942.png) (Linha 400)
+- [image-20260616-143959.png](images/image-20260616-143959.png) (Linha 403)
+- [image-20260611-143857.png](images/image-20260611-143857.png) (Linha 452)
+- [image-20260611-144209.png](images/image-20260611-144209.png) (Linha 463)
+- [image-20260611-145108.png](images/image-20260611-145108.png) (Linha 499)
+- [image-20260611-145618.png](images/image-20260611-145618.png) (Linha 508)
+- [image-20260611-150033.png](images/image-20260611-150033.png) (Linha 522)
 
 ### 📂 add/openfinance_markdown/Vinculação de Conta (JSR)/old
 
@@ -37906,26 +37984,26 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 01. Introdução.md
 
-- **Links Externos:** 11
-- **Links Internos:** 1
+- **Links Externos:** 3
+- **Links Internos:** 9
 
 **Links Externos:**
 
 - [https://web.sandbox.directory.openbankingbrasil.org.br](https://web.sandbox.directory.openbankingbrasil.org.br/) (Linha 13)
 - [**Cadastrando um usuário de domínio de autorização**](https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85360721/07.+Cadastrando+reivindica+es+de+autoridade#ETAPA-2:-Cadastrando-um-usuário-de-domínio-de-autorização) (Linha 52)
-- [image-20250218-170853.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531717/download) (Linha 66)
-- [image-20230405-195035.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att133759029/download) (Linha 87)
 - [**API Participants**](https://data.directory.openbankingbrasil.org.br/participants) (Linha 89)
-- [image-20250217-164448.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531737/download) (Linha 104)
-- [image-20250218-120855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531743/download) (Linha 110)
-- [image-20250217-165606.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531749/download) (Linha 116)
-- [image-20250217-165651.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531755/download) (Linha 124)
-- [image-20250217-165725.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531761/download) (Linha 132)
-- [image-20250217-165836.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531767/download) (Linha 140)
 
 **Links Internos:**
 
+- [image-20250218-170853.png](images/image-20250218-170853.png) (Linha 66)
 - [cadastro@openfinancebrasil.org.br](mailto:cadastro@openfinancebrasil.org.br) (Linha 74)
+- [image-20230405-195035.png](images/image-20230405-195035.png) (Linha 87)
+- [image-20250217-164448.png](images/image-20250217-164448.png) (Linha 104)
+- [image-20250218-120855.png](images/image-20250218-120855.png) (Linha 110)
+- [image-20250217-165606.png](images/image-20250217-165606.png) (Linha 116)
+- [image-20250217-165651.png](images/image-20250217-165651.png) (Linha 124)
+- [image-20250217-165725.png](images/image-20250217-165725.png) (Linha 132)
+- [image-20250217-165836.png](images/image-20250217-165836.png) (Linha 140)
 
 #### 01. Sistemas operacionais suportados e considerações sobre versões da plataforma a serem utilizadas..md
 
@@ -38022,38 +38100,41 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 03. Registrando um usuário no Diretório.md
 
-- **Links Externos:** 12
-- **Links Internos:** 0
+- **Links Externos:** 2
+- **Links Internos:** 10
 
 **Links Externos:**
 
 - [Open Banking Brasil Sandbox](https://web.sandbox.directory.openbankingbrasil.org.br/) (Linha 13)
 - [Open Banking Brasil](https://web.directory.openbankingbrasil.org.br/) (Linha 15)
-- [image-20230503-201419.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791877/download) (Linha 23)
-- [image-20230505-155906.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791871/download) (Linha 99)
-- [image-20230505-161817.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791820/download) (Linha 115)
-- [image-20230906-135143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att173834246/download) (Linha 133)
-- [image-20230505-160727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791856/download) (Linha 151)
-- [image-20230505-160836.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791850/download) (Linha 159)
-- [image-20230505-161140.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791838/download) (Linha 167)
-- [image-20230505-161729.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791823/download) (Linha 181)
-- [image-20230505-161458.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791832/download) (Linha 191)
-- [image-20230505-161659.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791826/download) (Linha 201)
-
-#### 04. Acessando uma Organisation.md
-
-- **Links Externos:** 3
-- **Links Internos:** 1
-
-**Links Externos:**
-
-- [image-20230515-135055.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283281/child/attachment/att134283304/download) (Linha 15)
-- [Cadastramento de conglomerados](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283281/04.+Acessando+uma+Organisation#CADASTRAMENTO-DE-CONGLOMERADO) (Linha 73)
-- [image-20230515-173622.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283281/child/attachment/att134283298/download) (Linha 111)
 
 **Links Internos:**
 
+- [image-20230503-201419.png](images/image-20230503-201419.png) (Linha 23)
+- [image-20230505-155906.png](images/image-20230505-155906.png) (Linha 99)
+- [image-20230505-161817.png](images/image-20230505-161817.png) (Linha 115)
+- [image-20230906-135143.png](images/image-20230906-135143.png) (Linha 133)
+- [image-20230505-160727.png](images/image-20230505-160727.png) (Linha 151)
+- [image-20230505-160836.png](images/image-20230505-160836.png) (Linha 159)
+- [image-20230505-161140.png](images/image-20230505-161140.png) (Linha 167)
+- [image-20230505-161729.png](images/image-20230505-161729.png) (Linha 181)
+- [image-20230505-161458.png](images/image-20230505-161458.png) (Linha 191)
+- [image-20230505-161659.png](images/image-20230505-161659.png) (Linha 201)
+
+#### 04. Acessando uma Organisation.md
+
+- **Links Externos:** 1
+- **Links Internos:** 3
+
+**Links Externos:**
+
+- [Cadastramento de conglomerados](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283281/04.+Acessando+uma+Organisation#CADASTRAMENTO-DE-CONGLOMERADO) (Linha 73)
+
+**Links Internos:**
+
+- [image-20230515-135055.png](images/image-20230515-135055.png) (Linha 15)
 - [cadastro@openfinancebrasil.org.br](mailto:cadastro@openfinancebrasil.org.br) (Linha 19)
+- [image-20230515-173622.png](images/image-20230515-173622.png) (Linha 111)
 
 #### 04. Papéis e Responsabilidades.md
 
@@ -38106,17 +38187,17 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 05. Cadastrando contatos de notificação.md
 
-- **Links Externos:** 3
-- **Links Internos:** 2
+- **Links Externos:** 2
+- **Links Internos:** 3
 
 **Links Externos:**
 
-- [image-20230515-175927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316033/child/attachment/att134316052/download) (Linha 19)
 - [link para documentações](https://www.openpgp.org/about/standard/) (Linha 79)
 - [RFC 4880](https://datatracker.ietf.org/doc/html/rfc4880) (Linha 79)
 
 **Links Internos:**
 
+- [image-20230515-175927.png](images/image-20230515-175927.png) (Linha 19)
 - [joao.silva@wizcredi.com.br](mailto:joao.silva@wizcredi.com.br) (Linha 61)
 - [openfinance@wizcredi.com.br](mailto:openbanking@wizcredi.com.br) (Linha 73)
 
@@ -38151,12 +38232,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 06. Cadastrando reivindicações de domínio de autoridade.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20230515-180142.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283333/child/attachment/att134283348/download) (Linha 19)
+- [image-20230515-180142.png](images/image-20230515-180142.png) (Linha 19)
 
 #### 06. Continuidade da operação - Meio alternativo para comunicação de incidentes.md
 
@@ -38165,22 +38246,22 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 07. Cadastrando reivindicações de autoridade.md
 
-- **Links Externos:** 7
-- **Links Internos:** 1
+- **Links Externos:** 4
+- **Links Internos:** 4
 
 **Links Externos:**
 
-- [image-20230515-180323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283363/child/attachment/att134283389/download) (Linha 52)
 - [Detalhamento das modalidades](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283363#ETAPA-1:-CADASTRANDO-UMA-NOVA-REIVINDICAÇÃO-DE-FUNÇÃO) (Linha 78)
-- [image-20230515-180418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283363/child/attachment/att134283386/download) (Linha 112)
 - [Sistemas e Funções de um usuário/contato](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283363#SISTEMAS-E-FUNÇÕES-DE-UM-USUÁRIO/CONTATO) (Linha 138)
 - [Sistemas e Funções de um usuário/contato](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283363#SISTEMAS-E-FUNÇÕES-DE-UM-USUÁRIO/CONTATO) (Linha 144)
-- [image-20230515-180511.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283363/child/attachment/att134283383/download) (Linha 160)
 - [Modelo de Segurança](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134316186/24.+Anexos#MODELO-DE-SEGURANÇA) (Linha 166)
 
 **Links Internos:**
 
+- [image-20230515-180323.png](images/image-20230515-180323.png) (Linha 52)
+- [image-20230515-180418.png](images/image-20230515-180418.png) (Linha 112)
 - [joao.silva@wizcredi.com.br](mailto:joao.silva@wizcredi.com.br) (Linha 152)
+- [image-20230515-180511.png](images/image-20230515-180511.png) (Linha 160)
 
 #### 07. Criando certificados de transporte e assinatura em Sandbox.md
 
@@ -38204,23 +38285,26 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 08. Cadastrando um Authorisation Server.md
 
-- **Links Externos:** 12
-- **Links Internos:** 0
+- **Links Externos:** 8
+- **Links Internos:** 4
 
 **Links Externos:**
 
-- [image-20230515-180634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792054/download) (Linha 17)
-- [image-20230515-180714.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792051/download) (Linha 27)
 - [https://www.wizcredi.com.br/.well-known/openid-configuration](https://www.wizcredi.com.br/.well-known/openid-configuration) (Linha 53)
 - [https://www.wizcredi.com.br/jwks](https://www.wizcredi.com.br/jwks) (Linha 59)
 - [https://www.wizcredi.com.br/logo.svg](https://www.wizcredi.com.br/logo.svg) (Linha 65)
 - [https://developers.wizcredi.com.br](https://developers.wizcredi.com.br) (Linha 71)
 - [https://www.wizcredi.com.br/tos.html](https://www.wizcredi.com.br/tos.html) (Linha 77)
 - [https://webhook.site/9d84a827-c200-4170-b0f8-f830170037bb](https://webhook.site/9d84a827-c200-4170-b0f8-f830170037bb) (Linha 83)
-- [image-20230412-185337.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792060/download) (Linha 144)
 - [OpenID Foundation](https://openid.net/certification/) (Linha 182)
-- [image-20230515-180840.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792048/download) (Linha 184)
 - [https://openid.net/wordpress-content/uploads/2021/08/BR-OB\_Adv.\_OP\_MTLS-exemplo.zip](https://openid.net/wordpress-content/uploads/2021/08/BR-OB_Adv._OP_MTLS-exemplo.zip) (Linha 238)
+
+**Links Internos:**
+
+- [image-20230515-180634.png](images/image-20230515-180634.png) (Linha 17)
+- [image-20230515-180714.png](images/image-20230515-180714.png) (Linha 27)
+- [image-20230412-185337.png](images/image-20230412-185337.png) (Linha 144)
+- [image-20230515-180840.png](images/image-20230515-180840.png) (Linha 184)
 
 #### 08. Carregando certificados emitidos por autoridade de certificação em Produção.md
 
@@ -38237,14 +38321,11 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 09. Cadastrando recursos de uma API.md
 
-- **Links Externos:** 135
-- **Links Internos:** 0
+- **Links Externos:** 124
+- **Links Internos:** 11
 
 **Links Externos:**
 
-- [image-20230515-180959.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759250/download) (Linha 11)
-- [Exemplo de preenchimento, levando em consideração que a instituição disponibilize tanto PF e PJ e o inicio da implementação assistida.](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759241/download) (Linha 28)
-- [Exemplo de preenchimento](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759238/download) (Linha 45)
 - [https://api.banco.com.br/open-banking/discovery/v1/status](https://api.banco.com.br/open-banking/discovery/v1/status) (Linha 61)
 - [https://api.banco.com.br/open-banking/discovery/v1/outages](https://api.banco.com.br/open-banking/discovery/v1/outages) (Linha 63)
 - [https://api.banco.com.br/open-banking/channels/v1/branches](https://api.banco.com.br/open-banking/channels/v1/branches) (Linha 69)
@@ -38351,13 +38432,9 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 - [https://api.banco.com.br/open-banking/payments/v1/consents/{consentId}](https://api.banco.com.br/open-banking/payments/v1/consents/{consentId}) (Linha 401)
 - [https://api.banco.com.br/open-banking/payments/v1/pix/payments](https://api.banco.com.br/open-banking/payments/v1/pix/payments) (Linha 405)
 - [https://api.banco.com.br/open-banking/payments/v1/pix/payments/{paymentId}](https://api.banco.com.br/open-banking/payments/v1/pix/payments/{paymentId}) (Linha 407)
-- [image-20230515-182625.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759199/download) (Linha 427)
-- [image-20230515-181355.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759232/download) (Linha 433)
 - [GitHub](https://github.com/OpenBanking-Brasil/conformance/tree/main/submissions/functional) (Linha 435)
 - [https://openbanking-brasil.github.io/conformance/submissions/functional/](https://openbanking-brasil.github.io/conformance/submissions/functional/) (Linha 437)
 - [https://openbanking-brasil.github.io/teste.zip](https://opennanking-brasil.github.io/teste.zip) (Linha 439)
-- [image-20230515-181436.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759229/download) (Linha 445)
-- [Exemplo de preenchimento](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759223/download) (Linha 464)
 - [https://api.banco.com.br/open-banking/opendata-investments/v1/funds](https://api.banco.com.br/opendata-investments/v1/funds) (Linha 490)
 - [https://api.banco.com.br/open-banking/opendata-investments/v1/bank-fixed-incomes](https://api.banco.com.br/opendata-investments/v1/bank-fixed-incomes) (Linha 494)
 - [https://api.banco.com.br/open-banking/opendata-investments/v1/credit-fixed-incomes](https://api.banco.com.br/opendata-investments/v1/credit-fixed-incomes) (Linha 498)
@@ -38373,10 +38450,20 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 - [https://api.banco.com.br/open-banking/opendata-insurance/v1/automotives](https://api.banco.com.br/opendata-insurance/v1/automotives) (Linha 578)
 - [https://api.banco.com.br/open-banking/opendata-insurance/v1/homes](https://api.banco.com.br/opendata-insurance/v1/homes) (Linha 582)
 - [https://api.banco.com.br/open-banking/opendata-insurance/v1/personals](https://api.banco.com.br/opendata-insurance/v1/personals) (Linha 586)
-- [image-20230515-182532.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759205/download) (Linha 606)
-- [image-20230515-182130.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759214/download) (Linha 616)
-- [image-20230515-182404.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759211/download) (Linha 630)
-- [image-20230515-183342.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759190/download) (Linha 646)
+
+**Links Internos:**
+
+- [image-20230515-180959.png](images/image-20230515-180959.png) (Linha 11)
+- [Exemplo de preenchimento, levando em consideração que a instituição disponibilize tanto PF e PJ e o inicio da implementação assistida.](images/image-20230515-181048.png) (Linha 28)
+- [Exemplo de preenchimento](images/image-20230515-181130.png) (Linha 45)
+- [image-20230515-182625.png](images/image-20230515-182625.png) (Linha 427)
+- [image-20230515-181355.png](images/image-20230515-181355.png) (Linha 433)
+- [image-20230515-181436.png](images/image-20230515-181436.png) (Linha 445)
+- [Exemplo de preenchimento](images/image-20230515-181526.png) (Linha 464)
+- [image-20230515-182532.png](images/image-20230515-182532.png) (Linha 606)
+- [image-20230515-182130.png](images/image-20230515-182130.png) (Linha 616)
+- [image-20230515-182404.png](images/image-20230515-182404.png) (Linha 630)
+- [image-20230515-183342.png](images/image-20230515-183342.png) (Linha 646)
 
 #### 09. Cadastrando um Authorisation Server.md
 
@@ -38569,12 +38656,11 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 10. Criando um Software Statements.md
 
-- **Links Externos:** 11
-- **Links Internos:** 0
+- **Links Externos:** 9
+- **Links Internos:** 2
 
 **Links Externos:**
 
-- [image-20230515-184154.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283423/child/attachment/att134283457/download) (Linha 17)
 - [https://www.wizcredi.com.br/info.html](https://www.wizcredi.com.br/info.html) (Linha 45)
 - [https://www.wizcredi.com.br/policy.html](https://www.wizcredi.com.br/policy.html) (Linha 51)
 - [https://www.wizcredi.com.br/logo.svg](https://www.wizcredi.com.br/logo.svg) (Linha 57)
@@ -38583,8 +38669,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 - [https://www.wizcredi.com.br/tos.html](https://www.wizcredi.com.br/tos.html) (Linha 71)
 - [https://example.com/brandname](https://urldefense.proofpoint.com/v2/url?u=https-3A__example.com_brandname&d=DwMFAw&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=quV0ahIyDvPWo8O9mfln-MX9O0EnRY6dr0WcPSUeLX6nIgqsmKh1StQw4ejwdAxK&m=TskJC8AFKAdNzrL4R__5dqNHL3QlYFyyJ8blSAfoKVPcyTy1NGM8E_PvYbOoyQOm&s=xZKEjJlF1a0Fb_yK7OAaj14_qbnvQfWem3QSrxhfhEc&e=) (Linha 93)
 - [OpenID Foundation](https://openid.net/certification/) (Linha 117)
-- [image-20230515-184324.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283423/child/attachment/att134283448/download) (Linha 119)
 - [https://openid.net/wordpress-content/uploads/2021/08/BR-OB\_Adv.\_OP\_MTLS-exemplo.zip](https://openid.net/wordpress-content/uploads/2021/08/BR-OB_Adv._OP_MTLS-exemplo.zip) (Linha 175)
+
+**Links Internos:**
+
+- [image-20230515-184154.png](images/image-20230515-184154.png) (Linha 17)
+- [image-20230515-184324.png](images/image-20230515-184324.png) (Linha 119)
 
 #### 11. Ciclo de Vida de Authorization Server.md
 
@@ -38593,36 +38683,42 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 11. Criando uma nova reivindicação de autoridade de software.md
 
-- **Links Externos:** 4
-- **Links Internos:** 0
+- **Links Externos:** 2
+- **Links Internos:** 2
 
 **Links Externos:**
 
-- [image-20230516-180429.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792088/child/attachment/att133792116/download) (Linha 21)
 - [Funções regulatórias para mapeamentos OpenID e OAuth 2.0](https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-dynamic-client-registration-1_ID1-ptbr.html) (Linha 23)
 - [Open Finance Brasil Financial-grade API Dynamic Client Registration 1.0 Implementers Draft 1](https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-dynamic-client-registration-1_ID1-ptbr.html) (Linha 23)
-- [image-20230516-190946.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792088/child/attachment/att133792107/download) (Linha 29)
+
+**Links Internos:**
+
+- [image-20230516-180429.png](images/image-20230516-180429.png) (Linha 21)
+- [image-20230516-190946.png](images/image-20230516-190946.png) (Linha 29)
 
 #### 12. Criando certificados de transporte e assinatura em Sandbox.md
 
-- **Links Externos:** 13
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 12
 
 **Links Externos:**
 
-- [image-20230822-182005.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676207/download) (Linha 21)
-- [image-20230822-182027.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676213/download) (Linha 21)
 - [Padrão de Certificados](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82313425) (Linha 25)
-- [image-20230822-182113.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676219/download) (Linha 37)
-- [image-20230822-182156.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676225/download) (Linha 37)
-- [image-20230822-182225.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676231/download) (Linha 37)
-- [image-20230822-182247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676237/download) (Linha 37)
-- [image-20230822-184137.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676243/download) (Linha 55)
-- [image-20230822-184158.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676249/download) (Linha 55)
-- [image-20230822-184421.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676255/download) (Linha 65)
-- [image-20230822-184437.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676261/download) (Linha 67)
-- [image-20230822-184453.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676267/download) (Linha 67)
-- [image-20230822-184514.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676273/download) (Linha 67)
+
+**Links Internos:**
+
+- [image-20230822-182005.png](images/image-20230822-182005.png) (Linha 21)
+- [image-20230822-182027.png](images/image-20230822-182027.png) (Linha 21)
+- [image-20230822-182113.png](images/image-20230822-182113.png) (Linha 37)
+- [image-20230822-182156.png](images/image-20230822-182156.png) (Linha 37)
+- [image-20230822-182225.png](images/image-20230822-182225.png) (Linha 37)
+- [image-20230822-182247.png](images/image-20230822-182247.png) (Linha 37)
+- [image-20230822-184137.png](images/image-20230822-184137.png) (Linha 55)
+- [image-20230822-184158.png](images/image-20230822-184158.png) (Linha 55)
+- [image-20230822-184421.png](images/image-20230822-184421.png) (Linha 65)
+- [image-20230822-184437.png](images/image-20230822-184437.png) (Linha 67)
+- [image-20230822-184453.png](images/image-20230822-184453.png) (Linha 67)
+- [image-20230822-184514.png](images/image-20230822-184514.png) (Linha 67)
 
 #### 12. Criando um Software Statements.md
 
@@ -38648,17 +38744,20 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 13. Carregando certificados emitidos por autoridade de certificação em Produção.md
 
-- **Links Externos:** 6
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 5
 
 **Links Externos:**
 
 - [completa pode ser encontrada na documentação de segurança.](https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-certificate-standards-1_ID1-ptbr.html) (Linha 15)
-- [image-20230516-192141.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792263/download) (Linha 35)
-- [image-20230516-192152.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792257/download) (Linha 35)
-- [image-20230516-192205.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792254/download) (Linha 43)
-- [image-20230516-192221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792251/download) (Linha 63)
-- [image-20230516-192229.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792248/download) (Linha 63)
+
+**Links Internos:**
+
+- [image-20230516-192141.png](images/image-20230516-192141.png) (Linha 35)
+- [image-20230516-192152.png](images/image-20230516-192152.png) (Linha 35)
+- [image-20230516-192205.png](images/image-20230516-192205.png) (Linha 43)
+- [image-20230516-192221.png](images/image-20230516-192221.png) (Linha 63)
+- [image-20230516-192229.png](images/image-20230516-192229.png) (Linha 63)
 
 #### 13. Criando uma nova reivindicação de autoridade de software.md
 
@@ -38677,13 +38776,13 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 14. Cadastrando administradores da organização.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 2
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20230516-192418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759355/child/attachment/att133759373/download) (Linha 19)
-- [image-20230516-192421.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759355/child/attachment/att133759370/download) (Linha 19)
+- [image-20230516-192418.png](images/image-20230516-192418.png) (Linha 19)
+- [image-20230516-192421.png](images/image-20230516-192421.png) (Linha 19)
 
 #### 14. Obtendo um Software Statements Assertion.md
 
@@ -38709,12 +38808,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 15. Obtendo um Software Statements Assertion.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20230516-192530.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283488/child/attachment/att134283504/download) (Linha 21)
+- [image-20230516-192530.png](images/image-20230516-192530.png) (Linha 21)
 
 #### 16. Configurando eventos de notificação no Diretório (2).md
 
@@ -38734,17 +38833,20 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 16. Configurando eventos de notificação no Diretório.md
 
-- **Links Externos:** 6
-- **Links Internos:** 0
+- **Links Externos:** 2
+- **Links Internos:** 4
 
 **Links Externos:**
 
 - [documentação da API Raidiam](https://api.connect.raidiam.io/) (Linha 82)
 - [webhook.site](https://webhook.site/) (Linha 128)
-- [image-20230516-192847.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316097/download) (Linha 132)
-- [image-20230516-192900.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316094/download) (Linha 146)
-- [image-20230516-192910.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316091/download) (Linha 160)
-- [image-20230516-192919.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316088/download) (Linha 180)
+
+**Links Internos:**
+
+- [image-20230516-192847.png](images/image-20230516-192847.png) (Linha 132)
+- [image-20230516-192900.png](images/image-20230516-192900.png) (Linha 146)
+- [image-20230516-192910.png](images/image-20230516-192910.png) (Linha 160)
+- [image-20230516-192919.png](images/image-20230516-192919.png) (Linha 180)
 
 #### 17. Obtendo um token de acesso para as APIs do Diretório (2).md
 
@@ -38771,23 +38873,26 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 17. Obtendo um token de acesso para as APIs do Diretório.md
 
-- **Links Externos:** 12
-- **Links Internos:** 0
+- **Links Externos:** 7
+- **Links Internos:** 5
 
 **Links Externos:**
 
-- [image-20230516-193025.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759426/download) (Linha 19)
 - [https://auth.sandbox.directory.openbankingbrasil.org.br/.well-known/openid-configuration](https://auth.sandbox.directory.openbankingbrasil.org.br/.well-known/openid-configuration) (Linha 29)
 - [https://auth.directory.openbankingbrasil.org.br/.well-known/openid-configuration](https://auth.directory.openbankingbrasil.org.br/.well-known/openid-configuration) (Linha 31)
-- [image-20230516-193035.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759423/download) (Linha 36)
 - [Postman](https://www.postman.com/) (Linha 46)
 - [matls-auth.sandbox.directory.openbankingbrasil.org.br](http://matls-auth.sandbox.directory.openbankingbrasil.org.br) (Linha 52)
 - [matls-auth.directory.openbankingbrasil.org.br](http://matls-auth.directory.openbankingbrasil.org.br) (Linha 54)
-- [image-20230516-193052.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759420/download) (Linha 57)
-- [image-20230516-193221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759417/download) (Linha 65)
 - [etapa 2](https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85753877#Etapa-2:-Localizando-a-URL-de-Token-no-Diretório) (Linha 75)
 - [etapa 1](https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85753877#Etapa-1:-Localizando-o-Identificador-do-Cliente) (Linha 83)
-- [image-20230516-193231.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759414/download) (Linha 91)
+
+**Links Internos:**
+
+- [image-20230516-193025.png](images/image-20230516-193025.png) (Linha 19)
+- [image-20230516-193035.png](images/image-20230516-193035.png) (Linha 36)
+- [image-20230516-193052.png](images/image-20230516-193052.png) (Linha 57)
+- [image-20230516-193221.png](images/image-20230516-193221.png) (Linha 65)
+- [image-20230516-193231.png](images/image-20230516-193231.png) (Linha 91)
 
 #### 17º - Ciclo de Monitoramento da Jornada UX.md
 
@@ -38816,16 +38921,19 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 18. Listando as organizações cadastradas no Diretório via API.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 3
+- **Links Internos:** 2
 
 **Links Externos:**
 
 - [Postman](https://www.postman.com/) (Linha 13)
 - [https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations](https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations) (Linha 17)
 - [https://matls-auth.directory.openbankingbrasil.org.br/organisations](https://matls-auth.directory.openbankingbrasil.org.br/organisations) (Linha 19)
-- [image-20230516-193324.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792318/child/attachment/att133792340/download) (Linha 21)
-- [image-20230516-193335.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792318/child/attachment/att133792337/download) (Linha 31)
+
+**Links Internos:**
+
+- [image-20230516-193324.png](images/image-20230516-193324.png) (Linha 21)
+- [image-20230516-193335.png](images/image-20230516-193335.png) (Linha 31)
 
 #### 19. Listando os servidores de autorização de uma organização via API (2).md
 
@@ -38847,18 +38955,21 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 19. Listando os servidores de autorização de uma organização via API.md
 
-- **Links Externos:** 7
-- **Links Internos:** 0
+- **Links Externos:** 4
+- **Links Internos:** 3
 
 **Links Externos:**
 
 - [Postman](https://www.postman.com/) (Linha 15)
 - [https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/) (Linha 19)
 - [https://matls-auth.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.directory.openbankingbrasil.org.br/organisations/) (Linha 21)
-- [image-20230516-193435.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283519/child/attachment/att134283548/download) (Linha 23)
-- [image-20230516-193452.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283519/child/attachment/att134283545/download) (Linha 33)
 - [https://matls-auth.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.directory.openbankingbrasil.org.br/organisations/) (Linha 37)
-- [image-20230516-193519.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283519/child/attachment/att134283539/download) (Linha 47)
+
+**Links Internos:**
+
+- [image-20230516-193435.png](images/image-20230516-193435.png) (Linha 23)
+- [image-20230516-193452.png](images/image-20230516-193452.png) (Linha 33)
+- [image-20230516-193519.png](images/image-20230516-193519.png) (Linha 47)
 
 #### 2.1.I - Tempo de resposta de APIs.md
 
@@ -39062,16 +39173,19 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 20. Obtendo um Software Statement via API.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 3
+- **Links Internos:** 2
 
 **Links Externos:**
 
 - [Postman](https://www.postman.com/) (Linha 15)
 - [https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/) (Linha 19)
 - [https://matls-auth.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.directory.openbankingbrasil.org.br/organisations/) (Linha 21)
-- [image-20230516-193603.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759469/child/attachment/att133759492/download) (Linha 23)
-- [image-20230516-193617.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759469/child/attachment/att133759489/download) (Linha 33)
+
+**Links Internos:**
+
+- [image-20230516-193603.png](images/image-20230516-193603.png) (Linha 23)
+- [image-20230516-193617.png](images/image-20230516-193617.png) (Linha 33)
 
 #### 21. Obtendo um Software Statement Assertion via API (2).md
 
@@ -39091,16 +39205,19 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 21. Obtendo um Software Statement Assertion via API.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 3
+- **Links Internos:** 2
 
 **Links Externos:**
 
 - [Postman](https://www.postman.com/) (Linha 17)
 - [https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/) (Linha 21)
 - [https://matls-auth.directory.openbankingbrasil.org.br/organisations/](https://matls-auth.directory.openbankingbrasil.org.br/organisations/) (Linha 23)
-- [image-20230516-193706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759514/child/attachment/att133759538/download) (Linha 25)
-- [image-20230516-193719.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759514/child/attachment/att133759535/download) (Linha 35)
+
+**Links Internos:**
+
+- [image-20230516-193706.png](images/image-20230516-193706.png) (Linha 25)
+- [image-20230516-193719.png](images/image-20230516-193719.png) (Linha 35)
 
 #### 22. Como se inscrever nas atualizações de lançamento do Diretório (2).md
 
@@ -39120,16 +39237,19 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 22. Como se inscrever nas atualizações de lançamento do Diretório.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 3
+- **Links Internos:** 2
 
 **Links Externos:**
 
 - [monitoramento de disponibilidade do Diretório](https://status.directory.openbankingbrasil.org.br/) (Linha 11)
-- [image-20230516-193834.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316138/child/attachment/att134316162/download) (Linha 21)
 - [https://data.sandbox.directory.openbankingbrasil.org.br/release-notes](https://data.sandbox.directory.openbankingbrasil.org.br/release-notes) (Linha 33)
 - [https://data.directory.openbankingbrasil.org.br/release-notes](https://data.directory.openbankingbrasil.org.br/release-notes) (Linha 35)
-- [image-20230516-193849.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316138/child/attachment/att134316156/download) (Linha 37)
+
+**Links Internos:**
+
+- [image-20230516-193834.png](images/image-20230516-193834.png) (Linha 21)
+- [image-20230516-193849.png](images/image-20230516-193849.png) (Linha 37)
 
 #### 23. APIs do Diretório - Boas Práticas.md
 
@@ -39171,13 +39291,16 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 23. Como obter suporte ao Diretório.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 1
+- **Links Internos:** 1
 
 **Links Externos:**
 
 - [https://servicedesk.openbankingbrasil.org.br/](https://servicedesk.openbankingbrasil.org.br/) (Linha 11)
-- [image-20230516-193917.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283579/child/attachment/att134283595/download) (Linha 15)
+
+**Links Internos:**
+
+- [image-20230516-193917.png](images/image-20230516-193917.png) (Linha 15)
 
 #### 24. Ciclo de Vida de Authorization Server.md
 
@@ -39224,19 +39347,22 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### 26. Anexos.md
 
-- **Links Externos:** 8
-- **Links Internos:** 0
+- **Links Externos:** 2
+- **Links Internos:** 6
 
 **Links Externos:**
 
-- [Mapa de utilização do Guia por papel-Mapa 1.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316203/download) (Linha 5)
-- [image-20230413-184042.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316218/download) (Linha 13)
-- [image-20230413-184216.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316215/download) (Linha 38)
-- [image-20230413-184252.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316212/download) (Linha 50)
 - [https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/aspsp-user-guide-ptbr.md](https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/aspsp-user-guide-ptbr.md) (Linha 64)
 - [https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/tpp-user-guide-ptbr.md](https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/tpp-user-guide-ptbr.md) (Linha 66)
-- [image-20230413-184334.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316209/download) (Linha 68)
-- [image-20230413-185239.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316206/download) (Linha 136)
+
+**Links Internos:**
+
+- [Mapa de utilização do Guia por papel-Mapa 1.png](images/Mapa%20de%20utilizac%CC%A7a%CC%83o%20do%20Guia%20por%20papel-Mapa%201.png) (Linha 5)
+- [image-20230413-184042.png](images/image-20230413-184042.png) (Linha 13)
+- [image-20230413-184216.png](images/image-20230413-184216.png) (Linha 38)
+- [image-20230413-184252.png](images/image-20230413-184252.png) (Linha 50)
+- [image-20230413-184334.png](images/image-20230413-184334.png) (Linha 68)
+- [image-20230413-185239.png](images/image-20230413-185239.png) (Linha 136)
 
 #### APIs do Diretório de participantes.md
 
@@ -39314,12 +39440,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Aceite da contraproposta - CPC.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [Fluxo completo considerando o aceite do cliente da contraproposta da IF Credora (1).svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/986775768/child/attachment/att986775780/download) (Linha 6)
+- [Fluxo completo considerando o aceite do cliente da contraproposta da IF Credora (1).svg](images/Fluxo%20completo%20considerando%20o%20aceite%20do%20cliente%20da%20contraproposta%20da%20IF%20Credora%20-1-.svg) (Linha 6)
 
 #### Agendamento Recorrente.md
 
@@ -39517,12 +39643,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Cancelamento pelo cliente - CPC.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [Fluxo considerando cancelamento pelo cliente do canal da proponente (1).svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/986775792/child/attachment/att986775804/download) (Linha 6)
+- [Fluxo considerando cancelamento pelo cliente do canal da proponente (1).svg](images/Fluxo%20considerando%20cancelamento%20pelo%20cliente%20do%20canal%20da%20proponente%20-1-.svg) (Linha 6)
 
 #### Cartão de Crédito - Regras de Obrigatoriedade (additionalInfo).md
 
@@ -39790,13 +39916,13 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Convenção de Webhook.md
 
-- **Links Externos:** 2
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 2
 
-**Links Externos:**
+**Links Internos:**
 
-- [webhook\_consent.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/105021661/child/attachment/att118784039/download) (Linha 32)
-- [webhook\_payment.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/105021661/child/attachment/att118784045/download) (Linha 36)
+- [webhook\_consent.png](images/webhook_consent.png) (Linha 32)
+- [webhook\_payment.png](images/webhook_payment.png) (Linha 36)
 
 #### Convenções de Nomenclatura.md
 
@@ -40121,21 +40247,21 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Disponibilidade de APIs.md
 
-- **Links Externos:** 10
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 10
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20250324-190228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601474/download) (Linha 134)
-- [image-20250324-210825.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601486/download) (Linha 202)
-- [image-20250324-211434.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601492/download) (Linha 225)
-- [controles.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601498/download) (Linha 233)
-- [image-20250325-133421.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601504/download) (Linha 255)
-- [descoformidade mensal.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601510/download) (Linha 259)
-- [image-20250324-192037.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601516/download) (Linha 291)
-- [image-20250324-192313.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601522/download) (Linha 331)
-- [image-20250325-133547.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601528/download) (Linha 369)
-- [image-20250325-133617.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601534/download) (Linha 403)
+- [image-20250324-190228.png](images/image-20250324-190228.png) (Linha 134)
+- [image-20250324-210825.png](images/image-20250324-210825.png) (Linha 202)
+- [image-20250324-211434.png](images/image-20250324-211434.png) (Linha 225)
+- [controles.png](images/controles.png) (Linha 233)
+- [image-20250325-133421.png](images/image-20250325-133421.png) (Linha 255)
+- [descoformidade mensal.png](images/descoformidade%20mensal.png) (Linha 259)
+- [image-20250324-192037.png](images/image-20250324-192037.png) (Linha 291)
+- [image-20250324-192313.png](images/image-20250324-192313.png) (Linha 331)
+- [image-20250325-133547.png](images/image-20250325-133547.png) (Linha 369)
+- [image-20250325-133617.png](images/image-20250325-133617.png) (Linha 403)
 
 #### Disponibilidade.md
 
@@ -40281,16 +40407,19 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Documento de Requisitos do Produto - [PC] Portabilidade de Crédito - CPC.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 4
+- **Links Internos:** 1
 
 **Links Externos:**
 
-- [Portabilidade\_Credito\_v1 (1).png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1183023105/child/attachment/att1183023125/download) (Linha 384)
 - [2019](https://www.bcb.gov.br/content/publicacoes/relatorioeconomiabancaria/REB_2019.pdf) (Linha 1040)
 - [2020](https://www.bcb.gov.br/content/publicacoes/relatorioeconomiabancaria/REB_2020.pdf) (Linha 1040)
 - [2021](https://www.bcb.gov.br/content/publicacoes/relatorioeconomiabancaria/REB_2021.pdf) (Linha 1040)
 - [2022](https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria) (Linha 1040)
+
+**Links Internos:**
+
+- [Portabilidade\_Credito\_v1 (1).png](images/Portabilidade_Credito_v1%20-1-.png) (Linha 384)
 
 #### Dúvidas comuns.md
 
@@ -40322,12 +40451,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Efetivação da portabilidade de crédito - CPC.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [Fluxo completo de efetivação da portabilidade de credito (2).svg](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/986775744/child/attachment/att986775756/download) (Linha 6)
+- [Fluxo completo de efetivação da portabilidade de credito (2).svg](images/Fluxo%20completo%20de%20efetivac%CC%A7a%CC%83o%20da%20portabilidade%20de%20credito%20-2-.svg) (Linha 6)
 
 #### Efetivação de Pagamento - v2[Vigente].md
 
@@ -40737,12 +40866,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Fluxograma - CPC.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20250831-004633.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329233921/child/attachment/att1329233930/download) (Linha 5)
+- [image-20250831-004633.png](images/image-20250831-004633.png) (Linha 5)
 
 #### Formação e Estabilidade do ID.md
 
@@ -42717,17 +42846,17 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Reporte de informações.md
 
-- **Links Externos:** 6
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 6
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20250328-185225.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184413/download) (Linha 79)
-- [image-20250401-155114.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184420/download) (Linha 101)
-- [image-20250401-152621.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184426/download) (Linha 105)
-- [image-20250401-153318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184432/download) (Linha 131)
-- [image-20250401-153445.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184438/download) (Linha 151)
-- [image-20250401-152931.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184444/download) (Linha 195)
+- [image-20250328-185225.png](images/image-20250328-185225.png) (Linha 79)
+- [image-20250401-155114.png](images/image-20250401-155114.png) (Linha 101)
+- [image-20250401-152621.png](images/image-20250401-152621.png) (Linha 105)
+- [image-20250401-153318.png](images/image-20250401-153318.png) (Linha 131)
+- [image-20250401-153445.png](images/image-20250401-153445.png) (Linha 151)
+- [image-20250401-152931.png](images/image-20250401-152931.png) (Linha 195)
 
 #### Reporte, Processamento e Divergências.md
 
@@ -43926,16 +44055,16 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### Tempo de Resposta das APIs.md
 
-- **Links Externos:** 5
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 5
 
-**Links Externos:**
+**Links Internos:**
 
-- [Controles.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699779/download) (Linha 137)
-- [painel 2.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699785/download) (Linha 163)
-- [image-20250325-133054.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699791/download) (Linha 167)
-- [detalhamento 2.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699797/download) (Linha 207)
-- [detalhamento 3.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699803/download) (Linha 245)
+- [Controles.png](images/Controles.png) (Linha 137)
+- [painel 2.png](images/painel%202.png) (Linha 163)
+- [image-20250325-133054.png](images/image-20250325-133054.png) (Linha 167)
+- [detalhamento 2.png](images/detalhamento%202.png) (Linha 207)
+- [detalhamento 3.png](images/detalhamento%203.png) (Linha 245)
 
 #### Testes de longa duração.md
 
@@ -44520,12 +44649,12 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 
 #### [PC] API - Crédito Pessoal Clean - CPC.md
 
-- **Links Externos:** 1
-- **Links Internos:** 0
+- **Links Externos:** 0
+- **Links Internos:** 1
 
-**Links Externos:**
+**Links Internos:**
 
-- [image-20250829-131630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/905740587/child/attachment/att1326579757/download) (Linha 15)
+- [image-20250829-131630.png](images/image-20250829-131630.png) (Linha 15)
 
 #### [PC] API - Crédito Pessoal sem Consignação.md
 
@@ -44756,10 +44885,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/admin/1.0.1.yml
 https://openfinancebrasil.atlassian.net/wiki/download/attachments/17378089/v1.0.0_rc3.pdf?api=v2
 https://github.com/OpenBanking-Brasil/specs-directory/blob/main/openapi.yaml
 https://openbanking-brasil.github.io/openapi/swagger-apis/central-directory/
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421060/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421057/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421045/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421048/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230#Adiantamento-a-Depositante-\(Unarranged-Account-Overdraft\
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230#Identificador-Padronizado-da-Opera%C3%A7%C3%A3o-de-Cr%C3%A9dito-%E2%80%93-Ipoc-Code
 https://openbanking-brasil.github.io/openapi/dictionary/unarrangedAccountsOverdraftGetContracts_v2.csv
@@ -44848,13 +44973,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/admin/?urls.primaryNam
 https://openbanking-brasil.github.io/openapi/swagger-apis/admin/2.0.0-beta.1.yml
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82313425/PT+Padr+o+de+Certificados+Open+Finance+Brasil+2.0#Certificado-de-Assinatura
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82346047/PT+Guia+do+Usu+rio+para+Institui+es+Receptores+de+Dados+e+Iniciadores+de+Pagamento+TTP+PISP#O-que-%C3%A9-um-JWT%2C-JWE%2C-JWS-e-JWK-%7B%23JWT_JWE_JWS_JWK\
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420641/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420647/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420650/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420644/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420656/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420659/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420653/download
 https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82051180/PT+Open+Finance+Brasil+Financial-grade+API+Security+Profile+1.0+Implementers+Draft+3
 https://openid.net/specs/openid-financial-api-ciba-ID1.html
@@ -44950,169 +45068,8 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/credit-cards/2.1.0-rc.
 https://openbanking-brasil.github.io/openapi/dictionary/getPersonalCreditCards_v1.csv
 https://openbanking-brasil.github.io/openapi/dictionary/getBusinessCreditCards_v1.csv
 https://openbankingbrasil.atlassian.net/wiki/spaces/DraftOF/pages/6128557/Guia+de+Experi+ncia+do+Usu+rio
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442053/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442056/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442059/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426869/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426866/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426881/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426878/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426926/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426887/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426884/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426890/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426899/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426896/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426893/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426908/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426905/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426902/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426917/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426914/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426911/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426920/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426613/child/attachment/att2172426923/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430735/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430777/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430786/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430759/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430657/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430660/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430798/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430804/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430675/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430576/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430807/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430594/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430633/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430789/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430732/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430810/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430780/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430783/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430612/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433920/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433917/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433932/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433929/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433926/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433938/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433935/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433941/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433989/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433947/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433944/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433959/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433956/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433953/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433968/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433965/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433962/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433977/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433974/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433971/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433986/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433983/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433980/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433995/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433700/child/attachment/att2172433992/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435471/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435438/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435666/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435444/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435567/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435564/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435507/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435426/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435423/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435435/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435429/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435537/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435543/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435642/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435579/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435660/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435483/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435417/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435594/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435411/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435420/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435408/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435389/child/attachment/att2172435609/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428309/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428312/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428306/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428249/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428300/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428303/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428291/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428294/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428288/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428279/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428282/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428273/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428261/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428264/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428267/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428252/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428543/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428255/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428233/child/attachment/att2172428258/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438503/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438506/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438554/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438509/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438500/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438494/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438497/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438491/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438485/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438488/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438476/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438479/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438482/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438743/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438473/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438689/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438638/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438707/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438453/child/attachment/att2172438710/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440846/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440843/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440824/child/attachment/att2172440849/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443366/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443381/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443378/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443411/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443390/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443387/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443384/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443393/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443399/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443396/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443408/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443405/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443402/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443417/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443414/download
 https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-CPC-API?redirected_from=Credit-Portability-API
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299499/child/attachment/att1329299516/download
 https://gitlab.com/raidiam-conformance/open-finance/certification/-/wikis/Credit-Portability-API
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299770/child/attachment/att1329299784/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299799/child/attachment/att1329299816/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299828/child/attachment/att1329299845/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299857/child/attachment/att1329299874/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299886/child/attachment/att1329299903/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299915/child/attachment/att1329299932/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299944/child/attachment/att1329299958/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299528/child/attachment/att1329299551/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299567/child/attachment/att1329299584/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299596/child/attachment/att1329299613/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299625/child/attachment/att1329299642/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299654/child/attachment/att1329299671/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299683/child/attachment/att1329299697/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299712/child/attachment/att1329299729/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329299741/child/attachment/att1329299758/download
 https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/open-banking-brasil-financial-api-1_ID3-ptbr.md
 https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/open-banking-brasil-certificate-standards-1_ID1-ptbr.md#certificado-de-assinatura-certificadoassinatura
 https://datatracker.ietf.org/doc/html/rfc7515
@@ -45122,163 +45079,6 @@ https://datatracker.ietf.org/doc/html/rfc7519#section-2
 https://datatracker.ietf.org/doc/html/rfc4648#section-5
 https://datatracker.ietf.org/doc/html/rfc7515#section-3.1
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422294/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422243/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422285/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422252/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422249/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422303/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422246/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422261/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422258/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422255/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422300/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422306/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422309/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422315/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422312/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422270/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422267/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422264/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422273/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422279/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422276/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422288/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422282/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422225/child/attachment/att2172422297/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422145/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422142/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422067/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422139/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422073/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422058/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422070/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422085/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422055/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422064/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422082/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422079/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422094/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422091/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422088/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422103/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422100/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422115/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422130/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422127/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422124/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422133/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422136/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422031/child/attachment/att2172422148/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421545/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421566/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421554/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421572/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421227/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421548/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421539/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421215/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421218/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421212/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421341/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421443/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421197/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421188/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421191/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421179/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421182/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421176/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421173/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421563/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421560/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421569/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421135/child/attachment/att2172421158/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421894/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421951/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421888/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421897/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421900/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421912/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421921/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421918/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421915/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421930/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421924/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421939/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421936/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421933/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421948/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421945/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421942/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421954/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421963/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421960/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421927/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421865/child/attachment/att2172421882/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423466/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423532/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423475/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423481/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423487/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423484/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423499/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423496/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423493/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423502/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423508/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423505/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423517/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423514/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423523/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423520/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423529/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423535/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423460/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423457/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422578/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422989/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422923/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422986/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422935/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422932/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422944/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422941/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422956/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422953/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422950/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422965/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422962/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422959/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422971/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422968/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422974/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422983/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422980/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422977/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422992/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422555/child/attachment/att2172422926/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423308/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423368/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423320/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423317/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423329/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423326/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423323/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423338/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423332/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423335/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423347/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423344/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423341/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423353/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423350/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423356/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423365/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423362/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423359/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423371/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423374/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423285/child/attachment/att2172423311/download
 https://openfinancebrasil.org.br/
 https://openbanking-brasil.github.io/openapi/dictionary/consentsPostConsents_v2.csv
 https://openbanking-brasil.github.io/openapi/dictionary/example/examples_consentsPostConsents_v2.csv
@@ -45408,7 +45208,6 @@ https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17378535/Guia+de+Ex
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/240648449/Guia+do+Usu+rio
 https://openfinancebrasil.atlassian.net/wiki/pages/createpage.action?spaceKey=of&title=Recomenda%C3%A7%C3%A3o%20Uso%20de%20Polling%20e%20Controle%20de%20Acesso%20-%20v5.0.0-beta.1%20-%20%5BSV%5D%20Pagamentos&linkCreation=true&fromPageId=1283522621
 https://openfinancebrasil.atlassian.net/wiki/pages/createpage.action?spaceKey=DraftOF&title=Recomenda%C3%A7%C3%A3o%20Uso%20de%20Polling%20e%20Controle%20de%20Acesso%20-%20v5.0.0-rc.1%20-%20%5BSV%5D%20Pagamentos
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420547/child/attachment/att2172420589/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17379230#Direito-Credit%C3%B3rio-Descontado-\(Invoice-Financing\
 https://openbanking-brasil.github.io/openapi/dictionary/invoiceFinancingsGetContracts_v2.csv
 https://openfinancebrasil.atlassian.net/wiki/download/attachments/10059965/invoiceFinancingsGetContracts.csv?api=v2&download=true
@@ -45579,331 +45378,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/funds/?urls.primaryNam
 https://openbanking-brasil.github.io/openapi/swagger-apis/funds/1.0.0-rc3.0.yml
 https://openbanking-brasil.github.io/openapi/swagger-apis/funds/?urls.primaryName=1.0.0
 https://openbanking-brasil.github.io/openapi/swagger-apis/funds/1.0.0.yml
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422438/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422435/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422432/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422441/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422453/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422399/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422396/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422450/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422465/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422462/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422447/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422444/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422417/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422456/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172422374/child/attachment/att2172422459/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423827/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423830/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423800/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423815/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423641/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423632/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423824/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423821/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423833/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423623/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423818/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423620/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423626/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445266/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445278/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445275/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445281/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445290/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445287/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445284/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445299/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445296/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445293/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445308/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445305/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445302/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445314/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445311/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445253/child/attachment/att2172445317/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439220/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439223/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439201/child/attachment/att2172439229/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444724/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444769/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444733/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444766/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444778/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444742/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444775/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444751/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444781/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444754/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444790/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444787/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444784/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444796/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444793/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444502/child/attachment/att2172444799/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426174/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426249/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426252/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426222/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426189/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426192/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426183/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426168/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426231/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426213/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426177/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426237/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426228/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426216/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426180/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426171/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426210/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426198/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426201/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429913/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172430021/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172430042/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429778/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172430009/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429976/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429979/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429964/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429781/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429967/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429970/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429955/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429709/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429958/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429961/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429952/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429946/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429766/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429757/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429760/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429763/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429922/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429925/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429751/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429910/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429916/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429901/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429904/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429907/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429892/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429754/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429748/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429739/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429745/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429730/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429829/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429712/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429832/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429835/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429733/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429736/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429724/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429727/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429805/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429784/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429787/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429718/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429687/child/attachment/att2172429796/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432556/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432724/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432712/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432550/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432553/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432541/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432544/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432469/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432547/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432700/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432538/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432574/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432559/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432688/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432532/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432682/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432676/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432535/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432523/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432526/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432529/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432439/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432505/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432499/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432496/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432493/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432646/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432640/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432487/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432490/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432478/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172433147/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432475/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432484/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432421/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432562/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432565/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432619/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432466/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432607/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432610/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432595/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432412/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432457/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432445/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432448/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432442/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432433/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432409/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432430/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432415/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435137/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435188/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435209/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435176/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435179/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435173/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435164/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435203/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435128/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435194/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435158/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435161/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435134/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435197/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435131/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435182/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435167/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435149/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435155/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435200/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435125/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435185/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435140/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435105/child/attachment/att2172435146/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427862/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427955/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427943/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427841/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427838/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427925/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427922/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427907/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427832/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427910/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427835/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427850/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427898/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427901/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427844/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427856/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427853/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427880/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427883/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427865/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427886/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427812/child/attachment/att2172427847/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440606/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440594/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440609/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440603/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440645/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440597/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440591/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436968/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437127/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437130/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437088/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437082/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437118/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437121/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437109/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437049/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437112/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437115/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437064/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436971/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437067/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437100/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437103/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437106/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437097/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437094/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437085/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437073/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437076/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437079/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437070/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437909/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437061/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437888/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437025/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437179/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437142/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437046/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437037/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437040/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437918/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437034/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437145/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436962/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437173/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437028/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437031/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437019/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437022/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437010/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437013/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437016/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437001/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437004/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172437007/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436995/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436980/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436977/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436932/child/attachment/att2172436986/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442291/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442258/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442243/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442222/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442135/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442231/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442219/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442129/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442204/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442189/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442117/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442192/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442210/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442114/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442195/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442093/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442183/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442186/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442180/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442090/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442171/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442177/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442162/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442168/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442627/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442636/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442630/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442144/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442138/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442141/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442099/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442252/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442102/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442165/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442150/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442111/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442120/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442096/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442074/child/attachment/att2172442123/download
 https://guia-de-ux-open-finance-brasil.scroll.site/guia-de-experi-ncia-open-finance-brasil/v.25.00.00
 https://openfinancebrasil.sharepoint.com/sites/OPENBANKINGDocumentaoParticipantes/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FOPENBANKINGDocumentaoParticipantes%2FShared%20Documents%2FGuia%20de%20Experi%C3%AAncia%20do%20Usu%C3%A1rio%20Open%20Finance&p=true&ga=1&ovuser=8f7a0064%2D0d00%2D49c7%2Db6b8%2D33cd71b65429%2Cdebora%2Eferreira%40sensedia%2Ecom&TeamsCID=0d2bcda1%2Db074%2D4603%2Dacd2%2Dd580d2fda373&OR=Teams%2DHL&CT=1791493259072&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjA5MTcxMjIxMyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D
 https://guia-de-ux-open-finance-brasil.scroll.site/guia-de-experi-ncia-open-finance-brasil/v.26.00.00
@@ -45924,7 +45398,6 @@ https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/177242163/Idem
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/177242163/Idempot+ncia+-+v1.0.0-beta.1+-+Pagamentos+Autom+ticos#Como-mitigarmos-esse-risco?
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/177242163/Idempot+ncia+-+v1.0.0-beta.1+-+Pagamentos+Autom+ticos#Conjunto-inicial-de-regras-propostas-na-aplica%C3%A7%C3%A3o-da-idempotencia:
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/177242163/Idempot+ncia+-+v1.0.0-beta.1+-+Pagamentos+Autom+ticos#Cen%C3%A1rios-de-uso-de-idempot%C3%AAncia
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1141637260/child/attachment/att1141637272/download
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4893
 https://www.bcb.gov.br/pre/normativos/busca/downloadNormativo.asp?arquivo=/Lists/Normativos/Attachments/50645/Circ_3909_v1_O.pdf
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=37
@@ -45945,62 +45418,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/investments/?urls.prim
 https://openbanking-brasil.github.io/openapi/swagger-apis/investments/1.0.0-rc2.0.yml
 https://openbanking-brasil.github.io/openapi/swagger-apis/investments/?urls.primaryName=1.0.0-rc1.0
 https://openbanking-brasil.github.io/openapi/swagger-apis/investments/1.0.0-rc1.0.yml
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440780/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440747/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440741/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440744/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440715/child/attachment/att2172440783/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441996/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441999/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172442008/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441993/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445074/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445110/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445116/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445113/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445080/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445050/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445125/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445122/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445053/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445089/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445086/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445119/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445098/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445095/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445134/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445104/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445107/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445101/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445131/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445128/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445143/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445140/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445137/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172443991/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172443985/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444135/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444141/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444060/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444150/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444147/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444069/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444117/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444144/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444168/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444078/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444075/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444072/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444165/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444132/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444159/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444156/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444153/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172444162/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443728/child/attachment/att2172443745/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445486/child/attachment/att2172445514/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445486/child/attachment/att2172445505/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445486/child/attachment/att2172445499/download
 https://file+.vscode-resource.vscode-cdn.net/c%3A/code/ofb/mqd/mqd-architecture/docs/confluence-updates/link-da-pagina-raiz
 https://ob-public-files.s3.amazonaws.com/marca_open_finance.ai
 https://ob-public-files.s3.amazonaws.com/marca_colorida_open_finance.JPEG.jpg
@@ -46013,48 +45430,9 @@ https://ob-public-files.s3.amazonaws.com/simbolo_contorno_positivo_open_finance.
 https://ob-public-files.s3.amazonaws.com/simbolo_contorno_negativo_open_finance.svg
 https://ob-public-files.s3.amazonaws.com/simbolo_contorno_azul_claro_open_finance.svg
 https://ob-public-files.s3.amazonaws.com/simbolo_contorno_grafite_open_finance.svg
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420878/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420881/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420869/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420884/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420893/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420890/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420896/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420902/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420899/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/135364730/M+quina+de+Estados+-+v3.0.0-beta.2+-+Pagamentos
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/142671991/M+quina+de+Estados+-+v3.0.0-beta.2+-+Pagamentos
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/164528271/M+quina+de+Estados+-+v3.0.0-rc.1+-+Pagamentos
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445229/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445235/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445238/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445216/child/attachment/att2172445232/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444478/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444484/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444481/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444487/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439974/child/attachment/att2172439994/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439974/child/attachment/att2172439988/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426534/child/attachment/att2172426574/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430516/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430519/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430522/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430498/child/attachment/att2172430525/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433671/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433677/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433680/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433683/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435364/child/attachment/att2172435380/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428186/child/attachment/att2172428213/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440692/child/attachment/att2172440706/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438429/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438438/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438435/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443047/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443044/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443056/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443053/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443059/download
 https://web.fvp.directory.openbankingbrasil.org.br/
 https://openbankingbrasil.atlassian.net/wiki/spaces/DraftOF/pages/48726154/Informa+es+Gerais+-+Pagamentos+-+v1.1.0-rc1.0#Revogar-consentimento-de-pagamento:-\(PATCH-/payments/v1/consents/{consentId}\
 https://api.banco.com.br/open-banking/payments/v1/consents
@@ -46136,45 +45514,12 @@ https://raw.githubusercontent.com/OpenBanking-Brasil/openapi/main/swagger-apis/a
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377351/Cabe+alhos+HTTP#Cabe%C3%A7alho-de-requisi%C3%A7%C3%A3o
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377351/Cabe+alhos+HTTP#Cabe%C3%A7alho-de-resposta
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/17377374/C+digos+de+Resposta+HTTP#C%C3%B3digos-de-resposta-HTTP
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884791/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884803/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884836/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884797/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884806/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884809/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439246/child/attachment/att2172439287/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439528/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439531/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439513/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439510/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439364/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439367/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439403/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439352/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439379/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439355/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439358/download
 https://openbanking-brasil.github.io/openapi/swagger-apis/enrollments/?urls.primaryName=1.0.0-rc.2
 https://openbanking-brasil.github.io/openapi/swagger-apis/enrollments/1.0.0-rc.2.yml
 https://openbanking-brasil.github.io/openapi/swagger-apis/enrollments/?urls.primaryName=1.0.0-beta.1
 https://raw.githubusercontent.com/OpenBanking-Brasil/openapi/main/swagger-apis/enrollments/1.0.0-beta.1.yml
 https://openbanking-brasil.github.io/openapi/swagger-apis/enrollments/?urls.primaryName=1.0.0-rc.1
 https://raw.githubusercontent.com/OpenBanking-Brasil/openapi/main/swagger-apis/enrollments/1.0.0-rc.1.yml
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439140/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439137/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439134/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439149/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439146/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439143/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439155/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439152/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439158/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439043/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439049/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439046/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439052/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439055/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439058/download
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/7a94a6b4-3b01-439d-a222-85c0b8b70a5a
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/1338e60a-c4d6-4a67-a861-7c5046ad7ac2
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/bd53b4da-289e-465f-b9fa-c2954928b45f
@@ -46206,251 +45551,14 @@ https://sa-east-1.quicksight.aws.amazon.com/sn/accounts/471112653989/dashboards/
 https://sa-east-1.quicksight.aws.amazon.com/sn/accounts/471112653989/dashboards/e47c20c3-aaf2-49ac-a065-9d8db31bc05b/sheets/e47c20c3-aaf2-49ac-a065-9d8db31bc05b_ec55b994-79d8-4c94-b229-c40d7ff444a4
 https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGRhMjYzN2ItNmNiMi00MTEwLWE2NDctMDRmYTUwMDIzMTI3%40thread.v2/0?context=%7b%22Tid%22%3a%228f7a0064-0d00-49c7-b6b8-33cd71b65429%22%2c%22Oid%22%3a%22b498dfdc-18bb-41af-88bc-ba08a755479f%22%7d
 https://chat.whatsapp.com/HKK9o212zs3CivEh9nAAQF
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429503/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429509/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429506/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429494/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429497/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429500/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429491/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429584/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429590/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429476/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429479/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429587/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429470/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429473/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429581/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429461/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429575/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429142/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429184/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429019/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429007/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429010/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429013/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429004/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429220/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429217/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428989/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428992/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428980/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429214/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428986/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428974/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429223/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428971/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428962/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429226/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428968/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428959/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428953/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428956/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428944/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428947/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428950/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429208/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172428938/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172428917/child/attachment/att2172429205/download
 https://normativos.bcb.gov.br/Lists/Normativos/Attachments/51028/Res_Conj_0001_v7_L.pdf
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=512
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=513
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432232/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432241/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432238/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432124/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432109/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432064/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432067/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432103/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432106/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432091/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432097/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432070/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432085/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432088/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432244/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432073/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432250/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431665/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431674/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431350/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431347/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431332/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431341/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431701/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431263/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431323/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431320/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431314/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431680/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431317/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431305/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431308/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431311/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431677/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431302/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431296/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431299/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431281/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431293/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431290/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431716/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431278/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431284/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431269/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431713/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431266/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172431231/child/attachment/att2172431683/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434934/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434796/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434799/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434847/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434802/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434787/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434790/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434793/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434784/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434778/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434961/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434781/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434769/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434859/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434772/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434814/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434817/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434820/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434775/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434808/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434740/child/attachment/att2172434766/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434539/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434311/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434314/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434533/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434329/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434332/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434458/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434446/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434443/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434449/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434437/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434440/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434557/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434428/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434431/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434416/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434422/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434407/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434305/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434410/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434299/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434404/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434401/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434395/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434386/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434317/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434392/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434371/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434374/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434377/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434320/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434362/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434365/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434296/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434368/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434353/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434302/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434308/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434341/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434335/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427710/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427713/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427644/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427647/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427638/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427623/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427626/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427614/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427617/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427620/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427608/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427593/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427569/child/attachment/att2172427599/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427349/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427346/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427343/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427352/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427358/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427355/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427367/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427364/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427361/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427376/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427373/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427370/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427385/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427379/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427394/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427391/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427388/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427403/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427400/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427397/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427409/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427406/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172427172/child/attachment/att2172427412/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172425992/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172425998/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426007/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426004/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426001/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426016/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426013/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426010/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426025/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426022/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426019/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426028/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426034/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426031/download
 https://ob-public-files.s3.amazonaws.com/20221024_Teste+de+etiquetas.pdf
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425300/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424613/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425258/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425201/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424760/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424763/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424766/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424667/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424661/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424664/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424658/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424733/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424736/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424610/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424724/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424598/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424730/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424631/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424655/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424652/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425042/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425342/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424628/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424649/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424616/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424619/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424607/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424685/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425198/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424637/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425192/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424595/download
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/e47c20c3-aaf2-49ac-a065-9d8db31bc05b/views/52b347e5-5e81-424a-b248-79675e6a1a65
 https://us5.campaign-archive.com/?u=49f5ff8910ce85bdb1d9a7864&id=55d74d07fa
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=759
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=770
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420517/child/attachment/att2172420533/download
 https://openbanking-brasil.github.io/openapi/dictionary/getPensionRiskCoverages_v1.csv
 https://openbanking-brasil.github.io/openapi/dictionary/getPensionSurvivalCoverages_v1.csv
 https://openbanking-brasil.github.io/openapi/swagger-apis/pension/?urls.primaryName=1.0.0
@@ -46467,12 +45575,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/products-services/?url
 https://openbanking-brasil.github.io/openapi/swagger-apis/products-services/1.0.1.yml
 https://openbanking-brasil.github.io/openapi/swagger-apis/products-services/?urls.primaryName=1.0.0-rc5.2
 https://openbanking-brasil.github.io/openapi/swagger-apis/products-services/1.0.0-rc5.2.yml
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445427/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445433/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445421/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445424/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445415/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445409/download
 https://developer.apple.com/ios/universal-links/
 https://developer.android.com/training/app-links/index.html
 https://tools.ietf.org/html/bcp195
@@ -46545,8 +45647,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/variable-incomes/?urls
 https://openbanking-brasil.github.io/openapi/swagger-apis/variable-incomes/1.0.0.yml
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=706
 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=615
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420955/child/attachment/att2172420995/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420955/child/attachment/att2172420992/download
 https://openbanking-brasil.github.io/openapi/dictionary/resourcesGetResources_v2.csv
 https://openfinancebrasil.atlassian.net/wiki/download/attachments/101482606/resources.csv?api=v2&download=true
 https://openbanking-brasil.github.io/openapi/swagger-apis/resources/?urls.primaryName=2.1.0-rc1.0
@@ -46603,43 +45703,6 @@ https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2024931348/2.6.2+-+
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2024931348/2.6.2+-+Taxa+de+Convers+o+-+v2#5.2.-Fonte-PCM
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2024931348/2.6.2+-+Taxa+de+Convers+o+-+v2#6.-Interpreta%C3%A7%C3%A3o-dos-Resultados-\(Meta\
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2024931348/2.6.2+-+Taxa+de+Convers+o+-+v2#8.2.-Coeficiente-de-Impacto
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440007/child/attachment/att2172440036/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440105/child/attachment/att2172440137/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440105/child/attachment/att2172440389/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440060/child/attachment/att2172440092/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440060/child/attachment/att2172440089/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436502/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436076/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436079/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436202/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436082/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436184/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436187/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436190/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436175/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436178/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436067/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436169/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436172/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436091/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436157/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436109/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436163/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436148/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436070/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436151/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436136/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436061/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436130/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436133/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436121/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436112/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436115/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436064/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436073/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436571/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436106/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172436030/child/attachment/att2172436577/download
 https://openbanking-brasil.github.io/openapi/dictionary/capitalizationBondsGetProducts_v1.csv
 https://openbanking-brasil.github.io/openapi/swagger-apis/capitalization-bonds/?urls.primaryName=1.0.1
 https://openbanking-brasil.github.io/openapi/swagger-apis/capitalization-bonds/1.0.1.yml
@@ -46669,33 +45732,6 @@ https://openbanking-brasil.github.io/openapi/swagger-apis/treasure-titles/?urls.
 https://openbanking-brasil.github.io/openapi/swagger-apis/treasure-titles/1.0.0-rc2.0.yml
 https://openbanking-brasil.github.io/openapi/swagger-apis/treasure-titles/?urls.primaryName=1.0.0-rc3.0
 https://openbanking-brasil.github.io/openapi/swagger-apis/treasure-titles/1.0.0-rc3.0.yml
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441550/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441565/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441562/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441559/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441571/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441568/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441574/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441628/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441580/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441577/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441586/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441595/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441601/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441610/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441607/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441604/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441616/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441613/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441619/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441625/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441622/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441912/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441870/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441873/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441882/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441876/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441867/download
 https://tools.ietf.org/html/rfc6749
 https://openid.net/connect/
 https://openid.net/specs/openid-connect-core-1_0.html
@@ -48992,15 +48028,7 @@ https://auth.banco.com.br/openbanking/Auth
 https://receptora.com.br/open-banking/landing-page
 https://web.sandbox.directory.openbankingbrasil.org.br/
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85360721/07.+Cadastrando+reivindica+es+de+autoridade#ETAPA-2:-Cadastrando-um-usuário-de-domínio-de-autorização
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531717/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att133759029/download
 https://data.directory.openbankingbrasil.org.br/participants
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531737/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531743/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531749/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531755/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531761/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133758989/child/attachment/att869531767/download
 http://CERT.br
 https://cert.br/misp/
 https://cert.br/misp/tutorial-ubuntu/
@@ -49009,48 +48037,24 @@ https://servicedesk.openfinancebrasil.org.br/servicePortal
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818522/03.+Cadastrando+reivindica+es+de+autoridade#ETAPA-1:-CADASTRANDO-UMA-NOVA-REIVINDICAÇÃO-DE-FUNÇÃO
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283363#SISTEMAS-E-FUNÇÕES-DE-UM-USUÁRIO/CONTATO
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134316186/24.+Anexos#MODELO-DE-SEGURANÇA
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791877/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791871/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791820/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att173834246/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791856/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791850/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791838/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791823/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791832/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133791791/child/attachment/att133791826/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283281/child/attachment/att134283304/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283281/04.+Acessando+uma+Organisation#CADASTRAMENTO-DE-CONGLOMERADO
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283281/child/attachment/att134283298/download
 https://www.openpgp.org/about/standard/
 https://datatracker.ietf.org/doc/html/rfc4880
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316033/child/attachment/att134316052/download
 https://www.first.org/tlp/docs/tlp-v1-pt-br.pdf
 http://ECSIRT.NET
 http://www.ecsirt.net
 https://www.enisa.europa.eu/topics/csirt-cert-services/community-projects/reference-security-incident-taxonomy-working-group-2013-rsit-wg
 https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force
 http://assineopenbanking.ru/teste
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283333/child/attachment/att134283348/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283363/child/attachment/att134283389/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/134283363#ETAPA-1:-CADASTRANDO-UMA-NOVA-REIVINDICAÇÃO-DE-FUNÇÃO
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283363/child/attachment/att134283386/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283363/child/attachment/att134283383/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792054/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792051/download
 https://www.wizcredi.com.br/.well-known/openid-configuration
 https://www.wizcredi.com.br/jwks
 https://www.wizcredi.com.br/logo.svg
 https://developers.wizcredi.com.br
 https://www.wizcredi.com.br/tos.html
 https://webhook.site/9d84a827-c200-4170-b0f8-f830170037bb
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792060/download
 https://openid.net/certification/
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792023/child/attachment/att133792048/download
 https://openid.net/wordpress-content/uploads/2021/08/BR-OB_Adv._OP_MTLS-exemplo.zip
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759250/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759241/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759238/download
 https://api.banco.com.br/open-banking/discovery/v1/status
 https://api.banco.com.br/open-banking/discovery/v1/outages
 https://api.banco.com.br/open-banking/channels/v1/branches
@@ -49155,13 +48159,9 @@ https://api.banco.com.br/open-banking/invoice-financings/v2/contracts/{contractI
 https://api.banco.com.br/open-banking/payments/v1/consents/{consentId}
 https://api.banco.com.br/open-banking/payments/v1/pix/payments
 https://api.banco.com.br/open-banking/payments/v1/pix/payments/{paymentId}
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759199/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759232/download
 https://github.com/OpenBanking-Brasil/conformance/tree/main/submissions/functional
 https://openbanking-brasil.github.io/conformance/submissions/functional/
 https://opennanking-brasil.github.io/teste.zip
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759229/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759223/download
 https://api.banco.com.br/opendata-investments/v1/funds
 https://api.banco.com.br/opendata-investments/v1/bank-fixed-incomes
 https://api.banco.com.br/opendata-investments/v1/credit-fixed-incomes
@@ -49177,50 +48177,18 @@ https://api.banco.com.br/opendata-pension/v1/survival-coverages
 https://api.banco.com.br/opendata-insurance/v1/automotives
 https://api.banco.com.br/opendata-insurance/v1/homes
 https://api.banco.com.br/opendata-insurance/v1/personals
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759205/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759214/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759211/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759051/child/attachment/att133759190/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818418/1.+Acessando+uma+Organisation#CADASTRAMENTO-DE-CONGLOMERADO
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283423/child/attachment/att134283457/download
 https://www.wizcredi.com.br/info.html
 https://www.wizcredi.com.br/policy.html
 https://www.wizcredi.com.br/cb
 https://www.wizcredi.com.br/cb2
 https://urldefense.proofpoint.com/v2/url?u=https-3A__example.com_brandname&d=DwMFAw&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=quV0ahIyDvPWo8O9mfln-MX9O0EnRY6dr0WcPSUeLX6nIgqsmKh1StQw4ejwdAxK&m=TskJC8AFKAdNzrL4R__5dqNHL3QlYFyyJ8blSAfoKVPcyTy1NGM8E_PvYbOoyQOm&s=xZKEjJlF1a0Fb_yK7OAaj14_qbnvQfWem3QSrxhfhEc&e=
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283423/child/attachment/att134283448/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792088/child/attachment/att133792116/download
 https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-dynamic-client-registration-1_ID1-ptbr.html
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792088/child/attachment/att133792107/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676207/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676213/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/82313425
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676219/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676225/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676231/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676237/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676243/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676249/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676255/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676261/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676267/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792152/child/attachment/att163676273/download
 https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-certificate-standards-1_ID1-ptbr.html
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792263/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792257/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792254/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792251/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792231/child/attachment/att133792248/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759355/child/attachment/att133759373/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759355/child/attachment/att133759370/download
 https://servicedesk.openbankingbrasil.org.br/
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283488/child/attachment/att134283504/download
 https://webhook.site/
 https://api.connect.raidiam.io/
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316097/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316094/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316091/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316072/child/attachment/att134316088/download
 https://auth.sandbox.directory.openbankingbrasil.org.br/.well-known/openid-configuration
 https://auth.directory.openbankingbrasil.org.br/.well-known/openid-configuration
 https://www.postman.com/
@@ -49228,36 +48196,20 @@ http://matls-auth.sandbox.directory.openbankingbrasil.org.br
 http://matls-auth.directory.openbankingbrasil.org.br
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941820052/17.+Obtendo+um+token+de+acesso+para+as+APIs+do+Diret+rio+2#Etapa-2:-Localizando-a-URL-de-Token-no-Diretório
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941820052/17.+Obtendo+um+token+de+acesso+para+as+APIs+do+Diret+rio+2#Etapa-1:-Localizando-o-Identificador-do-Cliente
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759426/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759423/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759420/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759417/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85753877#Etapa-2:-Localizando-a-URL-de-Token-no-Diretório
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85753877#Etapa-1:-Localizando-o-Identificador-do-Cliente
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759390/child/attachment/att133759414/download
 https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations
 https://matls-auth.directory.openbankingbrasil.org.br/organisations
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792318/child/attachment/att133792340/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133792318/child/attachment/att133792337/download
 https://matls-auth.sandbox.directory.openbankingbrasil.org.br/organisations/
 https://matls-auth.directory.openbankingbrasil.org.br/organisations/
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283519/child/attachment/att134283548/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283519/child/attachment/att134283545/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283519/child/attachment/att134283539/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/calendars
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/c5e270d7-a5aa-4bdb-a5e7-47089a1c29a1/sheets/c5e270d7-a5aa-4bdb-a5e7-47089a1c29a1_712b5029-ab1e-4724-9d7e-5a4d5f08cd7e
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/c5e270d7-a5aa-4bdb-a5e7-47089a1c29a1/sheets/c5e270d7-a5aa-4bdb-a5e7-47089a1c29a1_f91bb9a2-6e78-4f28-905f-fc7831b4a67a
 https://matls-openbanking-uber.digio.com.br/open-banking/consents/v2/consents\
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/c5e270d7-a5aa-4bdb-a5e7-47089a1c29a1/sheets/c5e270d7-a5aa-4bdb-a5e7-47089a1c29a1_9df753f6-0dfb-4178-abfb-da209c6f7d12
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759469/child/attachment/att133759492/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759469/child/attachment/att133759489/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759514/child/attachment/att133759538/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/133759514/child/attachment/att133759535/download
 https://status.directory.openbankingbrasil.org.br/
 https://data.sandbox.directory.openbankingbrasil.org.br/release-notes
 https://data.directory.openbankingbrasil.org.br/release-notes
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316138/child/attachment/att134316162/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316138/child/attachment/att134316156/download
 https://data.sandbox.directory.openbankingbrasil.org.br/participants
 https://raidiam.atlassian.net/wiki/spaces/BCM/pages/edit-v2/4184342598?draftShareId=165fc700-715d-47f7-ae21-2cd9986e4fda#Cache-Control-nas-APIs-de-Dados-P%C3%BAblicos-do-Diret%C3%B3rio
 https://docs.connect.raidiam.io/participants-api
@@ -49283,15 +48235,8 @@ https://matls-api.directory.openfinance.ae
 https://docs.connect.raidiam.io/find-all-applications
 https://matls-api.sandbox.directory.openbankingbrasil.org.br/%7bendpoint%7d
 https://matls-api.directory.openbankingbrasil.org.br/%7bendpoint%7d
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134283579/child/attachment/att134283595/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316203/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316218/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316215/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316212/download
 https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/aspsp-user-guide-ptbr.md
 https://github.com/OpenBanking-Brasil/specs-seguranca/blob/main/tpp-user-guide-ptbr.md
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316209/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/134316186/child/attachment/att134316206/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941820454/23.+APIs+do+Diret+rio+-+Boas+Pr+ticas?atlOrigin=eyJpIjoiMzM1YjdmMTZmYWNhNGI5MjlkYmE3MTQ2ZDFhYjg0NmYiLCJwIjoiYyJ9
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941820052/17.+Obtendo+um+token+de+acesso+para+as+APIs+do+Diret+rio+2?atlOrigin=eyJpIjoiYmQxODBhNDZhZDljNGI2MWE2OGUyYzFlMDg5N2M4OTYiLCJwIjoiYyJ9
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941820148/18.+Listando+as+organiza+es+cadastradas+no+Diret+rio+via+API+2?atlOrigin=eyJpIjoiN2QwMTViNmNkZGFjNDY3ZTkwMjdhYWNjOWFmMDk3NDUiLCJwIjoiYyJ9
@@ -49304,11 +48249,9 @@ https://servicedesk.openfinancebrasil.org.br/
 https://servicedesk.openfinancebrasil.org.br/KBFAQTree.jsp
 https://openfinancebrasil.atlassian.net/wiki/x/yCoJAQ
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/edit-v2/2256306895#2.--Listagem-de-Status
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/986775768/child/attachment/att986775780/download
 https://openfinancebrasil.atlassian.net/wiki/x/IoAFgQ
 https://openfinancebrasil.atlassian.net/wiki/x/BwD5Ng
 https://openbanking.instituicao-1.com.br/opbk
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/986775792/child/attachment/att986775804/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941819091/08.+Carregando+certificados+emitidos+por+autoridade+de+certifica+o+em+Produ+o?atlOrigin=eyJpIjoiYzQwOGU0ZDJkZDE1NDMwMWI1NjczNmM3NDUzNTA0N2MiLCJwIjoiYyJ9
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/941818944/07.+Criando+certificados+de+transporte+e+assinatura+em+Sandbox?atlOrigin=eyJpIjoiMTczZTY1OGUwOGY0NDE3ZmE5YTY5MWM4YzQyMjhjNWQiLCJwIjoiYyJ9
 https://openbankingbrasil.org.br/quem-participa/
@@ -49339,8 +48282,6 @@ https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85295271/12.+C
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85360721/03.+Cadastrando+reivindica+es+de+autoridade#SISTEMAS-E-FUNÇÕES-DE-UM-USUÁRIO/CONTATO
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85295324/07.+Criando+certificados+de+transporte+e+assinatura+em+Sandbox#Etapa-2:-Criando-um-Novo-Certificado-de-Assinatura
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/85196857/09.+Cadastrando+um+Authorisation+Server#Detalhamento-do-Logotipo
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/105021661/child/attachment/att118784039/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/105021661/child/attachment/att118784045/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/932970497/Solicita+o+de+participa+o+de+processo+de+onboarding+de+novos+entrantes?atlOrigin=eyJpIjoiNmNhYjllMzllY2YyNGFiZGFjNGU4NmFiN2UzZjU4MDMiLCJwIjoiYyJ9
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/995131396/Onboarding+de+transmissores+de+dados?atlOrigin=eyJpIjoiYjk1ZDM2MzAzYWFhNDcxYmE0YzZhYjRkZTYyNWUwOTIiLCJwIjoiYyJ9
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/1210548229/Onboarding+de+Receptores+de+Dados?atlOrigin=eyJpIjoiZmRiMmIxZGNjNGFlNGVhYTk0Y2MyM2ViZmQyOWY1NzEiLCJwIjoiYyJ9
@@ -49378,16 +48319,6 @@ https://www.youtube.com/watch?v=C8TV7j3nb8I&ab_channel=OpenBankingBrasil
 https://www.youtube.com/watch?v=P8p3S_l95Kk&list=PLB4KVrA_iiEFxTWvI9rdxigLgBEmH95-l&index=6
 https://www.youtube.com/watch?v=1LA_QzmQ0FA&list=PLB4KVrA_iiEFxTWvI9rdxigLgBEmH95-l&index=7
 https://www.youtube.com/watch?v=8GfZ8sCqyck&list=PLB4KVrA_iiEFxTWvI9rdxigLgBEmH95-l&index=8
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601474/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601486/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601492/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601498/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601504/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601510/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601516/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601522/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601528/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/795017220/child/attachment/att890601534/download
 https://example.api/open-banking/financings/v2/contracts
 https://example.api/open-banking/financings/v2/contracts/contractId
 https://example.api/open-banking/financings/v2/contracts/contractId/warranties
@@ -49415,8 +48346,6 @@ https://openbanking-brasil.github.io/openapi/dictionary/payrollCreditPortability
 https://openbanking-brasil.github.io/openapi/dictionary/payrollCreditPortabilityGetPortabilitiesPortabilityIdPayment_v1.0.0.csv
 https://openbanking-brasil.github.io/openapi/dictionary/payrollCreditPortabilityPostPortabilitiesPortabilityIdPaymentReversal_v1.0.0.csv
 https://openbanking-brasil.github.io/openapi/dictionary/payrollCreditPortabilityGetCreditOperationsContractIdRegisteringEntity_v1.0.0.csv
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1183023105/child/attachment/att1183023125/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/986775744/child/attachment/att986775756/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2025685070/Efetiva+o+de+Pagamento+-+v2+Vigente#9.5.-Funil-de-Taxa-de-Efetiva%C3%A7%C3%A3o
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/2025685070/Efetiva+o+de+Pagamento+-+v2+Vigente#9.4.-Vis%C3%A3o-Geral-das-Contrapartes
 https://documentation.sysaid.com/docs/rest-api-guide
@@ -49432,7 +48361,6 @@ https://openbankingbrasil.atlassian.net/wiki/spaces/DraftOF/pages/1671203/Dados+
 https://openfinancebrasil.atlassian.net/wiki/download/attachments/589135873/%5BExternal%5D%20Manual-Onboarding-ITP_v19.pptx?api=v2
 https://sa-east-1.quicksight.aws.amazon.com/sn/account/openfinance-brasil/dashboards/68dbb82b-76df-425f-a07f-7865067dd735/sheets/68dbb82b-76df-425f-a07f-7865067dd735_7585736a-24f7-4a87-be83-1a47937e3901
 https://openfinancebrasil.atlassian.net/servicedesk/customer/portal/1
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329233921/child/attachment/att1329233930/download
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/folder/2291597406
 https://www.bcb.gov.br/detalhenoticia/402/noticia
 http://www.receita.fazenda.gov.br/publico/programas/irpf/2010/Orientacoes/ManualPreenchimentoDAAIRPF2010.pdf
@@ -49654,12 +48582,6 @@ https://openfinancebrasil.atlassian.net/wiki/x/AQD6I
 https://openfinancebrasil.atlassian.net/wiki/x/hYKcFQ
 https://openfinancebrasil.atlassian.net/wiki/x/FIC2HQ
 https://us5.campaign-archive.com/?u=49f5ff8910ce85bdb1d9a7864&id=e1c812dbf5
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184413/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184420/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184426/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184432/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184438/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184444/download
 https://openbanking.instituicao-1.com.br/opbk/open-banking/products-services/v1/business-accounts,
 https://openbanking.instituicao-1.com.br/opbk.
 https://openbanking.instituicao-2.com.br/open-banking/products-services/v1/business-accounts,
@@ -50626,11 +49548,6 @@ https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/2140962897#
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/2140962897#5.-Interpreta%C3%A7%C3%A3o-dos-Resultados
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/2140962897#6.1.-Controle
 https://openfinancebrasil.atlassian.net/wiki/spaces/OF/pages/edit-v2/2140962897#4.5.5.-Ordena%C3%A7%C3%A3o-das-institui%C3%A7%C3%B5es%3A-Coeficiente-de-impacto
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699779/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699785/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699791/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699797/download
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/801996803/child/attachment/att890699803/download
 https://web.fvp.directory.openbankingbrasil.org.br
 https://web.conformance.directory.openbankingbrasil.org.br
 http://www.google.com.br
@@ -50696,7 +49613,6 @@ https://auth.directory.openbankingbrasil.org.br/
 https://auth.sandbox.directory.openbankingbrasil.org.br/
 https://openbanking-brasil.github.io/specs-seguranca/open-banking-brasil-financial-api-1_ID3.html#section-5.2.3
 https://openid.net/certification/#FAPI_OPs
-https://openfinancebrasil.atlassian.net/wiki/rest/api/content/905740587/child/attachment/att1326579757/download
 https://openfinancebrasil.atlassian.net/wiki/pages/createpage.action?spaceKey=of&title=AGUARDANDO%20APROVA%C3%87%C3%83O%20Hist%C3%B3rico%20de%20Especifica%C3%A7%C3%B5es%20-%20%5BPC%5D%20Portabilidade%20de%20Cr%C3%A9dito%20-%20Cr%C3%A9dito%20Pessoal%20sem%20Consigna%C3%A7%C3%A3o&linkCreation=true&fromPageId=2030141441
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/76251331/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3#Provisionamentos-do-OpenID-Connect-Discovery-do-Open-Finance-Brasil
 https://openfinancebrasil.atlassian.net/wiki/spaces/DraftOF/pages/76251331/PT+Open+Finance+Brasil+Financial-grade+API+Dynamic+Client+Registration+1.0+Implementers+Draft+3#Declara%C3%A7%C3%A3o-de-Software

@@ -16,11 +16,11 @@ Não é o objetivo que a leitura deste documento substitua a leitura de outros d
 
 Dispõe sobre a implementação do Open Finance.
 
-[Instrução Normativa BCB Nº 512](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=512)
+[Instrução Normativa BCB Nº 512](../../regulatory/Instrucao_Normativa_BCB_512.md)
 
 Dispõe sobre os limites de valor para as transações no âmbito do Pix.
 
-[Instrução Normativa BCB Nº 513](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=513)
+[Instrução Normativa BCB Nº 513](../../regulatory/Instrucao_Normativa_BCB_513.md)
 
 Estabelece os procedimentos operacionais relativos ao Pix Automático.
 

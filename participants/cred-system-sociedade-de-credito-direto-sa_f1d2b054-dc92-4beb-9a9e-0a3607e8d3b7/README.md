@@ -1,7 +1,7 @@
 # CRED SYSTEM SOCIEDADE DE CREDITO DIRETO SA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,21 +27,21 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
-
-- Financial institutions
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Financial institutions
 
 ## OrgDomainClaims
 

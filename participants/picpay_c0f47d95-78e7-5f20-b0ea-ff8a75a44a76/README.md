@@ -1,7 +1,7 @@
 # PICPAY
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,26 +27,26 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
+### Em processo de onboarding de ITP
 
-- Obrigatório no arranjo Pix
+- Em processo de onboarding de ITP
 
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- A
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
 ### generated
 
 - Habilitada para Iniciação de Pagamento
 - Instituições de Pagamento
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
-
-### Indíce de disponibilidade do Pix
-
-- A
 
 ## OrgDomainClaims
 
@@ -68,6 +68,28 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 22896431-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
+| Status | Active |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+_(vazio)_
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [2]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
 | AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
 | Role | CONTA |
 | RegistrationId | 22896431-OBB-CONTA |
@@ -84,7 +106,7 @@ _(vazio)_
 
 _(vazio)_
 
-### OrgDomainRoleClaims [2]
+### OrgDomainRoleClaims [3]
 
 | Campo | Valor |
 | --- | --- |
@@ -106,31 +128,9 @@ _(vazio)_
 
 _(vazio)_
 
-### OrgDomainRoleClaims [3]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 22896431-OBB-PAGTO |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-_(vazio)_
-
-#### Metadata
-
-_(vazio)_
-
 ## Servidores de autorização
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| 756b9782-d9d4-4f9b-9756-997eba0e2cbd | Active | https://oidc.openbanking.picpay.com | [link](https://oidc.openbanking.picpay.com/.well-known/openid-configuration) | OK | [756b9782-d9d4-4f9b-9756-997eba0e2cbd.openid-configuration.md](./756b9782-d9d4-4f9b-9756-997eba0e2cbd.openid-configuration.md) |
 | be927760-d679-4c60-b5af-de2db2fa7bd6 | Active | https://oidc.openbanking.picpay.com | [link](https://oidc.openbanking.picpay.com/pj/.well-known/openid-configuration) | OK | [be927760-d679-4c60-b5af-de2db2fa7bd6.openid-configuration.md](./be927760-d679-4c60-b5af-de2db2fa7bd6.openid-configuration.md) |
+| 756b9782-d9d4-4f9b-9756-997eba0e2cbd | Active | https://oidc.openbanking.picpay.com | [link](https://oidc.openbanking.picpay.com/.well-known/openid-configuration) | OK | [756b9782-d9d4-4f9b-9756-997eba0e2cbd.openid-configuration.md](./756b9782-d9d4-4f9b-9756-997eba0e2cbd.openid-configuration.md) |

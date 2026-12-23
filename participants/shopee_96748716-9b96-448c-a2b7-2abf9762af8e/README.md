@@ -1,7 +1,7 @@
 # SHOPEE
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,9 +27,17 @@
 
 ## Flags
 
+### Em processo de onboarding de ITP
+
+- Em processo de onboarding de ITP
+
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
+
+### Indíce de disponibilidade do Pix
+
+- D
 
 ### Obrigatório no arranjo Pix
 
@@ -38,14 +46,6 @@
 ### generated
 
 - Instituicao de Pagamento
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
-
-### Indíce de disponibilidade do Pix
-
-- D
 
 ## OrgDomainClaims
 
@@ -92,6 +92,28 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
+| Role | CONTA |
+| RegistrationId | 38372267-OBB-CONTA |
+| UniqueTechnicalIdentifiers | — |
+| Status | Active |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+_(vazio)_
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [3]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
 | AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
 | Role | DADOS |
 | RegistrationId | — |
@@ -111,31 +133,9 @@ _(vazio)_
 
 _(vazio)_
 
-### OrgDomainRoleClaims [3]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
-| Role | CONTA |
-| RegistrationId | 38372267-OBB-CONTA |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-_(vazio)_
-
-#### Metadata
-
-_(vazio)_
-
 ## Servidores de autorização
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| b35f5047-eaae-47ee-9e66-4ceab834b2fe | Active | https://auth.open.shopee.com.br | [link](https://auth.open.shopee.com.br/.well-known/openid-configuration) | Falha | [b35f5047-eaae-47ee-9e66-4ceab834b2fe.openid-configuration.md](./b35f5047-eaae-47ee-9e66-4ceab834b2fe.openid-configuration.md) |
 | 048d5f5c-21ac-4626-9ffc-758bc4b22614 | Active | https://seller-auth.open.shopee.com.br | [link](https://seller-auth.open.shopee.com.br/.well-known/openid-configuration) | Falha | [048d5f5c-21ac-4626-9ffc-758bc4b22614.openid-configuration.md](./048d5f5c-21ac-4626-9ffc-758bc4b22614.openid-configuration.md) |
+| b35f5047-eaae-47ee-9e66-4ceab834b2fe | Active | https://auth.open.shopee.com.br | [link](https://auth.open.shopee.com.br/.well-known/openid-configuration) | Falha | [b35f5047-eaae-47ee-9e66-4ceab834b2fe.openid-configuration.md](./b35f5047-eaae-47ee-9e66-4ceab834b2fe.openid-configuration.md) |

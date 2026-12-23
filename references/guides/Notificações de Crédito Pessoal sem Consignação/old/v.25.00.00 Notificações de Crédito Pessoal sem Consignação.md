@@ -28,7 +28,7 @@ Ex.:
 
 **Efetivação de Portabilidade**: Tudo certo! A portabilidade do seu empréstimo 885320 foi concluída. Acesse a Área de Gestão para mais informações.
 
-![image-20251127-174951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444478/download)wide760#F4F5F7
+![image-20251127-174951.png](images/image-20251127-174951.png)wide760#F4F5F7
 
 ## **Requisitos - IC**
 
@@ -39,7 +39,7 @@ Ex.:
 -   Ex.: Temos uma contraproposta para você. Recebemos o seu pedido de portabilidade de crédito para o empréstimo 885320 e temos uma contraproposta para você. Confira!
     
 
-![image-20251127-175051.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444484/download)
+![image-20251127-175051.png](images/image-20251127-175051.png)
 
 #F4F5F7
 
@@ -56,7 +56,7 @@ Ex.:
     Ex.: A portabilidade do seu empréstimo 885320 está em fase final e será concluída em até 2 dias. Te avisaremos quando estiver tudo certo!
     
 
-![image-20251127-175153.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444481/download)
+![image-20251127-175153.png](images/image-20251127-175153.png)
 
 #F4F5F7
 
@@ -69,4 +69,4 @@ Ex.:
 -   Ex.: Contraproposta prestes a expirar. Você tem até amanhã às 9h para aceitar a nossa contraproposta para o empréstimo 885320. Após esse prazo, ela será cancelada e a portabilidade será sequenciada com a Wiscredi.
     
 
-![image-20251127-175256.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172444463/child/attachment/att2172444487/download)
+![image-20251127-175256.png](images/image-20251127-175256.png)

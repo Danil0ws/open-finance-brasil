@@ -15,7 +15,7 @@ A Jornada de Iniciação de Pagamento Com Redirecionamento com **Pix** ocorre qu
 5.  Por fim, a ITP informa o status da solicitação de pagamento, concluindo a jornada.
     
 
-![image-20260112-172705.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425300/download)
+![image-20260112-172705.png](images/image-20260112-172705.png)
 
 * * *
 
@@ -35,7 +35,7 @@ A Instituição Detentora de Conta (ID) é representada pela marca **Bratech**.
 
 ## Fluxo de telas
 
-![image-20260616-185145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424613/download)
+![image-20260616-185145.png](images/image-20260616-185145.png)
 
 * * *
 
@@ -107,12 +107,12 @@ A Instituição Iniciadora de Transação de Pagamento (ITP) deve:
 -   Se houver erro, exibir mensagens claras e orientativas ao usuário.
     
 
-![image-20260331-182228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425258/download)
+![image-20260331-182228.png](images/image-20260331-182228.png)
 
 ###   
 Métodos de iniciação com Pix
 
-![image-20260319-194816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425201/download)
+![image-20260319-194816.png](images/image-20260319-194816.png)
 
 REQ.PG-00100 a 00200#F4F5F7
 
@@ -126,7 +126,7 @@ REQ.PG-00100 a 00200#F4F5F7
     Ex.: Tooltip, selo, frase como "com a segurança do Open Finance”.
     
 
-![image-20260609-125710.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424760/download)
+![image-20260609-125710.png](images/image-20260609-125710.png)
 
 REQ.PG-00300 a 00700
 
@@ -143,7 +143,7 @@ REQ.PG-00300 a 00700
 -   `REQ.PG-00700` Exibir cada marca uma única vez, mesmo que existam múltiplos registros para ela no Diretório de Participantes.
     
 
-![image-20260609-125751.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424763/download)
+![image-20260609-125751.png](images/image-20260609-125751.png)
 
 REQ.PG-00800
 
@@ -164,7 +164,7 @@ REQ.PG-01000
 -   `REQ.PG-01000` Exibir o valor automaticamente sem possibilidade de alteração quando determinado pelo recebedor.
     
 
-![image-20260609-134035.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424766/download)
+![image-20260609-134035.png](images/image-20260609-134035.png)
 
 REQ.PG-01100
 
@@ -189,21 +189,21 @@ REQ.PG-01400
 
 Ex.: Pix via chave Pix ou inserção manual dos dados transacionais do recebedor.
 
-![image-20260615-175141.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424667/download)
+![image-20260615-175141.png](images/image-20260615-175141.png)
 
 REQ.PG-01500
 
 -   `REQ.PG-01500` Exibir a descrição automaticamente conforme a forma de iniciação do pagamento.
     
 
-![image-20260615-175214.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424661/download)
+![image-20260615-175214.png](images/image-20260615-175214.png)
 
 REQ.PG-01600
 
 -   `REQ.PG-01600` Permitir que o usuário insira os dados do recebedor como instituição, agência, conta e CPF/CNPJ em pagamentos via inserção manual de dados transacionais.
     
 
-![image-20260615-175401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424664/download)
+![image-20260615-175401.png](images/image-20260615-175401.png)
 
 REQ.PG-01700
 
@@ -256,7 +256,7 @@ REQ.PG-02500
 -   `REQ.PG-02500` Informar ao usuário que, ao continuar, ele será direcionado para a ID para confirmar a solicitação.
     
 
-![image-20260615-175727.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424658/download)
+![image-20260615-175727.png](images/image-20260615-175727.png)
 
 REC.PG-00100#F4F5F7
 
@@ -278,7 +278,7 @@ REC.PG-00100#F4F5F7
 **Nota**  
 Esses exemplos foram baseados no [teste de usabilidade feito pelo GT UX](https://ob-public-files.s3.amazonaws.com/20221024_Teste+de+etiquetas.pdf) realizado em outubro de 2022 e não contemplam todas as formas de abordar o usuário.
 
-![image-20260609-140122.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424733/download)
+![image-20260609-140122.png](images/image-20260609-140122.png)
 
 **Cenário: Onboarding**
 
@@ -301,7 +301,7 @@ REC.PG-00600
 -   `REC.PG-00600` Exibir informações do serviço através de opções como “Saiba mais”.
     
 
-![image-20260609-140454.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424736/download)
+![image-20260609-140454.png](images/image-20260609-140454.png)
 
 REC.PG-00700
 
@@ -312,7 +312,7 @@ REC.PG-00700
 -   `REC.PG-00700` Se o usuário não possuir nenhuma conta vinculada, informar que é necessário fazer um vínculo previamente e direcioná-lo para a jornada de Vinculação de Conta.
     
 
-![image-20260624-181828.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424610/download)REC.PG-00800 a 00900
+![image-20260624-181828.png](images/image-20260624-181828.png)REC.PG-00800 a 00900
 
 **Cenário: Solicitação de transação de pagamento**
 
@@ -341,7 +341,7 @@ REC.PG-01300
 -   `REC.PG-01300` Se apresentar Termos e Condições, exibir seu contéudo através de link, garantindo que o conteúdo seja compreensível e não redundante com o que já está presente na jornada.
     
 
-![image-20260609-141056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424724/download)
+![image-20260609-141056.png](images/image-20260609-141056.png)
 
 * * *
 
@@ -406,7 +406,7 @@ REQ.PG-03600
 -   `REQ.PG-03600` Em dispositivos móveis, direcionar o usuário diretamente para o aplicativo da ID, sem passar por navegadores intermediários.
     
 
-![image-20260625-121935.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424598/download)
+![image-20260625-121935.png](images/image-20260625-121935.png)
 
   
 
@@ -426,7 +426,7 @@ REC.PG-01500
 -   `REC.PG-01500` Utilizar elementos visuais e textuais que reforcem o direcionamento, como _loaders_, animações, barras de progresso ou indicadores visuais.
     
 
-![image-20260609-141507.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424730/download)
+![image-20260609-141507.png](images/image-20260609-141507.png)
 
 * * *
 
@@ -462,7 +462,7 @@ A ID deve:
 -   Enviar notificações ao usuário e aos demais aprovadores nos cenários de múltiplos aprovadores.
     
 
-![image-20260616-184640.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424631/download)
+![image-20260616-184640.png](images/image-20260616-184640.png)
 
 REQ.PG-03700 a 03900#F4F5F7
 
@@ -477,7 +477,7 @@ REQ.PG-03700 a 03900#F4F5F7
 -   `REQ.PG-03900` Não exibir etapas adicionais ou utilizar métodos mais rigorosos de autenticação não contemplados em seu canal digital a fim de desincentivar a transação, conforme a regulação vigente.
     
 
-![image-20260615-180041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424655/download)
+![image-20260615-180041.png](images/image-20260615-180041.png)
 
 REQ.PG-04000 a 04500
 
@@ -497,11 +497,11 @@ REQ.PG-04000 a 04500
 -   `REQ.PG-04500` Manter o texto da opção de confirmação consistente, mesmo se a conta ainda não tiver sido selecionada.
     
 
-![image-20260615-175951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424652/download)Fluxograma ITP > ID
+![image-20260615-175951.png](images/image-20260615-175951.png)Fluxograma ITP > ID
 
 Digite ou cole algo aqui para o transformar em um trecho.
 
-![image-20251010-134700.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425042/download)
+![image-20251010-134700.png](images/image-20251010-134700.png)
 
 **Atenção!**
 
@@ -565,7 +565,7 @@ REQ.PG-05300 a 05800
 **Nota**  
 Os Termos e Condições podem ser exibidos no ambiente de gestão Open Finance da ID.
 
-![image-20260929-125545.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425342/download)
+![image-20260929-125545.png](images/image-20260929-125545.png)
 
 REQ.PG-05900 a 06000
 
@@ -583,7 +583,7 @@ REQ.PG-06100 a 06200
 -   `REQ.PG-06200` Redirecionar o usuário para a ITP se ele retornar manualmente à etapa anterior da jornada (por meio de botão do ambiente digital, botão do dispositivo, link clicável etc.) e não seja possível exibir a tela imediatamente anterior.
     
 
-![image-20260616-184821.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424628/download)
+![image-20260616-184821.png](images/image-20260616-184821.png)
 
 REC.PG-01600#F4F5F7
 
@@ -594,7 +594,7 @@ REC.PG-01600#F4F5F7
 -   `REC.PG-01600` Se a ITP capturar os dados de conta do usuário, utilizá-los para facilitar a autenticação na ID, contanto que não haja prejuízo dos protocolos de segurança para autenticação seguidos pelas instituições.
     
 
-![image-20260615-182239.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424649/download)
+![image-20260615-182239.png](images/image-20260615-182239.png)
 
 REC.PG-01700
 
@@ -603,7 +603,7 @@ REC.PG-01700
 -   `REC.PG-01700`Exibir o saldo da conta e, se houver limite de crédito pré-aprovado, exibir também o limite disponível para que o usuário possa avaliar a viabilidade do pagamento.
     
 
-![image-20260616-184854.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424616/download)REC.PG-01800 a 01900
+![image-20260616-184854.png](images/image-20260616-184854.png)REC.PG-01800 a 01900
 
 **Cenário: Cancelamento de transação de pagamento**
 
@@ -613,7 +613,7 @@ REC.PG-01700
 -   `REC.PG-01900` Informar ao usuário que, se a transação não puder ser concluída, ele será redirecionado ao ambiente da ITP.
     
 
-![image-20260616-184943.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424619/download)
+![image-20260616-184943.png](images/image-20260616-184943.png)
 
 * * *
 
@@ -663,7 +663,7 @@ REQ.PG-06800
 -   `REQ.PG-06800` Redirecionar o usuário ao mesmo ambiente da ITP utilizado no início da jornada.
     
 
-![image-20260617-175249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424607/download)REC.PG-02000#F4F5F7
+![image-20260617-175249.png](images/image-20260617-175249.png)REC.PG-02000#F4F5F7
 
 ## Recomendações - ID
 
@@ -672,7 +672,7 @@ REQ.PG-06800
 -   `REC.PG-02000` Utilizar elementos visuais e textuais que reforcem o direcionamento, como _loaders_, animações, barras de progresso ou indicadores visuais.
     
 
-![image-20260609-173932.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424685/download)
+![image-20260609-173932.png](images/image-20260609-173932.png)
 
 * * *
 
@@ -694,7 +694,7 @@ A ITP deve:
 -   Se houver erros ou pendências, como solicitações com múltiplos aprovadores ou indisponibilidade momentânea dos sistemas, exibir mensagens claras e orientativas.
     
 
-![image-20260316-144316.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425198/download)REQ.PG-06900#F4F5F7
+![image-20260316-144316.png](images/image-20260316-144316.png)REQ.PG-06900#F4F5F7
 
 ## Requisitos - ITP
 
@@ -753,7 +753,7 @@ Nota.ITP
 **Nota**  
 Se o usuário já estiver no ambiente da própria ITP, a exibição do nome da ITP não é obrigatória, pois a identificação já é evidente no contexto.
 
-![image-20260615-182701.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424637/download)
+![image-20260615-182701.png](images/image-20260615-182701.png)
 
 **Cenário: Interrupção da jornada**
 
@@ -767,7 +767,7 @@ REQ.PG-08000
 -   `REQ.PG-08000` Se o usuário tiver cancelado a solicitação, exibir os dados da solicitação cancelada.
     
 
-![image-20260316-144804.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172425192/download)REC.PG-02100#F4F5F7
+![image-20260316-144804.png](images/image-20260316-144804.png)REC.PG-02100#F4F5F7
 
 ## Recomendações - ITP
 
@@ -776,7 +776,7 @@ REQ.PG-08000
 -   `REC.PG-02100` Exibir o resultado da transação em tela ou através de, por exemplo, um botão. Ex.: “Ver comprovante”, “Detalhes”, “Saiba mais” etc.
     
 
-![image-20260625-122631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172424573/child/attachment/att2172424595/download)
+![image-20260625-122631.png](images/image-20260625-122631.png)
 
 true
 

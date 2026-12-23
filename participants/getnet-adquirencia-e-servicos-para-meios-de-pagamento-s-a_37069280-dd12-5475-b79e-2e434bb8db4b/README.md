@@ -1,7 +1,7 @@
 # GETNET ADQUIRENCIA E SERVICOS PARA MEIOS DE PAGAMENTO S A
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -51,13 +51,16 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 10440482-OBB-DADOS |
-| UniqueTechnicalIdentifiers | — |
+| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
+| Role | CONTA |
+| RegistrationId | 10440482-OBB-CONTA |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
+
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
 
 #### Authorisations
 
@@ -73,16 +76,13 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
-| Role | CONTA |
-| RegistrationId | 10440482-OBB-CONTA |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 10440482-OBB-DADOS |
+| UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
-
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
 
 #### Authorisations
 

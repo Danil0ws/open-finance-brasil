@@ -1,7 +1,7 @@
 # MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,22 +27,22 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
+
+### Indíce de disponibilidade do Pix
+
+- A
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
 
 ### generated
 
 - Habilitada para Iniciação de Pagamento
 - Instituições de Pagamento
-
-### Indíce de disponibilidade do Pix
-
-- A
 
 ## OrgDomainClaims
 
@@ -64,9 +64,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 10573521-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 10573521-OBB-PGTO |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -74,7 +74,12 @@
 
 #### Authorisations
 
-_(vazio)_
+##### Authorisations [1]
+
+| Campo | Valor |
+| --- | --- |
+| Status | Active |
+| MemberState | BR |
 
 #### Metadata
 
@@ -108,9 +113,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 10573521-OBB-PGTO |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 10573521-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -118,12 +123,7 @@ _(vazio)_
 
 #### Authorisations
 
-##### Authorisations [1]
-
-| Campo | Valor |
-| --- | --- |
-| Status | Active |
-| MemberState | BR |
+_(vazio)_
 
 #### Metadata
 

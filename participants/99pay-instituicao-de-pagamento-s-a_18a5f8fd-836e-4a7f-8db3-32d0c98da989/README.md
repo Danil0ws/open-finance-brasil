@@ -1,7 +1,7 @@
 # 99PAY INSTITUICAO DE PAGAMENTO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,22 +27,17 @@
 
 ## Flags
 
-### ITP - JO - TRANSF INTELIGENTES
-
-- ITP - JO - TRANSF INTELIGENTES
-
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
+### ITP - JO - JSR
 
-- Instituições de pagamento
-- Habilitada para Iniciação de Pagamento
+- ITP - JO - JSR
+
+### ITP - JO - TRANSF INTELIGENTES
+
+- ITP - JO - TRANSF INTELIGENTES
 
 ### ITP - JSR
 
@@ -52,9 +47,14 @@
 
 - C
 
-### ITP - JO - JSR
+### Obrigatório no arranjo Pix
 
-- ITP - JO - JSR
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Habilitada para Iniciação de Pagamento
+- Instituições de pagamento
 
 ## OrgDomainClaims
 
@@ -76,9 +76,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | — |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 24313102-OBB-PAGTO |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
@@ -123,9 +123,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 24313102-OBB-PAGTO |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |

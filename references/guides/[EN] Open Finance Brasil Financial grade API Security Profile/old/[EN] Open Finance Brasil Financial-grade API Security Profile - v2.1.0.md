@@ -271,7 +271,7 @@ A confidential client is any client created through a secure method and that has
 
 ## 6\. Security considerations
 
-Participants shall support all security considerations specified in clause 8 of [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) and in the [Manual de Segurança de Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305).
+Participants shall support all security considerations specified in clause 8 of [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) and in the [Manual de Segurança de Banco Central do Brasil](../../../regulatory/Instrucao_Normativa_BCB_305.md).
 
 The Brazilian ICP issues RSA x509 certificates only; therefore, for simplicity, this section removes support for EC algorithms and requires that only encryption algorithms recommended by IANA be used.
 

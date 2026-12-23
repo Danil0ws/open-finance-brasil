@@ -61,7 +61,7 @@ Para casos que não estejam cobertos nesta página, as instituições devem gara
 
 REQ.PG-09100true
 
-![image-20251120-185401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430735/download)
+![image-20251120-185401.png](images/image-20251120-185401.png)
 
 * * *
 
@@ -69,7 +69,7 @@ REQ.PG-09100true
 
 REQ.PG-09200true
 
-![image-20251120-185748.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430777/download)
+![image-20251120-185748.png](images/image-20251120-185748.png)
 
 * * *
 
@@ -77,7 +77,7 @@ REQ.PG-09200true
 
 REQ.PG-09300true
 
-![image-20251123-175537.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430786/download)
+![image-20251123-175537.png](images/image-20251123-175537.png)
 
 * * *
 
@@ -85,46 +85,46 @@ REQ.PG-09300true
 
 REQ.PG-09400true
 
-![image-20251120-183955.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430759/download)
+![image-20251120-183955.png](images/image-20251120-183955.png)
 
 REQ.PG-09500true
 
-![image-20251123-175846.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430657/download)
+![image-20251123-175846.png](images/image-20251123-175846.png)
 
 REQ.PG-09600true  
  
 
-![image-20251121-195418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430660/download)
+![image-20251121-195418.png](images/image-20251121-195418.png)
 
 REQ.PG-09700true
 
-![07c27401-3170-4d65-8669-cfd5519af92b.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430798/download)
+![07c27401-3170-4d65-8669-cfd5519af92b.png](images/07c27401-3170-4d65-8669-cfd5519af92b.png)
 
 REQ.PG-10000true
 
-![image-20251121-191632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430804/download)
+![image-20251121-191632.png](images/image-20251121-191632.png)
 
 REQ.PG-10100true
 
-![image-20251121-141915.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430675/download)
+![image-20251121-141915.png](images/image-20251121-141915.png)
 
 REQ.PG-10200true
 
-![image-20251121-144823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430576/download)
+![image-20251121-144823.png](images/image-20251121-144823.png)
 
 REQ.PG-10300true
 
-![image-20251124-171202.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430807/download)
+![image-20251124-171202.png](images/image-20251124-171202.png)
 
 REQ.PG-10400true
 
-![image-20260323-170003.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430594/download)
+![image-20260323-170003.png](images/image-20260323-170003.png)
 
   
 
 REQ.PG-10500true
 
-![image-20251124-184027.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430633/download)
+![image-20251124-184027.png](images/image-20251124-184027.png)
 
 * * *
 
@@ -132,7 +132,7 @@ REQ.PG-10500true
 
 REQ.PG-10600true
 
-![image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430789/download)
+![image-20260323-165706.png](images/image-20260323-165706.png)
 
 * * *
 
@@ -140,11 +140,11 @@ REQ.PG-10600true
 
 REQ.PG-10700true
 
-![image-20251120-185316.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430732/download)
+![image-20251120-185316.png](images/image-20251120-185316.png)
 
 REC.PG-02600true
 
-![image-20251125-215521.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430810/download)
+![image-20251125-215521.png](images/image-20251125-215521.png)
 
 * * *
 
@@ -165,7 +165,7 @@ REQ.PG-10900
     -   **Exemplo de mensagem: Cancelamento não permitido.** Este pagamento já foi processado/cancelado. Verifique o status na sua instituição para confirmar a situação da transação.
         
 
-![image-20251121-192636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430780/download)REQ.PG-11000
+![image-20251121-192636.png](images/image-20251121-192636.png)REQ.PG-11000
 
 -   `REQ.PG-11000` Informar ao usuário sobre falha no cancelamento da solicitação.
     
@@ -174,7 +174,7 @@ REQ.PG-10900
     -   **Exemplo de mensagem:  Falha no cancelamento.** Não foi possível cancelar \[a solicitação\]. Tente novamente mais tarde.
         
 
-![image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430783/download)
+![image-20251126-201508.png](images/image-20251126-201508.png)
 
 * * *
 
@@ -188,7 +188,7 @@ wide760#F4F5F7
 
 REQ.PG-11000true
 
-![image-20251126-201508.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430783/download)
+![image-20251126-201508.png](images/image-20251126-201508.png)
 
 * * *
 
@@ -200,7 +200,7 @@ Esta seção descreve os requisitos e recomendações para tratar erros que ocor
 
 REC.PG-02700true
 
-![image-20251125-221528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172430555/child/attachment/att2172430612/download)
+![image-20251125-221528.png](images/image-20251125-221528.png)
 
 * * *
 

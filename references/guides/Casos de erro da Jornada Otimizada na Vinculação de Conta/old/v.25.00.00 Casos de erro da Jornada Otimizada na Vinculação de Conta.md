@@ -64,7 +64,7 @@ REQ.VC-10600#F4F5F7
     
     -   **Ações para prosseguir:** orientar o usuário conforme estratégia da instituição. 
         
-    -   **Exemplo de mensagem: Falha no compartilhamento de saldo e limite.** O vínculo de conta com a \[Instituição\] foi criado, mas o compartilhamento de saldo e limite falhou**.**  ![image-20260615-171038.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442053/download)
+    -   **Exemplo de mensagem: Falha no compartilhamento de saldo e limite.** O vínculo de conta com a \[Instituição\] foi criado, mas o compartilhamento de saldo e limite falhou**.**  ![image-20260615-171038.png](images/image-20260615-171038.png)
 
 # Gestão na ITP
 
@@ -83,7 +83,7 @@ REQ.VC-10800
     -   **Exemplo de mensagem:** Tivemos um problema com o cancelamento do compartilhamento de saldo e limite. Tente novamente.
         
 
-![image-20260615-173724.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442056/download)
+![image-20260615-173724.png](images/image-20260615-173724.png)
 
 * * *
 
@@ -95,7 +95,7 @@ wide760#F4F5F7
 
 REQ.VC-10800true
 
-![image-20260624-172348.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172442034/child/attachment/att2172442059/download)true
+![image-20260624-172348.png](images/image-20260624-172348.png)true
 
 Liste as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

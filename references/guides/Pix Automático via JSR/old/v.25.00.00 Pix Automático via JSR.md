@@ -11,7 +11,7 @@ A Jornada de Iniciação de **Pagamento Sem Redirecionamento (JSR)** ou Pix por 
 3.  Por fim, a ITP informa o resultado da solicitação de pagamento, concluindo a jornada.
     
 
-![image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432232/download)
+![image-20260112-181558.png](images/image-20260112-181558.png)
 
 * * *
 
@@ -29,7 +29,7 @@ Nas interfaces ilustrativas, a Instituição Iniciadora de Transação de Pagame
 
 ## Fluxo de telas
 
-![image-20260521-175605.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432241/download)
+![image-20260521-175605.png](images/image-20260521-175605.png)
 
 * * *
 
@@ -85,17 +85,17 @@ A ITP deve:
 -   Se houver erro, exibir mensagens claras e orientativas ao usuário.
     
 
-![image-20260527-190430.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432238/download)
+![image-20260527-190430.png](images/image-20260527-190430.png)
 
 REQ.PG-00100 a 00200true
 
 REQ.PG-00201 a 00202true
 
-![image-20260624-192020.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432124/download)
+![image-20260624-192020.png](images/image-20260624-192020.png)
 
 REQ.PG-00701 a 00707true
 
-![image-20260624-192056.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432109/download)
+![image-20260624-192056.png](images/image-20260624-192056.png)
 
 REQ.PG-00800true
 
@@ -123,13 +123,13 @@ REQ.PG-01900true
 
 REQ.PG-02000true
 
-![image-20260625-130012.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432064/download)
+![image-20260625-130012.png](images/image-20260625-130012.png)
 
 REQ.PG-02101 a 02102true
 
 REQ.PG-02200 a 02400true
 
-![image-20260625-130432.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432067/download)
+![image-20260625-130432.png](images/image-20260625-130432.png)
 
 REQ.PG-00999true
 
@@ -155,11 +155,11 @@ REQ.PG-01400true
 
 REQ.PG-01401 a 01402true
 
-![image-20260624-194235.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432103/download)
+![image-20260624-194235.png](images/image-20260624-194235.png)
 
 REC.PG-00100true
 
-![image-20260624-194313.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432106/download)
+![image-20260624-194313.png](images/image-20260624-194313.png)
 
 **Cenário: Onboarding**
 
@@ -167,17 +167,17 @@ REC.PG-00300 a 00500true
 
 REC.PG-00600true
 
-![image-20260623-204411.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432091/download)
+![image-20260623-204411.png](images/image-20260623-204411.png)
 
 REC.PG-00800 a 00900true
 
 REC.PG-01000true
 
-![image-20260623-205008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432097/download)
+![image-20260623-205008.png](images/image-20260623-205008.png)
 
 REC.PG-01300true
 
-![image-20260625-130605.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432070/download)
+![image-20260625-130605.png](images/image-20260625-130605.png)
 
 * * *
 
@@ -199,11 +199,11 @@ A ITP deve:
 
 REQ.PG-05899true
 
-![image-20260624-194743.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432085/download)
+![image-20260624-194743.png](images/image-20260624-194743.png)
 
 REQ.PG-05900 a 06000true
 
-![image-20260624-194916.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432088/download)
+![image-20260624-194916.png](images/image-20260624-194916.png)
 
 * * *
 
@@ -291,11 +291,11 @@ Conforme definido pelo arranjo de pagamento, o pagamento inicial avulso deve ser
 
 REQ.PG-07700true
 
-![image-20260929-180744.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432244/download)
+![image-20260929-180744.png](images/image-20260929-180744.png)
 
 REQ.PG-08100true
 
-![image-20260624-174843.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432073/download)
+![image-20260624-174843.png](images/image-20260624-174843.png)
 
 REC.PG-02100true
 
@@ -303,4 +303,4 @@ REC.PG-02102true
 
 Ex.: Você pode cancelar o pagamento até às 23:59 do dia anterior à data agendada.
 
-![image-20260826-134813.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432035/child/attachment/att2172432250/download)
+![image-20260826-134813.png](images/image-20260826-134813.png)

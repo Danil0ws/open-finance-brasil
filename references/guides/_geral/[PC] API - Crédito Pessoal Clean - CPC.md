@@ -12,7 +12,7 @@ Atualmente, a solicitação de portabilidade pode ser feita via registradora, ma
 
 ## 2\. Cronograma
 
-![image-20250829-131630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/905740587/child/attachment/att1326579757/download)
+![image-20250829-131630.png](images/image-20250829-131630.png)
 
 ## **3\. Obrigatoriedade de Participação**
 

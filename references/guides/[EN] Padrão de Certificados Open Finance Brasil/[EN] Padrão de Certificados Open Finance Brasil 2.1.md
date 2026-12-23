@@ -643,7 +643,7 @@ For message signing and secure communication with APIs used for the sharing of c
 
 Prior knowledge of the documents, standards and legislation listed below is recommended for the correct execution and analysis proposed by this guide:
 
--   Normative Instruction BCB n° 305 of 15/9/2022 - [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305)
+-   Normative Instruction BCB n° 305 of 15/9/2022 - [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305](../../regulatory/Instrucao_Normativa_BCB_305.md)
     
 -   Central Directory Operation Guide - Guia de Operação do Diretório Central
     

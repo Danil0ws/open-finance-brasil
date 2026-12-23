@@ -8,7 +8,7 @@ Por exemplo, o usuário inicia a jornada no aplicativo móvel da ITP, é direcio
 
 Nesses casos, ambas instituições precisam garantir que as transições sejam seguras, claras e com o mínimo de fricção possível para o usuário.
 
-![image-20260112-175014.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439043/download)
+![image-20260112-175014.png](images/image-20260112-175014.png)
 
 wide760panel\_c1
 
@@ -64,7 +64,7 @@ REQ.PG-03402
     Ex.: Você tem até xx minutos para confirmar a transação
     
 
-![image-20251123-170315.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439049/download)REQ.PG-03403#F4F5F7
+![image-20251123-170315.png](images/image-20251123-170315.png)REQ.PG-03403#F4F5F7
 
 ## Requisitos - ID
 
@@ -73,7 +73,7 @@ REQ.PG-03402
 -   `REQ.PG-03403` Para direcionamento do ambiente desktop da ITP para aplicativo da ID, receber o usuário com mensagem com instruções para continuidade da jornada.  
     
 
-![image-20251123-170436.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439046/download)wide760#F4F5F7panel\_c1
+![image-20251123-170436.png](images/image-20251123-170436.png)wide760#F4F5F7panel\_c1
 
 ## Recomendações - ITP
 
@@ -102,7 +102,7 @@ REC.PG-01502 a 01503
 -   `REC.PG-01503` Utilizar DeepLink nas jornadas iniciadas em dispositivos móveis.
     
 
-![image-20251123-170806.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439052/download)REC.PG-01504#F4F5F7
+![image-20251123-170806.png](images/image-20251123-170806.png)REC.PG-01504#F4F5F7
 
 ## Recomendações - ID
 
@@ -130,7 +130,7 @@ REQ.PG-06299
 
 REQ.PG-06300 a 06600true
 
-![image-20251123-171103.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439055/download)REQ.PG-01505#F4F5F7
+![image-20251123-171103.png](images/image-20251123-171103.png)REQ.PG-01505#F4F5F7
 
 ## Recomendações - ID
 
@@ -139,7 +139,7 @@ REQ.PG-06300 a 06600true
 -   `REC.PG-01505` No ambiente desktop, ao identificar que o usuário confirmou, cancelou ou que o tempo expirou, exibir a página de redirecionamento para a ITP.
     
 
-![image-20251123-171345.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439013/child/attachment/att2172439058/download)
+![image-20251123-171345.png](images/image-20251123-171345.png)
 
 * * *
 

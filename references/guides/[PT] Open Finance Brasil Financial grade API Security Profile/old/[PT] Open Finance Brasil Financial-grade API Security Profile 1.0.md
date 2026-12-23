@@ -349,7 +349,7 @@ Além disso, o cliente confidencial
 ## Considerações de segurança
 
 Os participantes devem apoiar todas as considerações de segurança especificadas na cláusula 8  
-\[Financial-grade API Security Profile 1.0 - Parte 2: Advanced\] \[FAPI-1-Advanced\] e o \[Manual de Segurança de Banco Central do Brasil\] ([https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=134).](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=134\).)  
+\[Financial-grade API Security Profile 1.0 - Parte 2: Advanced\] \[FAPI-1-Advanced\] e o \[Manual de Segurança de Banco Central do Brasil\] ([https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=134).](../../../regulatory/Instrucao_Normativa_BCB_134.md).)  
 O ICP Brasil emite certificados RSA x509 somente, portanto, para simplificar, a seção remove o suporte para algoritmos EC  
 e exige que apenas algoritmos de criptografia recomendados pela IANA sejam usados.
 

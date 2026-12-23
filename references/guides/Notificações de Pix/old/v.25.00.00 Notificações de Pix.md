@@ -20,7 +20,7 @@ A forma de envio da notificação é de livre escolha da instituição.
 -   `REQ.PG-09000` Notificar o usuário sobre o sucesso ou o insucesso do pagamento, informando o motivo em caso de insucesso, conforme as regras do arranjo de pagamento.
     
 
-![image-20251122-194806.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426534/child/attachment/att2172426574/download)
+![image-20251122-194806.png](images/image-20251122-194806.png)
 
 * * *
 

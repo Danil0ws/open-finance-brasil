@@ -49,10 +49,10 @@ REQ.PG-15500true
 
 REQ.PG-15600true
 
-![image-20260624-164722.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440105/child/attachment/att2172440137/download)
+![image-20260624-164722.png](images/image-20260624-164722.png)
 
 REC.PG-04700true
 
-![image-20251124-185801.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440105/child/attachment/att2172440389/download)
+![image-20251124-185801.png](images/image-20251124-185801.png)
 
 * * *

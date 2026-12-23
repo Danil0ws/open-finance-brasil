@@ -20,7 +20,7 @@ O uso incorreto ou indevido de qualquer elemento da marca Open Finance será tra
 
 A marca Open Finance é uma marca mista, e deve ser sempre aplicada na sua forma íntegra, constituída pelo conjunto símbolo e logotipo. O símbolo pode ser aplicado sozinho, mas, na função de ícone, possui normas específicas. A versão colorida da marca usa as cores azul-claro e grafite da paleta de cores e deve sempre preservar o contraste e a legibilidade. A marca Open Finance apresenta-se apenas na versão horizontal.
 
-![Screenshot 2025-09-25 at 11.40.05.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420878/download)
+![Screenshot 2025-09-25 at 11.40.05.png](images/Screenshot%202025-09-25%20at%2011.40.05.png)
 
 [Baixar a versão colorida em SVG](https://ob-public-files.s3.amazonaws.com/marca_open_finance.ai)
 
@@ -30,7 +30,7 @@ A marca Open Finance é uma marca mista, e deve ser sempre aplicada na sua forma
 
 As versões monocromáticas positiva (preta) e negativa (branca) devem ser aplicadas em casos de fundos coloridos em que a versão colorida não tem legibilidade ou contraste. Sendo a versão positiva aplicada para fundos coloridos claros, e a versão negativa para fundos coloridos escuros. Quando a cor de fundo for o azul-escuro ou o azul-claro da paleta de cores, a marca deve sempre ser aplicada na versão negativa (branca), conforme ilustrado abaixo.
 
-![Screenshot 2025-09-25 at 11.39.21.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420881/download)
+![Screenshot 2025-09-25 at 11.39.21.png](images/Screenshot%202025-09-25%20at%2011.39.21.png)
 
 [Baixar a versão positiva em SVG](https://ob-public-files.s3.amazonaws.com/marca_positiva_open_finance.svg)
 
@@ -42,13 +42,13 @@ As versões monocromáticas positiva (preta) e negativa (branca) devem ser aplic
 
 A redução máxima da marca é o menor tamanho permitido, preservando sua legibilidade. Foi estabelecido que o tamanho mínimo para a altura da marca Open Finance nunca seja inferior a 12,5mm ou 35,6px. As medidas estão em milímetros para mídias impressas e em pixels para mídias digitais.
 
-![Screenshot 2025-09-25 at 11.38.43.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420869/download)
+![Screenshot 2025-09-25 at 11.38.43.png](images/Screenshot%202025-09-25%20at%2011.38.43.png)
 
 ### Margem de segurança
 
 A margem de segurança é a área imaginária (linha tracejada ciano) de não interferência nos elementos da marca, assegurando a sua correta percepção. A dimensão h é o espaçamento definido a partir da altura da “asa” do símbolo, conforme ilustra o diagrama abaixo.
 
-![Screenshot 2025-09-25 at 11.40.58.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420884/download)
+![Screenshot 2025-09-25 at 11.40.58.png](images/Screenshot%202025-09-25%20at%2011.40.58.png)
 
 * * *
 
@@ -60,7 +60,7 @@ O símbolo é um elemento importante da identidade visual da marca Open Finance,
 
 Não é permitido o uso de gradientes, sombras e efeitos no símbolo, por não preservar as características nem garantir a legibilidade deste.
 
-![Screenshot 2025-09-25 at 11.42.27.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420893/download)
+![Screenshot 2025-09-25 at 11.42.27.png](images/Screenshot%202025-09-25%20at%2011.42.27.png)
 
 [Baixar a versão colorida em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_open_finance.HTML.svg)
 
@@ -70,13 +70,13 @@ Não é permitido o uso de gradientes, sombras e efeitos no símbolo, por não p
 
 A redução máxima do símbolo é o menor tamanho permitido, preservando sua legibilidade. Foi estabelecido que o tamanho mínimo para a altura do símbolo Open Finance nunca seja inferior a 10,6mm ou 30px. A espessura do contorno na redução máxima é de 1pt, de forma a garantir as características e legibilidade do símbolo. As medidas estão em milímetros para mídias impressas e em pixels para mídias digitais.
 
-![Screenshot 2025-09-25 at 11.44.04.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420890/download)
+![Screenshot 2025-09-25 at 11.44.04.png](images/Screenshot%202025-09-25%20at%2011.44.04.png)
 
 ## Margem de segurança
 
 A margem de segurança é a área imaginária (linha pontilhada ciano) de não interferência nos elementos do símbolo, assegurando a sua correta percepção. A dimensão h é o espaçamento definido a partir da altura da "asa" do símbolo.
 
-![Screenshot 2025-09-25 at 11.45.19.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420896/download)
+![Screenshot 2025-09-25 at 11.45.19.png](images/Screenshot%202025-09-25%20at%2011.45.19.png)
 
 * * *
 
@@ -88,7 +88,7 @@ Essa versão foi criada para circunstâncias específicas, em ambientes digitais
 
 Não é permitido o uso de gradientes, sombras e efeitos no ícone Open Finance, por não preservar as características nem garantir a legibilidade deste.
 
-![Screenshot 2025-09-25 at 11.49.02.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420902/download)
+![Screenshot 2025-09-25 at 11.49.02.png](images/Screenshot%202025-09-25%20at%2011.49.02.png)
 
 [Baixar a versão colorida em SVG](https://ob-public-files.s3.amazonaws.com/simbolo_contorno_open_finance.svg)
 
@@ -118,7 +118,7 @@ Para uma melhor adequação visual ao espaço disponível no widget, o símbolo 
 
 Como já explicado, o ícone Open Finance pode assumir a cor predominante do participante para melhor adequação à interface gráfica.
 
-![Screenshot 2025-09-25 at 11.48.43.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420807/child/attachment/att2172420899/download)
+![Screenshot 2025-09-25 at 11.48.43.png](images/Screenshot%202025-09-25%20at%2011.48.43.png)
 
 * * *
 

@@ -1,0 +1,105 @@
+# Open Finance Brasil — API Catalog
+
+> Catálogo consolidado de todas as APIs do ecossistema Open Finance Brasil (antigo Open Banking Brasil), extraído automaticamente das specs OpenAPI/Swagger do repositório oficial `OpenBanking-Brasil/all-services-repo`. Contém 55 APIs cobrindo contas, pagamentos, cartões, empréstimos, investimentos, seguros, câmbio, dados abertos e mais.
+
+Gerado em 2026-12-23. Cada link abaixo aponta para um arquivo Markdown com a descrição completa da API, incluindo todos os endpoints (método, path e resumo). Os arquivos podem ser consumidos individualmente ou em conjunto via `llms-full.txt`.
+
+## Contas (Accounts)
+
+- [API Accounts - Open Finance Brasil v2.5.0](api-accounts-open-finance-brasil-v250.md): API de contas de depósito à vista, contas de poupança e contas pré-pagas do Open Finance Brasil – Fase 2.
+- [API Accounts - Open Finance Brasil v2.5.1](api-accounts-open-finance-brasil-v251.md): API de contas de depósito à vista, contas de poupança e contas pré-pagas do Open Finance Brasil – Fase 2.
+- [API Credit-cards-accounts - Open Finance Brasil v2.4.0-beta.2](api-credit-cards-accounts-open-finance-brasil-v240-beta2.md): API de contas de pagamento pós-pagas do Open Finance Brasil – Fase 2.
+- [API Credit-cards-accounts - Open Finance Brasil v2.4.0](api-credit-cards-accounts-open-finance-brasil-v240.md): API de contas de pagamento pós-pagas do Open Finance Brasil – Fase 2.
+- [API OpenData Unarranged Account Overdraft do Open Finance Brasil​ v1.1.0](api-opendata-unarranged-account-overdraft-do-open-finance-brasil-v110.md): A API descrita neste documento é referente as API Unarranged Account Overdraft da fase OpenData do Open Finance Brasil.
+
+## Credenciamento (Acquiring)
+
+- [API Acquiring Services - Open Finance Brasil v1.1.0](api-acquiring-services-open-finance-brasil-v110.md): API de Credenciamento do Open Finance Brasil – Fase 4.
+
+## Pagamentos (Payments)
+
+- [API Automatic Payments - Open Finance Brasil v2.0.0](api-automatic-payments-open-finance-brasil-v200.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Automatic Payments - Open Finance Brasil v2.1.0](api-automatic-payments-open-finance-brasil-v210.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Automatic Payments - Open Finance Brasil v2.2.0-rc.1](api-automatic-payments-open-finance-brasil-v220-rc1.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Automatic Payments - Open Finance Brasil v2.2.0-rc.2](api-automatic-payments-open-finance-brasil-v220-rc2.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Automatic Payments - Open Finance Brasil v2.2.0](api-automatic-payments-open-finance-brasil-v220.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Automatic Payments - Open Finance Brasil v2.2.1](api-automatic-payments-open-finance-brasil-v221.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Automatic Payments - Open Finance Brasil v3.0.0-beta.1](api-automatic-payments-open-finance-brasil-v300-beta1.md): API de Iniciação de Pagamentos automáticos, responsável por viabilizar as operações de iniciação de pagamentos automáticos (Pix automático e Transferências Inteligentes) para o Open Finance Brasil.
+- [API Enrollments for Payment Initiation - Open Finance Brasil v2.2.0-rc.1](api-enrollments-for-payment-initiation-open-finance-brasil-v220-rc1.md): Família de API para permitir o pagamento sem redirecionamento via Open Finance Brasil.
+- [API Enrollments for Payment Initiation - Open Finance Brasil v2.2.0-rc.2](api-enrollments-for-payment-initiation-open-finance-brasil-v220-rc2.md): Família de API para permitir o pagamento sem redirecionamento via Open Finance Brasil.
+- [API Enrollments for Payment Initiation - Open Finance Brasil v2.2.0-rc.3](api-enrollments-for-payment-initiation-open-finance-brasil-v220-rc3.md): Família de API para permitir o pagamento sem redirecionamento via Open Finance Brasil.
+- [API Enrollments for Payment Initiation - Open Finance Brasil v2.2.0](api-enrollments-for-payment-initiation-open-finance-brasil-v220.md): Família de API para permitir o pagamento sem redirecionamento via Open Finance Brasil.
+- [API Enrollments for Payment Initiation - Open Finance Brasil v2.3.0-rc.1](api-enrollments-for-payment-initiation-open-finance-brasil-v230-rc1.md): Família de API para permitir o pagamento sem redirecionamento via Open Finance Brasil.
+- [API Enrollments for Payment Initiation - Open Finance Brasil v2.3.0](api-enrollments-for-payment-initiation-open-finance-brasil-v230.md): Família de API para permitir o pagamento sem redirecionamento via Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v4.0.0](api-payment-initiation-open-finance-brasil-v400.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v4.0.1](api-payment-initiation-open-finance-brasil-v401.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v4.1.0-rc.1](api-payment-initiation-open-finance-brasil-v410-rc1.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v4.1.0](api-payment-initiation-open-finance-brasil-v410.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v5.0.0-beta.1](api-payment-initiation-open-finance-brasil-v500-beta1.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v5.0.0-rc.1](api-payment-initiation-open-finance-brasil-v500-rc1.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+- [API Payment Initiation - Open Finance Brasil v5.0.0](api-payment-initiation-open-finance-brasil-v500.md): API de Iniciação de Pagamentos, responsável por viabilizar as operações de iniciação de pagamentos para o Open Finance Brasil.
+
+## Investimentos e Previdência
+
+- [API Capitalization-bonds - Open Finance Brasil v2.1.0](api-capitalization-bonds-open-finance-brasil-v210.md): As APIs descritas neste documento é referente a API de Capitalização da fase OpenInsurance do Open Finance Brasil.
+- [API Investments - Open Finance Brasil v1.1.0](api-investments-open-finance-brasil-v110.md): Estas APIs visam o compartilhamento de dados sobre Investimentos e suas características entre as Instituições Financeiras participantes do Open Finance Brasil
+- [API Pension - Open Finance Brasil v2.1.0](api-pension-open-finance-brasil-v210.md): API de Previdência do Open Finance Brasil – Fase 4.
+
+## Outros
+
+- [API Consents - Open Finance Brasil v3.4.0-rc.1](api-consents-open-finance-brasil-v340-rc1.md): API que trata da criação, consulta, renovação e revogação de consentimentos para o Open Finance Brasil Dados cadastrais e transacionais - customer-data.
+- [API Consents - Open Finance Brasil v3.4.0](api-consents-open-finance-brasil-v340.md): API que trata da criação, consulta, renovação e revogação de consentimentos para o Open Finance Brasil Dados cadastrais e transacionais - customer-data.
+
+## Dados Abertos (Open Data)
+
+- [API Contas de Dados Abertos do Open Finance Brasil v1.0.2](api-contas-de-dados-abertos-do-open-finance-brasil-v102.md): A API descrita neste documento é referente as API Accounts da fase OpenData do Open Finance Brasil.
+- [API Contas de Dados Abertos do Open Finance Brasil v1.1.0](api-contas-de-dados-abertos-do-open-finance-brasil-v110.md): A API descrita neste documento é referente as API Accounts da fase OpenData do Open Finance Brasil.
+- [API OpenData Channels do Open Finance Brasil v2.0.2](api-opendata-channels-do-open-finance-brasil-v202.md): A API descrita neste documento é referente as API Channels da fase OpenData do Open Finance Brasil.
+- [API OpenData Channels do Open Finance Brasil v2.1.0](api-opendata-channels-do-open-finance-brasil-v210.md): A API descrita neste documento é referente as API Channels da fase OpenData do Open Finance Brasil.
+- [API OpenData Financings do Open Finance Brasil v1.1.0](api-opendata-financings-do-open-finance-brasil-v110.md): A API descrita neste documento é referente as API Financings da fase OpenData do Open Finance Brasil.
+- [API OpenData Invoice Financings do Open Finance Brasil v1.1.0](api-opendata-invoice-financings-do-open-finance-brasil-v110.md): A API descrita neste documento é referente as API Invoice Financings da fase OpenData do Open Finance Brasil.
+
+## Portabilidade de Crédito
+
+- [API Credit Portability - Open Finance Brasil v1.1.0-rc.1](api-credit-portability-open-finance-brasil-v110-rc1.md): A API de Portabilidade de Crédito permite que usuários transfiram suas operações de crédito e arrendamento mercantil entre instituições financeiras em busca de melhores condições para o Open Finance Brasil.
+- [API Credit Portability - Open Finance Brasil v1.1.0](api-credit-portability-open-finance-brasil-v110.md): A API de Portabilidade de Crédito permite que usuários transfiram suas operações de crédito e arrendamento mercantil entre instituições financeiras em busca de melhores condições para o Open Finance Brasil.
+- [API Payroll Credit Portability - Open Finance Brasil v1.0.0-RC.1](api-payroll-credit-portability-open-finance-brasil-v100-rc1.md): A API de Portabilidade de Crédito Consignado permite que usuários transfiram suas operações de crédito e arrendamento mercantil entre instituições financeiras em busca de melhores condições para o Open Finance Brasil.
+- [API Payroll Credit Portability - Open Finance Brasil v1.0.0-beta.2](api-payroll-credit-portability-open-finance-brasil-v100-beta2.md): A API de Portabilidade de Crédito Consignado permite que usuários transfiram suas operações de crédito e arrendamento mercantil entre instituições financeiras em busca de melhores condições para o Open Finance Brasil.
+
+## Clientes (Customers)
+
+- [API Customers - Open Finance Brasil v2.3.0](api-customers-open-finance-brasil-v230.md): API de dados cadastrais de clientes do Open Finance Brasil – Fase 2.
+
+## Câmbio (Exchange)
+
+- [API Exchange - Open Finance Brasil v1.1.0](api-exchange-open-finance-brasil-v110.md): API de Câmbio do Open Finance Brasil – Fase 4.
+- [API Exchanges - Open Finance Brasil v1.1.0](api-exchanges-open-finance-brasil-v110.md): API de informações de operações de Câmbio Open Finance Brasil – Fase 4.
+
+## Empréstimos (Loans)
+
+- [API Loans - Open Finance Brasil v2.6.0](api-loans-open-finance-brasil-v260.md): API de informações de operações de empréstimos do Open Finance Brasil – Fase 2.
+- [API Loans - Open Finance Brasil v2.7.0-rc.1](api-loans-open-finance-brasil-v270-rc1.md): API de informações de operações de empréstimos do Open Finance Brasil – Fase 2.
+- [API Loans - Open Finance Brasil v2.7.0](api-loans-open-finance-brasil-v270.md): API de informações de operações de empréstimos do Open Finance Brasil – Fase 2.
+- [API OpenData Loans do Open Finance Brasil v1.1.0](api-opendata-loans-do-open-finance-brasil-v110.md): A API descrita neste documento é referente as API Loans da fase OpenData do Open Finance Brasil.
+
+## Cartões de Crédito (Credit Cards)
+
+- [API OpenData Credit Cards do Open Finance Brasil v1.0.2](api-opendata-credit-cards-do-open-finance-brasil-v102.md): A API descrita neste documento é referente as API Credit Cards da fase OpenData do Open Finance Brasil.
+- [API OpenData Credit Cards do Open Finance Brasil v1.1.0](api-opendata-credit-cards-do-open-finance-brasil-v110.md): A API descrita neste documento é referente as API Credit Cards da fase OpenData do Open Finance Brasil.
+
+## Seguros (Insurance)
+
+- [API Seguros - Open Finance Brasil v2.0.1](api-seguros-open-finance-brasil-v201.md): As APIs descritas neste documento são referentes a API de Seguros da fase OpenInsurance do Open Finance Brasil.
+- [API Seguros - Open Finance Brasil v2.1.0](api-seguros-open-finance-brasil-v210.md): As APIs descritas neste documento são referentes a API de Seguros da fase OpenInsurance do Open Finance Brasil.
+
+## Webhook
+
+- [API Webhook - Open Finance Brasil v1.3.0-rc.1](api-webhook-open-finance-brasil-v130-rc1.md): API de Webhook é responsável por notificar eventos definidos em cada uma das APIs que possuem a funcionalidade no Open Finance Brasil.
+- [API Webhook - Open Finance Brasil v1.3.0-rc.2](api-webhook-open-finance-brasil-v130-rc2.md): API de Webhook é responsável por notificar eventos definidos em cada uma das APIs que possuem a funcionalidade no Open Finance Brasil.
+- [API Webhook - Open Finance Brasil v1.3.0](api-webhook-open-finance-brasil-v130.md): API de Webhook é responsável por notificar eventos definidos em cada uma das APIs que possuem a funcionalidade no Open Finance Brasil.
+
+## Optional
+
+- [Repositório oficial](https://github.com/OpenBanking-Brasil/all-services-repo): Código-fonte das specs OpenAPI/Swagger do Open Finance Brasil
+- [Portal Open Finance Brasil](https://openfinancebrasil.org.br): Site oficial com documentação regulatória e guias de implementação
+- [Área Desenvolvedor](https://openfinancebrasil.atlassian.net/wiki/spaces/OF/overview): Wiki técnica com detalhes de implementação e changelog

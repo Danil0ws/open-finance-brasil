@@ -9,7 +9,7 @@
 -   `REQ.DC-00100` Disponibilizar o ambiente Open Finance nos seus canais, incluindo-o no primeiro nível do menu principal, para garantir acesso rápido e fácil ao usuário.
     
 
-![image-20260825-120250.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421060/download)
+![image-20260825-120250.png](images/image-20260825-120250.png)
 
 #F4F5F7
 
@@ -20,7 +20,7 @@
 -   `REC.DC-00100` Na primeira utilização do usuário, realizar onboarding objetivo, apresentando as funcionalidades disponibilizadas pela instituição no ambiente Open Finance. Disponibilizar, também, link de acesso à **Área do Cidadão** para consulta de informações relacionadas ao Open Finance.
     
 
-![image-20260825-120522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421057/download)
+![image-20260825-120522.png](images/image-20260825-120522.png)
 
 * * *
 
@@ -72,7 +72,7 @@ Os nomes das seções apresentadas são ilustrativos. As instituições podem ad
 1.  **Termos e condições:** quando aplicável, disponibilizar termos e condições de uso somente na área de gestão.
     
 
-![image-20251123-201418.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421045/download)#F4F5F7
+![image-20251123-201418.png](images/image-20251123-201418.png)#F4F5F7
 
 ## Recomendações - instituições participantes
 
@@ -81,4 +81,4 @@ Os nomes das seções apresentadas são ilustrativos. As instituições podem ad
 1.  **Conteúdos institucionais:** na tela inicial da área de gestão do Open Finance, exibir opções como “O que é o Open Finance?” e “Ler Termos de Uso” facilitando o acesso a informações essenciais sobre o funcionamento e os direitos do usuário no Open Finance.
     
 
-![image-20251123-201545.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172421026/child/attachment/att2172421048/download)
+![image-20251123-201545.png](images/image-20251123-201545.png)

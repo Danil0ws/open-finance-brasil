@@ -11,7 +11,7 @@ A Jornada de Iniciação de **Pagamento Sem Redirecionamento (JSR)** ou Pix por 
 3.  Por fim, a ITP informa o resultado da solicitação de pagamento, concluindo a jornada.
     
 
-![image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429503/download)
+![image-20260112-181558.png](images/image-20260112-181558.png)
 
 * * *
 
@@ -21,7 +21,7 @@ A Jornada de Iniciação de **Pagamento Sem Redirecionamento (JSR)** ou Pix por 
 
 ## Fluxo de telas
 
-![image-20260619-195817.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429509/download)
+![image-20260619-195817.png](images/image-20260619-195817.png)
 
 * * *
 
@@ -80,15 +80,15 @@ A ITP deve:
 ###   
 Métodos de iniciação com Pix
 
-![image-20260319-194816.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429506/download)
+![image-20260319-194816.png](images/image-20260319-194816.png)
 
 REQ.PG-00100 a 00200true
 
-![image-20260619-195942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429494/download)
+![image-20260619-195942.png](images/image-20260619-195942.png)
 
 REQ.PG-00201 a 00202true
 
-![image-20260619-200118.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429497/download)
+![image-20260619-200118.png](images/image-20260619-200118.png)
 
 REQ.PG-00800true
 
@@ -102,15 +102,15 @@ REQ.PG-01200true
 
 REQ.PG-01201 a 01202true
 
-![image-20260619-200421.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429500/download)
+![image-20260619-200421.png](images/image-20260619-200421.png)
 
 REQ.PG-01203 a 01204true
 
-![image-20260619-200556.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429491/download)
+![image-20260619-200556.png](images/image-20260619-200556.png)
 
 REQ.PG-01205 a 01209true
 
-![image-20260827-123609.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429584/download)
+![image-20260827-123609.png](images/image-20260827-123609.png)
 
 REQ.PG-01210trueREQ.PG-01211true
 
@@ -134,11 +134,11 @@ REQ.PG-02100true
 
 REQ.PG-02200 a 02400true
 
-![image-20260827-124007.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429590/download)
+![image-20260827-124007.png](images/image-20260827-124007.png)
 
 REC.PG-00100true
 
-![image-20260619-201838.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429476/download)
+![image-20260619-201838.png](images/image-20260619-201838.png)
 
 **Cenário: Onboarding**
 
@@ -148,7 +148,7 @@ REC.PG-00300 a 00500true
 
 REC.PG-00600true
 
-![image-20260619-201901.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429479/download)
+![image-20260619-201901.png](images/image-20260619-201901.png)
 
 REC.PG-00800 a 00900true
 
@@ -158,7 +158,7 @@ REc.PG-01100true
 
 REC.PG-01300true
 
-![image-20260827-124107.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429587/download)
+![image-20260827-124107.png](images/image-20260827-124107.png)
 
 * * *
 
@@ -177,11 +177,11 @@ A ITP deve:
 
 REQ.PG-05899true
 
-![image-20260619-202226.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429470/download)
+![image-20260619-202226.png](images/image-20260619-202226.png)
 
 REQ.PG-05900 a 06000true
 
-![image-20260619-202433.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429473/download)
+![image-20260619-202433.png](images/image-20260619-202433.png)
 
 * * *
 
@@ -243,11 +243,11 @@ A experiência de alteração permite que o usuário altere parâmetros como dat
 
 Consulte a página **Gestão de Pix Agendado** para mais informações.
 
-![image-20260826-135544.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429581/download)
+![image-20260826-135544.png](images/image-20260826-135544.png)
 
 REQ.PG-08100true
 
-![image-20260619-203021.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429461/download)
+![image-20260619-203021.png](images/image-20260619-203021.png)
 
 REC.PG-02100true
 
@@ -255,4 +255,4 @@ REC.PG-02101true
 
 REC.PG-02102true
 
-![image-20260826-135448.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172429434/child/attachment/att2172429575/download)
+![image-20260826-135448.png](images/image-20260826-135448.png)

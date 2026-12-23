@@ -1,7 +1,7 @@
 # CASAS BAHIA PAY INSTITUICAO DE PAGAMENTO LTDA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,13 +31,13 @@
 
 - Homologada no Pix Tester
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Indíce de disponibilidade do Pix
 
 - D
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
 
 ## OrgDomainClaims
 

@@ -1,7 +1,7 @@
 # BANCO CSF S/A
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -74,6 +74,6 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| d1d16ab0-8353-4d9a-be25-d2d03412cd18 | Active | https://openfinance.carrefoursolucoes.com.br/carrefour | [link](https://openfinance.carrefoursolucoes.com.br/carrefour/.well-known/openid-configuration) | OK | [d1d16ab0-8353-4d9a-be25-d2d03412cd18.openid-configuration.md](./d1d16ab0-8353-4d9a-be25-d2d03412cd18.openid-configuration.md) |
 | 3eebd1f2-b00c-4824-b2c0-b84850c22861 | Active | https://openfinance.carrefoursolucoes.com.br/atacadao | [link](https://openfinance.carrefoursolucoes.com.br/atacadao/.well-known/openid-configuration) | OK | [3eebd1f2-b00c-4824-b2c0-b84850c22861.openid-configuration.md](./3eebd1f2-b00c-4824-b2c0-b84850c22861.openid-configuration.md) |
+| d1d16ab0-8353-4d9a-be25-d2d03412cd18 | Active | https://openfinance.carrefoursolucoes.com.br/carrefour | [link](https://openfinance.carrefoursolucoes.com.br/carrefour/.well-known/openid-configuration) | OK | [d1d16ab0-8353-4d9a-be25-d2d03412cd18.openid-configuration.md](./d1d16ab0-8353-4d9a-be25-d2d03412cd18.openid-configuration.md) |
 | 9453be3f-6269-4639-9459-eee8583a6ac0 | Active | https://openfinance.carrefoursolucoes.com.br/samsclub | [link](https://openfinance.carrefoursolucoes.com.br/samsclub/.well-known/openid-configuration) | OK | [9453be3f-6269-4639-9459-eee8583a6ac0.openid-configuration.md](./9453be3f-6269-4639-9459-eee8583a6ac0.openid-configuration.md) |

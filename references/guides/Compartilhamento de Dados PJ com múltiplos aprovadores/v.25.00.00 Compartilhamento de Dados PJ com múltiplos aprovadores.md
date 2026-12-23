@@ -48,7 +48,7 @@ A Instituição Receptora deve conduzir essa etapa de forma clara, transparente 
 
 `REQ.DC-05100` Garantir que cada marca seja exibida uma única vez, mesmo que existam múltiplos registros para ela no Diretório de Participantes.
 
-img 100![image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423466/download)
+img 100![image-20260728-125712.png](images/image-20260728-125712.png)
 
 **Cenário: Seleção de dados**
 
@@ -67,7 +67,7 @@ img 100![image-20260728-125712.png](https://openfinancebrasil.atlassian.net/wiki
 
 `REQ.DC-05700` Em cenários de transações de crédito, investimento e/ou câmbio, informar ao usuário que novas operações ou contratações dessas categorias terão seus dados automaticamente incorporados ao consentimento vigente.
 
-img 200![image-20260825-204506.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423532/download)
+img 200![image-20260825-204506.png](images/image-20260825-204506.png)
 
 **Cenário: Prazo de consentimento**
 
@@ -79,7 +79,7 @@ img 200![image-20260825-204506.png](https://openfinancebrasil.atlassian.net/wiki
 
 `REQ.DC-06100` No caso de prazo indeterminado, identificar para o usuário como Indeterminado ou termo similar.
 
-img 300![image-20260623-014323.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423475/download)
+img 300![image-20260623-014323.png](images/image-20260623-014323.png)
 
 **Cenário: Informações da solicitação**
 
@@ -97,7 +97,7 @@ De acordo com a regulação vigente, na jornada de Compartilhamento de Dados, a 
 
 `REQ.DC-06200` Se apresentar Termos e Condições, exibir o conteúdo de forma clara e objetiva.
 
-img 400![image-20260728-130227.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423481/download)
+img 400![image-20260728-130227.png](images/image-20260728-130227.png)
 
 **Nota**
 
@@ -121,7 +121,7 @@ Caso os dados compartilhados sejam informações pontuais ou de prazo curto (por
 
 `REC.DC-01400` Possibilitar que o usuário visualize, de forma clara e intuitiva, os dados que compõem cada agrupamento.
 
-img 600![image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423487/download)
+img 600![image-20260623-014941.png](images/image-20260623-014941.png)
 
 `REC.DC-01500` Nos casos em que o usuário não possua cadastro prévio, além dos campos obrigatórios, solicitar informações adicionais necessárias para o seguimento da jornada.
 
@@ -140,7 +140,7 @@ img 600![image-20260623-014941.png](https://openfinancebrasil.atlassian.net/wiki
 
 `REC.DC-02100` Alertar sobre a possibilidade de falha na jornada em dispositivos com o recurso de ocultação de aplicativos ativado, orientando o usuário a desativar esse recurso se necessário.
 
-![image-20260623-015249.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423484/download)
+![image-20260623-015249.png](images/image-20260623-015249.png)
 
 * * *
 
@@ -174,7 +174,7 @@ A Instituição Receptora deve informar de forma clara que o direcionamento est�
 
 `REQ.DC-07200` Em dispositivos móveis, direcionar o usuário diretamente para o aplicativo da IT, sem passar por navegadores intermediários.
 
-img 800![image-20260623-015632.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423499/download)#F4F5F7
+img 800![image-20260623-015632.png](images/image-20260623-015632.png)#F4F5F7
 
 ## Requisitos - IT
 
@@ -193,7 +193,7 @@ img 800![image-20260623-015632.png](https://openfinancebrasil.atlassian.net/wiki
 5.  Direcionar para o aplicativo da IT (Hybrid Flow com Hand-off) ou para o ambiente em desktop da IT (Hybrid Flow).
     
 
-img 900![image-20251118-131123.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423496/download)#F4F5F7
+img 900![image-20251118-131123.png](images/image-20251118-131123.png)#F4F5F7
 
 ## Recomendações - IR
 
@@ -223,7 +223,7 @@ A Instituição Transmissora deve solicitar a autenticação conforme seus padr�
 
 `REQ.DC-07600` Em dispositivo móvel, não exigir navegadores intermediários no direcionamento do usuário que vem do aplicativo da IR.
 
-img 1000![image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423493/download)
+img 1000![image-20260120-135745.png](images/image-20260120-135745.png)
 
 **Cenário: Validação da titularidade**
 
@@ -235,7 +235,7 @@ img 1000![image-20260120-135745.png](https://openfinancebrasil.atlassian.net/wik
 
 `REQ.DC-08000` Se a titularidade validada após a autenticação for diferente daquela associada à solicitação, informar quais os procedimentos disponíveis para resolução do problema.
 
-img 1100![image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423502/download)
+img 1100![image-20260623-020631.png](images/image-20260623-020631.png)
 
 * * *
 
@@ -257,7 +257,7 @@ img 1100![image-20260623-020631.png](https://openfinancebrasil.atlassian.net/wik
 
 `REQ.DC-08300` Exibir somente as categorias e os agrupamentos de dados selecionados pelo usuário no ambiente da Instituição Receptora de Dados.
 
-img 1200![image-20260623-020952.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423508/download)
+img 1200![image-20260623-020952.png](images/image-20260623-020952.png)
 
 **Cenário: Seleção de origem**
 
@@ -271,7 +271,7 @@ Caso o login do usuário na Instituição Transmissora de Dados utilize o númer
 
 `REQ.DC-08600` Em casos de multiplicidade de origem/produto para as categorias de dados, quando uma mesma marca contemplar diferentes instituições percebidas pelo usuário de forma segregada, deixar claro a qual instituição cada opção de origem pertence.
 
-img 1300![image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423505/download)
+img 1300![image-20260623-021550.png](images/image-20260623-021550.png)
 
 `REQ.DC-08700` Disponibilizar multiplicidade de origem/produto somente para as seguintes categorias: Dados de contas (contas de depósito à vista, de poupança e de pagamento pré-pagas ou pós-pagas) e Cartões de crédito.
 
@@ -285,7 +285,7 @@ img 1300![image-20260623-021550.png](https://openfinancebrasil.atlassian.net/wik
 
 Os dados transacionais, operações de crédito, investimentos e de operações de câmbio serão compartilhados por até 12 meses retroativos, conforme [Resolução Conjunta nº1](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1).
 
-img 1400![image-20260623-021800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423517/download)
+img 1400![image-20260623-021800.png](images/image-20260623-021800.png)
 
 **Cenário: Detalhes dos dados compartilhados**
 
@@ -305,7 +305,7 @@ Para apresentar os detalhamentos que a Instituição Transmissora de Dados julga
 
 `REQ.DC-09300` Para situações nas quais o usuário compartilha uma categoria de produtos ou de contratos por meio de seleção única (ex.: operações de crédito, investimento e/ou câmbio), considerar todas as permissões para os produtos da mesma categoria, ainda que não os comercialize no momento da confirmação.
 
-img 1500![image-20260623-021927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423514/download)
+img 1500![image-20260623-021927.png](images/image-20260623-021927.png)
 
 **Cenário: Dinâmica de aprovação adicional, além do solicitante**
 
@@ -337,7 +337,7 @@ A etapa de confirmação do usuário solicitante na Instituição Transmissora d
 
 `REQ.DC-12500` Ao concluir a etapa de confirmação redirecionar o solicitante de volta para a Instituição Receptora de Dados.
 
-![image-20260623-025841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423523/download)
+![image-20260623-025841.png](images/image-20260623-025841.png)
 
 **Cenário: Confirmação do aprovador**
 
@@ -358,7 +358,7 @@ A etapa de confirmação do usuário solicitante na Instituição Transmissora d
 
 `REQ.DC-13200` No fluxo do aprovador, deixar claro que caso o prazo expire será necessário um novo pedido de compartilhamento.
 
-![image-20260623-030050.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423520/download)#F4F5F7
+![image-20260623-030050.png](images/image-20260623-030050.png)#F4F5F7
 
 ## Recomendações - IT
 
@@ -425,7 +425,7 @@ A Instituição Transmissora deve garantir que o redirecionamento seja automáti
 
 `REQ.DC-10700` Redirecionar o usuário ao mesmo ambiente da IR utilizado no início da jornada (aplicativo ou browser).
 
-img 1800![image-20260818-185441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423529/download)#F4F5F7
+img 1800![image-20260818-185441.png](images/image-20260818-185441.png)#F4F5F7
 
 ## Recomendações - IT
 
@@ -437,7 +437,7 @@ img 1800![image-20260818-185441.png](https://openfinancebrasil.atlassian.net/wik
 
 `REC.DC-02600` Utilizar elementos visuais e textuais que reforcem o redirecionamento, como _loaders_, animações, barras de progresso ou indicadores visuais.
 
-![image-20260818-184204.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423535/download)
+![image-20260818-184204.png](images/image-20260818-184204.png)
 
 * * *
 
@@ -473,7 +473,7 @@ A IR deve comunicar o resultado da jornada de forma clara e, em caso de sucesso,
 
 Como o consentimento ainda não foi efetivado, não é necessário apresentar o resumo da solicitação.
 
-img 2000![image-20260623-030450.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423460/download)
+img 2000![image-20260623-030450.png](images/image-20260623-030450.png)
 
 **Cenário: Consentimento recém confirmado**
 
@@ -489,7 +489,7 @@ img 2000![image-20260623-030450.png](https://openfinancebrasil.atlassian.net/wik
 
 `REQ.DC-13700` Em caso de erro, especificar o problema e acrescentar uma orientação para resolução, se possível.
 
-![image-20260623-030646.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423431/child/attachment/att2172423457/download)
+![image-20260623-030646.png](images/image-20260623-030646.png)
 
 **Cenário: Consentimento recém confirmado**
 

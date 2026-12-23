@@ -20,7 +20,7 @@ A Jornada de **Vinculação de Conta para pagamentos Sem Redirecionamento (JSR)*
 
 # Jornada de Vinculação de Conta (JSR)
 
-![image-20260713-143447.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441550/download)
+![image-20260713-143447.png](images/image-20260713-143447.png)
 
 * * *
 
@@ -40,7 +40,7 @@ Nas interfaces ilustrativas, a Instituição Iniciadora de Transação de Pagame
 
 # Fluxo de telas
 
-![image-20260713-143731.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441565/download)
+![image-20260713-143731.png](images/image-20260713-143731.png)
 
 * * *
 
@@ -120,7 +120,7 @@ REQ.VC-00100 a 00600#F4F5F7
 -   `REQ.VC-00600` Informar ao usuário que ao continuar, ele será direcionado para a ID para confirmar a vinculação.
     
 
-![image-20260610-183710.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441562/download)
+![image-20260610-183710.png](images/image-20260610-183710.png)
 
 REQ.VC-01200 a 01700
 
@@ -139,7 +139,7 @@ REQ.VC-01200 a 01700
 -   `REQ.VC-01700` Exibir cada marca uma única vez, mesmo que existam múltiplos registros para ela no Diretório de Participantes.
     
 
-![image-20260610-184522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441559/download)REC.VC-00100 a 00700#F4F5F7
+![image-20260610-184522.png](images/image-20260610-184522.png)REC.VC-00100 a 00700#F4F5F7
 
 ## Recomendações - ITP
 
@@ -160,7 +160,7 @@ REQ.VC-01200 a 01700
 -   `REC.VC-00700` No onboarding, informar claramente os benefícios da jornada com Open Finance, destacando pontos como segurança, rapidez e praticidade.
     
 
-![image-20260610-184929.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441571/download)REC.VC-00800 a 01100
+![image-20260610-184929.png](images/image-20260610-184929.png)REC.VC-00800 a 01100
 
 **Cenário: Geral**
 
@@ -173,7 +173,7 @@ REQ.VC-01200 a 01700
 -   `REC.VC-01100` Alertar sobre a possibilidade de falha na jornada em dispositivos com o recurso de ocultação de aplicativos ativado, orientando o usuário a desativar esse recurso se necessário.
     
 
-![image-20260610-185248.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441568/download)
+![image-20260610-185248.png](images/image-20260610-185248.png)
 
 * * *
 
@@ -235,7 +235,7 @@ REQ.VC-02800
 -   `REQ.VC-02800` Em dispositivos móveis, direcionar o usuário diretamente para o aplicativo da ID, sem passar por navegadores intermediários.
     
 
-![image-20260610-185619.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441574/download)
+![image-20260610-185619.png](images/image-20260610-185619.png)
 
 REC.VC-01200 a 01300#F4F5F7
 
@@ -248,7 +248,7 @@ REC.VC-01200 a 01300#F4F5F7
 -   `REC.VC-01300` Utilizar elementos visuais e textuais que reforcem o direcionamento, como loaders, animações, barras de progresso ou indicadores visuais.
     
 
-![image-20260716-195220.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441628/download)
+![image-20260716-195220.png](images/image-20260716-195220.png)
 
 * * *
 
@@ -294,7 +294,7 @@ A ID deve:
 -   `REQ.VC-03200` Impedir que um usuário com CPF diferente daquele declarado pela ITP acesse a tela de autorização do vínculo de conta, informando com clareza sobre o motivo do impedimento.
     
 
-![image-20260610-185916.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441580/download)REQ.VC-03300
+![image-20260610-185916.png](images/image-20260610-185916.png)REQ.VC-03300
 
 **Cenário: Seleção da conta de débito**
 
@@ -315,7 +315,7 @@ REQ.VC-03400 a 03800
 -   `REQ.VC-03800` Manter o texto da opção de confirmação consistente, mesmo se a conta ainda não tiver sido selecionada.
     
 
-![image-20260616-143702.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441577/download)
+![image-20260616-143702.png](images/image-20260616-143702.png)
 
 Fluxograma ITP > IDtrue
 
@@ -338,7 +338,7 @@ Após se autenticar, o usuário deve visualizar, na ID, todas as informações d
 -   `REQ.VC-04400` Exibir o nome da instituição responsável pela iniciação da transação de pagamento.
     
 
-![image-20260713-145052.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441586/download)REQ.VC-04500 a 05000
+![image-20260713-145052.png](images/image-20260713-145052.png)REQ.VC-04500 a 05000
 
 -   `REQ.VC-04500` Permitir a definição dos limites diário e por transação para pagamentos com o vínculo de conta.
     
@@ -366,7 +366,7 @@ REQ.VC-05100 a 05500
 -   `REQ.VC-05500` Não exibir qualquer aspecto que desvie o foco do usuário em confirmar a vinculação de conta, como, por exemplo link, botão, imagem, texto, entre outros.
     
 
-![image-20260713-145956.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441595/download)
+![image-20260713-145956.png](images/image-20260713-145956.png)
 
 REQ.VC-05800 a 06100
 
@@ -381,7 +381,7 @@ REQ.VC-05800 a 06100
 -   `REQ.VC-06100` Redirecionar o usuário para a ITP se ele retornar manualmente à etapa anterior da jornada (por meio de botão do ambiente digital, botão do dispositivo, link clicável etc.) e não seja possível exibir a tela imediatamente anterior.
     
 
-![image-20260616-143923.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441601/download)REC.VC-01400#F4F5F7
+![image-20260616-143923.png](images/image-20260616-143923.png)REC.VC-01400#F4F5F7
 
 ## Recomendações - ID
 
@@ -390,17 +390,17 @@ REQ.VC-05800 a 06100
 -   `REC.VC-01400` Se a ITP capturar os dados de conta do usuário, utilizá-los para facilitar a autenticação na ID, contanto que não haja prejuízo dos protocolos de segurança para autenticação seguidos pelas instituições.
     
 
-![image-20260610-201803.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441610/download)REC.VC-01500
+![image-20260610-201803.png](images/image-20260610-201803.png)REC.VC-01500
 
 **Cenário: Revisão e confirmação da vinculação de conta**
 
 -   `REC.VC-01500` Permitir a definição de um nome/apelido para o dispositivo autorizado.
     
 
-![image-20260616-143942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441607/download)REC.VC-01600**Cenário: Cancelamento da vinculação de conta**
+![image-20260616-143942.png](images/image-20260616-143942.png)REC.VC-01600**Cenário: Cancelamento da vinculação de conta**
 
 -   `REC.VC-01600` Se o usuário tentar cancelar a vinculação de conta, exibir uma mensagem de confirmação.    
-    Ex.: Tem certeza que deseja cancelar a vinculação? ![image-20260616-143959.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441604/download)
+    Ex.: Tem certeza que deseja cancelar a vinculação? ![image-20260616-143959.png](images/image-20260616-143959.png)
 
 * * *
 
@@ -449,7 +449,7 @@ REQ.VC-06600 a 06700
 -   `REQ.VC-06700` Redirecionar o usuário ao mesmo ambiente da ITP utilizado no início da jornada.
     
 
-![image-20260611-143857.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441616/download)
+![image-20260611-143857.png](images/image-20260611-143857.png)
 
 REC.VC-01700#F4F5F7
 
@@ -460,7 +460,7 @@ REC.VC-01700#F4F5F7
 -   `REC.VC-01700` Utilizar elementos visuais e textuais que reforcem o direcionamento, como _loaders_, animações, barras de progresso ou indicadores visuais.
     
 
-![image-20260611-144209.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441613/download)
+![image-20260611-144209.png](images/image-20260611-144209.png)
 
 * * *
 
@@ -496,7 +496,7 @@ REQ.VC-06800#F4F5F7
     Ex.: biometria, senha ou PIN de desbloqueio do dispositivo.
     
 
-![image-20260611-145108.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441619/download)REQ.VC-06900 a 07400
+![image-20260611-145108.png](images/image-20260611-145108.png)REQ.VC-06900 a 07400
 
 **Cenário: Efetivação da vinculação de conta**
 
@@ -505,7 +505,7 @@ REQ.VC-06800#F4F5F7
 -   `REQ.VC-07000` Em caso de sucesso, informar sobre a possibilidade de acesso aos detalhes do vínculo através da área de gestão.
     
 
-![image-20260611-145618.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441625/download)
+![image-20260611-145618.png](images/image-20260611-145618.png)
 
 * * *
 
@@ -519,7 +519,7 @@ REC.VC-01800#F4F5F7
     Exs.: “Ver comprovante”, “Detalhes”, “Saiba mais” etc.
     
 
-![image-20260611-150033.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441290/child/attachment/att2172441622/download)
+![image-20260611-150033.png](images/image-20260611-150033.png)
 
 true
 

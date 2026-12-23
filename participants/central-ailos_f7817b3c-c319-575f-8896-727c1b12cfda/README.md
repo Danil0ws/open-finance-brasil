@@ -1,7 +1,7 @@
 # CENTRAL AILOS
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,22 +27,22 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
+
+### Indíce de disponibilidade do Pix
+
+- C
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
 
 ### generated
 
 - Cooperativas de Crédito Singulares, Centrais e Confederações
 - Habilitada para Iniciação de Pagamento
-
-### Indíce de disponibilidade do Pix
-
-- C
 
 ## OrgDomainClaims
 
@@ -64,9 +64,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
-| Role | CONTA |
-| RegistrationId | 05463212-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 05463212-OBB |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -86,9 +86,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 05463212-OBB |
+| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
+| Role | CONTA |
+| RegistrationId | 05463212-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |

@@ -1,7 +1,7 @@
 # Magalupay Instituicao de Pagamento S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,6 +31,10 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- C
+
 ### Não obrigatório no arranjo Pix
 
 - Não obrigatório no arranjo Pix
@@ -38,10 +42,6 @@
 ### generated
 
 - Habilitada para Iniciação de Pagamento
-
-### Indíce de disponibilidade do Pix
-
-- C
 
 ## OrgDomainClaims
 
@@ -63,10 +63,10 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 13884775-OBB-undefined |
-| Status | Inactive |
+| AuthorisationDomainRoleIdentifier | 1714f0a5-e75d-4432-974d-495cfb505778 |
+| Role | FORTEC - DIRECTORY |
+| RegistrationId | — |
+| Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
 
@@ -88,16 +88,13 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 1714f0a5-e75d-4432-974d-495cfb505778 |
-| Role | FORTEC - DIRECTORY |
-| RegistrationId | — |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 13884775-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
-
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
 
 #### Authorisations
 
@@ -135,13 +132,16 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 13884775-OBB-PAGTO |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 13884775-OBB-undefined |
+| Status | Inactive |
 | RoleType | Federation |
 | Exclusive | false |
+
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
 
 #### Authorisations
 

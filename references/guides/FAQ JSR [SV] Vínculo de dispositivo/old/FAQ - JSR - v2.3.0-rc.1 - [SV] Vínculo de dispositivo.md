@@ -114,7 +114,7 @@ Certificação
 
 As Detentoras de Conta são obrigadas implementar a Jornada Sem Redirecionamento?
 
-Sim. Com base na Instrução Normativa, [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=406](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=406) . Essa Instrução Normativa apresenta as datas da obrigatoriedade.
+Sim. Com base na Instrução Normativa, [https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=406](../../../regulatory/Resolucao_BCB_406.md) . Essa Instrução Normativa apresenta as datas da obrigatoriedade.
 
 Regulatório
 

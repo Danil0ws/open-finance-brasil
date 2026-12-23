@@ -20,7 +20,7 @@ A forma de envio da notificação é de livre escolha do participante.
 -   `REQ.PG-11100` Notificar o usuário sobre o sucesso ou falha da autorização de pagamento, informando o motivo em caso de falha, conforme as regras do arranjo de pagamento.
     
 
-![image-20251123-160743.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433671/download)
+![image-20251123-160743.png](images/image-20251123-160743.png)
 
 wide760#F4F5F7
 
@@ -36,7 +36,7 @@ A forma de envio da notificação é de livre escolha do participante.
 -   `REQ.PG-11200` Se a ITP ou recebedor disponibilizar notificações sobre agendamentos e pagamentos e o usuário as tiver habilitado, notificá-lo sobre tais eventos, inclusive em caso de falha, informando o motivo em caso de falha, conforme as regras do arranjo de pagamento.
     
 
-![image-20251123-161822.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433677/download)
+![image-20251123-161822.png](images/image-20251123-161822.png)
 
 * * *
 
@@ -48,11 +48,11 @@ wide760#F4F5F7
 
 REQ.PG-11100true
 
-![image-20251123-160944.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433680/download)
+![image-20251123-160944.png](images/image-20251123-160944.png)
 
 REQ.PG-09000true
 
-![image-20251123-162116.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172433653/child/attachment/att2172433683/download)
+![image-20251123-162116.png](images/image-20251123-162116.png)
 
 * * *
 

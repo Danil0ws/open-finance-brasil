@@ -1,7 +1,7 @@
 # ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,21 +27,21 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
+### Em processo de onboarding de ITP
 
-- Obrigatório no arranjo Pix
+- Em processo de onboarding de ITP
 
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
 ### generated
 
 - Financial institutions
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
 
 ## OrgDomainClaims
 

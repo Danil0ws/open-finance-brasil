@@ -2,7 +2,7 @@
 
 ## Fluxograma do processo de Portabilidade de Crédito no Open Finance
 
-![image-20250831-004633.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1329233921/child/attachment/att1329233930/download)
+![image-20250831-004633.png](images/image-20250831-004633.png)
 
 ## Etapas  
 

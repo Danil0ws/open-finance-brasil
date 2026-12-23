@@ -75,19 +75,19 @@ REQ.PG-13900 a 14100
 -   `REQ.PG-14100` Informar sobre a necessidade de reinício do processo se o prazo expirar.
     
 
-![image-20260624-162649.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439364/download)
+![image-20260624-162649.png](images/image-20260624-162649.png)
 
 REQ.PG-14200
 
 -   `REQ.PG-14200` Quando aplicável, exibir mensagem informando o solicitante que o pagamento ultrapassa o limite da conta selecionada e que só será efetuado após a última aprovação necessária, desde que o limite seja ajustado em tempo hábil e de acordo com os critérios da instituição para a conta.
     
 
-![image-20260624-162742.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439367/download)REQ.PG-14300
+![image-20260624-162742.png](images/image-20260624-162742.png)REQ.PG-14300
 
 -   `REQ.PG-14300` Redirecionar o usuário solicitante para a ITP após a confirmação da transação.
     
 
-![image-20260304-184823.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439403/download)REQ.PG-14400 a 14900
+![image-20260304-184823.png](images/image-20260304-184823.png)REQ.PG-14400 a 14900
 
 **Cenário: Confirmação do usuário aprovador**
 
@@ -104,12 +104,12 @@ REQ.PG-14200
 -   `REQ.PG-14900` Informar sobre a necessidade de reinício do processo se o prazo para aprovação expirar.
     
 
-![image-20260624-163022.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439352/download)REQ.PG-15000
+![image-20260624-163022.png](images/image-20260624-163022.png)REQ.PG-15000
 
 -   `REQ.PG-15000` Após atuação do usuário aprovador, exibir mensagem informando sobre o resultado da solicitação.
     
 
-![image-20251123-172809.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439379/download)REC.PG-04500 a 04600#F4F5F7
+![image-20251123-172809.png](images/image-20251123-172809.png)REC.PG-04500 a 04600#F4F5F7
 
 ## Recomendações - ID
 
@@ -120,7 +120,7 @@ REQ.PG-14200
 -   `REC.PG-04600` Identificar o usuário solicitante através de seu nome e CPF (mascarado).
     
 
-![image-20260624-163136.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439355/download)
+![image-20260624-163136.png](images/image-20260624-163136.png)
 
 * * *
 
@@ -144,7 +144,7 @@ REQ.PG-15100 a 15200#F4F5F7
     Ex.: Os aprovadores têm até DD/MM/AAAA às HH:MM para confirmar a transação. Após essa data, uma nova ordem de pagamento deverá ser criada.
     
 
-![image-20260624-163247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439324/child/attachment/att2172439358/download)
+![image-20260624-163247.png](images/image-20260624-163247.png)
 
 * * *
 

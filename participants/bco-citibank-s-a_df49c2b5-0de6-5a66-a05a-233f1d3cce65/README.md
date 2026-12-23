@@ -1,7 +1,7 @@
 # BCO CITIBANK S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,13 @@
 
 ## Flags
 
-### generated
-
-- Instituições Bancárias
-
 ### Indíce de disponibilidade do Pix
 
 - C
+
+### generated
+
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -82,33 +82,6 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 33479023-OBB-DADOS |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-##### Authorisations [1]
-
-| Campo | Valor |
-| --- | --- |
-| Status | Active |
-| MemberState | BR |
-
-#### Metadata
-
-_(vazio)_
-
-### OrgDomainRoleClaims [3]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
 | AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
 | Role | CONTA |
 | RegistrationId | 33479023-OBB-CONTA |
@@ -124,6 +97,33 @@ _(vazio)_
 | Campo | Valor |
 | --- | --- |
 | Status | Inactive |
+| MemberState | BR |
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [3]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 33479023-OBB-DADOS |
+| UniqueTechnicalIdentifiers | — |
+| Status | Active |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+##### Authorisations [1]
+
+| Campo | Valor |
+| --- | --- |
+| Status | Active |
 | MemberState | BR |
 
 #### Metadata

@@ -22,7 +22,7 @@ Nessa jornada, o **usuário solicitante:**
 
 > É fundamental que **ITP e ID forneçam informações claras e precisas a todos os usuários envolvidos** na transação.
 
-![image-20260112-171211.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439246/child/attachment/att2172439287/download)
+![image-20260112-171211.png](images/image-20260112-171211.png)
 
 **Nota**
 

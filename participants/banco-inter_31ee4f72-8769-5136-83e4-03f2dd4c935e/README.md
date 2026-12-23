@@ -1,7 +1,7 @@
 # BANCO INTER
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,9 +27,17 @@
 
 ## Flags
 
+### Em processo de onboarding de ITP
+
+- Em processo de onboarding de ITP
+
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
+
+### Indíce de disponibilidade do Pix
+
+- A
 
 ### Obrigatório no arranjo Pix
 
@@ -37,16 +45,8 @@
 
 ### generated
 
-- Instituições Bancárias
 - Habilitada para Iniciação de Pagamento
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
-
-### Indíce de disponibilidade do Pix
-
-- A
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -68,16 +68,13 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | — |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 00416968-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
-
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
 
 #### Authorisations
 
@@ -120,13 +117,16 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 00416968-OBB-PAGTO |
-| UniqueTechnicalIdentifiers | — |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
+
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
 
 #### Authorisations
 

@@ -7,7 +7,7 @@ A Jornada de Iniciação de Pagamento com **Transações Temporizadas** é utili
 
 Nesses casos, a **ITP** deve garantir que, **na etapa de** **Efetivação**, **o usuário seja informado sobre a** **análise em andamento** e tenha a opção de decidir, nessa etapa, se deseja **prosseguir ou cancelar** a solicitação. 
 
-![image-20260112-172607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440007/child/attachment/att2172440036/download)
+![image-20260112-172607.png](images/image-20260112-172607.png)
 
 **Nota**
 

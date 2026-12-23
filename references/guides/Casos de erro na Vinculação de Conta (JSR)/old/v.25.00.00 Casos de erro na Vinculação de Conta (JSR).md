@@ -67,7 +67,7 @@ REQ.VC-09500#F4F5F7
 -   `REQ.VC-09500` Informar ao usuário sobre erros na ITP e orientá-lo sobre como prosseguir.
     
 
-![image-20260615-150318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443366/download)
+![image-20260615-150318.png](images/image-20260615-150318.png)
 
 * * *
 
@@ -81,7 +81,7 @@ REQ.VC-09600#F4F5F7
     
     -   **Ações para prosseguir:** tentar novamente mais tarde. 
         
-    -   **Exemplo de mensagem:** não foi possível te direcionar para a \[Detentora\] para confirmar a transação**.** Tente novamente mais tarde. ![image-20260615-150634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443381/download)
+    -   **Exemplo de mensagem:** não foi possível te direcionar para a \[Detentora\] para confirmar a transação**.** Tente novamente mais tarde. ![image-20260615-150634.png](images/image-20260615-150634.png)
 
 * * *
 
@@ -96,7 +96,7 @@ REQ.VC-09700#F4F5F7
 -   `REQ.VC-09700` Informar ao usuário sobre erros na ID e orientá-lo sobre como prosseguir.
     
 
-![image-20260615-170210.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443378/download)
+![image-20260615-170210.png](images/image-20260615-170210.png)
 
 REQ.VC-09800
 
@@ -109,7 +109,7 @@ REQ.VC-09800
     -   **Exemplo de mensagem:  Tivemos um problema com sua autenticação.** Tente novamente mais tarde.
         
 
-![image-20260729-200017.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443411/download)
+![image-20260729-200017.png](images/image-20260729-200017.png)
 
 REQ.VC-09900
 
@@ -120,7 +120,7 @@ REQ.VC-09900
     -   **Exemplo de mensagem:** Não foi possível prosseguir com a solicitação. Os dados informados não coincidem com os registrados na sua instituição. Verifique e tente novamente com as informações corretas. 
         
 
-![image-20260615-151034.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443390/download)
+![image-20260615-151034.png](images/image-20260615-151034.png)
 
   
  
@@ -129,7 +129,7 @@ REQ.VC-10000-   `REQ.VC-10000` Se a conta do usuário estiver indisponível, imp
     
     -   **Ações para prosseguir:** tentar novamente com outra conta de origem ou outra ID. 
         
-    -   **Exemplo de mensagem:** Conta indisponível. (Ex.: tag) ![image-20260615-151539.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443387/download)
+    -   **Exemplo de mensagem:** Conta indisponível. (Ex.: tag) ![image-20260615-151539.png](images/image-20260615-151539.png)
 
 REQ.VC-10100
 
@@ -140,7 +140,7 @@ REQ.VC-10100
     -   **Exemplo de mensagem: Sessão expirada.** A solicitação não foi realizada pois o tempo expirou. Tente novamente. 
         
 
-![image-20260615-151631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443384/download)
+![image-20260615-151631.png](images/image-20260615-151631.png)
 
 REQ.VC-10200
 
@@ -153,7 +153,7 @@ REQ.VC-10200
     -   **Exemplo de mensagem:** \-
         
 
-![image-20260624-175141.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443393/download)
+![image-20260624-175141.png](images/image-20260624-175141.png)
 
 REQ.VC-10300
 
@@ -166,7 +166,7 @@ REQ.VC-10300
     -   **Exemplo de mensagem: Falha na solicitação.** Sua solicitação falhou devido a problemas internos na \[Iniciadora\]. Tente novamente.
         
 
-![image-20260615-170317.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443399/download)
+![image-20260615-170317.png](images/image-20260615-170317.png)
 
 * * *
 
@@ -185,7 +185,7 @@ REQ.VC-10400#F4F5F7
     -   **Exemplo de mensagem:** \-
         
 
-![image-20260323-165706.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443396/download)
+![image-20260323-165706.png](images/image-20260323-165706.png)
 
 * * *
 
@@ -204,7 +204,7 @@ REQ.VC-10500#F4F5F7
     -   **Exemplo de mensagem: Sistema indisponível.** Verifique na sua instituição se a solicitação foi concluída. Caso não tenha sido, tente novamente mais tarde.
         
 
-![image-20260615-170858.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443408/download)
+![image-20260615-170858.png](images/image-20260615-170858.png)
 
 REC.VC-02700#F4F5F7
 
@@ -215,7 +215,7 @@ REC.VC-02700#F4F5F7
 -   `REC.VC-02700` Ao receber o usuário de volta após a identificação do erro, otimizar a nova solicitação, mantendo os dados corretos já preenchidos e indicando a alteração apenas da informação que causou o erro.
     
 
-![image-20260624-175338.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443405/download)
+![image-20260624-175338.png](images/image-20260624-175338.png)
 
 * * *
 
@@ -236,7 +236,7 @@ REQ.VC-10700
     -   **Exemplo de mensagem:  Falha no cancelamento.** Não foi possível cancelar o vínculo de conta. Tente novamente mais tarde.
         
 
-![image-20260615-173528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443402/download)
+![image-20260615-173528.png](images/image-20260615-173528.png)
 
 * * *
 
@@ -248,7 +248,7 @@ wide760#F4F5F7
 
 REQ.VC-10700true
 
-![image-20260615-173352.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443417/download)
+![image-20260615-173352.png](images/image-20260615-173352.png)
 
 REQ.VC-10900
 
@@ -259,7 +259,7 @@ REQ.VC-10900
     -   **Exemplo de mensagem: Atenção!** O valor máximo por transação não pode ser maior que o valor máximo por dia.
         
 
-![image-20260624-175520.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443092/child/attachment/att2172443414/download)true
+![image-20260624-175520.png](images/image-20260624-175520.png)true
 
 Liste as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

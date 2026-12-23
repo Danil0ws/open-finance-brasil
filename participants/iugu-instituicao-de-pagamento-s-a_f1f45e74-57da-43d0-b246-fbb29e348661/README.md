@@ -1,7 +1,7 @@
 # IUGU INSTITUICAO DE PAGAMENTO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,6 +31,10 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- B
+
 ### Não obrigatório no arranjo Pix
 
 - Não obrigatório no arranjo Pix
@@ -38,10 +42,6 @@
 ### generated
 
 - Instituições de pagamento
-
-### Indíce de disponibilidade do Pix
-
-- B
 
 ## OrgDomainClaims
 

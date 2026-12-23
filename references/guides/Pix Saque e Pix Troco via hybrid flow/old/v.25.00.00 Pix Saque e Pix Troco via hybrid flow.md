@@ -15,7 +15,7 @@ A Jornada de Iniciação de Pagamento com **Pix Saque e Pix Troco** ocorre quand
 5.  Por fim, a ITP informa o status da solicitação de pagamento, concluindo a jornada.
     
 
-![image-20260306-134434.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434539/download)
+![image-20260306-134434.png](images/image-20260306-134434.png)
 
 * * *
 
@@ -32,7 +32,7 @@ Nas interfaces ilustrativas, a Instituição Iniciadora de Transação de Pagame
 
 ## Fluxo de telas
 
-![image-20260623-142153.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434311/download)![image-20260623-142233.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434314/download)
+![image-20260623-142153.png](images/image-20260623-142153.png)![image-20260623-142233.png](images/image-20260623-142233.png)
 
 # Requisitos e recomendações
 
@@ -77,7 +77,7 @@ Nota.Regulamentação e Arranjotrue
 #   
 Etapa 1: Solicitação
 
-![image-20260306-135435.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434533/download)760Resumo
+![image-20260306-135435.png](images/image-20260306-135435.png)760Resumo
 
 Nesta etapa, o usuário:
 
@@ -107,24 +107,24 @@ A Instituição Iniciadora de Transação de Pagamento (ITP) deve:
 
 REQ.PG-00100 a 00200true
 
-![image-20260622-204554.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434329/download)
+![image-20260622-204554.png](images/image-20260622-204554.png)
 
 REQ.PG-00300 a 00700true
 
-![image-20260622-204757.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434332/download)REQ.PG-00708 a 00710**Cenário: Onboarding de Pix Saque e Pix Troco**
+![image-20260622-204757.png](images/image-20260622-204757.png)REQ.PG-00708 a 00710**Cenário: Onboarding de Pix Saque e Pix Troco**
 
 -   `REQ.PG-00708` Se a ITP decidir disponibilizar onboarding, exibir as informações mínimas sobre o serviço de Pix Saque e Pix Troco via Open Finance conforme exigido pelo arranjo de pagamento.
     
 -   `REQ.PG-00709` Além das informações mínimas exigidas pelo arranjo de pagamento para onboarding de Pix Saque e Pix Troco, informar que o pagamento pode estar sujeito a cobrança de tarifa pela ID.
     
--   `REQ.PG-00710` Além das informações mínimas exigidas pelo arranjo de pagamento para onboarding de Pix Saque e Pix Troco, informar que eventual tarifa cobrada pela ID pode ser consultada no comprovante do pagamento disponibilizado pela ID.  ![image-20260622-181612.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434458/download)REQ.PG-00711
+-   `REQ.PG-00710` Além das informações mínimas exigidas pelo arranjo de pagamento para onboarding de Pix Saque e Pix Troco, informar que eventual tarifa cobrada pela ID pode ser consultada no comprovante do pagamento disponibilizado pela ID.  ![image-20260622-181612.png](images/image-20260622-181612.png)REQ.PG-00711
 
 **Cenário: Consulta aos locais que ofertam o serviço de Pix Saque e Pix Troco**
 
 -   `REQ.PG-00711` Se a ITP disponibilizar a funcionalidade de consulta aos locais que ofertam Pix Saque e Pix Troco, exibir as informações mínimas sobre a funcionalidade conforme exigido pelo arranjo de pagamento.
     
 
-![image-20260622-181833.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434446/download)
+![image-20260622-181833.png](images/image-20260622-181833.png)
 
   
 REQ.PG-00800true
@@ -133,7 +133,7 @@ REQ.PG-00900true
 
 REQ.PG-01000true
 
-![image-20260622-181700.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434443/download)
+![image-20260622-181700.png](images/image-20260622-181700.png)
 
 REQ.PG-01100true
 
@@ -141,7 +141,7 @@ REQ.PG-01200true
 
 REQ.PG-01300true
 
-![image-20260622-182733.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434449/download)
+![image-20260622-182733.png](images/image-20260622-182733.png)
 
 REQ.PG-01700true
 
@@ -149,13 +149,13 @@ REQ.PG-01800true
 
 Nota.Recebedortrue
 
-![image-20260622-182951.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434437/download)
+![image-20260622-182951.png](images/image-20260622-182951.png)
 
 REQ.PG-01900true
 
 REQ.PG-02000true
 
-![image-20260622-183032.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434440/download)
+![image-20260622-183032.png](images/image-20260622-183032.png)
 
 REQ.PG-02100true
 
@@ -167,11 +167,11 @@ REQ.PG-02200 a 02400true
 
 REQ.PG-02500true
 
-![image-20260930-184231.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434557/download)
+![image-20260930-184231.png](images/image-20260930-184231.png)
 
 REC.PG-00100true
 
-![image-20260622-183533.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434428/download)
+![image-20260622-183533.png](images/image-20260622-183533.png)
 
 **Cenário: Onboarding**
 
@@ -190,11 +190,11 @@ REC.PG-00501 a 00504
 -   `REC.PG-00504` No onboarding, destacar visualmente a informação de que a consulta aos limites de saques gratuitos deve ser feita no ambiente da ID.
     
 
-![image-20260622-183829.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434431/download)
+![image-20260622-183829.png](images/image-20260622-183829.png)
 
 REC.PG-00600true
 
-![image-20260622-184017.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434416/download)REC.PG-00601
+![image-20260622-184017.png](images/image-20260622-184017.png)REC.PG-00601
 
 **Cenário: Consulta aos locais que ofertam o serviço de Pix Saque e Pix Troco**
 
@@ -202,7 +202,7 @@ REC.PG-00600true
     Ex.: Nenhuma taxa adicional pode ser cobrada pelo serviço.
     
 
-![image-20260622-184120.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434422/download)
+![image-20260622-184120.png](images/image-20260622-184120.png)
 
 REC.PG-00602 a 00606
 
@@ -225,11 +225,11 @@ REC.PG-00602 a 00606
     -   Valor total (compra + troco)
         
 
-![image-20260622-184855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434407/download)
+![image-20260622-184855.png](images/image-20260622-184855.png)
 
 REC.PG-00700true
 
-![image-20260624-181233.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434305/download)
+![image-20260624-181233.png](images/image-20260624-181233.png)
 
 REC.PG-00800 a 00900true
 
@@ -237,15 +237,15 @@ REC.PG-01000true
 
 REc.PG-01100true
 
-![image-20260622-185150.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434410/download)
+![image-20260622-185150.png](images/image-20260622-185150.png)
 
 REC.PG-01200true
 
-![image-20260623-171626.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434299/download)
+![image-20260623-171626.png](images/image-20260623-171626.png)
 
 REC.PG-01300true
 
-![image-20260622-185350.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434404/download)
+![image-20260622-185350.png](images/image-20260622-185350.png)
 
 * * *
 
@@ -275,7 +275,7 @@ REQ.PG-03500true
 
 REQ.PG-03600true
 
-![image-20260622-185911.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434401/download)
+![image-20260622-185911.png](images/image-20260622-185911.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -287,7 +287,7 @@ REC.PG-01400true
 
 REC.PG-01500true
 
-![image-20260622-190053.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434395/download)
+![image-20260622-190053.png](images/image-20260622-190053.png)
 
 * * *
 
@@ -323,15 +323,15 @@ A ID deve:
 -   Enviar notificações ao usuário e aos demais aprovadores nos cenários de múltiplos aprovadores.
     
 
-![image-20260622-193616.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434386/download)
+![image-20260622-193616.png](images/image-20260622-193616.png)
 
 REQ.PG-03700 a 03900true
 
-![image-20260615-180041.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434317/download)
+![image-20260615-180041.png](images/image-20260615-180041.png)
 
 REQ.PG-04000 a 04500true
 
-![image-20260622-193337.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434392/download)
+![image-20260622-193337.png](images/image-20260622-193337.png)
 
 Fluxograma ITP > IDtrue
 
@@ -347,7 +347,7 @@ REQ.PG-05000true
 
 Nota.Recebedortrue
 
-![image-20260622-193821.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434371/download)
+![image-20260622-193821.png](images/image-20260622-193821.png)
 
 REQ.PG-05100true
 
@@ -355,21 +355,21 @@ REQ.PG-05200true
 
 REQ.PG-05300 a 05800true
 
-![image-20260622-194007.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434374/download)
+![image-20260622-194007.png](images/image-20260622-194007.png)
 
 REQ.PG-05900 a 06000true
 
-![image-20260622-194110.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434377/download)
+![image-20260622-194110.png](images/image-20260622-194110.png)
 
 REQ.PG-06100 a 06200true
 
 REC.PG-01600true
 
-![image-20260615-182239.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434320/download)
+![image-20260615-182239.png](images/image-20260615-182239.png)
 
 REC.PG-01700true
 
-![image-20260622-194327.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434362/download)REC.PG-01703 a 01707
+![image-20260622-194327.png](images/image-20260622-194327.png)REC.PG-01703 a 01707
 
 **Cenário: Revisão e confirmação da transação de pagamento**
 
@@ -393,11 +393,11 @@ REC.PG-01700true
     -   Valor total (compra + troco)
         
 
-![image-20260622-194938.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434365/download)
+![image-20260622-194938.png](images/image-20260622-194938.png)
 
 REC.PG-01800 a 01900true
 
-![image-20260624-181635.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434296/download)
+![image-20260624-181635.png](images/image-20260624-181635.png)
 
 * * *
 
@@ -431,11 +431,11 @@ REQ.PG-06700true
 
 REQ.PG-06800true
 
-![image-20260622-195354.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434368/download)
+![image-20260622-195354.png](images/image-20260622-195354.png)
 
 REC.PG-02000true
 
-![image-20260622-195428.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434353/download)
+![image-20260622-195428.png](images/image-20260622-195428.png)
 
 * * *
 
@@ -457,7 +457,7 @@ A ITP deve:
 -   Se houver erros ou pendências, como solicitações com múltiplos aprovadores ou indisponibilidade momentânea dos sistemas, exibir mensagens claras e orientativas.
     
 
-![image-20260623-210656.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434302/download)
+![image-20260623-210656.png](images/image-20260623-210656.png)
 
 REQ.PG-06900true
 
@@ -488,7 +488,7 @@ REQ.PG-07800true
 
 Nota.ITPtrue
 
-![image-20260623-142008.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434308/download)
+![image-20260623-142008.png](images/image-20260623-142008.png)
 
 **Cenário: Interrupção da jornada**
 
@@ -496,7 +496,7 @@ REQ.PG-07900true
 
 REQ.PG-08000true
 
-![image-20260622-200313.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434341/download)
+![image-20260622-200313.png](images/image-20260622-200313.png)
 
 REC.PG-02100true
 
@@ -507,7 +507,7 @@ REC.PG-02103 a 02104
 -   `REC.PG-02104` Destacar visualmente a informação de que a consulta de eventual tarifa cobrada pela ID pode ser feita no comprovante do pagamento disponibilizado pela ID.
     
 
-![image-20260622-201144.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172434274/child/attachment/att2172434335/download)
+![image-20260622-201144.png](images/image-20260622-201144.png)
 
 * * *
 

@@ -1,7 +1,7 @@
 # CREFISA S.A. CFI
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,6 +31,10 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- D
+
 ### Obrigatório no arranjo Pix
 
 - Obrigatório no arranjo Pix
@@ -38,10 +42,6 @@
 ### generated
 
 - Outras Instituições de Crédito
-
-### Indíce de disponibilidade do Pix
-
-- D
 
 ## OrgDomainClaims
 
@@ -58,31 +58,6 @@
 ## OrgDomainRoleClaims
 
 ### OrgDomainRoleClaims [1]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 60779196-OBB-DADOS |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
-
-#### Authorisations
-
-_(vazio)_
-
-#### Metadata
-
-_(vazio)_
-
-### OrgDomainRoleClaims [2]
 
 | Campo | Valor |
 | --- | --- |
@@ -107,7 +82,56 @@ _(vazio)_
 
 _(vazio)_
 
+### OrgDomainRoleClaims [2]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 60779196-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
+| Status | Inactive |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+##### Authorisations [1]
+
+| Campo | Valor |
+| --- | --- |
+| Status | Inactive |
+| MemberState | BR |
+
+#### Metadata
+
+_(vazio)_
+
 ### OrgDomainRoleClaims [3]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
+| Role | CCORR |
+| RegistrationId | 60779196-OBB-CCORR |
+| UniqueTechnicalIdentifiers | — |
+| Status | Active |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+_(vazio)_
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [4]
 
 | Campo | Valor |
 | --- | --- |
@@ -134,50 +158,26 @@ _(vazio)_
 
 _(vazio)_
 
-### OrgDomainRoleClaims [4]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
-| Role | CCORR |
-| RegistrationId | 60779196-OBB-CCORR |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-_(vazio)_
-
-#### Metadata
-
-_(vazio)_
-
 ### OrgDomainRoleClaims [5]
 
 | Campo | Valor |
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 60779196-OBB-PAGTO |
-| UniqueTechnicalIdentifiers | — |
-| Status | Inactive |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 60779196-OBB-DADOS |
+| Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
 
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
+
 #### Authorisations
 
-##### Authorisations [1]
-
-| Campo | Valor |
-| --- | --- |
-| Status | Inactive |
-| MemberState | BR |
+_(vazio)_
 
 #### Metadata
 

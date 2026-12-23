@@ -8,7 +8,7 @@ Esta página reúne os requisitos e recomendações para gestão das **transaç�
 
 Esta seção reúne os requisitos e recomendações para gestão de Transações Temporizadas na Instituição Iniciadora de Transação de Pagamento (ITP).
 
-![image-20260624-170631.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440606/download)
+![image-20260624-170631.png](images/image-20260624-170631.png)
 
 * * *
 
@@ -18,7 +18,7 @@ REQ.PG-08700true
 
 Ex.: (Autorização) Ativa, (Pix) Concluído/Enviado, (Pix) Não concluído/Não enviado, Cancelado, Pendente, Em processamento, Em análise, Expirado, Rejeitado/Negado etc.
 
-![image-20260624-170657.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440594/download)
+![image-20260624-170657.png](images/image-20260624-170657.png)
 
 REQ.PG-08800true
 
@@ -26,12 +26,12 @@ REQ.PG-15500true
 
 REQ.PG-15600true
 
-![image-20260624-170039.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440609/download)REQ.PG-15500
+![image-20260624-170039.png](images/image-20260624-170039.png)REQ.PG-15500
 
 -   `REQ.PG-15700` Se após análise, a solicitação for negada pela Detentora selecionada, indicar ao usuário, quando aplicável, outra Detentora e/ou forma de iniciação de pagamento.
     
 
-![image-20260624-170337.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440603/download)
+![image-20260624-170337.png](images/image-20260624-170337.png)
 
 * * *
 
@@ -39,7 +39,7 @@ REQ.PG-15600true
 
 Esta seção reúne os requisitos e recomendações para gestão de Transações Temporizadas na Instituição Detentora de Conta (ID).
 
-![image-20260422-193419.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440645/download)
+![image-20260422-193419.png](images/image-20260422-193419.png)
 
 ## Gestão das transações na ID
 
@@ -51,7 +51,7 @@ REQ.PG-08700true
 
 Ex.: (Autorização) Ativa, (Pix) Concluído/Enviado, (Pix) Não concluído/Não enviado, Cancelado, Pendente, Em análise, Expirado, Rejeitado etc.
 
-![image-20260624-170815.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440597/download)
+![image-20260624-170815.png](images/image-20260624-170815.png)
 
 REQ.PG-08800true
 
@@ -59,7 +59,7 @@ REQ.PG-15500true
 
 REQ.PG-15600true
 
-![image-20260624-171318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440570/child/attachment/att2172440591/download)true
+![image-20260624-171318.png](images/image-20260624-171318.png)true
 
 Liste as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

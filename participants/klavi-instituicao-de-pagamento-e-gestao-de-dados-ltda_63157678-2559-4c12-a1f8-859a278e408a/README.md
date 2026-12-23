@@ -1,7 +1,7 @@
 # KLAVI INSTITUICAO DE PAGAMENTO E GESTAO DE DADOS LTDA.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,10 +27,6 @@
 
 ## Flags
 
-### generated
-
-- Habilitada para Iniciação de Pagamento
-
 ### ITP - JSR
 
 - ITP - JSR
@@ -42,6 +38,10 @@
 ### ITP - TRANSF INTELIGENTES
 
 - ITP - TRANSF INTELIGENTES
+
+### generated
+
+- Habilitada para Iniciação de Pagamento
 
 ## OrgDomainClaims
 

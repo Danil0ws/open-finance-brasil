@@ -12,7 +12,7 @@ wide760#F4F5F7
 
 REQ.PG-11100true
 
-![image-20251123-165918.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438429/download)
+![image-20251123-165918.png](images/image-20251123-165918.png)
 
 wide760#F4F5F7
 
@@ -22,7 +22,7 @@ REC.PG-03200true
   
 Ex.: O Pix de R$ 500,00 da sua Gestão Financeira Inteligente para sua conta da Wiscredi falhou porque essa conta foi encerrada. Acesse a área de gestão e altere a conta.
 
-![image-20251123-170112.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438438/download)
+![image-20251123-170112.png](images/image-20251123-170112.png)
 
 * * *
 
@@ -34,6 +34,6 @@ REQ.PG-09001true
 
 Ex.: O Pix de R$ 500,00 da sua Gestão Financeira Inteligente para sua conta da Wiscredi falhou porque essa conta foi encerrada. Acesse a área de gestão e altere a conta.
 
-![image-20260108-154432.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172438407/child/attachment/att2172438435/download)
+![image-20260108-154432.png](images/image-20260108-154432.png)
 
 * * *

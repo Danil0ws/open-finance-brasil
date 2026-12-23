@@ -120,7 +120,7 @@ Gerando uma Credencial
 
 Criar
 
-[A partir de 1 - CONSULTA IN 443](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=443)
+[A partir de 1 - CONSULTA IN 443](../../regulatory/Instrucao_Normativa_BCB_443.md)
 
 Não
 
@@ -132,7 +132,7 @@ Gerando uma Credencial
 
 Deletar
 
-[A partir de 1 - CONSULTA IN 443](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=443)
+[A partir de 1 - CONSULTA IN 443](../../regulatory/Instrucao_Normativa_BCB_443.md)
 
 Não
 
@@ -144,7 +144,7 @@ Gerando uma Credencial
 
 Recuperar
 
-[A partir de 1 - CONSULTA IN 443](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=443)
+[A partir de 1 - CONSULTA IN 443](../../regulatory/Instrucao_Normativa_BCB_443.md)
 
 Não
 
@@ -156,7 +156,7 @@ Gerando uma Credencial
 
 Desdobramento
 
-[A partir de 1 - CONSULTA IN 443](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=443)
+[A partir de 1 - CONSULTA IN 443](../../regulatory/Instrucao_Normativa_BCB_443.md)
 
 Não
 

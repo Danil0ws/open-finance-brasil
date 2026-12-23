@@ -1,7 +1,7 @@
 # BANCO GENIAL S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,22 +27,22 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
-
-- Instituições Bancárias
-- Habilitada para Iniciação de Pagamento
-
 ### Indíce de disponibilidade do Pix
 
 - B
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Habilitada para Iniciação de Pagamento
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -86,11 +86,11 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
-| Role | CONTA |
-| RegistrationId | 45246410-OBB-CONTA |
+| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
+| Role | CCORR |
+| RegistrationId | 45246410-OBB-CCORR |
 | UniqueTechnicalIdentifiers | — |
-| Status | Active |
+| Status | Inactive |
 | RoleType | Federation |
 | Exclusive | false |
 
@@ -108,11 +108,11 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 45246410-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
+| Role | CONTA |
+| RegistrationId | 45246410-OBB-CONTA |
 | UniqueTechnicalIdentifiers | — |
-| Status | Inactive |
+| Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
 
@@ -130,9 +130,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
-| Role | CCORR |
-| RegistrationId | 45246410-OBB-CCORR |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 45246410-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
 | Status | Inactive |
 | RoleType | Federation |

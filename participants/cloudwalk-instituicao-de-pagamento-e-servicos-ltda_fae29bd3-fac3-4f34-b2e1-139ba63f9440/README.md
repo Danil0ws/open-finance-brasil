@@ -1,7 +1,7 @@
 # CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,9 +27,17 @@
 
 ## Flags
 
+### Em processo de onboarding de ITP
+
+- Em processo de onboarding de ITP
+
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
+
+### Indíce de disponibilidade do Pix
+
+- C
 
 ### Obrigatório no arranjo Pix
 
@@ -38,14 +46,6 @@
 ### generated
 
 - Habilitada para Iniciação de Pagamento
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
-
-### Indíce de disponibilidade do Pix
-
-- C
 
 ## OrgDomainClaims
 

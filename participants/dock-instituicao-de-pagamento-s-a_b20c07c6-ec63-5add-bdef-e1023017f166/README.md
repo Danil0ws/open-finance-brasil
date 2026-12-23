@@ -1,7 +1,7 @@
 # DOCK INSTITUICAO DE PAGAMENTO S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,6 +31,10 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- B
+
 ### Obrigatório no arranjo Pix
 
 - Obrigatório no arranjo Pix
@@ -39,10 +43,6 @@
 
 - Habilitada para Iniciação de Pagamento
 - Instituições de Pagamento
-
-### Indíce de disponibilidade do Pix
-
-- B
 
 ## OrgDomainClaims
 
@@ -64,16 +64,13 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 13370835-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 13370835 |
+| UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
-
-#### UniqueTechnicalIdentifiers
-
-_(vazio)_
 
 #### Authorisations
 
@@ -111,13 +108,16 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 13370835 |
-| UniqueTechnicalIdentifiers | — |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 13370835-OBB-DADOS |
 | Status | Active |
 | RoleType | Federation |
 | Exclusive | false |
+
+#### UniqueTechnicalIdentifiers
+
+_(vazio)_
 
 #### Authorisations
 
@@ -131,9 +131,9 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| d04956a5-368a-4c23-bb5d-e7f0c3c8976d | Active | https://openfinance-bemol.dock.tech | [link](https://openfinance-bemol.dock.tech/.well-known/openid-configuration) | OK | [d04956a5-368a-4c23-bb5d-e7f0c3c8976d.openid-configuration.md](./d04956a5-368a-4c23-bb5d-e7f0c3c8976d.openid-configuration.md) |
-| ae18b422-c1d1-4de9-be9a-88b1d9b1089a | Active | https://openfinance-getnet.dock.tech | [link](https://openfinance-getnet.dock.tech/.well-known/openid-configuration) | OK | [ae18b422-c1d1-4de9-be9a-88b1d9b1089a.openid-configuration.md](./ae18b422-c1d1-4de9-be9a-88b1d9b1089a.openid-configuration.md) |
-| 15cacddd-d0f2-4f1e-8baf-85d20eb42b44 | Active | https://openfinance-contabilizei.dock.tech | [link](https://openfinance-contabilizei.dock.tech/.well-known/openid-configuration) | OK | [15cacddd-d0f2-4f1e-8baf-85d20eb42b44.openid-configuration.md](./15cacddd-d0f2-4f1e-8baf-85d20eb42b44.openid-configuration.md) |
-| 786ee549-f23a-4ac1-90da-1eecae2d873d | Active | https://openfinance-impactbank.dock.tech | [link](https://openfinance-impactbank.dock.tech/.well-known/openid-configuration) | OK | [786ee549-f23a-4ac1-90da-1eecae2d873d.openid-configuration.md](./786ee549-f23a-4ac1-90da-1eecae2d873d.openid-configuration.md) |
-| 8eac3daa-0648-45bd-9147-955aa31e8aa8 | Active | https://openfinance-bbc.dock.tech | [link](https://openfinance-bbc.dock.tech/.well-known/openid-configuration) | OK | [8eac3daa-0648-45bd-9147-955aa31e8aa8.openid-configuration.md](./8eac3daa-0648-45bd-9147-955aa31e8aa8.openid-configuration.md) |
 | a319747e-de24-460d-a26b-822ff80c8918 | Active | https://openfinance-kamino.dock.tech/ | [link](https://openfinance-kamino.dock.tech/.well-known/openid-configuration) | OK | [a319747e-de24-460d-a26b-822ff80c8918.openid-configuration.md](./a319747e-de24-460d-a26b-822ff80c8918.openid-configuration.md) |
+| 15cacddd-d0f2-4f1e-8baf-85d20eb42b44 | Active | https://openfinance-contabilizei.dock.tech | [link](https://openfinance-contabilizei.dock.tech/.well-known/openid-configuration) | OK | [15cacddd-d0f2-4f1e-8baf-85d20eb42b44.openid-configuration.md](./15cacddd-d0f2-4f1e-8baf-85d20eb42b44.openid-configuration.md) |
+| d04956a5-368a-4c23-bb5d-e7f0c3c8976d | Active | https://openfinance-bemol.dock.tech | [link](https://openfinance-bemol.dock.tech/.well-known/openid-configuration) | OK | [d04956a5-368a-4c23-bb5d-e7f0c3c8976d.openid-configuration.md](./d04956a5-368a-4c23-bb5d-e7f0c3c8976d.openid-configuration.md) |
+| 8eac3daa-0648-45bd-9147-955aa31e8aa8 | Active | https://openfinance-bbc.dock.tech | [link](https://openfinance-bbc.dock.tech/.well-known/openid-configuration) | OK | [8eac3daa-0648-45bd-9147-955aa31e8aa8.openid-configuration.md](./8eac3daa-0648-45bd-9147-955aa31e8aa8.openid-configuration.md) |
+| 786ee549-f23a-4ac1-90da-1eecae2d873d | Active | https://openfinance-impactbank.dock.tech | [link](https://openfinance-impactbank.dock.tech/.well-known/openid-configuration) | OK | [786ee549-f23a-4ac1-90da-1eecae2d873d.openid-configuration.md](./786ee549-f23a-4ac1-90da-1eecae2d873d.openid-configuration.md) |
+| ae18b422-c1d1-4de9-be9a-88b1d9b1089a | Active | https://openfinance-getnet.dock.tech | [link](https://openfinance-getnet.dock.tech/.well-known/openid-configuration) | OK | [ae18b422-c1d1-4de9-be9a-88b1d9b1089a.openid-configuration.md](./ae18b422-c1d1-4de9-be9a-88b1d9b1089a.openid-configuration.md) |

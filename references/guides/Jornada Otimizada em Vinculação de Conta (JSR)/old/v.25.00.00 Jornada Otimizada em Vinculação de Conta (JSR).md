@@ -41,7 +41,7 @@ Nas interfaces ilustrativas, a Instituição Iniciadora de Transação de Pagame
 
 **Jornada Otimizada** **em Vinculação de Conta**
 
-![image-20260220-205450.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441996/download)
+![image-20260220-205450.png](images/image-20260220-205450.png)
 
 * * *
 
@@ -122,7 +122,7 @@ Além dos requisitos e recomendações previstos nesta página, aplicam-se a est
 -   `REQ.VC-01100` Não exibir qualquer aspecto que desvie o foco do usuário de confirmar o compartilhamento de saldo e limite da conta de débito, como, por exemplo link, botão, imagem, texto, entre outros.
     
 
-![image-20260610-184136.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441999/download)
+![image-20260610-184136.png](images/image-20260610-184136.png)
 
 * * *
 
@@ -167,7 +167,7 @@ REQ.VC-05600 a 05700#F4F5F7
 -   `REQ.VC-05700` Exibir, na tela de confirmação, o escopo dos dados compartilhados.​
     
 
-![image-20260713-173200.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172442008/download)
+![image-20260713-173200.png](images/image-20260713-173200.png)
 
 * * *
 
@@ -202,7 +202,7 @@ A ITP deve:
 -   `REQ.VC-07300` Informar que o cancelamento do vínculo também cancela o compartilhamento de saldo e limite.
     
 
-![image-20260624-171913.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441966/child/attachment/att2172441993/download)true
+![image-20260624-171913.png](images/image-20260624-171913.png)true
 
 Liste as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

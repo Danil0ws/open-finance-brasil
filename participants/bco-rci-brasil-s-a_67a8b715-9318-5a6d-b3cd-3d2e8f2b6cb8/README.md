@@ -1,7 +1,7 @@
 # BCO RCI BRASIL S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -71,5 +71,5 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| 66d1ea35-f2eb-4e76-a6b3-477369064045 | Active | https://openbanking.api.santander.com.br/open-banking/security/v2/credinissan | [link](https://openbanking.api.santander.com.br/open-banking/security/v2/credinissan/.well-known/openid-configuration) | OK | [66d1ea35-f2eb-4e76-a6b3-477369064045.openid-configuration.md](./66d1ea35-f2eb-4e76-a6b3-477369064045.openid-configuration.md) |
 | f90732bc-7eb7-4d8f-8e4e-913583d95b6c | Active | https://openbanking.api.santander.com.br/open-banking/security/v2/banco-renault | [link](https://openbanking.api.santander.com.br/open-banking/security/v2/banco-renault/.well-known/openid-configuration) | OK | [f90732bc-7eb7-4d8f-8e4e-913583d95b6c.openid-configuration.md](./f90732bc-7eb7-4d8f-8e4e-913583d95b6c.openid-configuration.md) |
+| 66d1ea35-f2eb-4e76-a6b3-477369064045 | Active | https://openbanking.api.santander.com.br/open-banking/security/v2/credinissan | [link](https://openbanking.api.santander.com.br/open-banking/security/v2/credinissan/.well-known/openid-configuration) | OK | [66d1ea35-f2eb-4e76-a6b3-477369064045.openid-configuration.md](./66d1ea35-f2eb-4e76-a6b3-477369064045.openid-configuration.md) |

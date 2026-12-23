@@ -16,6 +16,6 @@ Aplicam-se a essa seção todos os requisitos e recomendações descritos em:
 
 REQ.PG-09000true
 
-![image-20260324-201931.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172435364/child/attachment/att2172435380/download)
+![image-20260324-201931.png](images/image-20260324-201931.png)
 
 * * *

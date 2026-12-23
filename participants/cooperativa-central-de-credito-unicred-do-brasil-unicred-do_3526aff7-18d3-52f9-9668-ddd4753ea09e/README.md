@@ -1,7 +1,7 @@
 # COOPERATIVA CENTRAL DE CREDITO UNICRED DO BRASIL - UNICRED DO BRASIL
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,18 +31,18 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- D
+
 ### Não obrigatório no arranjo Pix
 
 - Não obrigatório no arranjo Pix
 
 ### generated
 
-- Habilitada para Iniciação de Pagamento
 - Cooperativas de Crédito Singulares, Centrais e Confederações
-
-### Indíce de disponibilidade do Pix
-
-- D
+- Habilitada para Iniciação de Pagamento
 
 ## OrgDomainClaims
 
@@ -64,9 +64,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
-| Role | CONTA |
-| RegistrationId | 00315557-OBB-CONTA |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 00315557-OBB-PAGTO |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -86,9 +86,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 00315557-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | ef8c581e-a60f-4a87-9f47-ad47d2e00771 |
+| Role | CONTA |
+| RegistrationId | 00315557-OBB-CONTA |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -108,9 +108,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 00315557-OBB-PAGTO |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 00315557-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |

@@ -1,7 +1,7 @@
 # BANCO BTG PACTUAL S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,15 +31,6 @@
 
 - Homologada no Pix Tester
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
-### generated
-
-- Instituições Bancárias
-- Habilitada para Iniciação de Pagamento
-
 ### ITP - JSR
 
 - ITP - JSR
@@ -47,6 +38,15 @@
 ### Indíce de disponibilidade do Pix
 
 - B
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Habilitada para Iniciação de Pagamento
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -68,9 +68,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 30306294-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 30306294-OBB-PAGTO |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -112,9 +112,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 30306294-OBB-PAGTO |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 30306294-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -132,9 +132,9 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| 2d641a88-4441-44d9-b39a-a864d1ce8890 | Active | https://open.btgmaisbusiness.com | [link](https://open.btgmaisbusiness.com/.well-known/openid-configuration) | OK | [2d641a88-4441-44d9-b39a-a864d1ce8890.openid-configuration.md](./2d641a88-4441-44d9-b39a-a864d1ce8890.openid-configuration.md) |
-| b397dd9c-62b2-4632-bce7-85f56666c083 | Active | https://open.btgmais.com | [link](https://open.btgmais.com/.well-known/openid-configuration) | OK | [b397dd9c-62b2-4632-bce7-85f56666c083.openid-configuration.md](./b397dd9c-62b2-4632-bce7-85f56666c083.openid-configuration.md) |
-| 2caec6e4-9ee2-402d-ad73-465198bd9250 | Active | https://open.btgpactualdigital.com | [link](https://open.btgpactualdigital.com/.well-known/openid-configuration) | OK | [2caec6e4-9ee2-402d-ad73-465198bd9250.openid-configuration.md](./2caec6e4-9ee2-402d-ad73-465198bd9250.openid-configuration.md) |
 | 6043c568-5ecb-4ee1-a01a-92ad3baf3d05 | Active | https://open.necton.btgpactual.com | [link](https://open.necton.btgpactual.com/.well-known/openid-configuration) | OK | [6043c568-5ecb-4ee1-a01a-92ad3baf3d05.openid-configuration.md](./6043c568-5ecb-4ee1-a01a-92ad3baf3d05.openid-configuration.md) |
-| c002faf0-e6ba-439a-8079-3299c0026e05 | Active | https://open.eqi.btgpactual.com | [link](https://open.eqi.btgpactual.com/.well-known/openid-configuration) | OK | [c002faf0-e6ba-439a-8079-3299c0026e05.openid-configuration.md](./c002faf0-e6ba-439a-8079-3299c0026e05.openid-configuration.md) |
 | 91690835-55cc-4f6a-8141-6c7cabd385cf | Active | https://open.kinvo.btgpactual.com | [link](https://open.kinvo.btgpactual.com/.well-known/openid-configuration) | OK | [91690835-55cc-4f6a-8141-6c7cabd385cf.openid-configuration.md](./91690835-55cc-4f6a-8141-6c7cabd385cf.openid-configuration.md) |
+| c002faf0-e6ba-439a-8079-3299c0026e05 | Active | https://open.eqi.btgpactual.com | [link](https://open.eqi.btgpactual.com/.well-known/openid-configuration) | OK | [c002faf0-e6ba-439a-8079-3299c0026e05.openid-configuration.md](./c002faf0-e6ba-439a-8079-3299c0026e05.openid-configuration.md) |
+| b397dd9c-62b2-4632-bce7-85f56666c083 | Active | https://open.btgmais.com | [link](https://open.btgmais.com/.well-known/openid-configuration) | OK | [b397dd9c-62b2-4632-bce7-85f56666c083.openid-configuration.md](./b397dd9c-62b2-4632-bce7-85f56666c083.openid-configuration.md) |
+| 2d641a88-4441-44d9-b39a-a864d1ce8890 | Active | https://open.btgmaisbusiness.com | [link](https://open.btgmaisbusiness.com/.well-known/openid-configuration) | OK | [2d641a88-4441-44d9-b39a-a864d1ce8890.openid-configuration.md](./2d641a88-4441-44d9-b39a-a864d1ce8890.openid-configuration.md) |
+| 2caec6e4-9ee2-402d-ad73-465198bd9250 | Active | https://open.btgpactualdigital.com | [link](https://open.btgpactualdigital.com/.well-known/openid-configuration) | OK | [2caec6e4-9ee2-402d-ad73-465198bd9250.openid-configuration.md](./2caec6e4-9ee2-402d-ad73-465198bd9250.openid-configuration.md) |

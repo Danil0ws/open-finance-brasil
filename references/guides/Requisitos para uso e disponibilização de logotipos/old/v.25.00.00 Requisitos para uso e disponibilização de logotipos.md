@@ -53,7 +53,7 @@ Os logotipos cadastrados no Diretório são utilizados tanto no Portal do Cidad�
 3.  Justificado horizontalmente.
     
 
-![Aplicações corretas](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420955/child/attachment/att2172420995/download)
+![Aplicações corretas](images/Aplicac%CC%A7a%CC%83o%20correta%20logotipo.png)
 
 ### Aplicações incorretas
 
@@ -64,4 +64,4 @@ Os logotipos cadastrados no Diretório são utilizados tanto no Portal do Cidad�
 6.  Ultrapassa um par de margens.
     
 
-![Aplicações incorretas](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420955/child/attachment/att2172420992/download)
+![Aplicações incorretas](images/Aplicac%CC%A7a%CC%83o%20incorreta%20logotipo.png)

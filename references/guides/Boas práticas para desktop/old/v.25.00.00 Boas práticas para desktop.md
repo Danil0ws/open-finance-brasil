@@ -8,7 +8,7 @@ O Guia de Experiência do Open Finance foi desenvolvido com foco principal em mo
 
 A seguir, são apresentados exemplos que demonstram a adaptação da Área de Gestão da versão _mobile_ para a versão _desktop_, preservando a estrutura do fluxo e respeitando as boas práticas de UX.
 
-![Versão mobile](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420641/download)![Versão desktop](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420647/download)
+![Versão mobile](images/Vesa%CC%83o%20mobile.png)![Versão desktop](images/Versa%CC%83o%20desktop.png)
 
 * * *
 
@@ -42,7 +42,7 @@ Esta seção apresenta quatro boas práticas aplicadas à adaptação de interfa
 3.  **Zonas de atenção**: priorizar a área central/esquerda para conteúdo crítico, seguindo os padrões de leitura F/Z.
     
 
-![Hierarquia e Escaneabilidade.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420650/download)
+![Hierarquia e Escaneabilidade.png](images/Hierarquia%20e%20Escaneabilidade.png)
 
 ## Uso de Espaço e Layout
 
@@ -53,7 +53,7 @@ Esta seção apresenta quatro boas práticas aplicadas à adaptação de interfa
 3.  **Espaçamento generoso**: garantir um espaçamento generoso, evitando elementos "grudados" e proporcionando áreas de respiro.
     
 
-![Uso de Espaço e Layout](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420644/download)
+![Uso de Espaço e Layout](images/Uso%20de%20Espac%CC%A7o%20e%20Layout.png)
 
 ## Navegação e Localização
 
@@ -64,7 +64,7 @@ Esta seção apresenta quatro boas práticas aplicadas à adaptação de interfa
 3.  **Estados visíveis**: destacar claramente o que está ativo, como a aba selecionada e os filtros aplicados.
     
 
-![Navegação e Localização](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420656/download)
+![Navegação e Localização](images/Navegac%CC%A7a%CC%83o%20e%20Localizac%CC%A7a%CC%83o.png)
 
 ## Consistência Multiplataforma
 
@@ -73,4 +73,4 @@ Esta seção apresenta quatro boas práticas aplicadas à adaptação de interfa
 2.  **Manutenção do fluxo original**: preservar a jornada do usuário mantendo a mesma sequência de etapas do mobile.
     
 
-![Versão mobile](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420659/download)![Versão desktop](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420625/child/attachment/att2172420653/download)
+![Versão mobile](images/Consiste%CC%82ncia%20Multiplataforma_vesa%CC%83o%20mobile.png)![Versão desktop](images/Consiste%CC%82ncia%20Multiplataforma_versa%CC%83o%20desktop.png)

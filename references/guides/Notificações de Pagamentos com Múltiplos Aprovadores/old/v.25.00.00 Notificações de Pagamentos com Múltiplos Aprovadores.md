@@ -19,7 +19,7 @@ REQ.PG-15300#F4F5F7
 -   `REQ.PG-15300` Notificar o usuário solicitante após a atuação de todos os aprovadores com a atualização de status da solicitação.
     
 
-![image-20251123-173818.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439974/child/attachment/att2172439994/download)
+![image-20251123-173818.png](images/image-20251123-173818.png)
 
 REQ.PG-15400
 
@@ -28,7 +28,7 @@ REQ.PG-15400
 -   `REQ.PG-15400` Notificar o(s) usuário(s) aprovador(es) imediatamente após a confirmação da solicitação pelo usuário solicitante. Ex.: _push,_ SMS, e-mail etc.
     
 
-![image-20251123-173607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439974/child/attachment/att2172439988/download)
+![image-20251123-173607.png](images/image-20251123-173607.png)
 
 true
 

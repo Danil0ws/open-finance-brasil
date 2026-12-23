@@ -13,14 +13,14 @@ REQ.VC-09300
 -   `REQ.VC-09300` Notificar o usuário sobre os os eventos relacionados à vinculação de conta, inclusive em caso de falha, com clareza sobre a falha e motivo.
     
 
-![image-20260624-174654.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443047/download)REQ.VC-09400
+![image-20260624-174654.png](images/image-20260624-174654.png)REQ.VC-09400
 
 **Cenário: Sobre a vinculação de conta com compartilhamento de saldo e limite via Jornada Otimizada**
 
 -   `REQ.VC-09400` Se o usuário tiver compartilhado o saldo e limite da conta de débito, notificá-lo sobre o compartilhamento de saldo e limite, inclusive em caso de falha, com clareza sobre a falha e motivo.
     
 
-![image-20260611-202618.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443044/download)
+![image-20260611-202618.png](images/image-20260611-202618.png)
 
 REC.VC-02700#F4F5F7
 
@@ -31,7 +31,7 @@ REC.VC-02700#F4F5F7
 -   `REC.VC-02700` Notificar o usuário quando o vínculo de conta estiver próximo de expirar, indicando como renovar ou criar outro vínculo.
     
 
-![image-20260619-204145.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443056/download)
+![image-20260619-204145.png](images/image-20260619-204145.png)
 
 wide760#F4F5F7
 
@@ -39,11 +39,11 @@ wide760#F4F5F7
 
 REQ.VC-09300true
 
-![image-20260611-202844.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443053/download)
+![image-20260611-202844.png](images/image-20260611-202844.png)
 
 REQ.VC-09400true
 
-![image-20260624-174430.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172443009/child/attachment/att2172443059/download)
+![image-20260624-174430.png](images/image-20260624-174430.png)
 
 true
 

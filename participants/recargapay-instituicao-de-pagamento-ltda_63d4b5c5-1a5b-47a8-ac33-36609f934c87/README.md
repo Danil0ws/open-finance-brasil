@@ -1,7 +1,7 @@
 # RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,30 +27,30 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
+### Em processo de onboarding de ITP
 
-- Obrigatório no arranjo Pix
+- Em processo de onboarding de ITP
 
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
+### ITP - TRANSF INTELIGENTES
 
-- Instituições de pagamento
-- Habilitada para Iniciação de Pagamento
-
-### Em processo de onboarding de ITP
-
-- Em processo de onboarding de ITP
+- ITP - TRANSF INTELIGENTES
 
 ### Indíce de disponibilidade do Pix
 
 - C
 
-### ITP - TRANSF INTELIGENTES
+### Obrigatório no arranjo Pix
 
-- ITP - TRANSF INTELIGENTES
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Habilitada para Iniciação de Pagamento
+- Instituições de pagamento
 
 ## OrgDomainClaims
 

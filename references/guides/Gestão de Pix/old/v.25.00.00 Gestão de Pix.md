@@ -12,7 +12,7 @@ Esta seção reúne os requisitos e recomendações para gestão de Pix na Insti
 
 ## Gestão dos pagamentos na ITP
 
-![image-20260616-191143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426174/download)
+![image-20260616-191143.png](images/image-20260616-191143.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -25,7 +25,7 @@ REQ.PG-08200
 -   `REQ.PG-08200` Disponibilizar acesso ao ambiente Open Finance nos seus canais, incluindo-o no primeiro nível do menu principal, para garantir acesso rápido e fácil ao usuário.
     
 
-![image-20260615-200221.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426249/download)
+![image-20260615-200221.png](images/image-20260615-200221.png)
 
 REQ.PG-08300 a 08500
 
@@ -38,7 +38,7 @@ REQ.PG-08300 a 08500
 -   `REQ.PG-08500` Quando atuar no escopo de compartilhamento de dados, diferenciar, com clareza, a área para gestão de compartilhamento de dados da área para gestão de pagamentos.
     
 
-![image-20260615-200442.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426252/download)
+![image-20260615-200442.png](images/image-20260615-200442.png)
 
 REQ.PG-08600
 
@@ -67,7 +67,7 @@ REQ.PG-08703
 -   `REQ.PG-08703` Se a instituição disponibilizar o cenário de múltiplos aprovadores, exibir o status “Aguardando aprovação” (do pagamento/agendamento/solicitação) para todos os usuários necessários e envolvidos nessa operação.
     
 
-![image-20260615-203226.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426222/download)
+![image-20260615-203226.png](images/image-20260615-203226.png)
 
 REQ.PG-08800
 
@@ -92,14 +92,14 @@ REQ.PG-07600true
 
 REQ.PG-07700true
 
-![image-20260616-190257.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426189/download)
+![image-20260616-190257.png](images/image-20260616-190257.png)
 
 REQ.PG-08900
 
 -   `REQ.PG-08900` Para solicitações com status como Agendado, Não concluído, Cancelado, Expirado, Rejeitado, Em análise ou Pendente de aprovação, exibir o status e os campos aplicáveis, conforme definido pelo arranjo de pagamento.
     
 
-![image-20260616-190327.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426192/download)
+![image-20260616-190327.png](images/image-20260616-190327.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -114,14 +114,14 @@ REC.PG-02200 a 02300
 -   `REC.PG-02300`Exibir link de acesso à **Área do Cidadão** para consulta de informações relacionadas ao Open Finance.
     
 
-![image-20260616-190415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426183/download)REC.PG-02301
+![image-20260616-190415.png](images/image-20260616-190415.png)REC.PG-02301
 
 **Cenário: Ambiente Open Finance**
 
 -   `REC.PG-02301` Na tela inicial da área de gestão do Open Finance, exibir opções como “O que é o Open Finance?” e “Ler Termos de Uso” facilitando o acesso a informações essenciais sobre o funcionamento e os direitos do usuário no Open Finance.
     
 
-![image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426168/download)
+![image-20260624-215716.png](images/image-20260624-215716.png)
 
 REC.PG-02400
 
@@ -130,7 +130,7 @@ REC.PG-02400
 -   `REC.PG-02400` Permitir que a gestão de transações de pagamento via Open Finance também seja feita na área Pix da instituição. 
     
 
-![image-20260615-202302.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426231/download)
+![image-20260615-202302.png](images/image-20260615-202302.png)
 
 REC.PG-02500
 
@@ -139,7 +139,7 @@ REC.PG-02500
 -   `REC.PG-02500` Permitir a ordenação (por data, recebedor, status) e o filtro de status na consulta ao histórico dos pagamentos.
     
 
-![image-20260615-203307.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426213/download)
+![image-20260615-203307.png](images/image-20260615-203307.png)
 
 * * *
 
@@ -151,7 +151,7 @@ Esta seção reúne os requisitos e recomendações para gestão de Pix na Insti
 
 ## Gestão dos pagamentos na ID
 
-![image-20260616-190811.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426177/download)
+![image-20260616-190811.png](images/image-20260616-190811.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -159,7 +159,7 @@ wide760#F4F5F7panel\_c1
 
 REQ.PG-08200true
 
-![image-20260615-202641.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426237/download)
+![image-20260615-202641.png](images/image-20260615-202641.png)
 
 REQ.PG-08201 a 08202
 
@@ -170,7 +170,7 @@ REQ.PG-08201 a 08202
 -   `REQ.PG-08202` Se apresentar Termos e Condições, exibi-los somente na área de gestão Open Finance.
     
 
-![image-20260615-202836.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426228/download)
+![image-20260615-202836.png](images/image-20260615-202836.png)
 
 REQ.PG-08700true
 
@@ -183,7 +183,7 @@ REQ.PG-08704
 -   `REQ.PG-08704` Não exibir o status (pagamento/solicitação) “Solicitado/a” ao usuário.
     
 
-![image-20260615-203634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426216/download)
+![image-20260615-203634.png](images/image-20260615-203634.png)
 
 REQ.PG-08800true
 
@@ -205,11 +205,11 @@ REQ.PG-07900true
 
 REQ.PG-08000true
 
-![image-20260616-190914.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426180/download)
+![image-20260616-190914.png](images/image-20260616-190914.png)
 
 REQ.PG-08900true
 
-![image-20260616-190945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426171/download)
+![image-20260616-190945.png](images/image-20260616-190945.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -217,15 +217,15 @@ wide760#F4F5F7panel\_c1
 
 REC.PG-02200 a 02300true
 
-![image-20260615-204630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426210/download)
+![image-20260615-204630.png](images/image-20260615-204630.png)
 
 REC.PG-02400true
 
-![image-20260615-204746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426198/download)
+![image-20260615-204746.png](images/image-20260615-204746.png)
 
 REC.PG-02500true
 
-![image-20260615-204903.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172426149/child/attachment/att2172426201/download)
+![image-20260615-204903.png](images/image-20260615-204903.png)
 
 * * *
 

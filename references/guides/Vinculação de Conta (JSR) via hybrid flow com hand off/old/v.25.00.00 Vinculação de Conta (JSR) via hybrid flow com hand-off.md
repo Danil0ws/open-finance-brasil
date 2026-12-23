@@ -8,7 +8,7 @@ Por exemplo, o usuário inicia a jornada no aplicativo móvel da ITP, é direcio
 
 Nesses casos, ambas instituições precisam garantir que as transições sejam seguras, claras e com o mínimo de fricção possível para o usuário.
 
-![image-20260112-175014.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441912/download)
+![image-20260112-175014.png](images/image-20260112-175014.png)
 
 wide760
 
@@ -50,7 +50,7 @@ Após o usuário iniciar a solicitação de vinculação de conta, a Instituiç�
 
 REQ.VC-02400 a 02700true
 
-![image-20260611-170904.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441870/download)REQ.VC-02701#F4F5F7
+![image-20260611-170904.png](images/image-20260611-170904.png)REQ.VC-02701#F4F5F7
 
 ## Requisitos - ID
 
@@ -59,7 +59,7 @@ REQ.VC-02400 a 02700true
 -   `REQ.VC-02701` Para direcionamento da ITP em desktop para o aplicativo da ID, receber o usuário com mensagem contendo instruções para continuidade da jornada.
     
 
-![image-20260611-170945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441873/download)
+![image-20260611-170945.png](images/image-20260611-170945.png)
 
 REC.VC-01200 a 01300true
 
@@ -78,7 +78,7 @@ REC.VC-01301 a 01306
 -   `REC.VC-01306` Alertar sobre a possibilidade de falha na jornada em dispositivos com o recurso de ocultação de aplicativos ativado, orientando o usuário a desativar esse recurso se necessário.
     
 
-![image-20260415-135610.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441882/download)
+![image-20260415-135610.png](images/image-20260415-135610.png)
 
 REC.VC-01307#F4F5F7
 
@@ -108,11 +108,11 @@ Após o usuário confirmar, cancelar ou o tempo da solicitação expirar, a Inst
 
 REQ.VC-06200 a 06500true
 
-![image-20260611-171800.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441876/download)
+![image-20260611-171800.png](images/image-20260611-171800.png)
 
 REC.VC-01700true
 
-![image-20260611-172042.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172441849/child/attachment/att2172441867/download)
+![image-20260611-172042.png](images/image-20260611-172042.png)
 
 trueListe as "chaves" nesta coluna — elas vão ser os títulos das colunas na tabela de relatório
 

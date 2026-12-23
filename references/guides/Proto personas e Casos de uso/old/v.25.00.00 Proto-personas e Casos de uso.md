@@ -13,7 +13,7 @@ Esta página apresenta a abordagem adotada para a validação da Jornada de Comp
 -   **Etapa 3**: Validar a jornada
     
 
-![image-20251204-122916.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445427/download)
+![image-20251204-122916.png](images/image-20251204-122916.png)
 
 * * *
 
@@ -42,7 +42,7 @@ As proto-personas definidas são:
 
 As referências a poucos acessos e múltiplos acessos indicam a frequência de uso de canais digitais pelas proto-personas no contexto da jornada.
 
-![image-20251204-121958.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445433/download)
+![image-20251204-121958.png](images/image-20251204-121958.png)
 
 * * *
 
@@ -204,7 +204,7 @@ Utiliza soluções financeiras frequentemente em mais de um canal, prioritariame
 
 Se mantém antenada quanto a novos acontecimentos.
 
-![image-20251204-124610.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445421/download)
+![image-20251204-124610.png](images/image-20251204-124610.png)
 
 ### Outras informações
 
@@ -270,7 +270,7 @@ Utiliza praticamente todos os canais disponíveis frequentemente, com preferênc
 
 Irá demandar um atendimento consultivo de sua instituição.
 
-![image-20251204-172546.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445424/download)
+![image-20251204-172546.png](images/image-20251204-172546.png)
 
 ### Outras informações
 
@@ -339,7 +339,7 @@ expectativa quanto à sua experiência digital com uma instituição financeira.
 Adquiriu seu conhecimento financeiro com base em sua  
 vivência, relação com mídias sociais e familiares.
 
-![image-20251217-184730.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445415/download)
+![image-20251217-184730.png](images/image-20251217-184730.png)
 
 ### Outras informações
 
@@ -405,7 +405,7 @@ Utiliza pouco os serviços de canais digitais, prioritariamente prefere atendime
 
 Depende de recomendações do gerente ou familiares para realizar suas operações financeiras.
 
-![image-20251204-175234.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445396/child/attachment/att2172445409/download)
+![image-20251204-175234.png](images/image-20251204-175234.png)
 
 ### Outras informações
 

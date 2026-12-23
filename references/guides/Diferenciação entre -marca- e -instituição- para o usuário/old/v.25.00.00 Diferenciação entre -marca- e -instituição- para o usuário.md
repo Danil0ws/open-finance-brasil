@@ -36,4 +36,4 @@ Marca e instituição podem parecer semelhantes para os usuários, mas apresenta
 
 ### Exemplos de diferenciação
 
-![Exemplo de diferenciação entre marca e instituição](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172420547/child/attachment/att2172420589/download)
+![Exemplo de diferenciação entre marca e instituição](images/Diferenciac%CC%A7a%CC%83o%20de%20Marca%20e%20Instituic%CC%A7a%CC%83o%20para%20o%20Usua%CC%81rio.png)

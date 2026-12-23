@@ -12,7 +12,7 @@ Do ponto de vista da experiência do usuário, a principal diferença entre a Jo
 
 # Fluxo de telas do Consignado Federal
 
-![image-20260308-150357.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445074/download)
+![image-20260308-150357.png](images/image-20260308-150357.png)
 
 * * *
 
@@ -35,7 +35,7 @@ A Instituição Proponente (IP) deve garantir que esse acesso ocorra de forma ad
 -   Ex.: Renove seu consentimento de compartilhamento de dados antes de seguir com a solicitação de portabilidade.
     
 
-![image-20260615-182342.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445110/download)
+![image-20260615-182342.png](images/image-20260615-182342.png)
 
 #F4F5F7
 
@@ -59,13 +59,13 @@ A Instituição Proponente (IP) deve garantir que esse acesso ocorra de forma ad
 
 `REC.PC-00026` Garantir coerência entre rótulos, ícones e mensagens apresentadas, adotando nomenclatura simples e alinhada ao modelo mental do usuário, de modo a facilitar a identificação de onde acessar a Portabilidade de Crédito e evitar ambiguidades.
 
-![image-20260824-184855.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445116/download)
+![image-20260824-184855.png](images/image-20260824-184855.png)
 
 **Cenário: Jornada de Consentimento**
 
 `REC.PC-00030` Permitir ao usuário baixar o comprovante de compartilhamento de dados, reforçando a percepção de segurança e confiança ao garantir a guarda do registro das informações compartilhadas.
 
-![image-20260824-184959.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445113/download)
+![image-20260824-184959.png](images/image-20260824-184959.png)
 
 * * *
 
@@ -109,7 +109,7 @@ A Instituição Proponente (IP), por sua vez, deve garantir a exibição desses 
 
 `REQ.PC-00800` Permitir que o usuário selecione o contrato desejado.
 
-![image-20260615-182515.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445080/download)
+![image-20260615-182515.png](images/image-20260615-182515.png)
 
 **Cenário: Autorização no SouGov (usuário sem autorização)**
 
@@ -123,7 +123,7 @@ A Instituição Proponente (IP), por sua vez, deve garantir a exibição desses 
 
 REQ.PC-00850true
 
-![image-20260622-193312.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445050/download)#F4F5F7
+![image-20260622-193312.png](images/image-20260622-193312.png)#F4F5F7
 
 ## Recomendações - IP
 
@@ -135,11 +135,11 @@ REQ.PC-00850true
 
 `REC.PC-00300` Permitir que o usuário selecione a Credora cujos contratos ativos de crédito deseja visualizar.
 
-![image-20260824-185228.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445125/download)
+![image-20260824-185228.png](images/image-20260824-185228.png)
 
 `REC.PC-00350` Permitir seleção múltipla de contratos, desde que cada um receba proposta individual clara.
 
-![image-20260824-185258.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445122/download)
+![image-20260824-185258.png](images/image-20260824-185258.png)
 
 **Cenário: Autorização no SouGov**
 
@@ -147,7 +147,7 @@ REQ.PC-00850true
 
 `REC.PC-02600` Incluir mensagens curtas de contextualização, explicando o “porquê” da etapa de autorização, de modo a reduzir incertezas e aumentar a percepção de segurança.
 
-![image-20260622-193540.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445053/download)
+![image-20260622-193540.png](images/image-20260622-193540.png)
 
 * * *
 
@@ -173,7 +173,7 @@ Além disso, caso deseje, a Proponente pode acionar proativamente o usuário com
 -   Ex.: Em até XX horas, vamos analisar se há uma oferta compatível com o seu perfil.
     
 
-![image-20260615-182747.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445089/download)
+![image-20260615-182747.png](images/image-20260615-182747.png)
 
 `REQ.PC-01200` Caso a proponente acione o usuário para oferecer a Portabilidade de Crédito, informá-lo sobre a oferta. Ex.: push, SMS, email etc.
 
@@ -187,7 +187,7 @@ Além disso, caso deseje, a Proponente pode acionar proativamente o usuário com
 -   Ex.: seleção do contrato, exibição da proposta, análise do pedido etc., conforme o modelo adotado (síncrono ou assíncrono).
     
 
-![image-20260615-183016.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445086/download)
+![image-20260615-183016.png](images/image-20260615-183016.png)
 
 #F4F5F7
 
@@ -200,7 +200,7 @@ Além disso, caso deseje, a Proponente pode acionar proativamente o usuário com
 -   Ex.: Pedido em análise
     
 
-![image-20260824-185400.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445119/download)
+![image-20260824-185400.png](images/image-20260824-185400.png)
 
 * * *
 
@@ -260,7 +260,7 @@ A Instituição Proponente e/ou a Instituição Credora deve garantir que essa c
 -   Ex.: Você tem 2 dias para aceitar a proposta ou ela será cancelada automaticamente.
     
 
-![image-20260714-130528.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445098/download)
+![image-20260714-130528.png](images/image-20260714-130528.png)
 
 **Cenário: Proposta desvantajosa**
 
@@ -271,7 +271,7 @@ A Instituição Proponente e/ou a Instituição Credora deve garantir que essa c
 
 `REQ.PC-02000` Exibir uma confirmação adicional perguntando explicitamente ao usuário se ele deseja prosseguir com o aceite, antes da formalização.
 
-![image-20260714-130634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445095/download)
+![image-20260714-130634.png](images/image-20260714-130634.png)
 
 **Cenário: Aceite ou recusa da proposta**
 
@@ -309,7 +309,7 @@ A Instituição Proponente e/ou a Instituição Credora deve garantir que essa c
 
 A assinatura do contrato não conclui a Portabilidade de Crédito. A efetivação da portabilidade acontecerá apenas após a liquidação do contrato pela Proponente junto à Instituição Credora e sua confirmação de recebimento no final da jornada.
 
-![image-20260824-180713.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445134/download)
+![image-20260824-180713.png](images/image-20260824-180713.png)
 
 #F4F5F7
 
@@ -327,7 +327,7 @@ A oferta da contraproposta não é requisito, mas caso deseje ofertá-la, a IC d
 
 `REQ.PC-03200` Garantir que o aceite ou recusa da contraproposta ocorra exclusivamente através de seu canal digital, exceto nos casos ou estados que exijam assinatura física.
 
-![image-20260223-203128.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445104/download)
+![image-20260223-203128.png](images/image-20260223-203128.png)
 
 `REQ.PC-03300` Informar com clareza o prazo para aceite ou recusa da contraproposta, respeitando o limite das 9h do 3º dia útil após a disponibilização da contraproposta.
 
@@ -340,13 +340,13 @@ A oferta da contraproposta não é requisito, mas caso deseje ofertá-la, a IC d
 
 `REQ.PC-03600` Exibir de forma comparativa os valores da contraproposta feita pela Credora versus os valores da proposta feita Proponente.
 
-![image-20260615-183627.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445107/download)
+![image-20260615-183627.png](images/image-20260615-183627.png)
 
 **Cenário: Aceite ou recusa da contraproposta**
 
 `REQ.PC-03700` Nos casos em que a credora oferece a contraproposta, seguir os requisitos descritos no cenário de Aceite ou Recusa da Proposta.
 
-![image-20260824-180927.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445101/download)
+![image-20260824-180927.png](images/image-20260824-180927.png)
 
 #F4F5F7
 
@@ -358,7 +358,7 @@ A oferta da contraproposta não é requisito, mas caso deseje ofertá-la, a IC d
 
 `REC.PC-00600` Além da visibilidade prevista na fase de solicitação, apresentar os prazos e as próximas etapas até a conclusão da jornada.
 
-![image-20260824-185543.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445131/download)
+![image-20260824-185543.png](images/image-20260824-185543.png)
 
 **Cenário: Aceite/recusa da proposta**
 
@@ -368,7 +368,7 @@ A oferta da contraproposta não é requisito, mas caso deseje ofertá-la, a IC d
 
 `REC.PC-00900` Possibilitar que o usuário faça um novo pedido de Portabilidade de Crédito após assinatura do contrato.
 
-![image-20260824-185636.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445128/download)
+![image-20260824-185636.png](images/image-20260824-185636.png)
 
 **Cenário: Abandono e retomada de jornada**
 
@@ -381,7 +381,7 @@ A oferta da contraproposta não é requisito, mas caso deseje ofertá-la, a IC d
 
 `REC.PC-01200` Se a proposta ainda estiver disponível, efetivar o pedido de Portabilidade de Crédito apenas após assinatura do contrato.
 
-![image-20260824-185712.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445143/download)
+![image-20260824-185712.png](images/image-20260824-185712.png)
 
 `REC.PC-01250` Se a proposta não estiver mais disponível, informar o usuário que a proposta não está mais disponível.
 
@@ -389,7 +389,7 @@ A oferta da contraproposta não é requisito, mas caso deseje ofertá-la, a IC d
 
 `REC.PC-01400` Se a proposta não estiver mais disponível, possibilitar que o usuário faça um novo pedido de Portabilidade de Crédito.
 
-![image-20260824-185741.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445140/download)
+![image-20260824-185741.png](images/image-20260824-185741.png)
 
 * * *
 
@@ -406,4 +406,4 @@ Esta etapa ocorre no _backend_ da jornada, sem ações diretas do usuário. Por 
 -   **Gestão de Portabilidade de Crédito**: concentra os requisitos sobre a atualização do status do pedido para “Portabilidade concluída” e a exibição dos dados da operação concluída.  
     
 
-![image-20251125-130522.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172445030/child/attachment/att2172445137/download)
+![image-20251125-130522.png](images/image-20251125-130522.png)

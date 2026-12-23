@@ -76,7 +76,7 @@ As informações contidas neste item têm como objetivo ajudar o usuário a comp
 
 Em “**Controles**”:
 
-![image-20250328-185225.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184413/download)
+![image-20250328-185225.png](images/image-20250328-185225.png)
 
 **Campos**
 
@@ -98,11 +98,11 @@ Em “**Desconformidade Consolidada**” é apresentado o resultado consolidado 
 
 O painel é interativo. Por exemplo, ao clicar na célula “**NÃO CONFORME**” do conglomerado ou da organização, serão exibidos os detalhamentos do mês de apuração. Além disso, é possível maximizar a visualização do painel e exportar os dados para CSV ou Excel.
 
-![image-20250401-155114.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184420/download)
+![image-20250401-155114.png](images/image-20250401-155114.png)
 
 Em “**Desconformidade Mensal**”, têm-se:
 
-![image-20250401-152621.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184426/download)
+![image-20250401-152621.png](images/image-20250401-152621.png)
 
 **Importante**: O MQD aplica-se para as instituições transmissoras de dados pertencentes ao rol de 99%. Sendo assim, as células em branco indicam que as instituições não pertencem a este grupo.
 
@@ -128,7 +128,7 @@ resultado mensal dos reportes realizados ao MQD referente ao mês de apuração
 
 Em “**Detalhes do mês de apuração da PCM**”, têm-se:
 
-![image-20250401-153318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184432/download)
+![image-20250401-153318.png](images/image-20250401-153318.png)
 
 **Campos**
 
@@ -148,7 +148,7 @@ não conforme
 
 Para exibir os detalhamentos, deve-se sempre clicar nas células “**NÃO CONFORME**”. Desta forma, têm-se:
 
-![image-20250401-153445.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184438/download)
+![image-20250401-153445.png](images/image-20250401-153445.png)
 
 **Campos**
 
@@ -192,7 +192,7 @@ não conforme
 
 Nos “**Detalhes do mês de apuração do MQD**”, têm-se:
 
-![image-20250401-152931.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/498500110/child/attachment/att903184444/download)
+![image-20250401-152931.png](images/image-20250401-152931.png)
 
 **Campos**
 

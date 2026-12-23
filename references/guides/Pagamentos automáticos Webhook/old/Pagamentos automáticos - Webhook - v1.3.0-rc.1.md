@@ -35,7 +35,7 @@ POST /automatic-payments/{versionApi}/recurring-consents/{recurringConsentId}
 
 Os **eventos** que **acionarão notificações** via Webhook na máquina de estados do **consentimento de longa duração** do pagamento serão os status **REJECTED, REVOKED** e **CONSUMED**.
 
-![image-20231108-183025.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884791/download)
+![image-20231108-183025.png](images/image-20231108-183025.png)
 
 ### Condicionalidades para disparo de eventos
 
@@ -52,7 +52,7 @@ POST /automatic-payments/{versionApi}/pix/recurring-payments/{recurringPaymentId
 
 Os **eventos** que **acionarão as notificações** via Webhook na máquina de estados do **pagamento**: Arranjo Pix da API de Iniciação de Pagamentos serão: **ACSC**, **PDNG, SCHD, RJCT** e **CANC**.
 
-![image-20231107-205942.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884803/download)
+![image-20231107-205942.png](images/image-20231107-205942.png)
 
 ### Cenários de notificações
 
@@ -73,11 +73,11 @@ A **detentora** de contas **envia uma notificação** à instituição **iniciad
 
 ### Consulta de Consentimento
 
-![Exemplo de consulta de consentimento](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884836/download)
+![Exemplo de consulta de consentimento](images/image-20231024-210259.png)
 
 ### Consulta de Pagamento
 
-![Exemplo de consulta de pagamento](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884797/download)
+![Exemplo de consulta de pagamento](images/image-20231108-182255.png)
 
 ## Conteúdo do Payload/ URL
 
@@ -96,7 +96,7 @@ As **URLs** do ecossistema são formadas com a **configuração** abaixo:
 -   **Detentoras** de contas e/ou Transmissora de dados: Precisam construir a **URI** de notificação da seguinte forma:
     
 
-![Exemplo de URI do consentimento de longa duração](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884806/download)![Exemplo de URI do pagamento automático](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/1053884765/child/attachment/att1053884809/download)
+![Exemplo de URI do consentimento de longa duração](images/image-20231108-181639.png)![Exemplo de URI do pagamento automático](images/image-20231108-181835.png)
 
 -   Quando **habilitar** a **funcionalidade** de **Webhook** para a **API de Pagamentos**, a **iniciadora** de pagamentos deverá estar **apta a receber** notificações nos seguintes endereços:
     

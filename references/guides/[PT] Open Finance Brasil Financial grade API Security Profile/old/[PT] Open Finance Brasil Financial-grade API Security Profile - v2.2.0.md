@@ -286,7 +286,7 @@ Cliente confidencial é todo cliente criado através de um método seguro e que 
 
 ## 6\. Considerações de segurança
 
-Os participantes devem apoiar todas as considerações de segurança especificadas na cláusula 8 [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) e o [Manual de Segurança de Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305).
+Os participantes devem apoiar todas as considerações de segurança especificadas na cláusula 8 [FAPI-1-Advanced](https://openid.net/specs/openid-financial-api-part-2-1_0.html) e o [Manual de Segurança de Banco Central do Brasil](../../../regulatory/Instrucao_Normativa_BCB_305.md).
 
 O ICP Brasil emite certificados RSA x509 somente, portanto, para simplificar, a seção remove o suporte para algoritmos EC e exige que apenas algoritmos de criptografia recomendados pela IANA sejam usados.
 

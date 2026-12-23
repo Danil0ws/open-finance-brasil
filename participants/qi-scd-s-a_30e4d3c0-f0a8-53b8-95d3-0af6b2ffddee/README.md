@@ -1,7 +1,7 @@
 # QI SCD S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,21 @@
 
 ## Flags
 
+### Homologação Pix Tester
+
+- Homologada no Pix Tester
+
 ### ITP - JO - TRANSF INTELIGENTES
 
 - ITP - JO - TRANSF INTELIGENTES
 
-### Homologação Pix Tester
+### ITP - TRANSF INTELIGENTES
 
-- Homologada no Pix Tester
+- ITP - TRANSF INTELIGENTES
+
+### Indíce de disponibilidade do Pix
+
+- D
 
 ### Não obrigatório no arranjo Pix
 
@@ -42,14 +50,6 @@
 ### generated
 
 - Outras Instituições de Crédito
-
-### Indíce de disponibilidade do Pix
-
-- D
-
-### ITP - TRANSF INTELIGENTES
-
-- ITP - TRANSF INTELIGENTES
 
 ## OrgDomainClaims
 

@@ -8,7 +8,7 @@ As **Instituições Receptoras de Dados** devem disponibilizar a ação de **rev
 
 As **Instituições Transmissoras de Dados** devem disponibilizar **apenas a ação de revogação** do consentimento. As ações de alteração e renovação devem ser realizadas exclusivamente nas Instituições Receptoras.
 
-![image-20260826-165222.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423827/download)
+![image-20260826-165222.png](images/image-20260826-165222.png)
 
 * * *
 
@@ -22,7 +22,7 @@ As **Instituições Transmissoras de Dados** devem disponibilizar **apenas a aç
 
 `REQ.DC-00101` Quando aplicável disponibilizar termos e condições de uso somente na área de gestão.
 
-![image-20260826-152404.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423830/download)
+![image-20260826-152404.png](images/image-20260826-152404.png)
 
 **Cenário: Histórico de consentimentos**
 
@@ -44,7 +44,7 @@ As **Instituições Transmissoras de Dados** devem disponibilizar **apenas a aç
 
 `REQ.DC-00900` Quando o consentimento tiver sido renovado por meio da jornada de renovação simplificada, nos detalhes do consentimento, exibir o histórico completo de prazos anteriores.
 
-![image-20260622-035441.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423800/download)
+![image-20260622-035441.png](images/image-20260622-035441.png)
 
 **Cenário: Revogação do consentimento**
 
@@ -64,7 +64,7 @@ Fica a cargo das Instituições Receptoras de Dados tratar e/ou excluir os dados
 
 `REQ.DC-01500` Notificar a outra instituição quando o usuário realizar a revogação do consentimento.
 
-![image-20260622-035551.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423815/download)
+![image-20260622-035551.png](images/image-20260622-035551.png)
 
 **Cenário: Alteração do consentimento**
 
@@ -86,7 +86,7 @@ A jornada de renovação padrão do consentimento é opcional para as receptoras
 
 `REQ.DC-03600` Não oferecer jornada de renovação padrão do consentimento.
 
-![image-20260622-035642.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423641/download)
+![image-20260622-035642.png](images/image-20260622-035642.png)
 
 **Nota**
 
@@ -102,7 +102,7 @@ A jornada de renovação simplificada do consentimento é opcional para as recep
 
 `REQ.DC-03700` Não oferecer jornada de renovação simplificada do consentimento.
 
-![image-20260622-035746.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423632/download)#F4F5F7
+![image-20260622-035746.png](images/image-20260622-035746.png)#F4F5F7
 
 ## Requisitos - IT
 
@@ -110,11 +110,11 @@ A jornada de renovação simplificada do consentimento é opcional para as recep
 
 `REQ.DC-00100` Disponibilizar o ambiente Open Finance nos seus canais, incluindo-o no primeiro nível do menu principal, para garantir acesso rápido e fácil ao usuário.
 
-![image-20260826-143114.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423824/download)
+![image-20260826-143114.png](images/image-20260826-143114.png)
 
 `REQ.DC-00101` Quando aplicável disponibilizar termos e condições de uso somente na área de gestão.
 
-![image-20260826-143413.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423821/download)
+![image-20260826-143413.png](images/image-20260826-143413.png)
 
 **Cenário: Histórico de consentimentos**
 
@@ -170,7 +170,7 @@ A jornada de renovação simplificada do consentimento é opcional para as recep
 
 `REC.DC-00100` Na primeira utilização do usuário, realizar onboarding objetivo, apresentando as funcionalidades disponibilizadas pela instituição no ambiente Open Finance. Disponibilizar, também, link de acesso à **Área do Cidadão** para consulta de informações relacionadas ao Open Finance.
 
-![image-20260826-150939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423833/download)
+![image-20260826-150939.png](images/image-20260826-150939.png)
 
 **Cenário: Ambiente Open Finance**
 
@@ -194,7 +194,7 @@ A jornada de renovação simplificada do consentimento é opcional para as recep
 
 `REC.DC-00900` No caso de renovação simplificada, comunicar o usuário sobre a proximidade da data de vencimento do consentimento, considerando a proporcionalidade em relação ao prazo total do compartilhamento.
 
-![image-20260121-172143.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423623/download)#F4F5F7
+![image-20260121-172143.png](images/image-20260121-172143.png)#F4F5F7
 
 ## Recomendações - IT
 
@@ -210,7 +210,7 @@ A jornada de renovação simplificada do consentimento é opcional para as recep
 
 `REC.DC-00301` Na tela inicial da área de gestão do Open Finance, exibir opções como “O que é o Open Finance?” e “Ler Termos de Uso” facilitando o acesso a informações essenciais sobre o funcionamento e os direitos do usuário no Open Finance.
 
-![image-20260826-151725.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423818/download)
+![image-20260826-151725.png](images/image-20260826-151725.png)
 
 `REC.DC-00400` Permitir, de forma opcional para cada instituição, a seleção de mais de um consentimento para revogação, com o objetivo de facilitar a experiência do usuário.
 
@@ -226,7 +226,7 @@ Para padronizar e facilitar o entendimento do usuário nas Jornadas de Compartil
 
 As tabelas têm como objetivo deixar claro o De/Para entre o status apresentados para o usuário e os status técnicos das APIs.
 
-![image-20260121-172407.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423620/download)#F4F5F7
+![image-20260121-172407.png](images/image-20260121-172407.png)#F4F5F7
 
 ## Requisitos - IR
 
@@ -668,7 +668,7 @@ Mais detalhes e informações técnicas sobre os status das APIs de dados cadast
 
 `REC.DC-01000` Para consentimentos encerrados, apresentar o detalhamento do motivo do encerramento, conforme o `rejection_reason` associado.
 
-![image-20260121-172443.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172423602/child/attachment/att2172423626/download)#F4F5F7
+![image-20260121-172443.png](images/image-20260121-172443.png)#F4F5F7
 
 ## Recomendações - IT
 

@@ -1,7 +1,7 @@
 # SISPRIME DO BRASIL - COOPERATIVA DE CREDITO
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,6 +31,10 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- D
+
 ### Não obrigatório no arranjo Pix
 
 - Não obrigatório no arranjo Pix
@@ -38,10 +42,6 @@
 ### generated
 
 - Cooperativas de Crédito Singulares, Centrais e Confederações
-
-### Indíce de disponibilidade do Pix
-
-- D
 
 ## OrgDomainClaims
 
@@ -63,9 +63,9 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 02398976-OBB-DADOS |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 02398976-OBB-PAGTO |
 | UniqueTechnicalIdentifiers | — |
 | Status | Inactive |
 | RoleType | Federation |
@@ -107,9 +107,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 02398976-OBB-PAGTO |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 02398976-OBB-DADOS |
 | UniqueTechnicalIdentifiers | — |
 | Status | Inactive |
 | RoleType | Federation |

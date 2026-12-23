@@ -1,7 +1,7 @@
 # Iniciador Instituicao de Pagamento Ltda
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,13 +27,13 @@
 
 ## Flags
 
+### ITP - JO - JSR
+
+- ITP - JO - JSR
+
 ### ITP - JO - TRANSF INTELIGENTES
 
 - ITP - JO - TRANSF INTELIGENTES
-
-### generated
-
-- Habilitada para Iniciação de Pagamento
 
 ### ITP - JSR
 
@@ -43,9 +43,9 @@
 
 - ITP - Pix automático
 
-### ITP - JO - JSR
+### generated
 
-- ITP - JO - JSR
+- Habilitada para Iniciação de Pagamento
 
 ## OrgDomainClaims
 

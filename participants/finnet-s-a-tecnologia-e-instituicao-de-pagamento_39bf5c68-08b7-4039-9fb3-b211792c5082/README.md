@@ -1,7 +1,7 @@
 # FINNET S/A - TECNOLOGIA E INSTITUICAO DE PAGAMENTO
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,14 +27,14 @@
 
 ## Flags
 
-### generated
-
-- Instituicao de Pagamento
-- Habilitada para Iniciação de Pagamento
-
 ### ITP - Pix automático
 
 - ITP - Pix automático
+
+### generated
+
+- Habilitada para Iniciação de Pagamento
+- Instituicao de Pagamento
 
 ## OrgDomainClaims
 

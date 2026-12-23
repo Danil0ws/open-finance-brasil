@@ -1,7 +1,7 @@
 # BANCO DIGIO
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,21 +27,21 @@
 
 ## Flags
 
-### Obrigatório no arranjo Pix
-
-- Obrigatório no arranjo Pix
-
 ### Homologação Pix Tester
 
 - Homologada no Pix Tester
 
-### generated
-
-- Instituições Bancárias
-
 ### Indíce de disponibilidade do Pix
 
 - A
+
+### Obrigatório no arranjo Pix
+
+- Obrigatório no arranjo Pix
+
+### generated
+
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -85,9 +85,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
-| Role | DADOS |
-| RegistrationId | 27098060 |
+| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
+| Role | CCORR |
+| RegistrationId | 27098060-OBB-CCORR |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -129,9 +129,9 @@ _(vazio)_
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
-| Role | CCORR |
-| RegistrationId | 27098060-OBB-CCORR |
+| AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
+| Role | DADOS |
+| RegistrationId | 27098060 |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |
@@ -149,5 +149,5 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| f9cabb03-876d-4eea-974c-0d8ce4bd4860 | Active | https://openbanking.digio.com.br | [link](https://openbanking.digio.com.br/.well-known/openid-configuration) | OK | [f9cabb03-876d-4eea-974c-0d8ce4bd4860.openid-configuration.md](./f9cabb03-876d-4eea-974c-0d8ce4bd4860.openid-configuration.md) |
 | 319b8d3c-ab1d-4c6a-bd6f-4b94faf4beed | Active | https://openbanking-uber.digio.com.br | [link](https://openbanking-uber.digio.com.br/.well-known/openid-configuration) | OK | [319b8d3c-ab1d-4c6a-bd6f-4b94faf4beed.openid-configuration.md](./319b8d3c-ab1d-4c6a-bd6f-4b94faf4beed.openid-configuration.md) |
+| f9cabb03-876d-4eea-974c-0d8ce4bd4860 | Active | https://openbanking.digio.com.br | [link](https://openbanking.digio.com.br/.well-known/openid-configuration) | OK | [f9cabb03-876d-4eea-974c-0d8ce4bd4860.openid-configuration.md](./f9cabb03-876d-4eea-974c-0d8ce4bd4860.openid-configuration.md) |

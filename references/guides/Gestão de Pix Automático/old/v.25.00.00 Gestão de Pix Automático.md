@@ -14,25 +14,25 @@ Esta seção reúne os requisitos e recomendações para gestão de Pix Automát
 
 ## Gestão das autorizações na ITP
 
-![image-20260625-132634.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432556/download)wide760#F4F5F7panel\_c1
+![image-20260625-132634.png](images/image-20260625-132634.png)wide760#F4F5F7panel\_c1
 
 ## Requisitos - ITP
 
-![image-20260624-195607.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432724/download)
+![image-20260624-195607.png](images/image-20260624-195607.png)
 
 REQ.PG-08300 a 08500true
 
-![image-20260622-125637.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432712/download)
+![image-20260622-125637.png](images/image-20260622-125637.png)
 
 REQ.PG-08601true
 
-![image-20260625-132841.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432550/download)
+![image-20260625-132841.png](images/image-20260625-132841.png)
 
 REQ.PG-08701 a 08702true
 
 REQ.PG-08703true
 
-![image-20260625-132913.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432553/download)
+![image-20260625-132913.png](images/image-20260625-132913.png)
 
 REQ.PG-08603
 
@@ -41,7 +41,7 @@ REQ.PG-08603
 -   `REQ.PG-08603` Disponibilizar funcionalidade de consulta, alteração e cancelamento das autorizações de pagamento ativas.
     
 
-![image-20260625-133202.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432541/download)
+![image-20260625-133202.png](images/image-20260625-133202.png)
 
 REQ.PG-08605true
 
@@ -73,7 +73,7 @@ REQ.PG-07700true
 
 REQ.PG-07803true
 
-![image-20260625-133246.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432544/download)
+![image-20260625-133246.png](images/image-20260625-133246.png)
 
 REQ.PG-08900true
 
@@ -84,7 +84,7 @@ Ex.:
 -   Expirado em DD/MM/AA.
     
 
-![image-20260625-135935.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432469/download)
+![image-20260625-135935.png](images/image-20260625-135935.png)
 
 REQ.PG-08901 a 08906
 
@@ -103,7 +103,7 @@ REQ.PG-08901 a 08906
 -   `REQ.PG-08906` Seguir a regulação vigente para efetivação da alteração.
     
 
-![image-20260625-133403.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432547/download)
+![image-20260625-133403.png](images/image-20260625-133403.png)
 
 **Cenário: Experiência de alteração da autorização de pagamento**
 
@@ -114,7 +114,7 @@ Nesses casos, o usuário deverá passar pelo fluxo completo, envolvendo o direci
 REQ.PG-08907true  
 Ex.: **Tudo certo!** A autorização anterior foi cancelada e uma nova foi criada com a sua nova instituição.
 
-![image-20260624-202300.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432700/download)
+![image-20260624-202300.png](images/image-20260624-202300.png)
 
 REQ.PG-08908true
 
@@ -122,7 +122,7 @@ REQ.PG-08909true
 
 REQ.PG-08910true
 
-![image-20260625-133523.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432538/download)
+![image-20260625-133523.png](images/image-20260625-133523.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -130,19 +130,19 @@ wide760#F4F5F7panel\_c1
 
 REC.PG-02200 a 02300true
 
-![image-20260616-190415.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432574/download)
+![image-20260616-190415.png](images/image-20260616-190415.png)
 
 REC.PG-02301true
 
-![image-20260624-215716.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432559/download)
+![image-20260624-215716.png](images/image-20260624-215716.png)
 
 REC.PG-02400true
 
-![image-20260624-202734.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432688/download)
+![image-20260624-202734.png](images/image-20260624-202734.png)
 
 REC.PG-02401true
 
-![image-20260625-133622.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432532/download)
+![image-20260625-133622.png](images/image-20260625-133622.png)
 
 REC.PG-02402
 
@@ -151,14 +151,14 @@ REC.PG-02402
 -   `REC.PG-02402` Permitir a gestão de recebimento de notificações para cada autorização ativa em uma única jornada.
     
 
-![image-20260624-202941.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432682/download)
+![image-20260624-202941.png](images/image-20260624-202941.png)
 
 REC.PG-02403
 
 -   `REC.PG-02403` Permitir a gestão de valor máximo para cada autorização ativa de valor variável em uma única jornada.
     
 
-![image-20260624-203043.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432676/download)
+![image-20260624-203043.png](images/image-20260624-203043.png)
 
 REC.PG-02406
 
@@ -170,26 +170,26 @@ REC.PG-02406
 REC.PG-02900true  
 Ex.: Essa ação não pode ser desfeita e resultará no cancelamento de todos os pagamentos futuros vinculados. 
 
-![image-20260625-133726.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432535/download)
+![image-20260625-133726.png](images/image-20260625-133726.png)
 
 * * *
 
 ## Gestão dos pagamentos na ITP
 
-![image-20260625-134053.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432523/download)wide760#F4F5F7panel\_c1
+![image-20260625-134053.png](images/image-20260625-134053.png)wide760#F4F5F7panel\_c1
 
 ## Requisitos - ITP
 
   
 REQ.PG-08700true
 
-![image-20260625-134107.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432526/download)
+![image-20260625-134107.png](images/image-20260625-134107.png)
 
 REQ.PG-08701 a 08702true
 
 REQ.PG-08703true
 
-![image-20260625-134133.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432529/download)
+![image-20260625-134133.png](images/image-20260625-134133.png)
 
 REQ.PG-08800true
 
@@ -221,7 +221,7 @@ wide760panel\_c1
 
 Conforme definido pelo arranjo de pagamento, o comprovante do pagamento inicial avulso deve ser exibido na área de **Gestão de Pix**.
 
-![image-20260625-141115.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432439/download)
+![image-20260625-141115.png](images/image-20260625-141115.png)
 
 REQ.PG-08900true  
 Ex.:
@@ -231,7 +231,7 @@ Ex.:
 -   Cancelado em DD/MM/AA às HH/MM/SS pelo pagador/recebedor
     
 
-![image-20260625-134531.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432505/download)
+![image-20260625-134531.png](images/image-20260625-134531.png)
 
 **Cenário: Cancelamento dos pagamentos agendados**
 
@@ -247,7 +247,7 @@ REQ.PG-08914
 -   `REQ.PG-08914` Informar que o cancelamento de um pagamento agendado não impede que os pagamentos futuros da recorrência sejam agendados e efetivados.
     
 
-![image-20260625-135030.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432499/download)
+![image-20260625-135030.png](images/image-20260625-135030.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -262,7 +262,7 @@ REC.PG-03001
 -   `REC.PG-03001` Combinar a mensagem de confirmação com a informação obrigatória de que o cancelamento do pagamento atual não impede o agendamento dos pagamentos futuros, conforme os parâmetros da autorização ativa.
     
 
-![image-20260625-134824.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432496/download)
+![image-20260625-134824.png](images/image-20260625-134824.png)
 
 * * *
 
@@ -274,7 +274,7 @@ Esta seção reúne os requisitos e recomendações para gestão de Pix Automát
 
 ## Gestão das autorizações na ID
 
-![image-20260625-135225.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432493/download)
+![image-20260625-135225.png](images/image-20260625-135225.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -282,15 +282,15 @@ wide760#F4F5F7panel\_c1
 
 REQ.PG-08200true
 
-![image-20260624-205657.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432646/download)
+![image-20260624-205657.png](images/image-20260624-205657.png)
 
 REQ.PG-08201 a 08202true
 
-![image-20260624-205802.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432640/download)
+![image-20260624-205802.png](images/image-20260624-205802.png)
 
 REQ.PG-08601true
 
-![image-20260625-135308.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432487/download)
+![image-20260625-135308.png](images/image-20260625-135308.png)
 
 REQ.PG-08701 a 08702true
 
@@ -298,11 +298,11 @@ REQ.PG-08703true
 
 REQ.PG-08704true
 
-![image-20260625-135325.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432490/download)
+![image-20260625-135325.png](images/image-20260625-135325.png)
 
 REQ.PG-08603true
 
-![image-20260625-135432.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432478/download)
+![image-20260625-135432.png](images/image-20260625-135432.png)
 
 REQ.PG-08605true
 
@@ -337,7 +337,7 @@ REQ.PG-07710
 
 REQ.PG-07800true
 
-![image-20261001-153023.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172433147/download)
+![image-20261001-153023.png](images/image-20261001-153023.png)
 
 REQ.PG-08900true
 
@@ -348,7 +348,7 @@ Ex.:
 -   Expirado em DD/MM/AA.
     
 
-![image-20260625-135906.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432475/download)
+![image-20260625-135906.png](images/image-20260625-135906.png)
 
 REQ.PG-08901 a 08906true
 
@@ -362,7 +362,7 @@ REQ.PG-08916
 -   `REQ.PG-08916` Para cada autorização ativa, manter o envio de notificações sobre a autorização ativado por padrão e permitir que o usuário desative.
     
 
-![image-20260625-135531.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432484/download)
+![image-20260625-135531.png](images/image-20260625-135531.png)
 
 REQ.PG-08908true
 
@@ -370,7 +370,7 @@ REQ.PG-08909true
 
 REQ.PG-08910true
 
-![image-20260625-143328.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432421/download)
+![image-20260625-143328.png](images/image-20260625-143328.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -378,47 +378,47 @@ wide760#F4F5F7panel\_c1
 
 REC.PG-02200 a 02300true
 
-![image-20260615-204630.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432562/download)
+![image-20260615-204630.png](images/image-20260615-204630.png)
 
 REC.PG-02301true
 
-![image-20260624-215939.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432565/download)
+![image-20260624-215939.png](images/image-20260624-215939.png)
 
 REC.PG-02400true
 
-![image-20260624-212011.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432619/download)
+![image-20260624-212011.png](images/image-20260624-212011.png)
 
 REC.PG-02401true
 
-![image-20260625-140417.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432466/download)
+![image-20260625-140417.png](images/image-20260625-140417.png)
 
 REC.PG-02402true
 
-![image-20260624-212208.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432607/download)
+![image-20260624-212208.png](images/image-20260624-212208.png)
 
 REC.PG-02403true
 
-![image-20260624-212252.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432610/download)
+![image-20260624-212252.png](images/image-20260624-212252.png)
 
 REC.PG-02404
 
 -   `REC.PG-02404` Se o usuário possuir limite de crédito contratado, permitir a gestão de seu uso para cada autorização ativa em uma única jornada. 
     
 
-![image-20260624-212401.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432595/download)
+![image-20260624-212401.png](images/image-20260624-212401.png)
 
 REC.PG-02406true
 
 REC.PG-02900true  
 Ex.: Essa ação não pode ser desfeita e resultará no cancelamento de todos os pagamentos futuros vinculados.
 
-![image-20260625-143437.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432412/download)
+![image-20260625-143437.png](images/image-20260625-143437.png)
 
 * * *
 
 ## Gestão dos pagamentos na ID
 
-![image-20260625-140646.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432457/download)
+![image-20260625-140646.png](images/image-20260625-140646.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -426,7 +426,7 @@ wide760#F4F5F7panel\_c1
 
 REQ.PG-08700true
 
-![image-20260625-140730.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432445/download)
+![image-20260625-140730.png](images/image-20260625-140730.png)
 
 REQ.PG-08701 a 08702true
 
@@ -434,7 +434,7 @@ REQ.PG-08703true
 
 REQ.PG-08704true
 
-![image-20260625-140752.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432448/download)
+![image-20260625-140752.png](images/image-20260625-140752.png)
 
 REQ.PG-08800true
 
@@ -466,7 +466,7 @@ wide760panel\_c1
 
 Conforme definido pelo arranjo de pagamento, o comprovante do pagamento inicial avulso, quando aplicável, deve ser exibido na área de **Gestão de Pix**.
 
-![image-20260625-140953.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432442/download)
+![image-20260625-140953.png](images/image-20260625-140953.png)
 
 REQ.PG-08900true
 
@@ -477,7 +477,7 @@ Ex.:
 -   Cancelado em DD/MM/AA às HH/MM/SS pelo pagador/recebedor
     
 
-![image-20260625-141314.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432433/download)
+![image-20260625-141314.png](images/image-20260625-141314.png)
 
 **Cenário: Cancelamento dos pagamentos agendados**
 
@@ -489,7 +489,7 @@ REQ.PG-08910true
 
 REQ.PG-08914true
 
-![image-20260625-143618.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432409/download)
+![image-20260625-143618.png](images/image-20260625-143618.png)
 
 wide760#F4F5F7panel\_c1
 
@@ -497,14 +497,14 @@ wide760#F4F5F7panel\_c1
 
 REC.PG-02500true
 
-![image-20260625-141808.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432430/download)
+![image-20260625-141808.png](images/image-20260625-141808.png)
 
 REC.PG-03000true  
 REC.PG-03100true
 
 Ex.: Tem certeza que quer cancelar este pagamento para Telefonia S/A? Esta ação é irreversível e não impede o agendamento dos pagamentos futuros.
 
-![image-20260625-141930.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172432385/child/attachment/att2172432415/download)
+![image-20260625-141930.png](images/image-20260625-141930.png)
 
 * * *
 

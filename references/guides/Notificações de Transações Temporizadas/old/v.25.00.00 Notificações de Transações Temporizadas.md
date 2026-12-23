@@ -14,4 +14,4 @@ Consulte a página de **Notificações** de cada produto para visualizar os dema
     Exs.: Transação em análise. / Transação aprovada pela \[ID\].
     
 
-![image-20251123-175242.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172440692/child/attachment/att2172440706/download)
+![image-20251123-175242.png](images/image-20251123-175242.png)

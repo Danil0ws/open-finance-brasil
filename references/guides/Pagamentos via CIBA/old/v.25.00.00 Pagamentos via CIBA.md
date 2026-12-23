@@ -8,7 +8,7 @@ CIBA (Client Initiated Backchannel Authentication ou Autenticação de Backchann
 
 # Como funciona a jornada CIBA?
 
-![image-20251022-202414.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439140/download)
+![image-20251022-202414.png](images/image-20251022-202414.png)
 
 * * *
 
@@ -69,7 +69,7 @@ REQ.PG-11500 a 11800#F4F5F7
 -   `REQ.PG-11800` Ao apresentar a possibilidade de salvar uma conta, explicar os benefícios da funcionalidade através de uma mensagem, respeitando o tom de voz de cada instituição.
     
 
-![image-20260624-144430.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439137/download)
+![image-20260624-144430.png](images/image-20260624-144430.png)
 
 REQ.PG-11900 a 12100
 
@@ -84,7 +84,7 @@ REQ.PG-11900 a 12100
 -   `REQ.PG-12100` Caso exista, sempre permitir que o usuário possa selecionar outra forma de pagamento ou seguir o fluxo de Open Finance com outra Detentora de Conta.
     
 
-![image-20260624-145210.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439134/download)REQ.PG-12200 a 12400
+![image-20260624-145210.png](images/image-20260624-145210.png)REQ.PG-12200 a 12400
 
 -   `REQ.PG-12200` Após a escolha de uma ID salva, apresentar um aviso orientando sobre a necessidade de confirmação do pagamento na ID.
     
@@ -93,7 +93,7 @@ REQ.PG-11900 a 12100
 -   `REQ.PG-12400` Após a escolha de uma ID salva, apresentar um aviso orientando o usuário a não fechar a tela de checkout da ITP.
     
 
-![image-20260624-145039.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439149/download)REC.PG-03900#F4F5F7
+![image-20260624-145039.png](images/image-20260624-145039.png)REC.PG-03900#F4F5F7
 
 ## Recomendações - ITP
 
@@ -102,7 +102,7 @@ REQ.PG-11900 a 12100
 -   `REC.PG-03900` Apresentar ao usuário a possibilidade de pagamento mais rápido selecionando uma ID que já processou um pagamento anterior.
     
 
-![image-20260624-145318.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439146/download)
+![image-20260624-145318.png](images/image-20260624-145318.png)
 
 * * *
 
@@ -121,7 +121,7 @@ REQ.PG-12500#F4F5F7
 -   `REQ.PG-12500` Notificar o usuário sobre a pendência de pagamento pelo canal eletrônico padrão da instituição. Ex.: SMS, push, e-mail etc.
     
 
-![image-20260624-150140.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439143/download)REQ.PG-12600
+![image-20260624-150140.png](images/image-20260624-150140.png)REQ.PG-12600
 
 -   `REQ.PG-12600` Ao clicar na notificação, possibilitar que o usuário continue a jornada no ambiente da Instituição Detentora de Conta.
     
@@ -131,19 +131,19 @@ REQ.PG-12700
 -   `REQ.PG-12700` Após a autenticação, direcionar o usuário para a tela de confirmação do pagamento.
     
 
-![image-20260624-150247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439155/download)
+![image-20260624-150247.png](images/image-20260624-150247.png)
 
 REQ.PG-12800
 
 -   `REQ.PG-12800` Se, ao invés de clicar na notificação, o usuário acessar manualmente o canal digital da ID, sinalizar, com destaque, que há uma pendência de confirmação de pagamento.
     
 
-![image-20260624-150457.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439152/download)REQ.PG-12900
+![image-20260624-150457.png](images/image-20260624-150457.png)REQ.PG-12900
 
 -   `REQ.PG-12900` Após a confirmação, orientar o usuário a voltar para a ITP para verificar a confirmação do pagamento.
     
 
-![image-20260624-150427.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439081/child/attachment/att2172439158/download)
+![image-20260624-150427.png](images/image-20260624-150427.png)
 
 **Nota**  
 Lembramos a possibilidade de facilitar ainda mais a jornada com CIBA, permitindo que o usuário aprove a transação clicando na notificação e/ou usando a biometria do dispositivo e/ou capturando a identificação do dispositivo, a critério dos requisitos de segurança e autenticação da Detentora.    

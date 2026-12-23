@@ -1,7 +1,7 @@
 # LINA INSTITUICAO DE PAGAMENTO S.A
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -27,10 +27,9 @@
 
 ## Flags
 
-### generated
+### Em processo de onboarding de ITP
 
-- Habilitada para Iniciação de Pagamento
-- Instituicao de Pagamento
+- Em processo de onboarding de ITP
 
 ### ITP - JSR
 
@@ -40,9 +39,10 @@
 
 - ITP - Pix automático
 
-### Em processo de onboarding de ITP
+### generated
 
-- Em processo de onboarding de ITP
+- Habilitada para Iniciação de Pagamento
+- Instituicao de Pagamento
 
 ## OrgDomainClaims
 

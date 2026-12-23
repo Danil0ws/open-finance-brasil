@@ -67,11 +67,11 @@ REQ.PG-13700 a 13800true
 
 REQ.PG-14400 a 14900true
 
-![image-20260624-163818.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439528/download)
+![image-20260624-163818.png](images/image-20260624-163818.png)
 
 REC.PG-04500 a 04600true
 
-![image-20260624-163839.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439531/download)
+![image-20260624-163839.png](images/image-20260624-163839.png)
 
 * * *
 
@@ -88,7 +88,7 @@ Nesta etapa final da jornada, A ITP deve:
 
 REQ.PG-15100 a 15200true
 
-![image-20260624-163247.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439513/download)wide760#F4F5F7
+![image-20260624-163247.png](images/image-20260624-163247.png)wide760#F4F5F7
 
 ## Requisitos - ID
 
@@ -101,7 +101,7 @@ REQ.PG-07999
 
 REQ.PG-08000true
 
-![image-20260624-164500.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172439476/child/attachment/att2172439510/download)
+![image-20260624-164500.png](images/image-20260624-164500.png)
 
 * * *
 

@@ -29,11 +29,11 @@ Para a utilização desse recurso é necessário que:
 
 **Exemplo de URI do consentimento**
 
-![webhook\_consent.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/105021661/child/attachment/att118784039/download)
+![webhook\_consent.png](images/webhook_consent.png)
 
 **Exemplo de URI do pagamento**
 
-![webhook\_payment.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/105021661/child/attachment/att118784045/download)
+![webhook\_payment.png](images/webhook_payment.png)
 
 -   Quando habilitar a funcionalidade de Webhook para a API de Pagamentos, a iniciadora de pagamentos deverá estar apta a receber notificações nos seguintes endereços:
     

@@ -1,7 +1,7 @@
 # BCO DO ESTADO DO RS S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T06:19:18.644Z
+- **Coletado em:** 2026-12-23T13:13:40.996Z
 
 | Campo | Valor |
 | --- | --- |
@@ -31,18 +31,18 @@
 
 - Homologada no Pix Tester
 
+### Indíce de disponibilidade do Pix
+
+- C
+
 ### Obrigatório no arranjo Pix
 
 - Obrigatório no arranjo Pix
 
 ### generated
 
-- Instituições Bancárias
 - Habilitada para Iniciação de Pagamento
-
-### Indíce de disponibilidade do Pix
-
-- C
+- Instituições Bancárias
 
 ## OrgDomainClaims
 
@@ -64,6 +64,28 @@
 | --- | --- |
 | AuthorisationDomainID | — |
 | AuthorisationDomain | Open Banking |
+| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
+| Role | PAGTO |
+| RegistrationId | 92702067-OBB-PAGTO |
+| UniqueTechnicalIdentifiers | — |
+| Status | Active |
+| RoleType | Federation |
+| Exclusive | false |
+
+#### Authorisations
+
+_(vazio)_
+
+#### Metadata
+
+_(vazio)_
+
+### OrgDomainRoleClaims [2]
+
+| Campo | Valor |
+| --- | --- |
+| AuthorisationDomainID | — |
+| AuthorisationDomain | Open Banking |
 | AuthorisationDomainRoleIdentifier | c9c2c773-242b-43eb-8c1c-5812abd1de50 |
 | Role | CCORR |
 | RegistrationId | 92702067-OBB-CCORR |
@@ -80,7 +102,7 @@ _(vazio)_
 
 _(vazio)_
 
-### OrgDomainRoleClaims [2]
+### OrgDomainRoleClaims [3]
 
 | Campo | Valor |
 | --- | --- |
@@ -102,7 +124,7 @@ _(vazio)_
 
 _(vazio)_
 
-### OrgDomainRoleClaims [3]
+### OrgDomainRoleClaims [4]
 
 | Campo | Valor |
 | --- | --- |
@@ -111,28 +133,6 @@ _(vazio)_
 | AuthorisationDomainRoleIdentifier | f1acce56-f535-4952-84ac-93ca4ef2a185 |
 | Role | DADOS |
 | RegistrationId | 92702067-OBB-DADOS |
-| UniqueTechnicalIdentifiers | — |
-| Status | Active |
-| RoleType | Federation |
-| Exclusive | false |
-
-#### Authorisations
-
-_(vazio)_
-
-#### Metadata
-
-_(vazio)_
-
-### OrgDomainRoleClaims [4]
-
-| Campo | Valor |
-| --- | --- |
-| AuthorisationDomainID | — |
-| AuthorisationDomain | Open Banking |
-| AuthorisationDomainRoleIdentifier | 63d4388a-2693-4e2c-893d-e707d3d71366 |
-| Role | PAGTO |
-| RegistrationId | 92702067-OBB-PAGTO |
 | UniqueTechnicalIdentifiers | — |
 | Status | Active |
 | RoleType | Federation |

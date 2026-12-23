@@ -11,7 +11,7 @@ A Jornada de Iniciação de Pagamento Sem Redirecionamento (JSR) ocorre quando:
 3.  Por fim, a ITP informa o resultado da solicitação de pagamento, concluindo a jornada.
     
 
-![image-20260112-181558.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172425992/download)
+![image-20260112-181558.png](images/image-20260112-181558.png)
 
 * * *
 
@@ -29,7 +29,7 @@ A Instituição Detentora de Conta (ID) é representada pela marca **Bratech**.
 
 ## Fluxo de telas
 
-![image-20260417-135810.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172425998/download)
+![image-20260417-135810.png](images/image-20260417-135810.png)
 
 * * *
 
@@ -87,11 +87,11 @@ A ITP deve:
 -   Se houver erro, exibir mensagens claras e orientativas ao usuário.
     
 
-![image-20260417-135827.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426007/download)
+![image-20260417-135827.png](images/image-20260417-135827.png)
 
 REQ.PG-00100 a 00200true
 
-![image-20260615-183300.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426004/download)
+![image-20260615-183300.png](images/image-20260615-183300.png)
 
 REQ.PG-00201 a 00202
 
@@ -102,7 +102,7 @@ REQ.PG-00201 a 00202
 -   `REQ.PG-00202` Exibir todas as instituições com as quais o usuário tenha efetuado a vinculação de conta no dispositivo utilizado.
     
 
-![image-20260615-183417.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426001/download)
+![image-20260615-183417.png](images/image-20260615-183417.png)
 
 REQ.PG-00800true
 
@@ -142,11 +142,11 @@ REQ.PG-02100true
 
 REQ.PG-02200 a 02400true
 
-![image-20260616-185719.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426016/download)
+![image-20260616-185719.png](images/image-20260616-185719.png)
 
 REC.PG-00100true
 
-![image-20260615-184224.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426013/download)
+![image-20260615-184224.png](images/image-20260615-184224.png)
 
 REC.PG-00200true
 
@@ -154,7 +154,7 @@ REC.PG-00300 a 00500true
 
 REC.PG-00600true
 
-![image-20260615-184603.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426010/download)
+![image-20260615-184603.png](images/image-20260615-184603.png)
 
 REC.PG-00800 a 00900true
 
@@ -162,7 +162,7 @@ REc.PG-01100true
 
 REC.PG-01300true
 
-![image-20260615-184743.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426025/download)
+![image-20260615-184743.png](images/image-20260615-184743.png)
 
 * * *
 
@@ -188,11 +188,11 @@ REQ.PG-05899#F4F5F7
 -   `REQ.PG-05899` Solicitar que o usuário confirme a solicitação através da inserção das credenciais criadas na **Efetivação** da Vinculação de Conta.
     
 
-![image-20260616-185813.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426022/download)
+![image-20260616-185813.png](images/image-20260616-185813.png)
 
 REQ.PG-05900 a 06000true
 
-![image-20260615-184945.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426019/download)
+![image-20260615-184945.png](images/image-20260615-184945.png)
 
 * * *
 
@@ -234,18 +234,18 @@ REQ.PG-07800true
 
 Nota.ITPtrue
 
-![image-20260615-194121.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426028/download)REQ.PG-08100
+![image-20260615-194121.png](images/image-20260615-194121.png)REQ.PG-08100
 
 **Cenário: Interrupção da jornada**
 
 -   `REQ.PG-08100` Se a ITP disponibilizar interrupção da jornada através de cancelamento ativo como um botão "Cancelar", exibir mensagem confirmando o cancelamento da solicitação.
     
 
-![image-20260615-194842.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426034/download)
+![image-20260615-194842.png](images/image-20260615-194842.png)
 
 REC.PG-02100true
 
-![image-20260615-195530.png](https://openfinancebrasil.atlassian.net/wiki/rest/api/content/2172425853/child/attachment/att2172426031/download)
+![image-20260615-195530.png](images/image-20260615-195530.png)
 
 true
 
