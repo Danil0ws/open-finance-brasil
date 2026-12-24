@@ -10,6 +10,11 @@ Para receber os Informas assim que forem publicados diretamente no seu e-mail, i
 
 **Data de Envio**
 
+[http://eepurl.com/SdzbqeM7ee](http://eepurl.com/SdzbqeM7ee)
+
+-   Release 2026D da PCM \[Atualização\] – Publicação da versão final em ambiente de Sandbox e Produção
+    
+
 [http://eepurl.com/PW9RBdygak](http://eepurl.com/PW9RBdygak)
 
 -   Normalização do Service Desk

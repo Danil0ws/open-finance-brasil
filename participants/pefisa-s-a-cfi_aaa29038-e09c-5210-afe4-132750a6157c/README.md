@@ -1,7 +1,7 @@
 # PEFISA S.A. - CFI
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T13:13:40.996Z
+- **Coletado em:** 2026-12-24T06:22:33.293Z
 
 | Campo | Valor |
 | --- | --- |
@@ -83,5 +83,5 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| b7a7ecd2-a93a-4715-b281-e79b0a388143 | Active | https://opf.pefisa.com.br | [link](https://opf.pefisa.com.br/.well-known/openid-configuration) | Falha | [b7a7ecd2-a93a-4715-b281-e79b0a388143.openid-configuration.md](./b7a7ecd2-a93a-4715-b281-e79b0a388143.openid-configuration.md) |
-| 9d9ff069-de05-4749-bb54-f0b6d4592337 | Active | https://pernambucanas.opf.pefisa.com.br | [link](https://pernambucanas.opf.pefisa.com.br/.well-known/openid-configuration) | Falha | [9d9ff069-de05-4749-bb54-f0b6d4592337.openid-configuration.md](./9d9ff069-de05-4749-bb54-f0b6d4592337.openid-configuration.md) |
+| b7a7ecd2-a93a-4715-b281-e79b0a388143 | Active | https://opf.pefisa.com.br | [link](https://opf.pefisa.com.br/.well-known/openid-configuration) | OK | [b7a7ecd2-a93a-4715-b281-e79b0a388143.openid-configuration.md](./b7a7ecd2-a93a-4715-b281-e79b0a388143.openid-configuration.md) |
+| 9d9ff069-de05-4749-bb54-f0b6d4592337 | Active | https://pernambucanas.opf.pefisa.com.br | [link](https://pernambucanas.opf.pefisa.com.br/.well-known/openid-configuration) | OK | [9d9ff069-de05-4749-bb54-f0b6d4592337.openid-configuration.md](./9d9ff069-de05-4749-bb54-f0b6d4592337.openid-configuration.md) |

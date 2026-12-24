@@ -1,10 +1,10 @@
 # Participantes Open Finance Brasil
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T13:13:40.996Z
+- **Coletado em:** 2026-12-24T06:22:33.293Z
 - **Participantes:** 104
 - **Servidores de autorização:** 212
-- **openid-configuration coletados:** 179 de 207 com discovery
+- **openid-configuration coletados:** 181 de 207 com discovery
 
 | Participante | Registro | Status | Servidores | OpenID OK | Pasta |
 | --- | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@
 | STONE PAGAMENTOS S.A. | 16501555000157 | Active | 1 | 1 | [stone-pagamentos-s-a_a3cec8d6-65b1-529d-bac5-9892d0c4efa3](./stone-pagamentos-s-a_a3cec8d6-65b1-529d-bac5-9892d0c4efa3/README.md) |
 | BCO DO NORDESTE DO BRASIL S.A. | 07237373000120 | Active | 1 | 1 | [bco-do-nordeste-do-brasil-s-a_a60b7fb5-f7f3-5536-a41f-1bff137f47d1](./bco-do-nordeste-do-brasil-s-a_a60b7fb5-f7f3-5536-a41f-1bff137f47d1/README.md) |
 | BANCO BRADESCO SA | 60746948000112 | Active | 5 | 0 | [banco-bradesco-sa_a72a6d4f-79be-5362-afb6-f8d9c9c39cf5](./banco-bradesco-sa_a72a6d4f-79be-5362-afb6-f8d9c9c39cf5/README.md) |
-| PEFISA S.A. - CFI | 43180355000112 | Active | 2 | 0 | [pefisa-s-a-cfi_aaa29038-e09c-5210-afe4-132750a6157c](./pefisa-s-a-cfi_aaa29038-e09c-5210-afe4-132750a6157c/README.md) |
+| PEFISA S.A. - CFI | 43180355000112 | Active | 2 | 2 | [pefisa-s-a-cfi_aaa29038-e09c-5210-afe4-132750a6157c](./pefisa-s-a-cfi_aaa29038-e09c-5210-afe4-132750a6157c/README.md) |
 | BCO C6 S.A. | 31872495000172 | Active | 1 | 0 | [bco-c6-s-a_b024cf43-9ce6-52c4-8820-9b5d0bccb74c](./bco-c6-s-a_b024cf43-9ce6-52c4-8820-9b5d0bccb74c/README.md) |
 | SISPRIME DO BRASIL - COOPERATIVA DE CREDITO | 02398976000190 | Active | 1 | 1 | [sisprime-do-brasil-cooperativa-de-credito_b185ecfd-53b1-51ac-86bf-51d6cd66d828](./sisprime-do-brasil-cooperativa-de-credito_b185ecfd-53b1-51ac-86bf-51d6cd66d828/README.md) |
 | DOCK INSTITUICAO DE PAGAMENTO S.A. | 13370835000185 | Active | 6 | 6 | [dock-instituicao-de-pagamento-s-a_b20c07c6-ec63-5add-bdef-e1023017f166](./dock-instituicao-de-pagamento-s-a_b20c07c6-ec63-5add-bdef-e1023017f166/README.md) |
@@ -136,8 +136,6 @@
 - **BANCO BRADESCO SA**: https://api.bradesco.com/auth/bradescopjcartoes/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/bradescopjcartoes/open-banking/.well-known/openid-configuration)
 - **BANCO BRADESCO SA**: https://api.bradesco.com/auth/next/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/next/open-banking/.well-known/openid-configuration)
 - **BANCO BRADESCO SA**: https://api.bradesco.com/auth/bradescopf/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/bradescopf/open-banking/.well-known/openid-configuration)
-- **PEFISA S.A. - CFI**: https://opf.pefisa.com.br/.well-known/openid-configuration — HTTP 403 (https://opf.pefisa.com.br/.well-known/openid-configuration)
-- **PEFISA S.A. - CFI**: https://pernambucanas.opf.pefisa.com.br/.well-known/openid-configuration — HTTP 403 (https://pernambucanas.opf.pefisa.com.br/.well-known/openid-configuration)
 - **BCO C6 S.A.**: https://api.of.c6bank.com.br/orgs/c6/.well-known/openid-configuration — fetch failed (https://api.of.c6bank.com.br/orgs/c6/.well-known/openid-configuration)
 - **BANCO BRADESCARD**: https://api.bradesco.com/auth/bradescard/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/bradescard/open-banking/.well-known/openid-configuration)
 - **BCO LOSANGO S.A.**: https://api.bradesco.com/auth/losango/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/losango/open-banking/.well-known/openid-configuration)

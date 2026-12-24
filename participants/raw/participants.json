@@ -27146,8 +27146,8 @@
             "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/automatic-payments/2.2.1/03311443_Open-Finance-v5_automatic-payments_v2.2.1_27-11-2026.json",
             "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "22/10/2026",
-            "CertificationExpirationDate": "22/10/2027",
+            "CertificationStartDate": "27/11/2026",
+            "CertificationExpirationDate": "27/11/2027",
             "ApiFamilyType": "payments-recurring-consents",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -27168,8 +27168,8 @@
             "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/payments/5.0.0/03311443_Open-Finance-v5_payments_v5.0.0_20-11-2026.json",
             "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "20/05/2026",
-            "CertificationExpirationDate": "20/05/2027",
+            "CertificationStartDate": "20/11/2026",
+            "CertificationExpirationDate": "20/11/2027",
             "ApiFamilyType": "payments-consents",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -27194,8 +27194,8 @@
             "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/payments/5.0.0/03311443_Open-Finance-v5_payments_v5.0.0_20-11-2026.json",
             "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "20/05/2026",
-            "CertificationExpirationDate": "20/05/2027",
+            "CertificationStartDate": "20/11/2026",
+            "CertificationExpirationDate": "20/11/2027",
             "ApiFamilyType": "payments-pix",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -27216,8 +27216,8 @@
             "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/automatic-payments/2.2.1/03311443_Open-Finance-v5_automatic-payments_v2.2.1_27-11-2026.json",
             "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "22/10/2026",
-            "CertificationExpirationDate": "22/10/2027",
+            "CertificationStartDate": "27/11/2026",
+            "CertificationExpirationDate": "27/11/2027",
             "ApiFamilyType": "payments-pix-recurring-payments",
             "Status": "Active",
             "ApiDiscoveryEndpoints": [
@@ -30133,30 +30133,6 @@
         ],
         "AuthorisationServerCertifications": [
           {
-            "CertificationStartDate": "18/12/2025",
-            "CertificationExpirationDate": "18/12/2026",
-            "CertificationId": "19e2c059-d8b0-44a3-a846-2f15416ee606",
-            "AuthorisationServerId": "878b12a5-08e0-4df2-b248-c83b76937aa6",
-            "CertificationStatus": "Self-Certified",
-            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
-            "ProfileType": "Redirect",
-            "ProfileVersion": 5.1,
-            "CertificationURI": "https://openid.net/wp-content/uploads/2026/01/signed-hkx9lql04xhst-fapi1-advanced-final-test-plan-private_key_jwt-pushed-openbanking_brazil-plain_response-hkx9lql04xhst-19-dec-2025.zip",
-            "Status": "Self-Certified"
-          },
-          {
-            "CertificationStartDate": "18/12/2025",
-            "CertificationExpirationDate": "18/12/2026",
-            "CertificationId": "7b4960b4-9463-4437-aded-e3c8453a7dd6",
-            "AuthorisationServerId": "878b12a5-08e0-4df2-b248-c83b76937aa6",
-            "CertificationStatus": "Self-Certified",
-            "ProfileVariant": "DCR Signed payload - JWT",
-            "ProfileType": "DCR",
-            "ProfileVersion": 5.1,
-            "CertificationURI": "https://openid.net/wp-content/uploads/2026/01/signed-bsvxxib0gpi38-fapi1-advanced-final-brazil-dcr-test-plan-private_key_jwt-pushed-openbanking_brazil-plain_response-bsvxxib0gpi38-19-dec-2025.zip",
-            "Status": "Self-Certified"
-          },
-          {
             "CertificationStartDate": "18/12/2026",
             "CertificationExpirationDate": "18/12/2027",
             "CertificationId": "55623dbf-0986-4179-a450-9d7911f27b5b",
@@ -30178,30 +30154,6 @@
             "ProfileType": "Redirect",
             "ProfileVersion": 5.3,
             "CertificationURI": "https://openid.net/wp-content/uploads/2026/12/signed-avoeiurkg9m4p-fapi1-advanced-final-test-plan-private_key_jwt-pushed-openbanking_brazil-plain_response-avoeiurkg9m4p-16-dec-2026.zip",
-            "Status": "Self-Certified"
-          },
-          {
-            "CertificationStartDate": "30/12/2024",
-            "CertificationExpirationDate": "30/12/2025",
-            "CertificationId": "18a58325-784f-4f7a-8e47-6ff24c899ab8",
-            "AuthorisationServerId": "878b12a5-08e0-4df2-b248-c83b76937aa6",
-            "CertificationStatus": "Self-Certified",
-            "ProfileVariant": "BR-OF Adv. OP w/ Private Key, PAR (FAPI-BR v2)",
-            "ProfileType": "Redirect",
-            "ProfileVersion": 5.1,
-            "CertificationURI": "https://openid.net/wp-content/uploads/2025/01/Sumup-Finansystech_Open_Finance_v2.0.0-BR_OF_Adv_OP_PrivateKey_PAR_v2-30-12-2024.zip",
-            "Status": "Self-Certified"
-          },
-          {
-            "CertificationStartDate": "30/12/2024",
-            "CertificationExpirationDate": "30/12/2025",
-            "CertificationId": "5ace377d-2cec-42cf-a264-ae268f12da2d",
-            "AuthorisationServerId": "878b12a5-08e0-4df2-b248-c83b76937aa6",
-            "CertificationStatus": "Self-Certified",
-            "ProfileVariant": "DCR Signed payload - JWT",
-            "ProfileType": "DCR",
-            "ProfileVersion": 5.1,
-            "CertificationURI": "https://openid.net/wp-content/uploads/2025/01/Sumup-Finansystech_Open_Finance_v2.0.0-BR_OF_Adv_OP_DCR_v2-30-dec-2024.zip",
             "Status": "Self-Certified"
           }
         ],
@@ -42063,7 +42015,7 @@
         "AutoRegistrationSupported": true,
         "AutoRegistrationNotificationWebhook": null,
         "CustomerFriendlyDescription": "O Sicoob é uma instituição financeira cooperativa que está presente em todos os estados brasileiros e conta com um portfólio completo de produtos e serviços financeiros, além de taxas bem mais justas que as encontradas no mercado financeiro convencional.",
-        "CustomerFriendlyLogoUri": "https://sicoob-openbanking.s3.sa-east-1.amazonaws.com/icone-sicoob.svg",
+        "CustomerFriendlyLogoUri": "https://openfinance-imagens.sicoob.com.br/icone-sicoob.svg",
         "CustomerFriendlyName": "Sicoob",
         "DeveloperPortalUri": null,
         "TermsOfServiceUri": null,
@@ -60004,6 +59956,74 @@
         "Status": "Active",
         "ApiResources": [
           {
+            "ApiResourceId": "09bea85d-36f4-4c39-8e07-d9f45e720d7d",
+            "ApiVersion": "1.1.0",
+            "ApiFamilyID": "0413bac9-8f1b-4ef4-9d49-d784117e1769",
+            "FamilyComplete": true,
+            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/funds/1.0.0/60701190_funds-test-plan-and-funds-timezone-test-plan_funds_v1_25-09-2023.json",
+            "CertificationStatus": "Self-Certified",
+            "CertificationStartDate": "23/12/2026",
+            "CertificationExpirationDate": "23/12/2027",
+            "ApiFamilyType": "funds",
+            "Status": "Active",
+            "ApiDiscoveryEndpoints": [
+              {
+                "ApiDiscoveryId": "5c859f3a-252e-407f-b11b-9219003a7ace",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/funds/v1/investments/{investmentId}/transactions-current"
+              },
+              {
+                "ApiDiscoveryId": "8cdd5e70-7e6e-4f0c-a089-03db0ca9a7b9",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/funds/v1/investments/{investmentId}/transactions"
+              },
+              {
+                "ApiDiscoveryId": "a1d0ab78-030e-4c6a-ab09-f1a8520c82a1",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/funds/v1/investments"
+              },
+              {
+                "ApiDiscoveryId": "c01e7a94-7b56-4b91-9d02-313a8160c2ac",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/funds/v1/investments/{investmentId}"
+              },
+              {
+                "ApiDiscoveryId": "f137263b-defd-4df5-87a5-0cf655676cf6",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/funds/v1/investments/{investmentId}/balances"
+              }
+            ]
+          },
+          {
+            "ApiResourceId": "1b484b18-9fc5-456d-a41b-c2503d6c9588",
+            "ApiVersion": "1.1.0",
+            "ApiFamilyID": "acda1036-a82f-45be-9bd5-09576cf11fbf",
+            "FamilyComplete": true,
+            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/treasure-titles/1.0.0/60701190_treasure-titles-test-plan-treasure-titles-timezone_treasure-titles_v1_25-09-2023.json",
+            "CertificationStatus": "Self-Certified",
+            "CertificationStartDate": "23/12/2026",
+            "CertificationExpirationDate": "23/12/2027",
+            "ApiFamilyType": "treasure-titles",
+            "Status": "Active",
+            "ApiDiscoveryEndpoints": [
+              {
+                "ApiDiscoveryId": "141dc502-5e36-4d45-89bb-e14a5f823e69",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/treasure-titles/v1/investments/{investmentId}/transactions"
+              },
+              {
+                "ApiDiscoveryId": "34aba9fb-1fd5-46d1-a756-d4712e1f9f0b",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/treasure-titles/v1/investments/{investmentId}/transactions-current"
+              },
+              {
+                "ApiDiscoveryId": "3f0aa85f-b757-47d2-aa20-0f05489e914f",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/treasure-titles/v1/investments/{investmentId}"
+              },
+              {
+                "ApiDiscoveryId": "be49fe5c-eaa2-4318-9296-23b1c71477e5",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/treasure-titles/v1/investments"
+              },
+              {
+                "ApiDiscoveryId": "c7c99660-8f74-4b70-9a76-6bb6e5fdbaa4",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/treasure-titles/v1/investments/{investmentId}/balances"
+              }
+            ]
+          },
+          {
             "ApiResourceId": "1dbf7dda-767c-42b1-b937-2ddba2f2d65d",
             "ApiVersion": "2.4.0",
             "ApiFamilyID": "c9303f4d-d2cc-4cdf-955c-a986a4fcb355",
@@ -60111,14 +60131,65 @@
             "ApiResourceId": "39887d21-5448-4e32-87e9-7f1d8f8d60bb",
             "ApiVersion": "1.1.0",
             "ApiFamilyID": "cba747aa-9f7f-4564-9760-55e02f48b35c",
-            "FamilyComplete": false,
+            "FamilyComplete": true,
             "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/exchanges/1.0.0/60701190_Câmbio---v1.0.0_exchanges_v1.0_29-03-2024.json",
             "CertificationStatus": "Self-Certified",
             "CertificationStartDate": "23/12/2026",
             "CertificationExpirationDate": "23/12/2027",
             "ApiFamilyType": "exchanges",
             "Status": "Active",
-            "ApiDiscoveryEndpoints": []
+            "ApiDiscoveryEndpoints": [
+              {
+                "ApiDiscoveryId": "17dfb0eb-d5fc-4a52-8368-b7908fca467e",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/exchanges/v1/operations"
+              },
+              {
+                "ApiDiscoveryId": "3e1fa29a-bcd1-433d-bfbe-e9e98689938d",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/exchanges/v1/operations/{operationId}/events"
+              },
+              {
+                "ApiDiscoveryId": "6af8941f-4342-4252-b989-1d2d14dbad3b",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/exchanges/v1/operations/{operationId}"
+              }
+            ]
+          },
+          {
+            "ApiResourceId": "3e211af3-17ef-4c27-bbd8-80201d6b0c44",
+            "ApiVersion": "1.3.0",
+            "ApiFamilyID": "cec36149-aa1f-486b-94f3-1e914a169623",
+            "FamilyComplete": true,
+            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/variable-incomes/1.0.0/60701190_variable-incomes-test-plan-and-incomes-timezone_variable-incomes_v1_25-09-2023.json",
+            "CertificationStatus": "Self-Certified",
+            "CertificationStartDate": "23/12/2026",
+            "CertificationExpirationDate": "23/12/2027",
+            "ApiFamilyType": "variable-incomes",
+            "Status": "Active",
+            "ApiDiscoveryEndpoints": [
+              {
+                "ApiDiscoveryId": "0f3c33d3-df5d-4412-bda5-69c605234411",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/variable-incomes/v1/investments/{investmentId}/transactions"
+              },
+              {
+                "ApiDiscoveryId": "320a1c23-91f8-4488-9369-a86895a3682e",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/variable-incomes/v1/investments/{investmentId}/transactions-current"
+              },
+              {
+                "ApiDiscoveryId": "42837908-bc77-4726-afea-8869d27d9640",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/variable-incomes/v1/investments/{investmentId}"
+              },
+              {
+                "ApiDiscoveryId": "60105859-d8c3-4966-8720-caa80e5e7a73",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/variable-incomes/v1/investments"
+              },
+              {
+                "ApiDiscoveryId": "cb25e157-4833-4eea-9a84-080eacfc47ed",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/variable-incomes/v1/investments/{investmentId}/balances"
+              },
+              {
+                "ApiDiscoveryId": "f9758298-ca3d-466f-a006-e8acf7b91fd0",
+                "ApiEndpoint": "https://secure.opf.api.itau/open-banking/variable-incomes/v1/broker-notes/{brokerNoteId}"
+              }
+            ]
           },
           {
             "ApiResourceId": "466826f9-d0fe-4a91-b610-b4a5edefdb1d",
@@ -95051,8 +95122,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_CRBMONEY/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "17a729fb-97f2-450f-90f6-b4d918e47e4a",
@@ -95470,8 +95541,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_UNIVERSAL/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "f2d8fb8a-9fa7-4810-8acb-f9e1cfe5319d",
@@ -95889,8 +95960,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EMCASH/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "77f28126-03fa-48fa-9ae6-0f3d2995b99c",
@@ -96121,8 +96192,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-MAISTODOS/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "e988e664-e042-43dd-a9d4-3a109da46881",
@@ -96134,340 +96205,7 @@
         "SupportsRedirect": true,
         "CreatedAt": "2025-03-25T20:32:55.329Z",
         "Status": "Active",
-        "ApiResources": [
-          {
-            "ApiResourceId": "1ba00729-6063-49c1-b14f-edb55efb4ab7",
-            "ApiVersion": "2.2.0",
-            "ApiFamilyID": "642726a3-3692-402e-a0cd-8d8a308f5036",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/automatic-payments/2.0.0/59588111_Pagamentos-Autom%C3%A1ticos-Vers%C3%A3o:-v2.0.0-_automatic-payments_v2.0.0_17-04-2025.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "03/11/2025",
-            "CertificationExpirationDate": "03/11/2026",
-            "ApiFamilyType": "payments-pix-recurring-payments-automatic",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "198ea04e-1118-4d77-ad61-3829dba2ef25",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/pix/recurring-payments/{recurringPaymentId}"
-              },
-              {
-                "ApiDiscoveryId": "cfe1fbfc-25ce-402a-a825-d8bfead94e10",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/pix/recurring-payments/{originalRecurringPaymentId}/retry"
-              },
-              {
-                "ApiDiscoveryId": "f4ab82db-da50-4f7f-8ed9-74f6208d01f4",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/pix/recurring-payments"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "3c90eb22-f02b-483d-8e49-f762728de89d",
-            "ApiVersion": "2.2.0",
-            "ApiFamilyID": "6edfeb9b-fbe2-40e8-8e95-c3a465e108e0",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/automatic-payments/2.0.0/59588111_Pagamentos-Autom%C3%A1ticos-Vers%C3%A3o:-v2.0.0-_automatic-payments_v2.0.0_17-04-2025.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "03/11/2025",
-            "CertificationExpirationDate": "03/11/2026",
-            "ApiFamilyType": "payments-pix-recurring-payments",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "51b3b132-7199-4098-be80-97bc2bb4521c",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/pix/recurring-payments/{recurringPaymentId}"
-              },
-              {
-                "ApiDiscoveryId": "82ac8227-b985-406b-b2d0-374a45d36629",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/pix/recurring-payments"
-              },
-              {
-                "ApiDiscoveryId": "d661598a-61c9-407c-8d48-9e456098d40f",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/pix/recurring-payments/{originalRecurringPaymentId}/retry"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "51f0da20-c023-4cf3-b51a-8c4490339bd7",
-            "ApiVersion": "3.3.1",
-            "ApiFamilyID": "b1638dbc-ffb1-49f6-b9ed-081768ffec1a",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/consents/3.0.0/59588111_Consentimento-v3.0.0;Recurso-v3.0.0;C%EF%BF%BDmbio-v1.0_consents_v3.0_06-04-2024.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "19/01/2026",
-            "CertificationExpirationDate": "19/01/2027",
-            "ApiFamilyType": "consents",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "0383ad78-764b-481c-b6a2-693990e3b97c",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/consents/v3/consents/{consentId}/extends"
-              },
-              {
-                "ApiDiscoveryId": "23fb8727-29ae-447c-860e-f35df73a27d5",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/consents/v3/consents/{consentId}"
-              },
-              {
-                "ApiDiscoveryId": "2c5b5354-a1b3-44ce-b938-ba44e1255410",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/consents/v3/consents/{consentId}/extensions"
-              },
-              {
-                "ApiDiscoveryId": "37635261-e8dc-4d42-9b7f-4c436b4e16cb",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/consents/v3/consents"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "5cd9b77e-f676-4b55-b868-17336ed9824b",
-            "ApiVersion": "5.0.0",
-            "ApiFamilyID": "afefc18c-90dc-4a2b-b884-18de7d5aeb72",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/payments/5.0.0/59588111_BV-OpenFinance-2.0_payments_v5.0_21-05-2026.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "26/05/2026",
-            "CertificationExpirationDate": "26/05/2027",
-            "ApiFamilyType": "payments-pix",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "893fd92d-8071-45de-828a-7602775550f8",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/payments/v5/pix/payments"
-              },
-              {
-                "ApiDiscoveryId": "f54ea148-d8e9-4034-9348-c3c0832c6b33",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/payments/v5/pix/payments/{paymentId}"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "5df4d2f7-c11e-4357-81e7-a3b9c8e3284c",
-            "ApiVersion": "2.5.1",
-            "ApiFamilyID": "93c9ab58-e40e-4eed-9285-6ffb470e2779",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/accounts/2.5.1/59588111_accounts_test-plan_v2-5-1_accounts_v2.5.1_28-07-2026.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "05/08/2026",
-            "CertificationExpirationDate": "05/08/2027",
-            "ApiFamilyType": "accounts",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "51d2f389-d992-4a07-a99e-459b97c08ca8",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts/{accountId}"
-              },
-              {
-                "ApiDiscoveryId": "53fcaaf6-58dc-4124-8ee0-432ac03c133b",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts/{accountId}/reserved-balances"
-              },
-              {
-                "ApiDiscoveryId": "69a10aa4-6a21-4333-a637-d94b9f0b3bbe",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts"
-              },
-              {
-                "ApiDiscoveryId": "8798cede-efa7-45ab-828f-c076e99e091c",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts/{accountId}/transactions"
-              },
-              {
-                "ApiDiscoveryId": "9046bc1d-39b3-444a-9efd-88542177deda",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts/{accountId}/overdraft-limits"
-              },
-              {
-                "ApiDiscoveryId": "9d1e2e18-2c00-4e22-8176-f80779db2d5d",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts/{accountId}/transactions-current"
-              },
-              {
-                "ApiDiscoveryId": "f412a0ec-fd70-4dda-ad44-27df82f8bbb2",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/accounts/v2/accounts/{accountId}/balances"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "74799a4b-bf2c-4255-ba00-5ba1eb90b900",
-            "ApiVersion": "2.2.0",
-            "ApiFamilyID": "5327b5bf-4a5f-469a-b002-004d3caf655d",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/enrollments/2.1.0/01858774_BV-OpenFinance-2.0_enrollments_v2.1.0_29-09-2025.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "30/03/2026",
-            "CertificationExpirationDate": "30/03/2027",
-            "ApiFamilyType": "enrollments",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "2e26e722-e8a7-4a99-98ac-8d2f35a90494",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/enrollments"
-              },
-              {
-                "ApiDiscoveryId": "3a6986cd-de60-4386-bdc7-948682dd4efb",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/recurring-consents/{recurringConsentId}/authorise"
-              },
-              {
-                "ApiDiscoveryId": "61d79d23-3ff8-4b75-891f-3d2b3adefb22",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/enrollments/{enrollmentId}"
-              },
-              {
-                "ApiDiscoveryId": "6c0dbe34-3914-42ce-b00a-8c407331da40",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/consents/{consentId}/authorise"
-              },
-              {
-                "ApiDiscoveryId": "78df85d8-801c-429c-88eb-9c88094bdb39",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/enrollments/{enrollmentId}/fido-sign-options"
-              },
-              {
-                "ApiDiscoveryId": "a846b1c9-6be8-40bd-bc1d-f9400b8d683e",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/enrollments/{enrollmentId}/fido-registration"
-              },
-              {
-                "ApiDiscoveryId": "b3cffc62-af5a-456e-879b-3a6967ebb836",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/enrollments/{enrollmentId}/fido-registration-options"
-              },
-              {
-                "ApiDiscoveryId": "dafb6b76-a8c8-4b02-ba53-75a59d5dc49d",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/enrollments/v2/enrollments/{enrollmentId}/risk-signals"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "98db7af3-de71-485e-b52c-798ea141a931",
-            "ApiVersion": "2.3.0",
-            "ApiFamilyID": "ef5aa457-fae0-4638-83bc-8316741b9efd",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/personal/2.0.1/59588111_BV-OpenFinance-2.0_personal_v2-OL_07-10-2022.zip",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "30/04/2026",
-            "CertificationExpirationDate": "30/04/2027",
-            "ApiFamilyType": "customers-personal",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "51c81228-3ae4-43c3-91ce-27a45c4663ac",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/customers/v2/personal/financial-relations"
-              },
-              {
-                "ApiDiscoveryId": "7851cf5b-3532-4df1-bf9c-d11b9d44505f",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/customers/v2/personal/identifications"
-              },
-              {
-                "ApiDiscoveryId": "c790a26e-caa7-4c1d-8fe2-904f3ac17cc8",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/customers/v2/personal/qualifications"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "a5f538ac-b52e-4e00-a6ce-9748c3aa5cf7",
-            "ApiVersion": "5.0.0",
-            "ApiFamilyID": "b9231191-ed2e-499a-b986-6b410ecb707f",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/payments/5.0.0/59588111_BV-OpenFinance-2.0_payments_v5.0_21-05-2026.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "26/05/2026",
-            "CertificationExpirationDate": "26/05/2027",
-            "ApiFamilyType": "payments-consents",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "1e930660-e4c2-4765-9321-7ce03fb4518c",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/payments/v5/consents/{consentId}/pix/payments"
-              },
-              {
-                "ApiDiscoveryId": "c7bd02be-eb51-4a87-94b5-3820574647ea",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/payments/v5/consents/{consentId}"
-              },
-              {
-                "ApiDiscoveryId": "f6cea719-a195-4cc5-9ec8-a734422480c8",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/payments/v5/consents"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "adffe5ae-1d9c-469c-8c09-edef23dddd2a",
-            "ApiVersion": "3.1.0",
-            "ApiFamilyID": "223c89da-714e-414f-a010-61b2e6ac0445",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/resources/3.0.0/59588111_Consentimento-v3.0.0;Recurso-v3.0.0;C%EF%BF%BDmbio-v1.0_resources_v3.0_06-04-2024.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "29/01/2026",
-            "CertificationExpirationDate": "29/01/2027",
-            "ApiFamilyType": "resources",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "b6e4c2e3-ad44-4064-94a2-2fef72c4c276",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/resources/v3/resources"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "b57e3c83-6923-41ea-933f-3aa82b63468a",
-            "ApiVersion": "2.2.0",
-            "ApiFamilyID": "2d37e52a-a34d-4184-826b-a63922a516f7",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/automatic-payments/2.0.0/59588111_Pagamentos-Autom%C3%A1ticos-Vers%C3%A3o:-v2.0.0-_automatic-payments_v2.0.0_17-04-2025.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "03/11/2025",
-            "CertificationExpirationDate": "03/11/2026",
-            "ApiFamilyType": "payments-recurring-consents",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "05b9207f-6d4d-407b-95ad-fe5c405be6d3",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/recurring-consents/{recurringConsentId}"
-              },
-              {
-                "ApiDiscoveryId": "f6913af6-a12d-4348-9e16-fe1dcf431f64",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/recurring-consents"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "ba471f02-537f-4c74-83ea-d85f488fe7e4",
-            "ApiVersion": "2.3.0",
-            "ApiFamilyID": "56e83c1d-c09a-4383-acdc-9b3346acd4ee",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/business/2.0.1/59588111_BV-OpenFinance-2.0_business_v2-OL_07-10-2022.zip",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "30/04/2026",
-            "CertificationExpirationDate": "30/04/2027",
-            "ApiFamilyType": "customers-business",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "23bd4f2f-1ee6-472d-9464-60e9da9ec3e7",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/customers/v2/business/financial-relations"
-              },
-              {
-                "ApiDiscoveryId": "70c4b391-e561-427b-8f3d-c082ddfea9cc",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/customers/v2/business/qualifications"
-              },
-              {
-                "ApiDiscoveryId": "b4b9ea4d-d464-4804-8ec2-95ede2bc870b",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/customers/v2/business/identifications"
-              }
-            ]
-          },
-          {
-            "ApiResourceId": "c88c3c3e-94a5-4f79-a5e5-a180ae612f09",
-            "ApiVersion": "2.2.0",
-            "ApiFamilyID": "089c4b9f-f194-4e72-a876-86e9f96f0a77",
-            "FamilyComplete": true,
-            "ApiCertificationUri": "https://github.com/OpenBanking-Brasil/conformance/blob/main/submissions/functional/automatic-payments/2.0.0/59588111_Pagamentos-Autom%C3%A1ticos-Vers%C3%A3o:-v2.0.0-_automatic-payments_v2.0.0_17-04-2025.json",
-            "CertificationStatus": "Self-Certified",
-            "CertificationStartDate": "03/11/2025",
-            "CertificationExpirationDate": "03/11/2026",
-            "ApiFamilyType": "payments-recurring-consents-automatic",
-            "Status": "Active",
-            "ApiDiscoveryEndpoints": [
-              {
-                "ApiDiscoveryId": "7e053b2b-f4c0-45fc-ab4e-099cffd0ca43",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/recurring-consents/{recurringConsentId}"
-              },
-              {
-                "ApiDiscoveryId": "edf66a96-6c8b-4212-b65e-f3a37e126dd2",
-                "ApiEndpoint": "https://mtls-api-openbanking.bvopen.com.br/open-banking/automatic-payments/v2/recurring-consents"
-              }
-            ]
-          }
-        ],
+        "ApiResources": [],
         "AuthorisationServerCertifications": [
           {
             "CertificationStartDate": "05/01/2026",
@@ -96540,8 +96278,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-MOTTU/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "82214028-091f-4016-9551-aba0c6fc2d23",
@@ -96766,8 +96504,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_ATLANTA/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "9f4d9ea6-5e08-4bc8-9544-421b6f04e441",
@@ -96992,8 +96730,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-CEAPE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "eff8c8e5-f8f2-43ab-8b15-2b1bcc517e5e",
@@ -97408,8 +97146,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_INOVALLE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "11579ff9-89cd-4f71-ac13-2885c36b6977",
@@ -97634,8 +97372,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_DMX/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "4fcc30cb-9c9f-4786-9be1-ae9dd7b32db0",
@@ -97860,8 +97598,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_DEZBRASIL/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "21233a1d-ba8a-4916-a519-05848ddb5f72",
@@ -98086,8 +97824,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-INTERNO_EASE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "b2b5e5f0-c2c1-4dc8-a564-f80d33e824cb",
@@ -98378,8 +98116,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-GS3/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "0563afc4-967f-4ca1-bc03-8b541ea4ab6b",
@@ -98800,8 +98538,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_HSOL/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "fa0a5316-4ff5-40ca-87ad-3854edc47895",
@@ -99026,8 +98764,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_FIXXBANK/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "39ee59cc-07fd-48d0-b795-e582895908c4",
@@ -99445,8 +99183,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_EAIMKT/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "536b7629-4378-4dcb-a745-555b86000a72",
@@ -99671,8 +99409,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_DSHOP/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "002d6d88-6c13-48c5-9f70-3a936efd5ffe",
@@ -99897,8 +99635,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_EXPERISE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "415e92b1-28f2-4a2c-95bc-bcf98118e636",
@@ -100123,8 +99861,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_GLORYA/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "029eb00e-dc50-4aae-8fda-52a0ff598c71",
@@ -100349,8 +100087,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_STRATEGY/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "fccabf9f-2f96-4689-89f5-4bd26e8ee01d",
@@ -100575,8 +100313,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_GOLD/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "afdf21b0-924d-4a96-86b5-66c5eacaa621",
@@ -100801,8 +100539,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_HMAIS/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "8fb01b71-262b-49e6-b608-6c7062e1f317",
@@ -101027,8 +100765,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_HAUS/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "fa0e1a2f-d89d-4e68-ad96-570de59702a3",
@@ -101446,8 +101184,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_IBANX/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "c77302e3-36f7-489c-ba6a-eaf88107fdea",
@@ -101672,8 +101410,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_LIVE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "ba2b0ca3-d5c6-4c42-91a1-eb31f5fe01ac",
@@ -101898,8 +101636,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_INCENTIVALE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "9f4b8b36-e7ab-49ae-81bc-091571c385be",
@@ -102124,8 +101862,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_INOVA/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "83e6c237-d043-4268-9f7f-3604ef37a9ca",
@@ -102350,8 +102088,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_ELEMENT/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "6a17fb3f-72de-4666-ace3-62ca5ad48276",
@@ -102576,8 +102314,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_ZONT/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "e2ab6f1b-68a5-465c-96b6-e5de924ff199",
@@ -102802,8 +102540,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_MARKUP/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "97c8e8f3-cd4b-4d8d-95a4-da25cfe36cb4",
@@ -103028,8 +102766,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_VALORIZA/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "de61a3b4-77fa-4ba3-b683-b93f969e7ba2",
@@ -103254,8 +102992,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_INFINITI/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "62d9d43b-d323-45db-a6e6-7c19ad5265fd",
@@ -103480,8 +103218,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-TCHW/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "8513070c-4575-4883-a929-243f08883a91",
@@ -103706,8 +103444,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_MULTIPREMIUM/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "99103542-8524-4301-b52b-e2f91e513e32",
@@ -103932,8 +103670,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_ESBANK/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "8dafea3a-1df0-4f26-b04d-1d63ba56d5e4",
@@ -104351,8 +104089,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_HYAK/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "b4ddedea-9fec-4b5a-9655-4f5326930327",
@@ -104770,8 +104508,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_OMNION/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "3152143f-b681-4453-8d99-929de29e24c4",
@@ -104996,8 +104734,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_ONN/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "61d4f3a6-1c6a-4a9b-9928-712d645cabeb",
@@ -105222,8 +104960,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_CIACARD/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "bf91adbc-18aa-4098-a0b7-a4141120d28c",
@@ -105448,8 +105186,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_PAYCAR/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "246a04bb-7c5d-494c-9386-116d1bdb2330",
@@ -105674,8 +105412,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_NOVOCRED/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "c7db52ec-88c7-4b75-9f6d-58f105ecd611",
@@ -105900,8 +105638,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-POWPAY/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "538b3860-b8fc-4ec2-97ad-c0c9f89208f5",
@@ -106319,8 +106057,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_ATUS/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "5c18edb3-6b99-487a-a2fd-17b7c9d8d7a4",
@@ -106545,8 +106283,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_PULSE/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "1480e9bd-0273-4cfb-9504-4bc54f3eb602",
@@ -106771,8 +106509,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_RELACIONA/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "34bbd098-abe2-48f0-aef4-d6e62dea186b",
@@ -106997,8 +106735,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD_SEMEC/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "e1e1e985-1d74-42fb-8dc5-f4377f0f460e",
@@ -107419,8 +107157,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_SMART/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "4ea37e4f-3dbf-4dba-b29d-280b52305e25",
@@ -107645,8 +107383,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_SPIN/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "3bf239d5-a15b-4db4-9e58-a8b01efa9173",
@@ -107871,8 +107609,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_SUPPERO/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "28a4be57-98da-45c5-9626-21f94a5db0ab",
@@ -108097,8 +107835,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_TOKPAY/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "fd5d855f-f915-435e-8f9a-c9a8e0005ce7",
@@ -108323,8 +108061,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-EASE_REUINON/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "801f69dd-4410-4133-81a1-a7de3171eeb2",
@@ -108549,8 +108287,8 @@
         "OpenIDDiscoveryDocument": "https://api-openbanking.bvopen.com.br/oidc/v1/bankly-IHOLD/.well-known/openid-configuration",
         "PayloadSigningCertLocationUri": "https://api-openbanking.bvopen.com.br/oidc/v1/jwks",
         "ParentAuthorisationServerId": null,
-        "DeprecatedDate": "2026-12-28",
-        "RetirementDate": "2026-12-31",
+        "DeprecatedDate": "2027-01-19",
+        "RetirementDate": "2027-01-29",
         "SupersededByAuthorisationServerId": null,
         "OmitFromEcosystem": null,
         "AuthorisationServerId": "5b7db62e-2206-4a9b-98b1-44939f4f742f",
