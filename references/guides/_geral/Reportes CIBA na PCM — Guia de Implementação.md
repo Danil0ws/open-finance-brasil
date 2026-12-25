@@ -199,8 +199,7 @@ enum: ANDROID, IOS, LINUX, MACOS, OTHER, UNIX, WINDOWS
 
 CLIENT, SERVER
 
-CLIENT: Sim  
-SERVER: Não
+Não
 
 client/bc-authorize, server/bc-authorize, client/cb, server/cb
 
@@ -212,8 +211,7 @@ string
 
 CLIENT, SERVER
 
-CLIENT: Sim  
-SERVER: Não
+Não
 
 client/bc-authorize, server/bc-authorize, client/cb, server/cb
 
@@ -223,8 +221,7 @@ enum: APP, BROWSER
 
 CLIENT, SERVER
 
-CLIENT: Sim  
-SERVER: Não
+Não
 
 client/bc-authorize, server/bc-authorize, client/cb, server/cb
 

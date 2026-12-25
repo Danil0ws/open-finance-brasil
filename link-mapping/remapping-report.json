@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T06:23:11.952Z",
+  "generatedAt": "2026-12-25T06:19:33.683Z",
   "statistics": {
     "totalFiles": 3512,
-    "totalLinks": 39605,
+    "totalLinks": 39602,
     "remapped": 42,
-    "unchanged": 39563,
+    "unchanged": 39560,
     "errors": 0
   },
   "remappings": [

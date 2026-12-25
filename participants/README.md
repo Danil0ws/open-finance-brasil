@@ -1,10 +1,10 @@
 # Participantes Open Finance Brasil
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-24T06:22:33.293Z
+- **Coletado em:** 2026-12-25T06:18:55.454Z
 - **Participantes:** 104
 - **Servidores de autorização:** 212
-- **openid-configuration coletados:** 181 de 207 com discovery
+- **openid-configuration coletados:** 180 de 207 com discovery
 
 | Participante | Registro | Status | Servidores | OpenID OK | Pasta |
 | --- | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@
 | B3 INSTITUICAO DE PAGAMENTO LTDA | 47825528000163 | Active | 1 | 1 | [b3-instituicao-de-pagamento-ltda_5a73f4af-1b42-47a0-897e-134409cb098e](./b3-instituicao-de-pagamento-ltda_5a73f4af-1b42-47a0-897e-134409cb098e/README.md) |
 | BCO MERCANTIL DO BRASIL S.A. | 17184037000110 | Active | 1 | 1 | [bco-mercantil-do-brasil-s-a_5d249486-c697-5295-a856-9955ed3ac332](./bco-mercantil-do-brasil-s-a_5d249486-c697-5295-a856-9955ed3ac332/README.md) |
 | BCO GUANABARA S.A. | 31880826000116 | Active | 1 | 1 | [bco-guanabara-s-a_611fbe39-0dc5-521f-8065-0fe780dd90e0](./bco-guanabara-s-a_611fbe39-0dc5-521f-8065-0fe780dd90e0/README.md) |
-| Ebanx Instituicao de Pagamento Ltda. | 21018182000106 | Active | 1 | 1 | [ebanx-instituicao-de-pagamento-ltda_61d294e0-7dce-5ef3-97db-aebe989df40c](./ebanx-instituicao-de-pagamento-ltda_61d294e0-7dce-5ef3-97db-aebe989df40c/README.md) |
+| Ebanx Instituicao de Pagamento Ltda. | 21018182000106 | Active | 1 | 0 | [ebanx-instituicao-de-pagamento-ltda_61d294e0-7dce-5ef3-97db-aebe989df40c](./ebanx-instituicao-de-pagamento-ltda_61d294e0-7dce-5ef3-97db-aebe989df40c/README.md) |
 | KLAVI INSTITUICAO DE PAGAMENTO E GESTAO DE DADOS LTDA. | 44459799000154 | Active | 1 | 1 | [klavi-instituicao-de-pagamento-e-gestao-de-dados-ltda_63157678-2559-4c12-a1f8-859a278e408a](./klavi-instituicao-de-pagamento-e-gestao-de-dados-ltda_63157678-2559-4c12-a1f8-859a278e408a/README.md) |
 | RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA. | 11275560000175 | Active | 1 | 1 | [recargapay-instituicao-de-pagamento-ltda_63d4b5c5-1a5b-47a8-ac33-36609f934c87](./recargapay-instituicao-de-pagamento-ltda_63d4b5c5-1a5b-47a8-ac33-36609f934c87/README.md) |
 | BCO ARBI S.A. | 54403563000150 | Active | 2 | 1 | [bco-arbi-s-a_65a9cfe4-b7a1-5b59-8e10-3ce0e271b0a5](./bco-arbi-s-a_65a9cfe4-b7a1-5b59-8e10-3ce0e271b0a5/README.md) |
@@ -123,6 +123,7 @@
 - **MIDWAY S.A. - SCFI**: https://api-opf.midway.com.br/of-auth/realms/midway/.well-known/openid-configuration — HTTP 403 (https://api-opf.midway.com.br/of-auth/realms/midway/.well-known/openid-configuration)
 - **FITS INSTITUICAO DE PAGAMENTO S.A.**: https://open.payments.fitbank.com.br/.well-known/openid-configuration — fetch failed (https://open.payments.fitbank.com.br/.well-known/openid-configuration)
 - **IFood Pago Instituicao de Pagamento S.A.**: https://api.openfinance.ifoodpago.com.br/.well-known/openid-configuration — fetch failed (https://api.openfinance.ifoodpago.com.br/.well-known/openid-configuration)
+- **Ebanx Instituicao de Pagamento Ltda.**: https://openbanking.ebanx.com/of-auth/realms/ebanx/.well-known/openid-configuration — fetch failed (https://openbanking.ebanx.com/of-auth/realms/ebanx/.well-known/openid-configuration)
 - **BCO ARBI S.A.**: https://auth.arbi.app-terosopenbanking.com/.well-known/openid-configuration — fetch failed (https://auth.arbi.app-terosopenbanking.com/.well-known/openid-configuration)
 - **BCO SAFRA S.A.**: https://api-mtls.safra.com.br/open-banking/auth/realms/SafraFinanceira/.well-known/openid-configuration — fetch failed (https://api-mtls.safra.com.br/open-banking/auth/realms/SafraFinanceira/.well-known/openid-configuration)
 - **BCO SAFRA S.A.**: https://api-mtls.safra.com.br/open-banking/auth/realms/SafraPJ/.well-known/openid-configuration — fetch failed (https://api-mtls.safra.com.br/open-banking/auth/realms/SafraPJ/.well-known/openid-configuration)

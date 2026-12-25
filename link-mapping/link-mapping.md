@@ -1,6 +1,6 @@
 # 📊 Mapeamento de Links Externos - Documentação Open Finance
 
-**Gerado em:** 24/12/2026, 06:23:11
+**Gerado em:** 25/12/2026, 06:19:32
 
 ## 📈 Estatísticas Gerais
 
@@ -42890,7 +42890,7 @@ Campo utilizado pela iniciadora para cálculo do dia útil de liquidação do pa
 **Links Internos:**
 
 - [ciba-reportes-jornada-20261106-173101-20261106-201455.png](images/ciba-reportes-jornada-20261106-173101-20261106-201455.png) (Linha 80)
-- [ciba-reportes-processamento-20261106-173101-20261106-201502.png](images/ciba-reportes-processamento-20261106-173101-20261106-201502.png) (Linha 327)
+- [ciba-reportes-processamento-20261106-173101-20261106-201502.png](images/ciba-reportes-processamento-20261106-173101-20261106-201502.png) (Linha 324)
 
 #### Reportes Descartados.md
 

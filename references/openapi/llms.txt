@@ -2,7 +2,7 @@
 
 > Catálogo consolidado de todas as APIs do ecossistema Open Finance Brasil (antigo Open Banking Brasil), extraído automaticamente das specs OpenAPI/Swagger do repositório oficial `OpenBanking-Brasil/all-services-repo`. Contém 55 APIs cobrindo contas, pagamentos, cartões, empréstimos, investimentos, seguros, câmbio, dados abertos e mais.
 
-Gerado em 2026-12-24. Cada link abaixo aponta para um arquivo Markdown com a descrição completa da API, incluindo todos os endpoints (método, path e resumo). Os arquivos podem ser consumidos individualmente ou em conjunto via `llms-full.txt`.
+Gerado em 2026-12-25. Cada link abaixo aponta para um arquivo Markdown com a descrição completa da API, incluindo todos os endpoints (método, path e resumo). Os arquivos podem ser consumidos individualmente ou em conjunto via `llms-full.txt`.
 
 ## Contas (Accounts)
 

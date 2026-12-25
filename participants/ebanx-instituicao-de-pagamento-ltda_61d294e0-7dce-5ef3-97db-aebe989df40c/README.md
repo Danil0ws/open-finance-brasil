@@ -1,7 +1,7 @@
 # Ebanx Instituicao de Pagamento Ltda.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T13:13:40.996Z
+- **Coletado em:** 2026-12-25T06:18:55.454Z
 
 | Campo | Valor |
 | --- | --- |
@@ -114,4 +114,4 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| d8268cae-e69d-4b8b-866c-66281ddb3819 | Active | https://openbanking.ebanx.com/of-auth/realms/ebanx | [link](https://openbanking.ebanx.com/of-auth/realms/ebanx/.well-known/openid-configuration) | OK | [d8268cae-e69d-4b8b-866c-66281ddb3819.openid-configuration.md](./d8268cae-e69d-4b8b-866c-66281ddb3819.openid-configuration.md) |
+| d8268cae-e69d-4b8b-866c-66281ddb3819 | Active | https://openbanking.ebanx.com/of-auth/realms/ebanx | [link](https://openbanking.ebanx.com/of-auth/realms/ebanx/.well-known/openid-configuration) | Falha | [d8268cae-e69d-4b8b-866c-66281ddb3819.openid-configuration.md](./d8268cae-e69d-4b8b-866c-66281ddb3819.openid-configuration.md) |

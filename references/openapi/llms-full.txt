@@ -2,7 +2,7 @@
 
 > Versão expandida do llms.txt com o conteúdo completo de todas as APIs inline. Contém 55 APIs e 299 endpoints.
 
-Gerado em 2026-12-24 a partir do repositório `OpenBanking-Brasil/all-services-repo`.
+Gerado em 2026-12-25 a partir do repositório `OpenBanking-Brasil/all-services-repo`.
 
 ## Contas (Accounts)
 
