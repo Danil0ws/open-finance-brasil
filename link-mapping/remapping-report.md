@@ -1,15 +1,15 @@
 # 🔄 Relatório de Remapeamento de Links
 
-**Gerado em:** 25/12/2026, 06:19:33
+**Gerado em:** 26/12/2026, 06:18:09
 
 ## 📊 Estatísticas
 
 | Métrica | Valor |
 |---------|-------|
 | Arquivos Processados | 3512 |
-| Links Encontrados | 39602 |
+| Links Encontrados | 39599 |
 | Links Remapeados | 42 |
-| Links Inalterados | 39560 |
+| Links Inalterados | 39557 |
 | Erros | 0 |
 
 ## 🔄 Mapeamentos Realizados
