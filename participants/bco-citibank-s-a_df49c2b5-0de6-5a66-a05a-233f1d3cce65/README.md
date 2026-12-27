@@ -1,7 +1,7 @@
 # BCO CITIBANK S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T13:13:40.996Z
+- **Coletado em:** 2026-12-27T06:18:10.523Z
 
 | Campo | Valor |
 | --- | --- |
@@ -134,6 +134,6 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| a23ae936-13c2-4220-b20b-bcd8753b2619 | Active | https://obbr-auth.745.cipbanfico.com/auth/realms/provider | [link](https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration) | OK | [a23ae936-13c2-4220-b20b-bcd8753b2619.openid-configuration.md](./a23ae936-13c2-4220-b20b-bcd8753b2619.openid-configuration.md) |
-| 1daa59f5-920c-4a51-a6ec-3dffdc9682a9 | Active | https://obbr-auth.745.cipbanfico.com/auth/realms/provider | [link](https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration) | OK | [1daa59f5-920c-4a51-a6ec-3dffdc9682a9.openid-configuration.md](./1daa59f5-920c-4a51-a6ec-3dffdc9682a9.openid-configuration.md) |
-| f78a4da9-7060-43da-a774-9613103415f7 | Active | https://obbr-auth.745.cipbanfico.com/auth/realms/provider | [link](https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration) | OK | [f78a4da9-7060-43da-a774-9613103415f7.openid-configuration.md](./f78a4da9-7060-43da-a774-9613103415f7.openid-configuration.md) |
+| a23ae936-13c2-4220-b20b-bcd8753b2619 | Active | https://obbr-auth.745.cipbanfico.com/auth/realms/provider | [link](https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration) | Falha | [a23ae936-13c2-4220-b20b-bcd8753b2619.openid-configuration.md](./a23ae936-13c2-4220-b20b-bcd8753b2619.openid-configuration.md) |
+| 1daa59f5-920c-4a51-a6ec-3dffdc9682a9 | Active | https://obbr-auth.745.cipbanfico.com/auth/realms/provider | [link](https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration) | Falha | [1daa59f5-920c-4a51-a6ec-3dffdc9682a9.openid-configuration.md](./1daa59f5-920c-4a51-a6ec-3dffdc9682a9.openid-configuration.md) |
+| f78a4da9-7060-43da-a774-9613103415f7 | Active | https://obbr-auth.745.cipbanfico.com/auth/realms/provider | [link](https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration) | Falha | [f78a4da9-7060-43da-a774-9613103415f7.openid-configuration.md](./f78a4da9-7060-43da-a774-9613103415f7.openid-configuration.md) |

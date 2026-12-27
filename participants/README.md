@@ -1,10 +1,10 @@
 # Participantes Open Finance Brasil
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-25T06:18:55.454Z
+- **Coletado em:** 2026-12-27T06:18:10.523Z
 - **Participantes:** 104
 - **Servidores de autorização:** 212
-- **openid-configuration coletados:** 180 de 207 com discovery
+- **openid-configuration coletados:** 176 de 207 com discovery
 
 | Participante | Registro | Status | Servidores | OpenID OK | Pasta |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@
 | MAX INSTITUICAO DE PAGAMENTO LTDA | 54024532000198 | Active | 1 | 1 | [max-instituicao-de-pagamento-ltda_190f6713-a9f6-4edf-b810-b06db05f1bc5](./max-instituicao-de-pagamento-ltda_190f6713-a9f6-4edf-b810-b06db05f1bc5/README.md) |
 | CORA SCFI S.A. | 37880206000163 | Active | 1 | 1 | [cora-scfi-s-a_19f45346-a153-584d-b10f-3f57a20c4a75](./cora-scfi-s-a_19f45346-a153-584d-b10f-3f57a20c4a75/README.md) |
 | Swap Meios de Pagamentos Instituicao de Pagamento S.A. | 31680151000161 | Active | 1 | 1 | [swap-meios-de-pagamentos-instituicao-de-pagamento-s-a_1a0cb96d-b634-4469-aab3-164ae3368ad2](./swap-meios-de-pagamentos-instituicao-de-pagamento-s-a_1a0cb96d-b634-4469-aab3-164ae3368ad2/README.md) |
-| CASAS BAHIA PAY INSTITUICAO DE PAGAMENTO LTDA | 30723871000102 | Active | 1 | 1 | [casas-bahia-pay-instituicao-de-pagamento-ltda_1dd7da04-b620-462c-9587-86391979bf57](./casas-bahia-pay-instituicao-de-pagamento-ltda_1dd7da04-b620-462c-9587-86391979bf57/README.md) |
+| CASAS BAHIA PAY INSTITUICAO DE PAGAMENTO LTDA | 30723871000102 | Active | 1 | 0 | [casas-bahia-pay-instituicao-de-pagamento-ltda_1dd7da04-b620-462c-9587-86391979bf57](./casas-bahia-pay-instituicao-de-pagamento-ltda_1dd7da04-b620-462c-9587-86391979bf57/README.md) |
 | COOPERATIVA DE CREDITO SICOOB UNI SUL MS | 37554441000145 | Active | 1 | 0 | [cooperativa-de-credito-sicoob-uni-sul-ms_1e8a43c5-b11b-5ca1-bf48-0c5632fcca8a](./cooperativa-de-credito-sicoob-uni-sul-ms_1e8a43c5-b11b-5ca1-bf48-0c5632fcca8a/README.md) |
 | BCO BRADESCO FINANC. S.A. | 07207996000150 | Active | 1 | 0 | [bco-bradesco-financ-s-a_21d26a33-f1bc-5a9e-956c-0bfe048608da](./bco-bradesco-financ-s-a_21d26a33-f1bc-5a9e-956c-0bfe048608da/README.md) |
 | PAGSEGURO | 08561701000101 | Active | 1 | 0 | [pagseguro_21f306af-5a9a-5dc6-a8f3-f56ff394e7be](./pagseguro_21f306af-5a9a-5dc6-a8f3-f56ff394e7be/README.md) |
@@ -101,7 +101,7 @@
 | INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA | 51982465000126 | Active | 1 | 0 | [infinia-brasil-instituicao-de-pagamento-ltda_d53f6410-5944-419e-957d-1594a43610dc](./infinia-brasil-instituicao-de-pagamento-ltda_d53f6410-5944-419e-957d-1594a43610dc/README.md) |
 | CIELO S.A. | 01027058000191 | Active | 1 | 1 | [cielo-s-a_d96d6def-7f8f-5623-b15a-0bb5910920d1](./cielo-s-a_d96d6def-7f8f-5623-b15a-0bb5910920d1/README.md) |
 | BCO CREFISA S.A. | 61033106000186 | Active | 1 | 0 | [bco-crefisa-s-a_dac315e0-71bd-52e4-8294-cea70640ffc9](./bco-crefisa-s-a_dac315e0-71bd-52e4-8294-cea70640ffc9/README.md) |
-| BCO CITIBANK S.A. | 33479023000180 | Active | 3 | 3 | [bco-citibank-s-a_df49c2b5-0de6-5a66-a05a-233f1d3cce65](./bco-citibank-s-a_df49c2b5-0de6-5a66-a05a-233f1d3cce65/README.md) |
+| BCO CITIBANK S.A. | 33479023000180 | Active | 3 | 0 | [bco-citibank-s-a_df49c2b5-0de6-5a66-a05a-233f1d3cce65](./bco-citibank-s-a_df49c2b5-0de6-5a66-a05a-233f1d3cce65/README.md) |
 | ACESSO SOLUCOES PAGAMENTO SA | 13140088000199 | Active | 51 | 51 | [acesso-solucoes-pagamento-sa_e1d52399-a2a1-53be-a84b-085c1a94aac5](./acesso-solucoes-pagamento-sa_e1d52399-a2a1-53be-a84b-085c1a94aac5/README.md) |
 | MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA | 10573521000191 | Active | 1 | 1 | [mercado-pago-instituicao-de-pagamento-ltda_e5a1c7ad-11d4-560d-914c-611003a39219](./mercado-pago-instituicao-de-pagamento-ltda_e5a1c7ad-11d4-560d-914c-611003a39219/README.md) |
 | BANCO HYUNDAI CAPITAL BRASIL | 30172491000119 | Active | 1 | 1 | [banco-hyundai-capital-brasil_e5f4ae4a-9732-5a9d-86f6-31509e7dd46a](./banco-hyundai-capital-brasil_e5f4ae4a-9732-5a9d-86f6-31509e7dd46a/README.md) |
@@ -117,6 +117,7 @@
 
 - **AGORA CTVM S.A.**: https://api.bradesco.com/auth/agora/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/agora/open-banking/.well-known/openid-configuration)
 - **BCO LA NACION ARGENTINA**: https://bnabr-ofb-tpp-prod.bnabr.com.br/auth/realms/33042151/.well-known/openid-configuration — fetch failed (https://bnabr-ofb-tpp-prod.bnabr.com.br/auth/realms/33042151/.well-known/openid-configuration)
+- **CASAS BAHIA PAY INSTITUICAO DE PAGAMENTO LTDA**: https://auth.open.banqi.com/.well-known/openid-configuration — HTTP 403 (https://auth.open.banqi.com/.well-known/openid-configuration)
 - **BCO BRADESCO FINANC. S.A.**: https://api.bradesco.com/auth/bradesco_financiamentos/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/bradesco_financiamentos/open-banking/.well-known/openid-configuration)
 - **PAGSEGURO**: https://openbanking.api.pagseguro.com/auth/realms/open-banking/.well-known/openid-configuration — fetch failed (https://openbanking.api.pagseguro.com/auth/realms/open-banking/.well-known/openid-configuration)
 - **PLUGGY BRASIL INSTITUICAO DE PAGAMENTO LTDA**: https://api-of.pluggy.ai/.well-known/openid-configuration — fetch failed (https://api-of.pluggy.ai/.well-known/openid-configuration)
@@ -141,4 +142,7 @@
 - **BANCO BRADESCARD**: https://api.bradesco.com/auth/bradescard/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/bradescard/open-banking/.well-known/openid-configuration)
 - **BCO LOSANGO S.A.**: https://api.bradesco.com/auth/losango/open-banking/.well-known/openid-configuration — fetch failed (https://api.bradesco.com/auth/losango/open-banking/.well-known/openid-configuration)
 - **INFINIA BRASIL INSTITUICAO DE PAGAMENTO LTDA**: https://auth.infinia.app-terosopenbanking.com/.well-known/openid-configuration — fetch failed (https://auth.infinia.app-terosopenbanking.com/.well-known/openid-configuration)
+- **BCO CITIBANK S.A.**: https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration — fetch failed (https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration)
+- **BCO CITIBANK S.A.**: https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration — fetch failed (https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration)
+- **BCO CITIBANK S.A.**: https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration — fetch failed (https://obbr.745.cipbanfico.com/auth/realms/provider/.well-known/openid-configuration)
 - **CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA**: https://qrcode.openfinance.banking.infinitepay.io/.well-known/openid-configuration — fetch failed (https://qrcode.openfinance.banking.infinitepay.io/.well-known/openid-configuration)
