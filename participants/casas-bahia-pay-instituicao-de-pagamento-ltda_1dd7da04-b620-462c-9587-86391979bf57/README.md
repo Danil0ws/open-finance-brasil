@@ -1,7 +1,7 @@
 # CASAS BAHIA PAY INSTITUICAO DE PAGAMENTO LTDA
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-27T06:18:10.523Z
+- **Coletado em:** 2026-12-28T06:23:55.265Z
 
 | Campo | Valor |
 | --- | --- |
@@ -104,4 +104,4 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| a9395de2-1a63-46d8-b68e-90843cac23ae | Active | https://auth.open.banqi.com | [link](https://auth.open.banqi.com/.well-known/openid-configuration) | Falha | [a9395de2-1a63-46d8-b68e-90843cac23ae.openid-configuration.md](./a9395de2-1a63-46d8-b68e-90843cac23ae.openid-configuration.md) |
+| a9395de2-1a63-46d8-b68e-90843cac23ae | Active | https://auth.open.banqi.com | [link](https://auth.open.banqi.com/.well-known/openid-configuration) | OK | [a9395de2-1a63-46d8-b68e-90843cac23ae.openid-configuration.md](./a9395de2-1a63-46d8-b68e-90843cac23ae.openid-configuration.md) |
