@@ -36,7 +36,6 @@
     "offline_access",
     "profile",
     "openid",
-    "accounts",
     "credit-cards-accounts",
     "customers",
     "resources",
@@ -51,7 +50,6 @@
     "treasure-titles",
     "funds",
     "exchanges",
-    "payroll-credit-portability",
     "credit-portability"
   ],
   "subject_types_supported": [

@@ -10,6 +10,16 @@ Para receber os Informas assim que forem publicados diretamente no seu e-mail, i
 
 **Data de Envio**
 
+[http://eepurl.com/EQ3ZYY62yu](http://eepurl.com/EQ3ZYY62yu)
+
+-   Revogação de certificados BRCAC no ambiente de Sandbox
+    
+
+[http://eepurl.com/wn-WV02mLw](http://eepurl.com/wn-WV02mLw)
+
+-   Diretório de Sandbox | Manutenção programada
+    
+
 [http://eepurl.com/SdzbqeM7ee](http://eepurl.com/SdzbqeM7ee)
 
 -   Release 2026D da PCM \[Atualização\] – Publicação da versão final em ambiente de Sandbox e Produção
