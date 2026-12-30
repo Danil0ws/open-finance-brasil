@@ -1,64 +1,40 @@
 # 📋 Work Items - opened
 
 **Status:** opened
-**Total:** 7
-**Gerado em:** 16/09/2026, 15:31:13
+**Total:** 4
+**Gerado em:** 30/12/2026, 14:48:50
 
 ---
 
-## #2876 - with_warranty copies Loans instalmentPeriodicity=OUTROS into POST /portabilities proposedContract, which CPC rejects OCS-1964
+## #2951 - [MOCK BANK] Fluxo de criação de vínculo JSR com erro
 
 - **Status:** opened
-- **Autor:** Wagner Abrantes
-- **Criado em:** 11/09/2026
-- **Labels:** CPC Credit Portability::v1, Conformance Suite, GT Portabilidade de crédito, In progress, Test Improvement
-- **Detalhes:** [Ver arquivo completo](./details/2876.md)
+- **Autor:** Sabrina Reis
+- **Criado em:** 29/12/2026
+- **Labels:** Enrollments :: v2, Mock Bank, Squad JSR, Under Evaluation
+- **Detalhes:** [Ver arquivo completo](./details/2951.md)
 
-## #2875 - Erro de senha ao logar no Mockbank
-
-- **Status:** opened
-- **Autor:** victor julian
-- **Criado em:** 10/09/2026
-- **Labels:** Mock Bank, Questions, Waiting Participant
-- **Detalhes:** [Ver arquivo completo](./details/2875.md)
-
-## #2870 - Proposta de melhoria no fluxo de deleção de clientes OAuth
+## #2950 - Solicitação de inclusão de configurações na Whitelist - SD 272317 - OCS-2683
 
 - **Status:** opened
-- **Autor:** Guilherme Borba De Melo
-- **Criado em:** 09/09/2026
-- **Labels:** DCR, FVP, Test Improvement, Under Evaluation
-- **Detalhes:** [Ver arquivo completo](./details/2870.md)
+- **Autor:** Guilherme Leão
+- **Criado em:** 28/12/2026
+- **Labels:** Change Request, FVP, GT Serviços, Waiting Deploy::FVP
+- **Detalhes:** [Ver arquivo completo](./details/2950.md)
 
-## #2855 - Handling of data.isLinked equal to true by a data holder that does not meet the JO role prerequisite - SD 230968
-
-- **Status:** opened
-- **Autor:** Matheus Mantovani
-- **Criado em:** 26/08/2026
-- **Labels:** FVP, GT Dados do cliente, Optimized Journey::Sweeping, Under WG/DTO Evaluation
-- **Detalhes:** [Ver arquivo completo](./details/2855.md)
-
-## #2847 - Pagamento Recusado SPI - payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5 - OCS-1883
-
-- **Status:** opened
-- **Autor:** Rafael De Paiva
-- **Criado em:** 03/08/2026
-- **Labels:** Alphanumeric CNPJ, Change Request, Conformance Suite, GT Serviços, Payments::v5, Waiting Participant
-- **Detalhes:** [Ver arquivo completo](./details/2847.md)
-
-## #2838 - Análise de cenários de validação: FVP Automática - directory_api_server-registration_test_module_v2 - OCS-1731
+## #2948 - Erro 504 na execução dos testes de pagamentos de longa duração - OCS-2671
 
 - **Status:** opened
 - **Autor:** Felippe silva
-- **Criado em:** 26/07/2026
-- **Labels:** Change Request, FVP, Under WG/DTO Evaluation
-- **Detalhes:** [Ver arquivo completo](./details/2838.md)
+- **Criado em:** 22/12/2026
+- **Labels:** Automatic Payments::v1, Enrollments :: v2, FVP, In progress, Payments::v5, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2948.md)
 
-## #2765 - Abertura incorreta de tickets para marcas PJ - OCS-1776
+## #2947 - Falha na integração com o SD - Manutenção tickets longa duração - OCS-2668
 
 - **Status:** opened
-- **Autor:** Guilherme Borba De Melo
-- **Criado em:** 17/06/2026
-- **Labels:** FVP, GT Dados do cliente, Phase 2, Sent to AOPF board (RAD), Test Improvement, Under WG/DTO Evaluation
-- **Detalhes:** [Ver arquivo completo](./details/2765.md)
+- **Autor:** viniciuszanoliopf
+- **Criado em:** 22/12/2026
+- **Labels:** Change Request, FVP, In progress, Test Manager
+- **Detalhes:** [Ver arquivo completo](./details/2947.md)
 

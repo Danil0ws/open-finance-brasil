@@ -1,17 +1,553 @@
 # 📋 Work Items - closed
 
 **Status:** closed
-**Total:** 2800
-**Gerado em:** 16/09/2026, 15:31:13
+**Total:** 2875
+**Gerado em:** 30/12/2026, 14:48:50
 
 ---
+
+## #2949 - Raidiam Sandbox Public IPs for WAF Allowlisting
+
+- **Status:** closed
+- **Autor:** Johann Strauss Leal
+- **Criado em:** 24/12/2026
+- **Labels:** Conformance Suite, FVP, GT Segurança, Mock Bank, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2949.md)
+
+## #2946 - enrollments_api_embedded-revoked-top-origin-rejection_test-module_v2-3: CheckRedirectUrisFromClientConfigurationEndpoint fails on the redirect_uris that the suite itself sends in the DCM PUT - OCS-2661
+
+- **Status:** closed
+- **Autor:** Hugo Mendes
+- **Criado em:** 22/12/2026
+- **Labels:** Conformance Suite, DCR, Enrollments :: v2, GT Serviços, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2946.md)
+
+## #2944 - fvp-optimised-journey_enrollments-balances_test-module-v1 fails on enrollment revocation when the balance takes long to update - OCS-2621
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 16/12/2026
+- **Labels:** FVP, GT Dados do cliente, Optimized Journey::Enrollments, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2944.md)
+
+## #2943 - Alánise sobre o cenário de teste credit-portability_api_invalid-consent_test-module_v1-1
+
+- **Status:** closed
+- **Autor:** Leandro Ogusuku
+- **Criado em:** 14/12/2026
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2943.md)
+
+## #2942 - Erro 404 no endpoint de <get> payments
+
+- **Status:** closed
+- **Autor:** Fernando
+- **Criado em:** 10/12/2026
+- **Labels:** Mock Bank, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2942.md)
+
+## #2941 - FVP - Retry do Pix Automático chamado sem o pagamento original estar RJCT - OCS-2581
+
+- **Status:** closed
+- **Autor:** Felippe silva
+- **Criado em:** 10/12/2026
+- **Labels:** Automatic Payments::v2, FVP, GT Serviços, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2941.md)
+
+## #2940 - Erro na chamada do post payments com retorno vazio
+
+- **Status:** closed
+- **Autor:** Fernando
+- **Criado em:** 09/12/2026
+- **Labels:** GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2940.md)
+
+## #2939 - Adicionar restrição nos planos de certificação de pagamentos a impossibilidade de realizar Booktransfer - OCS-2574
+
+- **Status:** closed
+- **Autor:** Vanessa Cardoso
+- **Criado em:** 08/12/2026
+- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Enrollments :: v2, GT Serviços, Optimized Journey::Enrollments, Payments::v5
+- **Detalhes:** [Ver arquivo completo](./details/2939.md)
+
+## #2938 - Erro nas chamadas de autorização nas chamadas com verbo POST
+
+- **Status:** closed
+- **Autor:** fernando peixoto
+- **Criado em:** 04/12/2026
+- **Labels:** GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2938.md)
+
+## #2937 - FVP Automática – Manter a execução para marcas com data de descontinuação e retirada preenchidas
+
+- **Status:** closed
+- **Autor:** Gutemberg Cedraz
+- **Criado em:** 04/12/2026
+- **Labels:** FVP, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2937.md)
+
+## #2936 - [FVP] dcr-fvp-yacs_test-plan - Investigate loggedUser <> brazilCpf config form fields - OCS-2565
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 04/12/2026
+- **Labels:** FVP, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2936.md)
+
+## #2935 - [CIBA] HTTP 200 obrigatório no /bc-authorize nos testes de conformidade - OCS-2564
+
+- **Status:** closed
+- **Autor:** Brenno Cremonini Migliari
+- **Criado em:** 03/12/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Questions, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2935.md)
+
+## #2934 - [CIBA] Jornada Otimizada PJ pede scopes fora do consentimento e exige HTTP 200
+
+- **Status:** closed
+- **Autor:** Brenno Cremonini Migliari
+- **Criado em:** 03/12/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2934.md)
+
+## #2933 - Falha na integração com o SD - testes de longa duração - Non authenticated user
+
+- **Status:** closed
+- **Autor:** Felippe silva
+- **Criado em:** 03/12/2026
+- **Labels:** FVP, Questions, Test Manager
+- **Detalhes:** [Ver arquivo completo](./details/2933.md)
+
+## #2932 - [MOCK BANK] [Open Finance] Retorno HTTP 400 - JWT failed validation na criação de consentimento de pagamento
+
+- **Status:** closed
+- **Autor:** jessica silva
+- **Criado em:** 03/12/2026
+- **Labels:** GT Serviços, Mock Bank, Payments::v5, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2932.md)
+
+## #2931 - [Automatic FVP] Enable dcr_api_fvp-brcac-ae-support-certisign_test-module notifications - OCS-2171
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 02/12/2026
+- **Labels:** Change Request, FVP, GT Segurança
+- **Detalhes:** [Ver arquivo completo](./details/2931.md)
+
+## #2929 - [MOCK BANK] Fluxo Sweeping - Criação de consentimento
+
+- **Status:** closed
+- **Autor:** Sabrina Reis
+- **Criado em:** 01/12/2026
+- **Labels:** Automatic Payments::v2, GT Serviços, Mock Bank, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2929.md)
+
+## #2928 - [Motor] Inclusão dos módulos de CNPJ Alfanumérico nos planos de testes das APIs - OCS-2546
+
+- **Status:** closed
+- **Autor:** Vanessa Cardoso
+- **Criado em:** 30/11/2026
+- **Labels:** Alphanumeric CNPJ, Automatic Payments::v2, Change Request, Conformance Suite, Enrollments :: v2, GT Portabilidade de crédito, GT Serviços, Payments::v5, Personal Credit Portability::v1, Squad JSR
+- **Detalhes:** [Ver arquivo completo](./details/2928.md)
+
+## #2927 - CIBA ciba_customer-data_PF-PJ_test-plan_v2-1 não suporta claim urn:openid:params:grant-type:ciba
+
+- **Status:** closed
+- **Autor:** Eri Silva
+- **Criado em:** 27/11/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2927.md)
+
+## #2926 - fvp-consents_api_permission-groups_test-module_v3-3-1 falhando em marca que suporta apenas contas - OCS-2506
+
+- **Status:** closed
+- **Autor:** Guilherme Borba De Melo
+- **Criado em:** 24/11/2026
+- **Labels:** Bug, Consents::v3, FVP, GT Dados do cliente
+- **Detalhes:** [Ver arquivo completo](./details/2926.md)
+
+## #2924 - Consents 3.4  - consents_api_expired-consent_test-module_v3-4-0 - Waiting for Approval
+
+- **Status:** closed
+- **Autor:** Renan Satake
+- **Criado em:** 23/11/2026
+- **Labels:** Conformance Suite, Consents::v3, GT Dados do cliente, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2924.md)
+
+## #2922 - [FVP] - fvp-credit-portability_api_received-portability_test-module_v1-1 - Remove warning from credit-portability FVP tests - OCS-2392
+
+- **Status:** closed
+- **Autor:** Gabriela Mueller
+- **Criado em:** 12/11/2026
+- **Labels:** Change Request, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
+- **Detalhes:** [Ver arquivo completo](./details/2922.md)
+
+## #2921 - [FVP Manual] - Wise com problemas no DCR: redirect_uri ausente do software statement da FVP
+
+- **Status:** closed
+- **Autor:** Gutemberg Cedraz
+- **Criado em:** 11/11/2026
+- **Labels:** Change Request, Directory, FVP
+- **Detalhes:** [Ver arquivo completo](./details/2921.md)
+
+## #2920 - credit-portability_api_portability-with_warranty_test-module_v1-1
+
+- **Status:** closed
+- **Autor:** Gabriel Serra de Vasconcelos
+- **Criado em:** 10/11/2026
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2920.md)
+
+## #2919 - [CIBA] Token expirado na chamada do GET /consents - OCS-2381
+
+- **Status:** closed
+- **Autor:** ANDRE EDUARDO ERVILHA
+- **Criado em:** 09/11/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2919.md)
+
+## #2918 - Teste payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5 rejeitado pelo PSP recebedor
+
+- **Status:** closed
+- **Autor:** Fit-alexandre.freitas
+- **Criado em:** 09/11/2026
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2918.md)
+
+## #2917 - Ifood Pago – Remoção Temporária das Execuções da FVP Automática - OCS-2365
+
+- **Status:** closed
+- **Autor:** Ellen Matoso
+- **Criado em:** 06/11/2026
+- **Labels:** Change Request, FVP
+- **Detalhes:** [Ver arquivo completo](./details/2917.md)
+
+## #2916 - Atualização dos módulos funcionais de CIBA - OCS-2316
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 05/11/2026
+- **Labels:** Breaking Change, CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, GT Segurança, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2916.md)
+
+## #2915 - Teste de validação de conta - API de Recursos deixa de ser critério de sucesso no teste de habilitação de conta - OCS-2337
+
+- **Status:** closed
+- **Autor:** Gutemberg Cedraz
+- **Criado em:** 03/11/2026
+- **Labels:** Change Request, FVP
+- **Detalhes:** [Ver arquivo completo](./details/2915.md)
+
+## #2914 - [CIBA] Erro ao realizar registro no DCR - OCS-2316
+
+- **Status:** closed
+- **Autor:** ANDRE EDUARDO ERVILHA
+- **Criado em:** 30/10/2026
+- **Labels:** Breaking Change, CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2914.md)
+
+## #2913 - Alterar modulo de portabilidade para aceitar skipped - OCS-2311
+
+- **Status:** closed
+- **Autor:** viniciuszanoliopf
+- **Criado em:** 28/10/2026
+- **Labels:** Change Request, Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1
+- **Detalhes:** [Ver arquivo completo](./details/2913.md)
+
+## #2912 - Suíte de conformidade não consegue conectar ao authorization endpoint na porta 2053 (Network is unreachable), endpoint acessível externamente
+
+- **Status:** closed
+- **Autor:** Tayssa Victoria Oliveira Silva
+- **Criado em:** 27/10/2026
+- **Labels:** Conformance Suite, FAPI-BR::v2, GT Segurança, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2912.md)
+
+## #2911 - Test Plan CIBA - Teste com falha após publicação
+
+- **Status:** closed
+- **Autor:** Herbert  Pereira
+- **Criado em:** 27/10/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2911.md)
+
+## #2910 - Update FVP production certificates for Credit Portability tests
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 22/10/2026
+- **Labels:** Change Request, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
+- **Detalhes:** [Ver arquivo completo](./details/2910.md)
+
+## #2909 - fapi-br_consumption-at-authentication_test-module_v2-2-1 - Revisão do critério de consumo do request_uri
+
+- **Status:** closed
+- **Autor:** Johann Strauss Leal
+- **Criado em:** 21/10/2026
+- **Labels:** Conformance Suite, FAPI-BR::v2, GT Segurança, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2909.md)
+
+## #2908 - [Automatic Payments v2.2.1] Aceitar ACSC como resultado válido para retentativa intradia com efetivação no mesmo dia
+
+- **Status:** closed
+- **Autor:** Frederick Marck Vieira junior
+- **Criado em:** 21/10/2026
+- **Labels:** Automatic Payments::v2, Conformance Suite, GT Serviços, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2908.md)
+
+## #2907 - Análise de erro na execução da FVP - fvp-enrollments_api_invalid-parameters_test-module_v2-3
+
+- **Status:** closed
+- **Autor:** Guilherme Borba De Melo
+- **Criado em:** 21/10/2026
+- **Labels:** Bug, Enrollments :: v2, FVP, Squad JSR
+- **Detalhes:** [Ver arquivo completo](./details/2907.md)
+
+## #2906 - automatic-payments_api_automatic-pix_auxiliary-two-payments_test-module_v2-2-1
+
+- **Status:** closed
+- **Autor:** Aline Zanin
+- **Criado em:** 21/10/2026
+- **Labels:** Automatic Payments::v2, Conformance Suite, GT Serviços, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2906.md)
+
+## #2905 - [Bug/Motor de Testes] Envio de Sinais de Risco para Pix Automático - automatic-payments_api_automatic-pix-webhook_test-module_v2-2-1
+
+- **Status:** closed
+- **Autor:** Rafael De Paiva
+- **Criado em:** 20/10/2026
+- **Labels:** Automatic Payments::v2, Conformance Suite, Evaluated by AOF, GT Serviços, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2905.md)
+
+## #2904 - fapi-br_minimum-validity_test-module_v2-2-1
+
+- **Status:** closed
+- **Autor:** John Lenno Matias
+- **Criado em:** 19/10/2026
+- **Labels:** Conformance Suite, FAPI-BR::v2, GT Segurança, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2904.md)
+
+## #2903 - Inconsistência entre paymentReference e date afeta validação de FORA_PRAZO_PERMITIDO "automatic-payments_api_automatic-pix-invalid-dates-later_test-module_v2-2-1" - OCS-2282
+
+- **Status:** closed
+- **Autor:** Rafael De Paiva
+- **Criado em:** 19/10/2026
+- **Labels:** Automatic Payments::v2, Conformance Suite, GT Serviços, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2903.md)
+
+## #2902 - fapi-br_test-module_v2-2-1 acesso direto ao auth quebra integração - OCS-2255
+
+- **Status:** closed
+- **Autor:** Eri Silva
+- **Criado em:** 09/10/2026
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, FAPI-BR::v2, GT Segurança
+- **Detalhes:** [Ver arquivo completo](./details/2902.md)
+
+## #2901 - automatic-payments_api_sweeping-accounts-wrong-creditor_test-module_v2-2-1 - não enviando CNPJ OCS-2250
+
+- **Status:** closed
+- **Autor:** Hugo Mendes
+- **Criado em:** 09/10/2026
+- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by AOF, GT Serviços
+- **Detalhes:** [Ver arquivo completo](./details/2901.md)
+
+## #2900 - Remover os campos de Debtor da configuração dos planos de teste – Enrollments API v2.3.0 e Optimised Journey v1.0 OCS-2164
+
+- **Status:** closed
+- **Autor:** Gutemberg Cedraz
+- **Criado em:** 08/10/2026
+- **Labels:** Enrollments :: v2, FVP, Optimized Journey::Enrollments, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2900.md)
+
+## #2899 - FVP: nova URL de retorno única identificada por state e manutenção de 09/10 a 16/10/2026 - OCS-1727
+
+- **Status:** closed
+- **Autor:** Gutemberg Cedraz
+- **Criado em:** 07/10/2026
+- **Labels:** Change Request, FVP
+- **Detalhes:** [Ver arquivo completo](./details/2899.md)
+
+## #2896 - consents_api_negative-extensions_test-module_v3-4-0 expirationDateTime em D+730 e 2300-01-01T00:00:00Z
+
+- **Status:** closed
+- **Autor:** Eri Silva
+- **Criado em:** 02/10/2026
+- **Labels:** Conformance Suite, Consents::v3, GT Dados do cliente, Questions, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2896.md)
+
+## #2895 - [FVP] dcr_api_fvp-fapi1-advanced-final-brazil-dcr-no-authorization-flow_no-mtls_test-module - Investigate Intermitent Behavior - SD240965 - OCS-2113
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 02/10/2026
+- **Labels:** FVP, GT Segurança, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2895.md)
+
+## #2894 - [MOCK BANK] Erro /open-banking/enrollments/v2/consents/{enrolmentId}/authorise
+
+- **Status:** closed
+- **Autor:** Jefferson Santos
+- **Criado em:** 02/10/2026
+- **Labels:** Enrollments :: v2, Mock Bank, Squad JSR, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2894.md)
+
+## #2893 - Update Automatic FVP test modules blacklist - OCS-2254
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 02/10/2026
+- **Labels:** Change Request, FVP
+- **Detalhes:** [Ver arquivo completo](./details/2893.md)
+
+## #2892 - fapi-br_test-plan_v2-2-1 request mtls for /auth
+
+- **Status:** closed
+- **Autor:** Marcelino Verissimo
+- **Criado em:** 01/10/2026
+- **Labels:** Conformance Suite, FAPI-BR::v2, GT Segurança, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2892.md)
+
+## #2891 - Massa de CNPJ alfanumérico retornando CNPJ numérico no MockBank
+
+- **Status:** closed
+- **Autor:** victor julian
+- **Criado em:** 01/10/2026
+- **Labels:** Alphanumeric CNPJ, Mock Bank, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2891.md)
+
+## #2890 - Rework do issue 2878
+
+- **Status:** closed
+- **Autor:** gilvan-costa
+- **Criado em:** 30/09/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2890.md)
+
+## #2889 - Teste Alfanumérico: payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5
+
+- **Status:** closed
+- **Autor:** Clayton Baptista Pavani
+- **Criado em:** 25/09/2026
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, GT Serviços, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2889.md)
+
+## #2888 - Testes: payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5
+
+- **Status:** closed
+- **Autor:** Clayton Baptista Pavani
+- **Criado em:** 25/09/2026
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, GT Serviços, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2888.md)
+
+## #2887 - Testes: payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5
+
+- **Status:** closed
+- **Autor:** Clayton Baptista Pavani
+- **Criado em:** 25/09/2026
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, GT Serviços, Payments::v5, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2887.md)
+
+## #2886 - Problemas para extração dos dados de certificação
+
+- **Status:** closed
+- **Autor:** gilvan-costa
+- **Criado em:** 24/09/2026
+- **Labels:** Bug, Conformance Suite
+- **Detalhes:** [Ver arquivo completo](./details/2886.md)
+
+## #2885 - Ajuste na validação do módulo ciba_consent-approval_ping_happy-path_test-module_v2-1 - Parte 2 - OCS-2047
+
+- **Status:** closed
+- **Autor:** Guilherme Leão
+- **Criado em:** 24/09/2026
+- **Labels:** CIBA - Customer Data::v2, Change Request, Conformance Suite, GT Dados do cliente
+- **Detalhes:** [Ver arquivo completo](./details/2885.md)
+
+## #2884 - Ajuste na validação do módulo ciba_consent-approval_ping_happy-path_test-module_v2-1 - Parte 1 - OCS-2047
+
+- **Status:** closed
+- **Autor:** Guilherme Leão
+- **Criado em:** 24/09/2026
+- **Labels:** CIBA - Customer Data::v2, Change Request, Conformance Suite, GT Dados do cliente
+- **Detalhes:** [Ver arquivo completo](./details/2884.md)
+
+## #2883 - Testes de CNPJ alfanumerico - Comportamento dos testes
+
+- **Status:** closed
+- **Autor:** Luana Albertoni
+- **Criado em:** 22/09/2026
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Questions, Squad JSR
+- **Detalhes:** [Ver arquivo completo](./details/2883.md)
+
+## #2882 - [ciba_consent-approval_ping_happy-path_test-module_v2-1] Marco A1 - OCS-2035
+
+- **Status:** closed
+- **Autor:** Opus Conformance
+- **Criado em:** 21/09/2026
+- **Labels:** CIBA - Customer Data::v2, Change Request, Conformance Suite, Evaluated by AOF, GT Dados do cliente
+- **Detalhes:** [Ver arquivo completo](./details/2882.md)
+
+## #2881 - Host inexistente: Motor de conformidade - ciba_consent-approval_ping_happy-path_test-module_v2-1
+
+- **Status:** closed
+- **Autor:** Claudir Merlini
+- **Criado em:** 21/09/2026
+- **Labels:** Bug, CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente
+- **Detalhes:** [Ver arquivo completo](./details/2881.md)
+
+## #2880 - Divergência entre a interpretação da especificação e o comportamento esperado pelo motor de testes - SD237049 - OCS-1990
+
+- **Status:** closed
+- **Autor:** Vanessa Cardoso
+- **Criado em:** 21/09/2026
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
+- **Detalhes:** [Ver arquivo completo](./details/2880.md)
+
+## #2879 - Dúvida sobre rejectionReason no fluxo de autorização de consentimento via JSR - SD #237072 - OCS-2033
+
+- **Status:** closed
+- **Autor:** Vanessa Cardoso
+- **Criado em:** 18/09/2026
+- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Squad JSR
+- **Detalhes:** [Ver arquivo completo](./details/2879.md)
+
+## #2878 - Erro de escopo -  CIBA - v2.1.0-beta.1 - Customer Data - Conformance Suite
+
+- **Status:** closed
+- **Autor:** Ellen Dalecio Matos EXT
+- **Criado em:** 18/09/2026
+- **Labels:** CIBA - Customer Data::v2, Conformance Suite, GT Dados do cliente, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2878.md)
+
+## #2877 - payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5 - PAGAMENTO_RECUSADO_SPI / DS04
+
+- **Status:** closed
+- **Autor:** Luana Albertoni
+- **Criado em:** 18/09/2026
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2877.md)
+
+## #2876 - with_warranty copies Loans instalmentPeriodicity=OUTROS into POST /portabilities proposedContract, which CPC rejects OCS-1964
+
+- **Status:** closed
+- **Autor:** Wagner Abrantes
+- **Criado em:** 11/09/2026
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2876.md)
+
+## #2875 - Erro de senha ao logar no Mockbank
+
+- **Status:** closed
+- **Autor:** victor julian
+- **Criado em:** 10/09/2026
+- **Labels:** Mock Bank, Questions
+- **Detalhes:** [Ver arquivo completo](./details/2875.md)
 
 ## #2874 - Dúvida sobre critério do teste credit-portability_api_portability-with_warranty_test-module_v1-1 para instituições sem operações com garantia do governo OCS-1934
 
 - **Status:** closed
 - **Autor:** Frederick Marck Vieira junior
 - **Criado em:** 09/09/2026
-- **Labels:** CPC Credit Portability::v1, Change Request, Conformance Suite, GT Portabilidade de crédito
+- **Labels:** Change Request, Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2874.md)
 
 ## #2873 - Undocumented validation for partieCnpjCpf in the Transactions endpoint
@@ -35,8 +571,16 @@
 - **Status:** closed
 - **Autor:** Hudson Ishibashi
 - **Criado em:** 09/09/2026
-- **Labels:** CPC Credit Portability::v1, Conformance Suite, GT Portabilidade de crédito, Questions
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2871.md)
+
+## #2870 - Proposta de melhoria no fluxo de deleção de clientes OAuth
+
+- **Status:** closed
+- **Autor:** Guilherme Borba De Melo
+- **Criado em:** 09/09/2026
+- **Labels:** DCR, FVP, Sent to AOPF board (RAD), Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2870.md)
 
 ## #2869 - NullPointerException consents_api_negative-extensions_test-module_v3-3-1 OCS-1914
 
@@ -67,7 +611,7 @@
 - **Status:** closed
 - **Autor:** takeo-nu
 - **Criado em:** 04/09/2026
-- **Labels:** CPC Credit Portability::v1, Conformance Suite, GT Portabilidade de crédito, Test Improvement
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2866.md)
 
 ## #2865 - Credit Portability 1.1.0-rc.1 - suite requires errors[].code = PARAMETRO_INVALIDO on invalid/missing x-fapi-interaction-id with no basis in the specification - OCS-1894
@@ -75,7 +619,7 @@
 - **Status:** closed
 - **Autor:** Alexandre Vieira
 - **Criado em:** 04/09/2026
-- **Labels:** CPC Credit Portability::v1, Conformance Suite, GT Portabilidade de crédito, Test Improvement
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2865.md)
 
 ## #2864 - Enrollments 2.3.0-rc1 - Marco de 100%: Motor está exigindo userId em 16-byte mas especificação exige 64-byte
@@ -150,6 +694,14 @@
 - **Labels:** Change Request, FVP, GT Dados do cliente, Optimized Journey::Sweeping, Phase 2, Phase 3
 - **Detalhes:** [Ver arquivo completo](./details/2856.md)
 
+## #2855 - Handling of data.isLinked equal to true by a data holder that does not meet the JO role prerequisite - SD 230968
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 26/08/2026
+- **Labels:** Change Request, Evaluated by AOF, FVP, GT Dados do cliente, Optimized Journey::Sweeping
+- **Detalhes:** [Ver arquivo completo](./details/2855.md)
+
 ## #2854 - Execução incorreta de marca PJ está abrindo tickets indevidos
 
 - **Status:** closed
@@ -206,6 +758,14 @@
 - **Labels:** Alphanumeric CNPJ, Conformance Suite, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2848.md)
 
+## #2847 - Pagamento Recusado SPI - payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5 - OCS-1883
+
+- **Status:** closed
+- **Autor:** Rafael De Paiva
+- **Criado em:** 03/08/2026
+- **Labels:** Alphanumeric CNPJ, Change Request, Conformance Suite, GT Serviços, Payments::v5
+- **Detalhes:** [Ver arquivo completo](./details/2847.md)
+
 ## #2846 - Longa duração - Pix verification v5 com erro no agendamento da segunda etapa.
 
 - **Status:** closed
@@ -253,6 +813,14 @@
 - **Criado em:** 27/07/2026
 - **Labels:** Change Request, Directory, FVP
 - **Detalhes:** [Ver arquivo completo](./details/2840.md)
+
+## #2838 - Análise de cenários de validação: FVP Automática - directory_api_server-registration_test_module_v2 - OCS-1731 - OCS-2624
+
+- **Status:** closed
+- **Autor:** Felippe silva
+- **Criado em:** 27/07/2026
+- **Labels:** Change Request, FVP, GT Segurança
+- **Detalhes:** [Ver arquivo completo](./details/2838.md)
 
 ## #2837 - Teste JSR cria consentimento com creditor PF, violando regra de PJ - SD219568
 
@@ -347,7 +915,7 @@
 - **Status:** closed
 - **Autor:** gmargutti
 - **Criado em:** 21/07/2026
-- **Labels:** Alphanumeric CNPJ, Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços
+- **Labels:** Alphanumeric CNPJ, Change Request, Conformance Suite, Evaluated by AOF, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2826.md)
 
 ## #2825 - CNPJ Alfanumeric Tests: Parâmetro endToEndId não obedece as regras de formatação esperadas
@@ -387,7 +955,7 @@
 - **Status:** closed
 - **Autor:** Kaio Thomas Pereira Souza
 - **Criado em:** 21/07/2026
-- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Questions
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by AOF, GT Serviços, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2821.md)
 
 ## #2820 - cnpjInitiator enviado pelo motor não está configurado no ambiente SPI de teste
@@ -419,7 +987,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 19/07/2026
-- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Phase 2, Questions
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Phase 2, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2817.md)
 
 ## #2816 - CNPJ Alfanumérico - Teste Portabilidade de Crédito OCS-1509
@@ -427,7 +995,7 @@
 - **Status:** closed
 - **Autor:** Openbanking BB
 - **Criado em:** 17/07/2026
-- **Labels:** Alphanumeric CNPJ, Bug, CPC Credit Portability::v1, Conformance Suite, DCR, GT Portabilidade de crédito
+- **Labels:** Alphanumeric CNPJ, Bug, Conformance Suite, DCR, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2816.md)
 
 ## #2815 - Liberação do teste payments_api_dict-pix-response_alphanumeric_cnpj_test-module_v5 - OCS-1505
@@ -451,7 +1019,7 @@
 - **Status:** closed
 - **Autor:** GiovanaPalhares
 - **Criado em:** 15/07/2026
-- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Questions
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2813.md)
 
 ## #2812 - FVP Accounts v2.5 transactions - codeISPB interpretation and requirement condition - SD215615
@@ -459,7 +1027,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 14/07/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, FVP, GT Dados do cliente, Phase 2, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, FVP, GT Dados do cliente, Phase 2, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2812.md)
 
 ## #2810 - Validação incorreta de RP ID no FIDO - Erro ORIGEM_FIDO_INVALIDA
@@ -531,7 +1099,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 07/07/2026
-- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Questions
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2802.md)
 
 ## #2801 - Tests of  plan Functional Tests for Alphanumeric CNPJ - Enrollments API using invalid CNPJ
@@ -579,7 +1147,7 @@
 - **Status:** closed
 - **Autor:** Clayton Baptista Pavani
 - **Criado em:** 03/07/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Phase 1, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Dados do cliente, Phase 1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2796.md)
 
 ## #2795 - Erro ao criar um recurringPayment OMB-1190
@@ -659,7 +1227,7 @@
 - **Status:** closed
 - **Autor:** Larissa Martins Mauricio
 - **Criado em:** 29/06/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2786.md)
 
 ## #2785 - Polling falha por expiração de access token durante a execução - Fvp-optimised-journey_sweeping_payments-balances_test-module-v1 - OCS-1432
@@ -675,7 +1243,7 @@
 - **Status:** closed
 - **Autor:** Cleiton Pimentel
 - **Criado em:** 26/06/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2784.md)
 
 ## #2783 - payments_api_pix-withdraw-exceeds-limit_test-module_v5
@@ -715,7 +1283,7 @@
 - **Status:** closed
 - **Autor:** Samuel Andrade
 - **Criado em:** 24/06/2026
-- **Labels:** Change Request, Evaluated by WG/DTO, FVP, GT Dados do cliente, Phase 2
+- **Labels:** Change Request, Evaluated by AOF, FVP, GT Dados do cliente, Phase 2
 - **Detalhes:** [Ver arquivo completo](./details/2778.md)
 
 ## #2777 - payments_api_pix-consents-multi-authorization-permission_test-module_v5 - Fluxo de rejeição
@@ -739,7 +1307,7 @@
 - **Status:** closed
 - **Autor:** Debora Viana Barbosa
 - **Criado em:** 23/06/2026
-- **Labels:** Alphanumeric CNPJ, Evaluated by WG/DTO, Mock Bank, Test Improvement
+- **Labels:** Alphanumeric CNPJ, Evaluated by AOF, Mock Bank, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2775.md)
 
 ## #2774 - payments_api_pix-withdraw-invalid-amount_test-module_v5 - Amount Validation Error
@@ -763,7 +1331,7 @@
 - **Status:** closed
 - **Autor:** Guilherme Borba De Melo
 - **Criado em:** 18/06/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2772.md)
 
 ## #2771 - Impedimento na publicação de planos de teste incompletos para marcos de certificação parciais
@@ -803,7 +1371,7 @@
 - **Status:** closed
 - **Autor:** Guilherme Borba De Melo
 - **Criado em:** 17/06/2026
-- **Labels:** Evaluated by WG/DTO, FVP, Questions
+- **Labels:** Evaluated by AOF, FVP, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2767.md)
 
 ## #2766 - payments_api_pix-withdraw-invalid-amount_test-module_v5 - Falta de scope dinâmico de consentimento na URL de redirecionamento - OCS-1360
@@ -814,11 +1382,19 @@
 - **Labels:** Bug, Conformance Suite, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2766.md)
 
+## #2765 - Abertura incorreta de tickets para marcas PJ - OCS-1776
+
+- **Status:** closed
+- **Autor:** Guilherme Borba De Melo
+- **Criado em:** 17/06/2026
+- **Labels:** Evaluated by AOF, FVP, GT Dados do cliente, Phase 2, Sent to AOPF board (RAD), Test Improvement
+- **Detalhes:** [Ver arquivo completo](./details/2765.md)
+
 ## #2764 - Erro no retorno do MockBank após a criação do consentimento.
 
 - **Status:** closed
 - **Autor:** Jhonatas
-- **Criado em:** 16/06/2026
+- **Criado em:** 17/06/2026
 - **Labels:** Consents::v3, Mock Bank, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2764.md)
 
@@ -907,7 +1483,7 @@
 - **Status:** closed
 - **Autor:** Guilherme Borba De Melo
 - **Criado em:** 09/06/2026
-- **Labels:** CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2752.md)
 
 ## #2751 - [Mock Bank][Payments v5] POST /open-banking/payments/v5/pix/payments returns 500 when the same X-Idempotency-Key is reused after re-FIDO with a new consentId - OMB-1164
@@ -942,7 +1518,7 @@
 - **Labels:** Mock Bank, Optimized Journey::Enrollments, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2748.md)
 
-## #2747 - Test from v5 payments API sending invalid field data.payment.schedule.custom.additionalInformation in the create consent request
+## #2747 - Test from v5 payments API sending invalid field data.payment.schedule.custom.additionalInformation in the create consent request - OCS-1323
 
 - **Status:** closed
 - **Autor:** Rodolfo Braga Pereira
@@ -971,7 +1547,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 05/06/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Phase 2
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Phase 2
 - **Detalhes:** [Ver arquivo completo](./details/2744.md)
 
 ## #2743 - [Mock Bank][Enrollments v2 / Payments v5][Android] AUTHORISED enrollment later changes to REJECTED, causing POST /enrollments/v2/enrollments/{enrollmentId}/fido-sign-options to fail with STATUS_VINCULO_INVALIDO
@@ -1059,7 +1635,7 @@
 - **Status:** closed
 - **Autor:** Adelino Afonso Fernandes Avelino
 - **Criado em:** 25/05/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2733.md)
 
 ## #2732 - Mock Bank - Payments v5 - Erro ao criar consentimento
@@ -1083,7 +1659,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 20/05/2026
-- **Labels:** Breaking Change, Conformance Suite, Evaluated by WG/DTO, Issues with specifications, Phase 1, Phase 4a
+- **Labels:** Breaking Change, Conformance Suite, Evaluated by AOF, Issues with specifications, Phase 1, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/2730.md)
 
 ## #2729 - PCM personType for POST /consents always reported as PF - OCS-1174
@@ -1170,7 +1746,7 @@
 - **Status:** closed
 - **Autor:** Augusto Bellinaso
 - **Criado em:** 14/05/2026
-- **Labels:** Bug, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Bug, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2717.md)
 
 ## #2716 - Ticket não atualizado após falha no teste, populando outro ticket existente.
@@ -1223,7 +1799,7 @@
 - **Status:** closed
 - **Autor:** Hudson Ishibashi
 - **Criado em:** 13/05/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Sent to AOPF board (RAD)
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2709.md)
 
 ## #2708 - Primeira etapa do teste funcionou, mas no scheduler parece um erro no agendamento - OCS-1181
@@ -1286,7 +1862,7 @@
 - **Status:** closed
 - **Autor:** Alexandre Vieira
 - **Criado em:** 12/05/2026
-- **Labels:** CPC Credit Portability::v1, Directory, GT Portabilidade de crédito, Mock Bank, Test Improvement
+- **Labels:** Directory, GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2699.md)
 
 ## #2698 - MockBank - Missing `credit-portability` scope - OMB-1137
@@ -1294,14 +1870,14 @@
 - **Status:** closed
 - **Autor:** Alexandre Vieira
 - **Criado em:** 12/05/2026
-- **Labels:** CPC Credit Portability::v1, GT Portabilidade de crédito, Mock Bank, Test Improvement
+- **Labels:** GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2698.md)
 
 ## #2697 - MockBank - Erro no envio de sinais de risco para iniciação do vínculo do dispositivo - OMB-1140
 
 - **Status:** closed
 - **Autor:** Camilla Fuzissaki
-- **Criado em:** 08/05/2026
+- **Criado em:** 09/05/2026
 - **Labels:** Bug, Enrollments :: v2, Mock Bank, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2697.md)
 
@@ -1310,7 +1886,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 08/05/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Phase 2, Sent to AOPF board (RAD)
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Phase 2, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2696.md)
 
 ## #2694 - Follow-up on #2681 ticket: Choice of jwks
@@ -1358,7 +1934,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 30/04/2026
-- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, FVP, GT Serviços, Optimized Journey::Enrollments, Payments :: v4, Payments::v5, Squad JSR
+- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, FVP, GT Serviços, Optimized Journey::Enrollments, Payments :: v4, Payments::v5, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2689.md)
 
 ## #2688 - [API de Pagamentos] Falso positivo de WARNING devido ao cabeçalho de diagnóstico customizado 'x-ca-err'
@@ -1374,15 +1950,15 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 30/04/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2687.md)
 
 ## #2686 - automatic-pix-payments-timezone_test-plan_v2-2 requesting clarification - OCS-1147
 
 - **Status:** closed
 - **Autor:** Erik Dao
-- **Criado em:** 29/04/2026
-- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços
+- **Criado em:** 30/04/2026
+- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by AOF, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2686.md)
 
 ## #2685 - Test dcr_api_dcm-pagto-remove-webhook_test-module-v5 create consent without "purpose" OCS-1108
@@ -1406,7 +1982,7 @@
 - **Status:** closed
 - **Autor:** Thalita Thamires
 - **Criado em:** 28/04/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Portabilidade de crédito, Payroll Credit Portability :: v1
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Portabilidade de crédito, Payroll Credit Portability :: v1
 - **Detalhes:** [Ver arquivo completo](./details/2683.md)
 
 ## #2682 - Automatic FVP routine repeated evidence from April 24
@@ -1421,7 +1997,7 @@
 
 - **Status:** closed
 - **Autor:** Zhidong Tan
-- **Criado em:** 27/04/2026
+- **Criado em:** 28/04/2026
 - **Labels:** Enrollments :: v2, Mock Bank, Questions, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2681.md)
 
@@ -1438,7 +2014,7 @@
 - **Status:** closed
 - **Autor:** Debora Viana Barbosa
 - **Criado em:** 27/04/2026
-- **Labels:** Evaluated by WG/DTO, GT Dados do cliente, Mock Bank, Phase 2, Sent to AOPF board (RAD)
+- **Labels:** Evaluated by AOF, GT Dados do cliente, Mock Bank, Phase 2, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2679.md)
 
 ## #2678 - Ajuste no comportamento e no sumário do teste credit-cards_api_max-page-size_test-module_v2-4 - OCS-1093
@@ -1454,14 +2030,14 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 24/04/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Questions, phase 2 v4
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Dados do cliente, Questions, phase 2 v4
 - **Detalhes:** [Ver arquivo completo](./details/2675.md)
 
 ## #2674 - Optimized Journey post-release adjustments - OCS-1078
 
 - **Status:** closed
 - **Autor:** Matheus Mantovani
-- **Criado em:** 23/04/2026
+- **Criado em:** 24/04/2026
 - **Labels:** FVP, GT Dados do cliente, Optimized Journey::Sweeping, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2674.md)
 
@@ -1550,7 +2126,7 @@
 - **Status:** closed
 - **Autor:** João P Oliveira
 - **Criado em:** 20/04/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2662.md)
 
 ## #2661 - dcr_api_dcm-pagto-webhook_test-module-v5 - Test is using V4 Endpoints - OCS-1065
@@ -1614,14 +2190,14 @@
 - **Status:** closed
 - **Autor:** Mario Maldonado
 - **Criado em:** 17/04/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2654.md)
 
 ## #2653 - dcr_api_dcm-pagto-webhook-schd_test-module-v5 - create consent without "purpose"
 
 - **Status:** closed
 - **Autor:** George Silva
-- **Criado em:** 16/04/2026
+- **Criado em:** 17/04/2026
 - **Labels:** Conformance Suite, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2653.md)
 
@@ -1629,7 +2205,7 @@
 
 - **Status:** closed
 - **Autor:** George Silva
-- **Criado em:** 16/04/2026
+- **Criado em:** 17/04/2026
 - **Labels:** Bug, Conformance Suite, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2652.md)
 
@@ -1652,7 +2228,7 @@
 - **Status:** closed
 - **Autor:** Vinicius Leonel Pereira Silva
 - **Criado em:** 16/04/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2649.md)
 
 ## #2648 - payments_api_apes-code-unhappy-path-required_test-module_v5 - OCS-1060
@@ -1668,7 +2244,7 @@
 - **Status:** closed
 - **Autor:** Vinicius Leonel Pereira Silva
 - **Criado em:** 16/04/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2647.md)
 
 ## #2646 - Step de agendamento iniciado após falha no teste - OCS-1041
@@ -1700,7 +2276,7 @@
 - **Status:** closed
 - **Autor:** George Silva
 - **Criado em:** 15/04/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2643.md)
 
 ## #2642 - fvp-enrollments_automatic-payments_sweeping-consent-not-authorised_v2-2 - Dynamic startDateTime - SD 182798 OCS-1010
@@ -1844,7 +2420,7 @@
 - **Status:** closed
 - **Autor:** Vinicius Leonel Pereira Silva
 - **Criado em:** 10/04/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Test Improvement
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2623.md)
 
 ## #2622 - FIDO registration fails due to invalid clientDataJSON.origin for Android apk-key-hash - OMB-1100
@@ -1908,7 +2484,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 08/04/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Phase 2, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Dados do cliente, Phase 2, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2615.md)
 
 ## #2614 - enrollments_api_automatic-payments_automatic-pix-scheduling_1-2_test-module_v2-2 —     EnsureTokenEndpointResponseContainsNrpConsentsScope failure may not be a valid failure - OCS-1023
@@ -1916,7 +2492,7 @@
 - **Status:** closed
 - **Autor:** Marcos Tavares de Souza Junior
 - **Criado em:** 08/04/2026
-- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Sent to AOPF board (RAD), Squad JSR
+- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Sent to AOPF board (RAD), Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2614.md)
 
 ## #2613 - exchange_api_operational-limits_test-module_v1-1 - Possible malformed URL call
@@ -1931,7 +2507,7 @@
 
 - **Status:** closed
 - **Autor:** Laerson Guimarães
-- **Criado em:** 07/04/2026
+- **Criado em:** 08/04/2026
 - **Labels:** Bug, Conformance Suite, GT Serviços, Payments::v5
 - **Detalhes:** [Ver arquivo completo](./details/2612.md)
 
@@ -1939,7 +2515,7 @@
 
 - **Status:** closed
 - **Autor:** Erik Dao
-- **Criado em:** 07/04/2026
+- **Criado em:** 08/04/2026
 - **Labels:** Automatic Payments::v2, Conformance Suite, GT Serviços, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2611.md)
 
@@ -2011,7 +2587,7 @@
 
 - **Status:** closed
 - **Autor:** Zhidong Tan
-- **Criado em:** 30/03/2026
+- **Criado em:** 31/03/2026
 - **Labels:** Conformance Suite, GT Serviços, Payments :: v4, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2601.md)
 
@@ -2020,7 +2596,7 @@
 - **Status:** closed
 - **Autor:** Camilla Fuzissaki
 - **Criado em:** 27/03/2026
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, Mock Bank, Questions, Squad JSR
+- **Labels:** Enrollments :: v2, Evaluated by AOF, Mock Bank, Questions, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2600.md)
 
 ## #2599 - DCR failed - Connection reset
@@ -2043,7 +2619,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 23/03/2026
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, FVP, Test Improvement
+- **Labels:** Enrollments :: v2, Evaluated by AOF, FVP, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2597.md)
 
 ## #2595 - Test fail "Something unexpected happened (this could be caused by something you did wrong, or it may be an issue in the test suite) couldn't find required object in environment before evaluation: consents_access_token"
@@ -2059,7 +2635,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 22/03/2026
-- **Labels:** Evaluated by WG/DTO, PCM Integration, Sent to AOPF board (RAD), Test Improvement
+- **Labels:** Evaluated by AOF, PCM Integration, Sent to AOPF board (RAD), Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2594.md)
 
 ## #2593 - FVP - Múltiplas permissions na criação do vínculo de dispositivo
@@ -2067,7 +2643,7 @@
 - **Status:** closed
 - **Autor:** Vanessa Cardoso
 - **Criado em:** 20/03/2026
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, FVP, Questions, Squad JSR
+- **Labels:** Enrollments :: v2, Evaluated by AOF, FVP, Questions, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2593.md)
 
 ## #2592 - fvp-enrollments_automatic-payments_authorised-executed-scheduled-successfully_v2-2
@@ -2083,7 +2659,7 @@
 - **Status:** closed
 - **Autor:** Vanessa Cardoso
 - **Criado em:** 19/03/2026
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, FVP, GT Serviços, Questions
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, FVP, GT Serviços, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2591.md)
 
 ## #2590 - Análise de Falha na Etapa 2-2 do Teste Enrollments API Payments Scheduled
@@ -2101,6 +2677,14 @@
 - **Criado em:** 19/03/2026
 - **Labels:** FVP, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2589.md)
+
+## #2588 - credit-portability_api_accepted_settlement_3-3_test-module_v1 - Erro certificate_subject - OCS-871
+
+- **Status:** closed
+- **Autor:** Victor Freire Rocha
+- **Criado em:** 19/03/2026
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
+- **Detalhes:** [Ver arquivo completo](./details/2588.md)
 
 ## #2587 - FVP repeating an x-fapi-interaction-id across different endpoints - OCS-876
 
@@ -2154,7 +2738,7 @@
 - **Status:** closed
 - **Autor:** Janaína Lopes
 - **Criado em:** 11/03/2026
-- **Labels:** Bug, CPC Credit Portability::v1, FVP, GT Portabilidade de crédito
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2581.md)
 
 ## #2580 - Question about payments_api_consumed-consent_test-module_v5 expected HTTP status when consent is CONSUMED
@@ -2169,8 +2753,8 @@
 
 - **Status:** closed
 - **Autor:** Matheus Mantovani
-- **Criado em:** 09/03/2026
-- **Labels:** Change Request, Enrollments :: v2, Evaluated by WG/DTO, Mock Bank, Squad JSR
+- **Criado em:** 10/03/2026
+- **Labels:** Change Request, Enrollments :: v2, Evaluated by AOF, Mock Bank, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2579.md)
 
 ## #2578 - Fraud-marked Pix key provided by the CS - SD 165471
@@ -2178,14 +2762,14 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 09/03/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2578.md)
 
 ## #2577 - bank-fixed-incomes_api_core_test-module_v1-1 - CS strict field validation - SD 166607 - OCS-827
 
 - **Status:** closed
 - **Autor:** Matheus Mantovani
-- **Criado em:** 08/03/2026
+- **Criado em:** 09/03/2026
 - **Labels:** Bug, Conformance Suite, GT Dados do cliente, Phase 4b
 - **Detalhes:** [Ver arquivo completo](./details/2577.md)
 
@@ -2210,7 +2794,7 @@
 - **Status:** closed
 - **Autor:** Emerson Nascimento
 - **Criado em:** 05/03/2026
-- **Labels:** Consents::v3, Evaluated by WG/DTO, FVP, GT Dados do cliente, Questions, Sent to AOPF board (RAD)
+- **Labels:** Consents::v3, Evaluated by AOF, FVP, GT Dados do cliente, Questions, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2574.md)
 
 ## #2572 - Falha na automação - Abertura de ticket indevida.
@@ -2249,7 +2833,7 @@
 - **Status:** closed
 - **Autor:** Marcelino Verissimo
 - **Criado em:** 27/02/2026
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, FVP, Sent to AOPF board (RAD), Squad JSR, Test Improvement
+- **Labels:** Enrollments :: v2, Evaluated by AOF, FVP, Sent to AOPF board (RAD), Squad JSR, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2567.md)
 
 ## #2565 - fvp-consents_api_negative_test-module_v3-3-1 is checking an old rule - OCS 845
@@ -2257,7 +2841,7 @@
 - **Status:** closed
 - **Autor:** Guilherme Borba De Melo
 - **Criado em:** 25/02/2026
-- **Labels:** Change Request, Evaluated by WG/DTO, FVP, GT Dados do cliente
+- **Labels:** Change Request, Evaluated by AOF, FVP, GT Dados do cliente
 - **Detalhes:** [Ver arquivo completo](./details/2565.md)
 
 ## #2564 - My company is not listing in directory production list.
@@ -2289,7 +2873,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 24/02/2026
-- **Labels:** CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2561.md)
 
 ## #2560 - Forbidden in Treasure Titles - treasure-title_api_operational-limits_test-module_v1n1
@@ -2313,7 +2897,7 @@
 - **Status:** closed
 - **Autor:** Marcelino Verissimo
 - **Criado em:** 23/02/2026
-- **Labels:** Breaking Change, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Squad JSR
+- **Labels:** Breaking Change, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2558.md)
 
 ## #2557 - payments_api_qrdn-good-proxy_test-module_v4 - question
@@ -2345,7 +2929,7 @@
 - **Status:** closed
 - **Autor:** Diego Gouveia
 - **Criado em:** 19/02/2026
-- **Labels:** Evaluated by WG/DTO, Mock Bank, Questions
+- **Labels:** Evaluated by AOF, Mock Bank, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2554.md)
 
 ## #2553 - AuthorizationCode token on the V5 payment query endpoint
@@ -2361,10 +2945,10 @@
 - **Status:** closed
 - **Autor:** Felippe silva
 - **Criado em:** 13/02/2026
-- **Labels:** Evaluated by WG/DTO, FVP, Sent to AOPF board (RAD), Test Improvement
+- **Labels:** Evaluated by AOF, FVP, Sent to AOPF board (RAD), Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2552.md)
 
-## #2551 - Execute Test enrollments_api_recurring-initiate_unhappy-missing-permission_sign-options-422_test-module_v2-2
+## #2551 - Execute Test enrollments_api_recurring-initiate_unhappy-missing-permission_sign-options-422_test-module_v2-2 - OCS-745
 
 - **Status:** closed
 - **Autor:** Erick Mareto
@@ -2393,7 +2977,7 @@
 - **Status:** closed
 - **Autor:** Iago Rampazzo Magalhães
 - **Criado em:** 06/02/2026
-- **Labels:** Bug, CPC Credit Portability::v1, FVP, GT Portabilidade de crédito
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2548.md)
 
 ## #2547 - enrollments_api_multiple-consents-core_test-module_v2-2 - Adição de aprovadores ao consentimento de múltipla alçada
@@ -2457,7 +3041,7 @@
 - **Status:** closed
 - **Autor:** Gutemberg Cedraz
 - **Criado em:** 02/02/2026
-- **Labels:** Change Request, Evaluated by WG/DTO, FVP
+- **Labels:** Change Request, Evaluated by AOF, FVP
 - **Detalhes:** [Ver arquivo completo](./details/2540.md)
 
 ## #2539 - Organization JWKS does not contain a key with the correct kid, kty that also matches (or does not have)
@@ -2481,7 +3065,7 @@
 - **Status:** closed
 - **Autor:** Felippe silva
 - **Criado em:** 30/01/2026
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, FVP, Questions, Squad JSR
+- **Labels:** Enrollments :: v2, Evaluated by AOF, FVP, Questions, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2537.md)
 
 ## #2536 - [Dúvida] Automatização de Testes
@@ -2537,7 +3121,7 @@
 - **Status:** closed
 - **Autor:** Jeferson Viana Perito
 - **Criado em:** 26/01/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2530.md)
 
 ## #2529 - Reexecução repetidas da segunda etapa dos testes de portabilidade de longa duração
@@ -2545,7 +3129,7 @@
 - **Status:** closed
 - **Autor:** Felippe silva
 - **Criado em:** 26/01/2026
-- **Labels:** CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2529.md)
 
 ## #2528 - Question about tests APES
@@ -2553,7 +3137,7 @@
 - **Status:** closed
 - **Autor:** Rogerio Rocha
 - **Criado em:** 26/01/2026
-- **Labels:** Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2528.md)
 
 ## #2526 - FVP Longa duração - Teste com sucesso não encerrou ticket
@@ -2561,7 +3145,7 @@
 - **Status:** closed
 - **Autor:** Iago Rampazzo Magalhães
 - **Criado em:** 26/01/2026
-- **Labels:** CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2526.md)
 
 ## #2524 - optimised-journey_payments_test-module-v1- content-type - OCS-697
@@ -2593,7 +3177,7 @@
 - **Status:** closed
 - **Autor:** Arthur Carneiro Kaizer
 - **Criado em:** 21/01/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Sent to AOPF board (RAD)
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2521.md)
 
 ## #2520 - Inconsistencies between swagger and changelog of Payments v5.0.0-beta.1
@@ -2648,7 +3232,7 @@
 - **Status:** closed
 - **Autor:** gilvan-costa
 - **Criado em:** 19/01/2026
-- **Labels:** CPC Credit Portability::v1, Change Request, Conformance Suite, Evaluated by WG/DTO, GT Portabilidade de crédito
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2514.md)
 
 ## #2513 - consents_api_negative_test-module_v3-3-1 - Descreve retorno 400 mas espera 422 - OCS-686
@@ -2696,7 +3280,7 @@
 - **Status:** closed
 - **Autor:** Valeska quirino
 - **Criado em:** 15/01/2026
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Optimized Journey::Sweeping
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Dados do cliente, Optimized Journey::Sweeping
 - **Detalhes:** [Ver arquivo completo](./details/2508.md)
 
 ## #2507 - resources_api_operational-limits_test-module_v3-1 - Error when returning 202 with no content-type and body - OCS-676
@@ -2735,7 +3319,7 @@
 - **Status:** closed
 - **Autor:** Rogerio Rocha
 - **Criado em:** 13/01/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2503.md)
 
 ## #2502 - Inconsistency Between Test Expectation and API Behavior for Divergent Proxy Key in Scheduled Payment
@@ -2743,7 +3327,7 @@
 - **Status:** closed
 - **Autor:** Arthur Carneiro Kaizer
 - **Criado em:** 13/01/2026
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Payments::v5, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Payments::v5, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2502.md)
 
 ## #2501 - enrollments_api_webhook_event-type_test-module_v2-2 - Expecting wrong webhook url
@@ -2767,7 +3351,7 @@
 - **Status:** closed
 - **Autor:** SHEILA Santos
 - **Criado em:** 13/01/2026
-- **Labels:** CPC Credit Portability::v1, Mock Bank, Questions
+- **Labels:** Mock Bank, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2499.md)
 
 ## #2498 - expirationDateTime > 12 months failing in consents_api_negative-extensions_test-module_v3-3-1 and consents_api_negative_test-module_v3-3-1
@@ -2775,7 +3359,7 @@
 - **Status:** closed
 - **Autor:** Opus Conformance
 - **Criado em:** 13/01/2026
-- **Labels:** Bug, Change Request, Conformance Suite, Consents::v3, Evaluated by WG/DTO, GT Dados do cliente
+- **Labels:** Bug, Change Request, Conformance Suite, Consents::v3, Evaluated by AOF, GT Dados do cliente
 - **Detalhes:** [Ver arquivo completo](./details/2498.md)
 
 ## #2497 - optimised-journey_automatic-pix_test-module-v1 - adjust POST/ consents request - OCS-651
@@ -2799,7 +3383,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 12/01/2026
-- **Labels:** CPC Credit Portability::v1, Change Request, FVP, GT Portabilidade de crédito
+- **Labels:** Change Request, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2495.md)
 
 ## #2493 - optimised-journey_automatic-pix_test-module-v1 - PESSOA NATURAL - OCS-651
@@ -2815,7 +3399,7 @@
 - **Status:** closed
 - **Autor:** Pietro Costa
 - **Criado em:** 09/01/2026
-- **Labels:** CPC Credit Portability::v1, GT Portabilidade de crédito, Mock Bank, Questions
+- **Labels:** GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2491.md)
 
 ## #2489 - enrollments_api_automatic-payment_enrollment-limits_negative_test-module_v2-2 is checking status very quickly - OCS-677
@@ -2823,7 +3407,7 @@
 - **Status:** closed
 - **Autor:** Guilherme Borba De Melo
 - **Criado em:** 08/01/2026
-- **Labels:** Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Squad JSR, Test Improvement
+- **Labels:** Conformance Suite, Enrollments :: v2, Evaluated by AOF, Squad JSR, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2489.md)
 
 ## #2488 - enrollments_automatic-payments_sweeping-consent-not-authorised_v2-2 - 'Post /authorise' para consentimento Sweeping - OCS-672
@@ -2831,7 +3415,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 07/01/2026
-- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Sent to AOPF board (RAD), Squad JSR
+- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Sent to AOPF board (RAD), Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2488.md)
 
 ## #2487 - enrollments_api_automatic_payments-unmatching-fields_test-module_v2-2 - Parâmetro não informado - OCS-641
@@ -2839,7 +3423,7 @@
 - **Status:** closed
 - **Autor:** Heitor Moreira Pacheco
 - **Criado em:** 07/01/2026
-- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Squad JSR
+- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2487.md)
 
 ## #2486 - enrollments_automatic-payments_sweeping-consent-not-authorised_v2-2 - Cliente Pessoa Jurídica com creditors de Pessoa Natural - OCS-637
@@ -2855,14 +3439,14 @@
 - **Status:** closed
 - **Autor:** Pietro Costa
 - **Criado em:** 07/01/2026
-- **Labels:** Bug, CPC Credit Portability::v1, GT Portabilidade de crédito, Mock Bank
+- **Labels:** Bug, GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2485.md)
 
 ## #2484 - Test failed "Unable to find element $.totalRecords on the OpfPaginationValidator API response" when execute customer-business_api_businessentity-personal-permissions_test-module_v2 - OCS-640
 
 - **Status:** closed
 - **Autor:** Teng Fang
-- **Criado em:** 06/01/2026
+- **Criado em:** 07/01/2026
 - **Labels:** Conformance Suite, GT Dados do cliente, Phase 2, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2484.md)
 
@@ -2991,7 +3575,7 @@
 - **Status:** closed
 - **Autor:** Emerson Nascimento
 - **Criado em:** 23/12/2025
-- **Labels:** Bug, CPC Credit Portability::v1, FVP, GT Portabilidade de crédito
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2468.md)
 
 ## #2467 - Test failed "couldn't find consents_access_token" when execute consents_api_core_test-module_v3-3
@@ -3086,7 +3670,7 @@
 - **Status:** closed
 - **Autor:** Gabriel Serra de Vasconcelos
 - **Criado em:** 16/12/2025
-- **Labels:** Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Questions, Squad JSR
+- **Labels:** Conformance Suite, Enrollments :: v2, Evaluated by AOF, Questions, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2456.md)
 
 ## #2455 - Adjust test scenarios FVP. - OCS-575
@@ -3094,15 +3678,23 @@
 - **Status:** closed
 - **Autor:** Andre Luiz da Silva Marques
 - **Criado em:** 15/12/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, Evaluated by WG/DTO, FVP, GT Portabilidade de crédito
+- **Labels:** Change Request, Evaluated by AOF, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2455.md)
+
+## #2454 - fvp portability | rota GET está sendo feita com um request_body - OCS-574
+
+- **Status:** closed
+- **Autor:** Emerson Nascimento
+- **Criado em:** 12/12/2025
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
+- **Detalhes:** [Ver arquivo completo](./details/2454.md)
 
 ## #2453 - Teste optimised-journey_automatic-pix_test-module-v1 solicitando criação de consentimento para pix automático
 
 - **Status:** closed
 - **Autor:** Luan De Magalhães Pessoa Ferro
 - **Criado em:** 11/12/2025
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Dados do cliente, Optimized Journey::Sweeping, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Dados do cliente, Optimized Journey::Sweeping, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2453.md)
 
 ## #2452 - [Mock Bank] Erro ao chamar serviço portability eligibility
@@ -3110,7 +3702,7 @@
 - **Status:** closed
 - **Autor:** SHEILA Santos
 - **Criado em:** 11/12/2025
-- **Labels:** Bug, CPC Credit Portability::v1, Mock Bank
+- **Labels:** Bug, Mock Bank, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2452.md)
 
 ## #2451 - enrollments_automatic-payments_sweeping-consent-not-authorised_v2-2 - Expects 204 with rejection
@@ -3126,7 +3718,7 @@
 - **Status:** closed
 - **Autor:** Ranieri Mazili de Oliveira
 - **Criado em:** 06/12/2025
-- **Labels:** CPC Credit Portability::v1, Directory, FVP, GT Portabilidade de crédito, Test Improvement
+- **Labels:** Directory, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2450.md)
 
 ## #2449 - Post enrollment error
@@ -3141,7 +3733,7 @@
 - **Status:** closed
 - **Autor:** Vinicius  Pacifico
 - **Criado em:** 04/12/2025
-- **Labels:** Conformance Suite, Evaluated by WG/DTO, GT Serviços, Optimized Journey::Sweeping, Questions
+- **Labels:** Conformance Suite, Evaluated by AOF, GT Serviços, Optimized Journey::Sweeping, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2448.md)
 
 ## #2447 - Creation of Data Set with One CPF Linked to Two CNPJs
@@ -3149,7 +3741,7 @@
 - **Status:** closed
 - **Autor:** Scheila Furtado Braga Llanes
 - **Criado em:** 04/12/2025
-- **Labels:** Evaluated by WG/DTO, GT Engajamento PJ, Mock Bank, Sent to AOPF board (RAD), Test Improvement
+- **Labels:** Evaluated by AOF, GT Engajamento PJ, Mock Bank, Sent to AOPF board (RAD), Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2447.md)
 
 ## #2446 - Mock bank returns 403 error (access denied) in a valid request
@@ -3181,7 +3773,7 @@
 - **Status:** closed
 - **Autor:** Carlos Eduardo da Cruz Cunha
 - **Criado em:** 01/12/2025
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, FVP, GT Serviços, Questions
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, FVP, GT Serviços, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2443.md)
 
 ## #2441 - Investigate and adjust Manual FVP reports to PCM - OCS-354
@@ -3205,7 +3797,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 30/11/2025
-- **Labels:** CPC Credit Portability::v1, Evaluated by WG/DTO, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** Evaluated by AOF, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2439.md)
 
 ## #2438 - Test Manager - Abertura de tickets após falhas - OCS-480
@@ -3213,7 +3805,7 @@
 - **Status:** closed
 - **Autor:** Iago Rampazzo Magalhães
 - **Criado em:** 28/11/2025
-- **Labels:** Bug, CPC Credit Portability::v1, FVP, GT Portabilidade de crédito
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2438.md)
 
 ## #2437 - Missing dynamic scopes in payment routes - No redirect payments
@@ -3237,7 +3829,7 @@
 - **Status:** closed
 - **Autor:** Vanderson Teodoro Camatini
 - **Criado em:** 27/11/2025
-- **Labels:** Automatic Payments::v2, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Questions
+- **Labels:** Automatic Payments::v2, Conformance Suite, Evaluated by AOF, GT Serviços, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2435.md)
 
 ## #2434 - Calls with error 429
@@ -3301,7 +3893,7 @@
 - **Status:** closed
 - **Autor:** Reginaldo Barros
 - **Criado em:** 21/11/2025
-- **Labels:** CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2426.md)
 
 ## #2425 - FVP - Call to registration endpoint failed - Read timed out
@@ -3333,7 +3925,7 @@
 - **Status:** closed
 - **Autor:** Leidiane Gomes
 - **Criado em:** 19/11/2025
-- **Labels:** CPC Credit Portability::v1, FVP, Questions
+- **Labels:** FVP, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2422.md)
 
 ## #2421 - fvp-credit-portability_api_received-portability_test-module_v1: O motor não está considerando retorno de contratos de productSubType diferente de CREDITO_PESSOAL_SEM_CONSIGNACAO
@@ -3348,7 +3940,7 @@
 - **Status:** closed
 - **Autor:** Daniel Santos
 - **Criado em:** 17/11/2025
-- **Labels:** CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Questions
+- **Labels:** FVP, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2420.md)
 
 ## #2419 - enrollments_api_automatic_payments-unmatching-fields_test-module_v2-2 - request error - OCS-454
@@ -3364,7 +3956,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 14/11/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, FVP, GT Portabilidade de crédito
+- **Labels:** Change Request, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2418.md)
 
 ## #2417 - optimised-journey_sweeping_payments-core_test-module-v1 - invalid post pix request - OCS-426
@@ -3375,12 +3967,20 @@
 - **Labels:** Bug, Conformance Suite, GT Dados do cliente, Optimized Journey::Sweeping
 - **Detalhes:** [Ver arquivo completo](./details/2417.md)
 
+## #2416 - credit-portability_api_accepted_settlement_3-3_test-module_v1 - grant request is invalid
+
+- **Status:** closed
+- **Autor:** Iago Rampazzo Magalhães
+- **Criado em:** 14/11/2025
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
+- **Detalhes:** [Ver arquivo completo](./details/2416.md)
+
 ## #2415 - fvp-credit-portability_api_invalid_grant_type_invalid_x-fapi_invalid_idempodency_test-module_v1 - x-fapi adjustment request - OCS-411
 
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 13/11/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, FVP, GT Portabilidade de crédito
+- **Labels:** Change Request, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2415.md)
 
 ## #2414 - payroll-credit-portability_api_creditor-rejected-payment-error_test-module_v1 - statusReason.reasonType expected does not exist in specification
@@ -3388,7 +3988,7 @@
 - **Status:** closed
 - **Autor:** Carla Moreno
 - **Criado em:** 13/11/2025
-- **Labels:** Change Request, Conformance Suite, Evaluated by WG/DTO, GT Portabilidade de crédito, Payroll Credit Portability :: v1
+- **Labels:** Change Request, Conformance Suite, Evaluated by AOF, GT Portabilidade de crédito, Payroll Credit Portability :: v1
 - **Detalhes:** [Ver arquivo completo](./details/2414.md)
 
 ## #2413 - enrollments_api_automatic-payment_enrollment-limits_negative_test-module_v2-2 - unexpected error - OCS-413
@@ -3444,7 +4044,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 10/11/2025
-- **Labels:** Bug, CPC Credit Portability::v1, FVP, GT Portabilidade de crédito, Mock Bank
+- **Labels:** Bug, FVP, GT Portabilidade de crédito, Mock Bank, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2407.md)
 
 ## #2406 - Payment Engine Does Not Validate Completion Before Triggering Balance API
@@ -3500,7 +4100,7 @@
 - **Status:** closed
 - **Autor:** Iago Rampazzo Magalhães
 - **Criado em:** 05/11/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, FVP, GT Portabilidade de crédito
+- **Labels:** Change Request, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2399.md)
 
 ## #2398 - optimised-journey_sweeping_payments-core_test-module-v1 - Adjust check balance step - OCS-353
@@ -3516,7 +4116,7 @@
 - **Status:** closed
 - **Autor:** Iago Rampazzo Magalhães
 - **Criado em:** 04/11/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, Evaluated by WG/DTO, FVP, GT Portabilidade de crédito
+- **Labels:** Change Request, Evaluated by AOF, FVP, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2397.md)
 
 ## #2396 - optimised-journey_sweeping_payments-core_test-module-v1 - fetching account number change request - OCS-349
@@ -3540,7 +4140,7 @@
 - **Status:** closed
 - **Autor:** Daniel Santos
 - **Criado em:** 30/10/2025
-- **Labels:** CPC Credit Portability::v1, Conformance Suite, GT Portabilidade de crédito, Questions
+- **Labels:** Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2394.md)
 
 ## #2393 - Automatic FVP reports to PCM - OCS-292
@@ -3572,7 +4172,7 @@
 - **Status:** closed
 - **Autor:** Scheila Furtado Braga Llanes
 - **Criado em:** 29/10/2025
-- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by WG/DTO, Questions
+- **Labels:** Alphanumeric CNPJ, Conformance Suite, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2390.md)
 
 ## #2389 - automatic-payments_api_automatic-pix-semanal-core_test-module_v2-2 - wrong validation
@@ -3642,7 +4242,7 @@
 
 - **Status:** closed
 - **Autor:** takeo-nu
-- **Criado em:** 15/10/2025
+- **Criado em:** 16/10/2025
 - **Labels:** Conformance Suite, Enrollments :: v2, Questions, Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2380.md)
 
@@ -3834,7 +4434,7 @@
 - **Status:** closed
 - **Autor:** Matheus Mantovani
 - **Criado em:** 02/10/2025
-- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Sent to AOPF board (RAD), Squad JSR
+- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Sent to AOPF board (RAD), Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2354.md)
 
 ## #2353 - [automatic-payments_api_automatic-pix-receiver-revoked-consent-timezone_test-module] Testes de timezone com a chave 'date' incorreta
@@ -3882,7 +4482,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 30/09/2025
-- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by WG/DTO, Sent to AOPF board (RAD), Squad JSR
+- **Labels:** Change Request, Conformance Suite, Enrollments :: v2, Evaluated by AOF, Sent to AOPF board (RAD), Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2348.md)
 
 ## #2347 - PCM Failure on GET private/report - OCS-160
@@ -3913,7 +4513,7 @@
 
 - **Status:** closed
 - **Autor:** Patrick Hadson
-- **Criado em:** 29/09/2025
+- **Criado em:** 30/09/2025
 - **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2344.md)
 
@@ -3930,7 +4530,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 29/09/2025
-- **Labels:** Automatic Payments::v2, Bug, Conformance Suite, Evaluated by WG/DTO, GT Serviços
+- **Labels:** Automatic Payments::v2, Bug, Conformance Suite, Evaluated by AOF, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2342.md)
 
 ## #2341 - automatic-payments_api_automatic-pix_auxiliary-two-payments_test-module_v2n2 - Erro no segundo pagamento
@@ -3938,14 +4538,14 @@
 - **Status:** closed
 - **Autor:** rodrigomagnos1
 - **Criado em:** 29/09/2025
-- **Labels:** Automatic Payments::v2, Conformance Suite, Evaluated by WG/DTO, Questions, Sent to AOPF board (RAD)
+- **Labels:** Automatic Payments::v2, Conformance Suite, Evaluated by AOF, Questions, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2341.md)
 
 ## #2340 - Agendamento enviado com data do dia corrente pelo motor em automatic-payments_api_automatic-pix-receiver-revoked-consent-timezone_test-module_v2-2 - OCS-167
 
 - **Status:** closed
 - **Autor:** Emerson Soares
-- **Criado em:** 26/09/2025
+- **Criado em:** 27/09/2025
 - **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2340.md)
 
@@ -3953,7 +4553,7 @@
 
 - **Status:** closed
 - **Autor:** Emerson Soares
-- **Criado em:** 26/09/2025
+- **Criado em:** 27/09/2025
 - **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2339.md)
 
@@ -4010,7 +4610,7 @@
 - **Status:** closed
 - **Autor:** Carla Moreno
 - **Criado em:** 23/09/2025
-- **Labels:** Change Request, Enrollments :: v2, Evaluated by WG/DTO, Sent to AOPF board (RAD), Squad JSR
+- **Labels:** Change Request, Enrollments :: v2, Evaluated by AOF, Sent to AOPF board (RAD), Squad JSR
 - **Detalhes:** [Ver arquivo completo](./details/2329.md)
 
 ## #2328 - Erro The specified key does not exist após selecionar mock banck como transmissor de dados
@@ -4050,7 +4650,7 @@
 - **Status:** closed
 - **Autor:** Francisco Gomes
 - **Criado em:** 19/09/2025
-- **Labels:** Evaluated by WG/DTO, Phase 4b, Questions
+- **Labels:** Evaluated by AOF, Phase 4b, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2324.md)
 
 ## #2323 - automatic-payments_api_automatic-pix-
@@ -4130,7 +4730,7 @@
 - **Status:** closed
 - **Autor:** Diogo Ataídes
 - **Criado em:** 04/09/2025
-- **Labels:** CPC Credit Portability::v1, Evaluated by WG/DTO, GT Portabilidade de crédito, Issues with specifications
+- **Labels:** Evaluated by AOF, GT Portabilidade de crédito, Issues with specifications, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2313.md)
 
 ## #2312 - Open FVP incorrectly inserting brazilPaymentConsentFvp into config - OCI-4672
@@ -4146,7 +4746,7 @@
 - **Status:** closed
 - **Autor:** Emerson Nascimento
 - **Criado em:** 04/09/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2311.md)
 
 ## #2309 - automatic-payments_api_automatic-pix-extraday-retry-unaccepted_test-module_v2n2 doesn't accept description error
@@ -4154,7 +4754,7 @@
 - **Status:** closed
 - **Autor:** Iago Cesar
 - **Criado em:** 04/09/2025
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/2309.md)
 
 ## #2308 - automatic-payments_api_automatic-pix-scheduling-retry_3-3_test-module_v2 - Ensuring there is one payment when should be two - OCI-4674
@@ -4194,7 +4794,7 @@
 - **Status:** closed
 - **Autor:** Emerson Soares
 - **Criado em:** 02/09/2025
-- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços, Sent to AOPF board (RAD)
+- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by AOF, GT Serviços, Sent to AOPF board (RAD)
 - **Detalhes:** [Ver arquivo completo](./details/2303.md)
 
 ## #2302 - Situação não tratada em automatic-payments_api_automatic-pix-wrong-creditor_test-module_v2n2 - OCI-4695
@@ -4202,7 +4802,7 @@
 - **Status:** closed
 - **Autor:** Emerson Soares
 - **Criado em:** 02/09/2025
-- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by WG/DTO, GT Serviços
+- **Labels:** Automatic Payments::v2, Change Request, Conformance Suite, Evaluated by AOF, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2302.md)
 
 ## #2301 - credit-portability_api_portability-patch-unhappy_test-module_v1 - Cancelamento realizado pela proponente. - OCI-4671
@@ -4210,7 +4810,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 01/09/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, Conformance Suite, GT Portabilidade de crédito
+- **Labels:** Change Request, Conformance Suite, GT Portabilidade de crédito, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2301.md)
 
 ## #2300 - automatic-payments_api_automatic-pix-extraday-core_test-module_v2n2
@@ -4249,7 +4849,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 27/08/2025
-- **Labels:** Automatic Payments::v2, Bug
+- **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2296.md)
 
 ## #2295 - credit-portability_api_core_test-module_v1 Missing signed payload validation - OCI-4660
@@ -4257,7 +4857,7 @@
 - **Status:** closed
 - **Autor:** Diogo Ataídes
 - **Criado em:** 26/08/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2295.md)
 
 ## #2294 - payments_api_webhook-consents-rejected_test-module - not working webhook listener
@@ -4297,7 +4897,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 21/08/2025
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2290.md)
 
 ## #2289 - automatic-payments_api_automatic-pix-intraday-timezone_test-module_v2n2 - not expecting 422 response - OCI-4639
@@ -4305,7 +4905,7 @@
 - **Status:** closed
 - **Autor:** Jefferson Carvalho
 - **Criado em:** 20/08/2025
-- **Labels:** Automatic Payments::v2, Bug
+- **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2289.md)
 
 ## #2288 - automatic-payments_api_automatic-pix-semanal-core_test-module_v2n2 - Espera header x-v "2.1.0" ao invés de "2.2.0" - OCI-4637
@@ -4329,7 +4929,7 @@
 - **Status:** closed
 - **Autor:** Lucas Oliveira | QI Tech
 - **Criado em:** 18/08/2025
-- **Labels:** CPC Credit Portability::v1, Test Improvement
+- **Labels:** Personal Credit Portability::v1, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/2286.md)
 
 ## #2285 - Teste novo endpoint de retentativas pix automático
@@ -4337,7 +4937,7 @@
 - **Status:** closed
 - **Autor:** João Vitor Silva Araújo(Jones)
 - **Criado em:** 18/08/2025
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2285.md)
 
 ## #2284 - Get para endpoint de retentativa pix automatico
@@ -4360,7 +4960,7 @@
 - **Status:** closed
 - **Autor:** Patrick Hadson
 - **Criado em:** 14/08/2025
-- **Labels:** Automatic Payments::v2, Bug
+- **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2282.md)
 
 ## #2281 - enrollments_api_payments-core_test-module_v2-1 - x-fapi-interaction-id with upperCase letters
@@ -4376,7 +4976,7 @@
 - **Status:** closed
 - **Autor:** Francisco Gomes
 - **Criado em:** 11/08/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2280.md)
 
 ## #2279 - Loans 2.5.0: lastUpdatedContractOutstandingBalance not found
@@ -4392,7 +4992,7 @@
 - **Status:** closed
 - **Autor:** Arthur Carneiro Kaizer
 - **Criado em:** 07/08/2025
-- **Labels:** Automatic Payments::v2, Bug
+- **Labels:** Automatic Payments::v2, Bug, Conformance Suite, GT Serviços
 - **Detalhes:** [Ver arquivo completo](./details/2278.md)
 
 ## #2277 - Endpoint POST ​/pix​/recurring-payments​/{originalRecurringPaymentId}​/retry com status ACSC?
@@ -4408,7 +5008,7 @@
 - **Status:** closed
 - **Autor:** Alexandre Vieira
 - **Criado em:** 05/08/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2276.md)
 
 ## #2275 - POST /portabilities fails with 422 due to missing contractAmount in payload
@@ -4416,7 +5016,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 05/08/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2275.md)
 
 ## #2274 - Problem running-the-conformance-suite-locally
@@ -4456,7 +5056,7 @@
 - **Status:** closed
 - **Autor:** Thalita Thamires
 - **Criado em:** 28/07/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2270.md)
 
 ## #2268 - dcr_api_fvp-fapi1-advanced-final-brazil-dcr-no-authorization-flow_invalid-ss-signature_test-module - SD 99571
@@ -4552,7 +5152,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 03/07/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2255.md)
 
 ## #2254 - automatic-payments_api_automatic-pix-scheduling-retry_2-3_test-module_v2 being scheduled for 18:00 (UTC-3) - OCI-4442
@@ -4576,7 +5176,7 @@
 - **Status:** closed
 - **Autor:** Iago Cesar
 - **Criado em:** 03/07/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2252.md)
 
 ## #2251 - automatic-payments_api_automatic-pix-scheduling_1-2_test-module_v2 - DCR Failures - OCI-4680
@@ -4592,7 +5192,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 01/07/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2250.md)
 
 ## #2249 - Comportamento do Log divergente do Comportamento da Descrição do Teste
@@ -4608,7 +5208,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 30/06/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2248.md)
 
 ## #2247 - accounts_api_operational-limits_test-module_v2-4 - Phase 2 Accounts API Test Failed
@@ -4640,7 +5240,7 @@
 - **Status:** closed
 - **Autor:** João P Oliveira
 - **Criado em:** 25/06/2025
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/2244.md)
 
 ## #2243 - credit-portability_test-plan_v1 test suite incompatible with loans v2.5 API
@@ -4648,7 +5248,7 @@
 - **Status:** closed
 - **Autor:** Pedro Nascimento
 - **Criado em:** 24/06/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2243.md)
 
 ## #2242 - Accessing FVP Test Endpoints Through Swagger: CORS Error Encountered
@@ -4680,7 +5280,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 16/06/2025
-- **Labels:** CPC Credit Portability::v1, Change Request
+- **Labels:** Change Request, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2239.md)
 
 ## #2238 - Inconsistencies in loans_api_x-fapi_test-module_v2-5 test module
@@ -4696,7 +5296,7 @@
 - **Status:** closed
 - **Autor:** caioefdds
 - **Criado em:** 13/06/2025
-- **Labels:** Evaluated by WG/DTO, Issues with specifications, Phase 2v2
+- **Labels:** Evaluated by AOF, Issues with specifications, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/2237.md)
 
 ## #2236 - automatic-payments_api_sweeping-accounts-backward-compatibility_test-module_v2n1 - Need to execute this test
@@ -4768,7 +5368,7 @@
 - **Status:** closed
 - **Autor:** Eduardo Silva
 - **Criado em:** 09/06/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2228.md)
 
 ## #2227 - credit-portability_api_invalid-token_test-module_v1 - retornos 401 e 403 - OCI-4455
@@ -4776,7 +5376,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 06/06/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, Evaluated by WG/DTO
+- **Labels:** Change Request, Evaluated by AOF, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2227.md)
 
 ## #2226 - automatic-payments_api_automatic-pix-consent-edition-negative_test-module_v2 - OCI-4396
@@ -4800,7 +5400,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 05/06/2025
-- **Labels:** CPC Credit Portability::v1, Change Request, Evaluated by WG/DTO
+- **Labels:** Change Request, Evaluated by AOF, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2224.md)
 
 ## #2223 - credit-portability_api_portability-payment_core_test-module_v1 sends paymentDateTime incorrectly
@@ -4808,7 +5408,7 @@
 - **Status:** closed
 - **Autor:** Aline Avelino
 - **Criado em:** 05/06/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2223.md)
 
 ## #2222 - credit-portability_api_portability-invalid-payment_test-module_v1: Chamada 'GET Loans Contracts/{contractId}/payments' utilizando token do tipo client_credentials
@@ -4816,7 +5416,7 @@
 - **Status:** closed
 - **Autor:** Rafael Silva Lima
 - **Criado em:** 05/06/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2222.md)
 
 ## #2221 - credit-portability_api_portability-payment_core_test-module_v1: Chamada 'GET Loans Contracts/{contractId}/payments' utilizando token do tipo client_credentials
@@ -4824,7 +5424,7 @@
 - **Status:** closed
 - **Autor:** Rafael Silva Lima
 - **Criado em:** 05/06/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2221.md)
 
 ## #2220 - Credit fixed Incomes - Error when try to delete consent
@@ -4840,7 +5440,7 @@
 - **Status:** closed
 - **Autor:** Rafael Silva Lima
 - **Criado em:** 04/06/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2219.md)
 
 ## #2218 - Bank fixed Incomes - Error when try to delete consent
@@ -4864,7 +5464,7 @@
 - **Status:** closed
 - **Autor:** Rui Carlos do Carmo Rogério
 - **Criado em:** 04/06/2025
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/2216.md)
 
 ## #2215 - credit-portability_api_core_test-module_v1 (using a wrong creditor CNPJ for POST /portabilities)
@@ -4872,7 +5472,7 @@
 - **Status:** closed
 - **Autor:** George Silva
 - **Criado em:** 02/06/2025
-- **Labels:** CPC Credit Portability::v1, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Evaluated by AOF, Issues with specifications, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2215.md)
 
 ## #2214 - credit-portability_api_expired-consent_test-module_v1 - Invalid Status Code: 403 - OCI-4372
@@ -4880,7 +5480,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 02/06/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2214.md)
 
 ## #2213 - credit-portability_test-plan_v1 - credit-portability_api_negative_test-module_v1 sem propriedade obrigatória
@@ -4888,7 +5488,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 02/06/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2213.md)
 
 ## #2212 - automatic-payments_api_automatic-pix-consent-edition-negative_test-module_v2n1
@@ -4904,7 +5504,7 @@
 - **Status:** closed
 - **Autor:** Fred Vieira
 - **Criado em:** 29/05/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2211.md)
 
 ## #2210 - credit-portability_api_x-fapi_test-module_v1 : Chamada 'GET Loans Contracts/{contractId}/payments' utilizando token do tipo client_credentials
@@ -4912,7 +5512,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 29/05/2025
-- **Labels:** Bug, CPC Credit Portability::v1
+- **Labels:** Bug, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2210.md)
 
 ## #2209 - Can't find credit-portability test plan
@@ -4920,7 +5520,7 @@
 - **Status:** closed
 - **Autor:** Iago Cesar
 - **Criado em:** 28/05/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2209.md)
 
 ## #2208 - credit-portability_api_accepted-settlement_test-module_v1 not sending dueDate on POST /portabilities
@@ -4928,7 +5528,7 @@
 - **Status:** closed
 - **Autor:** Aline Avelino
 - **Criado em:** 28/05/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2208.md)
 
 ## #2207 - credit-portability_api_accepted-settlement_test-module_v1 using contractId as digitalSignatureProof.documentId
@@ -4936,7 +5536,7 @@
 - **Status:** closed
 - **Autor:** Aline Avelino
 - **Criado em:** 28/05/2025
-- **Labels:** CPC Credit Portability::v1, Questions
+- **Labels:** Personal Credit Portability::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2207.md)
 
 ## #2206 - Exchange - optional fields being mandatory
@@ -5008,7 +5608,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 20/05/2025
-- **Labels:** Evaluated by WG/DTO, FVP, Questions
+- **Labels:** Evaluated by AOF, FVP, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2198.md)
 
 ## #2197 - fvp_automatic-payments_api_automatic-pix-consent-edition-negative_open_test-module_v2 reading the answer incorrectly
@@ -5024,7 +5624,7 @@
 - **Status:** closed
 - **Autor:** Paulo Henrique Carvalho
 - **Criado em:** 16/05/2025
-- **Labels:** Evaluated by WG/DTO, Phase 2v3
+- **Labels:** Evaluated by AOF, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/2196.md)
 
 ## #2195 - fvp_automatic-payments_api_automatic-pix-semanal-core_open_test-module_v2 - Functional test failure due to incompatible x-v header value
@@ -5230,7 +5830,7 @@
 
 - **Status:** closed
 - **Autor:** Marcelino Verissimo
-- **Criado em:** 25/04/2025
+- **Criado em:** 26/04/2025
 - **Labels:** Automatic Payments::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2169.md)
 
@@ -5247,7 +5847,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 17/04/2025
-- **Labels:** Evaluated by WG/DTO, FVP
+- **Labels:** Evaluated by AOF, FVP
 - **Detalhes:** [Ver arquivo completo](./details/2167.md)
 
 ## #2166 - Problemas na Integração PCM com Pagamentos Automáticos v2
@@ -5303,7 +5903,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 14/04/2025
-- **Labels:** CPC Credit Portability::v1, Issues with specifications
+- **Labels:** Issues with specifications, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2160.md)
 
 ## #2159 - Credit Portability API v1.0.0-beta.1 - Clarify restriction for referentialRateIndexerAdditionalInfo in POST /portabilities
@@ -5311,7 +5911,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 11/04/2025
-- **Labels:** CPC Credit Portability::v1, Issues with specifications
+- **Labels:** Issues with specifications, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2159.md)
 
 ## #2158 - Credit Portability API v1.0.0-beta.1 - AccountNumber in strCode should be optional
@@ -5319,7 +5919,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 11/04/2025
-- **Labels:** CPC Credit Portability::v1, Issues with specifications
+- **Labels:** Issues with specifications, Personal Credit Portability::v1
 - **Detalhes:** [Ver arquivo completo](./details/2158.md)
 
 ## #2157 - credit-cards_api_max-page-size_test-module_v2-1 error in resources scope
@@ -5519,7 +6119,7 @@
 - **Status:** closed
 - **Autor:** Gustavo Braganti Pessoa
 - **Criado em:** 25/03/2025
-- **Labels:** Bug, Evaluated by WG/DTO, Mock Bank, Phase 2v2
+- **Labels:** Bug, Evaluated by AOF, Mock Bank, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/2132.md)
 
 ## #2131 - Internal server error when making the fido-registration step
@@ -6111,7 +6711,7 @@
 - **Status:** closed
 - **Autor:** João P Oliveira
 - **Criado em:** 24/02/2025
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/2058.md)
 
 ## #2057 - Think about how to provide extensions points to the conformance suite
@@ -6317,7 +6917,7 @@
 
 - **Status:** closed
 - **Autor:** Vinicius  Pacifico
-- **Criado em:** 06/02/2025
+- **Criado em:** 07/02/2025
 - **Labels:** Automatic Payments::v2, Change Request
 - **Detalhes:** [Ver arquivo completo](./details/2032.md)
 
@@ -6326,7 +6926,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 06/02/2025
-- **Labels:** Automatic Payments::v2, Breaking Change, Change Request, Under WG/DTO Evaluation
+- **Labels:** Automatic Payments::v2, Breaking Change, Change Request, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/2031.md)
 
 ## #2030 - automatic-payments_api_automatic-pix-wrong-creditor_test-module_v2 - rc.1 creditor account validation change
@@ -6334,7 +6934,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 06/02/2025
-- **Labels:** Automatic Payments::v2, Breaking Change, Change Request, Under WG/DTO Evaluation
+- **Labels:** Automatic Payments::v2, Breaking Change, Change Request, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/2030.md)
 
 ## #2029 - automatic-payments_api_automatic-pix-invalid-dates-sooner_test-module_v2 - change to expected 422 errors.code
@@ -6350,7 +6950,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 06/02/2025
-- **Labels:** Automatic Payments::v2, Test Improvement, Under WG/DTO Evaluation
+- **Labels:** Automatic Payments::v2, Test Improvement, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/2028.md)
 
 ## #2027 - automatic-payments_api_sweeping-accounts-wrong-creditor_test-module_v2 - Java null Pointer Exception error - OCI-4084
@@ -6453,7 +7053,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 28/01/2025
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/2015.md)
 
 ## #2014 - fapi1-advanced-final - test failed
@@ -6515,7 +7115,7 @@
 
 - **Status:** closed
 - **Autor:** Norberto Oliveira Junior
-- **Criado em:** 20/01/2025
+- **Criado em:** 21/01/2025
 - **Labels:** Automatic Payments::v2, Questions
 - **Detalhes:** [Ver arquivo completo](./details/2006.md)
 
@@ -6723,7 +7323,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 13/01/2025
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1980.md)
 
 ## #1979 - automatic-payments_api_automatic-pix-intraday-core_test-module_v2 - original_payment_fields
@@ -6811,7 +7411,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 09/01/2025
-- **Labels:** Evaluated by WG/DTO, Issues with specifications, Phase 2v2
+- **Labels:** Evaluated by AOF, Issues with specifications, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/1969.md)
 
 ## #1968 - automatic-payments_api_automatic-pix-invalid-creditor_test-module_v2 - Unable to locate consent endpoint to continue
@@ -6826,7 +7426,7 @@
 
 - **Status:** closed
 - **Autor:** Daniel Santos
-- **Criado em:** 08/01/2025
+- **Criado em:** 09/01/2025
 - **Labels:** Automatic Payments::v2, Bug
 - **Detalhes:** [Ver arquivo completo](./details/1967.md)
 
@@ -6947,7 +7547,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 06/01/2025
-- **Labels:** Automatic Payments::v2, Enrollments :: v2, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v2, Enrollments :: v2, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1951.md)
 
 ## #1950 - automatic-payments_api_automatic-pix-invalid-parameters_test-module_v2
@@ -6970,7 +7570,7 @@
 
 - **Status:** closed
 - **Autor:** Iago Cesar
-- **Criado em:** 03/01/2025
+- **Criado em:** 04/01/2025
 - **Labels:** Automatic Payments::v2, Bug
 - **Detalhes:** [Ver arquivo completo](./details/1948.md)
 
@@ -7019,7 +7619,7 @@
 - **Status:** closed
 - **Autor:** Ivan Biasetti
 - **Criado em:** 02/01/2025
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1942.md)
 
 ## #1941 - automatic-payments_api_automatic-pix-scheduling-before-firstPayment_test-module_v2 - referenceStartDateTime before firstPayment date
@@ -7067,7 +7667,7 @@
 - **Status:** closed
 - **Autor:** Ivan Biasetti
 - **Criado em:** 31/12/2024
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1936.md)
 
 ## #1935 - Defining and Managing Payment Recurrence Periodicity
@@ -7082,7 +7682,7 @@
 
 - **Status:** closed
 - **Autor:** Carla Moreno
-- **Criado em:** 28/12/2024
+- **Criado em:** 29/12/2024
 - **Labels:** Automatic Payments::v1, Bug, Mock Bank
 - **Detalhes:** [Ver arquivo completo](./details/1934.md)
 
@@ -7147,7 +7747,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 19/12/2024
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1925.md)
 
 ## #1924 - Failure Validate consents response: PostRecurringConsentOASValidatorV2: debtorAccount.ibgeTownCode is required when recurringConfiguration is automatic
@@ -7195,7 +7795,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 18/12/2024
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1919.md)
 
 ## #1918 - OPF - Inconsistency in the riskSignals field requirement
@@ -7203,7 +7803,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 17/12/2024
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1918.md)
 
 ## #1917 - opin-contract-life-pension_api_negative-quote_test-module_v1 - 422 - CODE
@@ -7227,7 +7827,7 @@
 - **Status:** closed
 - **Autor:** Daniela Muller
 - **Criado em:** 13/12/2024
-- **Labels:** Evaluated by WG/DTO, Phase 4a
+- **Labels:** Evaluated by AOF, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/1915.md)
 
 ## #1914 - FVP - Sending a redirect_uri that's not present on the software statement
@@ -7259,7 +7859,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 11/12/2024
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v2, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1911.md)
 
 ## #1910 - consents_api_extension-invalid-status-rejected_test-module_v3-1 - Unable to find element errors on the Post Consent Extends V3 API response
@@ -7267,7 +7867,7 @@
 - **Status:** closed
 - **Autor:** Paulo Salgado
 - **Criado em:** 10/12/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, Phase 2v3
+- **Labels:** Change Request, Evaluated by AOF, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/1910.md)
 
 ## #1909 - FVP Configuration needing Alias to be filled with OrgId
@@ -7443,7 +8043,7 @@
 - **Status:** closed
 - **Autor:** Francisco Gomes
 - **Criado em:** 21/11/2024
-- **Labels:** Automatic Payments::v2, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v2, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1888.md)
 
 ## #1887 - Confirmation on SendConfirmation on Sending the aud Field as a List in the /token Endpointing the aud Field as a List in the /token Endpoint
@@ -7555,7 +8155,7 @@
 - **Status:** closed
 - **Autor:** Alice Espina
 - **Criado em:** 08/11/2024
-- **Labels:** Evaluated by WG/DTO, Phase 4b
+- **Labels:** Evaluated by AOF, Phase 4b
 - **Detalhes:** [Ver arquivo completo](./details/1872.md)
 
 ## #1871 - fvp-consents_api_negative_test-module_v3 -enum not suitable for expirationDateTime Error
@@ -7595,7 +8195,7 @@
 - **Status:** closed
 - **Autor:** Francisco Gomes
 - **Criado em:** 06/11/2024
-- **Labels:** Change Request, Phase 1, Under WG/DTO Evaluation
+- **Labels:** Change Request, Phase 1, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1867.md)
 
 ## #1866 - Regex Expression wrongfully formatted in Treasure Titles API swagger V1.0.1
@@ -7603,7 +8203,7 @@
 - **Status:** closed
 - **Autor:** Raul Tomaz
 - **Criado em:** 06/11/2024
-- **Labels:** Evaluated by WG/DTO, Issues with specifications, Phase 4b
+- **Labels:** Evaluated by AOF, Issues with specifications, Phase 4b
 - **Detalhes:** [Ver arquivo completo](./details/1866.md)
 
 ## #1865 - Missing Enum Entries for PCM Claim Endpoint in Swagger
@@ -7611,14 +8211,14 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 05/11/2024
-- **Labels:** PCM Integration, Under WG/DTO Evaluation
+- **Labels:** PCM Integration, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1865.md)
 
 ## #1864 - [FVP] payments_api_no-debtor-account_open_test-module_v4 - NullPointerException
 
 - **Status:** closed
 - **Autor:** Caio Tranjan
-- **Criado em:** 04/11/2024
+- **Criado em:** 05/11/2024
 - **Labels:** FVP, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1864.md)
 
@@ -7682,7 +8282,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 30/10/2024
-- **Labels:** Change Request, Enrollments :: v2, Evaluated by WG/DTO
+- **Labels:** Change Request, Enrollments :: v2, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1856.md)
 
 ## #1855 - Não consigo cadastrar uri de redirecionamento no diretório
@@ -7738,7 +8338,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 24/10/2024
-- **Labels:** Automatic Payments::v2, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v2, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1849.md)
 
 ## #1848 - Need a wiki with the updated open source code to run the conformance suite locally
@@ -7817,7 +8417,7 @@
 
 - **Status:** closed
 - **Autor:** Caio Tranjan
-- **Criado em:** 09/10/2024
+- **Criado em:** 10/10/2024
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/1839.md)
 
@@ -7842,7 +8442,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 08/10/2024
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, User Experience
+- **Labels:** Enrollments :: v2, Evaluated by AOF, User Experience
 - **Detalhes:** [Ver arquivo completo](./details/1836.md)
 
 ## #1835 - fvp-consents_api_bad-consents_test-module_v3 - PARAMETRO_INVALIDO does not exist for possible enum returns
@@ -7906,7 +8506,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 02/10/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, Phase 2v3
+- **Labels:** Change Request, Evaluated by AOF, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/1828.md)
 
 ## #1827 - fvp-consents_api_bad-consents_test-module_v3 - PARAMETRO_INVALIDO
@@ -7986,7 +8586,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 26/09/2024
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, PCM Integration
+- **Labels:** Enrollments :: v2, Evaluated by AOF, PCM Integration
 - **Detalhes:** [Ver arquivo completo](./details/1818.md)
 
 ## #1817 - payments_api_consumed-consent_test-module_v4
@@ -8010,7 +8610,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 23/09/2024
-- **Labels:** Automatic Payments::v1, PCM Integration, Under WG/DTO Evaluation
+- **Labels:** Automatic Payments::v1, PCM Integration, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1815.md)
 
 ## #1814 - Make new CNPJs available with linked CPFs
@@ -8098,7 +8698,7 @@
 - **Status:** closed
 - **Autor:** Felippe Mattheus Oliveira da Silva
 - **Criado em:** 11/09/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, FVP
+- **Labels:** Change Request, Evaluated by AOF, FVP
 - **Detalhes:** [Ver arquivo completo](./details/1804.md)
 
 ## #1803 - FIDO finalize error
@@ -8138,7 +8738,7 @@
 - **Status:** closed
 - **Autor:** Carla Moreno
 - **Criado em:** 10/09/2024
-- **Labels:** Evaluated by WG/DTO, Issues with specifications, Phase 2v3
+- **Labels:** Evaluated by AOF, Issues with specifications, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/1799.md)
 
 ## #1798 - dcr_api_fvp-fapi1-advanced-final-brazil-dcr-no-authorization-flow_client-config_test-module - Error in Client Deletion Process During DCR API Test
@@ -8162,7 +8762,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 10/09/2024
-- **Labels:** Evaluated by WG/DTO, Issues with specifications, Phase 4a
+- **Labels:** Evaluated by AOF, Issues with specifications, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/1796.md)
 
 ## #1795 - payments_api_x-fapi_test-module_v4 - Timeout within the call
@@ -8233,7 +8833,7 @@
 
 - **Status:** closed
 - **Autor:** John
-- **Criado em:** 31/08/2024
+- **Criado em:** 01/09/2024
 - **Labels:** Mock Bank, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1787.md)
 
@@ -8306,7 +8906,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 23/08/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, FVP
+- **Labels:** Change Request, Evaluated by AOF, FVP
 - **Detalhes:** [Ver arquivo completo](./details/1777.md)
 
 ## #1776 - Falha na execução do cenário payments_api_recurring-payments-monthly-core_test-module_v4
@@ -8386,7 +8986,7 @@
 - **Status:** closed
 - **Autor:** Mauricio Tocura
 - **Criado em:** 15/08/2024
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Enrollments :: v2, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1767.md)
 
 ## #1766 - [enrollments_api_invalid-parameters_test-module_v1] PERMISSOES_INVALIDAS validation
@@ -8394,7 +8994,7 @@
 - **Status:** closed
 - **Autor:** Mauricio Tocura
 - **Criado em:** 15/08/2024
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, Test Improvement
+- **Labels:** Enrollments :: v2, Evaluated by AOF, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/1766.md)
 
 ## #1765 - [enrollments_api_invalid-parameters_test-module_v1] CONTA_INVALIDA validation
@@ -8418,7 +9018,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 13/08/2024
-- **Labels:** Questions, Under WG/DTO Evaluation
+- **Labels:** Questions, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1763.md)
 
 ## #1762 - FVP - fvp-consents_api_extension-invalid-status_test-module_v3 - Unable to find element totalrecords on consentError
@@ -8482,7 +9082,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 02/08/2024
-- **Labels:** Bug, Evaluated by WG/DTO, Phase 1
+- **Labels:** Bug, Evaluated by AOF, Phase 1
 - **Detalhes:** [Ver arquivo completo](./details/1755.md)
 
 ## #1754 - customer-business_api_businessentity-personal-permissions_test-module_v2 - CS expecting 400 for personal permissions with business entity
@@ -8506,7 +9106,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 29/07/2024
-- **Labels:** Under WG/DTO Evaluation, User Experience
+- **Labels:** Under AOF Evaluation, User Experience
 - **Detalhes:** [Ver arquivo completo](./details/1752.md)
 
 ## #1751 - automatic-payments_api_revoked-consent_test-module_v1 - refresh token
@@ -8658,7 +9258,7 @@
 - **Status:** closed
 - **Autor:** Eri Silva
 - **Criado em:** 18/07/2024
-- **Labels:** Breaking Change, Change Request, Enrollments :: v2, Evaluated by WG/DTO
+- **Labels:** Breaking Change, Change Request, Enrollments :: v2, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1732.md)
 
 ## #1731 - [NRP] enrollments_api_payments-core_test-module_v1 - Using divergent versions between request and response validation
@@ -8690,7 +9290,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 17/07/2024
-- **Labels:** Enrollments :: v2, Evaluated by WG/DTO, Questions
+- **Labels:** Enrollments :: v2, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1728.md)
 
 ## #1727 - automatic-payments_api_webhook-acsc_test-module_v1 - does not consider received webhook
@@ -8721,7 +9321,7 @@
 
 - **Status:** closed
 - **Autor:** Renan Ferreira
-- **Criado em:** 15/07/2024
+- **Criado em:** 16/07/2024
 - **Labels:** Automatic Payments::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1722.md)
 
@@ -8746,7 +9346,7 @@
 - **Status:** closed
 - **Autor:** Adriano Braga Azevedo
 - **Criado em:** 12/07/2024
-- **Labels:** Breaking Change, Change Request, Enrollments :: v2, Evaluated by WG/DTO
+- **Labels:** Breaking Change, Change Request, Enrollments :: v2, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1719.md)
 
 ## #1718 - customer-business_api_x-fapi_test-module_v2 sending x-fapi-interaction-id on request header when it should not
@@ -8769,14 +9369,14 @@
 
 - **Status:** closed
 - **Autor:** Raphael Garcia
-- **Criado em:** 11/07/2024
+- **Criado em:** 12/07/2024
 - **Detalhes:** [Ver arquivo completo](./details/1716.md)
 
 ## #1715 - customer-personal_api_core_test-module_v2-1 - expecting total records
 
 - **Status:** closed
 - **Autor:** Caio Tranjan
-- **Criado em:** 10/07/2024
+- **Criado em:** 11/07/2024
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/1715.md)
 
@@ -8809,7 +9409,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 08/07/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, PHASE 3 :: V4
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1711.md)
 
 ## #1710 - [Mock Bank][PHASE2] Error in the journey with Mock Bank
@@ -8889,7 +9489,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 02/07/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, Issues with specifications
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1701.md)
 
 ## #1700 - [NRP] enrollments_api_payments-pre-enrollment_test-module_v1
@@ -8945,7 +9545,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 25/06/2024
-- **Labels:** Evaluated by WG/DTO, Phase 2v2, Questions
+- **Labels:** Evaluated by AOF, Phase 2v2, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1694.md)
 
 ## #1693 - Availability of CPF list
@@ -8969,7 +9569,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 24/06/2024
-- **Labels:** Evaluated by WG/DTO, Issues with specifications, Phase 2v3
+- **Labels:** Evaluated by AOF, Issues with specifications, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/1691.md)
 
 ## #1689 - customer-business_api_businessentity-personal-permissions_test-module_v2 - Calling Consents v2
@@ -9024,7 +9624,7 @@
 
 - **Status:** closed
 - **Autor:** Caio Tranjan
-- **Criado em:** 14/06/2024
+- **Criado em:** 15/06/2024
 - **Labels:** Phase 2v2, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/1683.md)
 
@@ -9049,7 +9649,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 13/06/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, Phase 2v3
+- **Labels:** Change Request, Evaluated by AOF, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/1680.md)
 
 ## #1679 - consents_api_revoked-aspsp_test-module_v2 - not identifying rejection
@@ -9081,7 +9681,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 12/06/2024
-- **Labels:** Evaluated by WG/DTO, Test Improvement
+- **Labels:** Evaluated by AOF, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/1676.md)
 
 ## #1675 - accounts_api_current-transactions_test-module_v2-4 with unexpected error
@@ -9097,7 +9697,7 @@
 - **Status:** closed
 - **Autor:** Hugo Pereira SIlva
 - **Criado em:** 10/06/2024
-- **Labels:** Change Request, Enrollments :: v2, Evaluated by WG/DTO
+- **Labels:** Change Request, Enrollments :: v2, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1674.md)
 
 ## #1673 - Intermittency Issues with OCSP Endpoint During FVP 1.0 Testing - dcr_api_fvp-dcm-subjectdn_test-module
@@ -9217,7 +9817,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 03/06/2024
-- **Labels:** Evaluated by WG/DTO, Phase 2v3
+- **Labels:** Evaluated by AOF, Phase 2v3
 - **Detalhes:** [Ver arquivo completo](./details/1659.md)
 
 ## #1658 - Unexpected error
@@ -9496,7 +10096,7 @@
 - **Status:** closed
 - **Autor:** Christian Eloysio
 - **Criado em:** 08/05/2024
-- **Labels:** Evaluated by WG/DTO, Security
+- **Labels:** Evaluated by AOF, Security
 - **Detalhes:** [Ver arquivo completo](./details/1623.md)
 
 ## #1622 - Conformance Suit not updating test status
@@ -9528,7 +10128,7 @@
 - **Status:** closed
 - **Autor:** Caroline Ferreira Silva
 - **Criado em:** 07/05/2024
-- **Labels:** Phase 2v2, Under WG/DTO Evaluation
+- **Labels:** Phase 2v2, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1619.md)
 
 ## #1618 - consents_api_revoked-aspsp_test-module_v2  do not associate the scope
@@ -9607,8 +10207,8 @@
 
 - **Status:** closed
 - **Autor:** Marcelo Leiras
-- **Criado em:** 29/04/2024
-- **Labels:** Metric APIs, Under WG/DTO Evaluation
+- **Criado em:** 30/04/2024
+- **Labels:** Metric APIs, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1609.md)
 
 ## #1608 - NRP - enrollments_api_preflight_test-module_v2
@@ -9671,7 +10271,7 @@
 - **Status:** closed
 - **Autor:** Adriano Braga Azevedo
 - **Criado em:** 18/04/2024
-- **Labels:** Change Request, Enrollments :: v2, Evaluated by WG/DTO
+- **Labels:** Change Request, Enrollments :: v2, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1601.md)
 
 ## #1600 - Error DCR - Open Finance Brasil Functional production Tests - FVP Phase 3 - Payments
@@ -9711,7 +10311,7 @@
 - **Status:** closed
 - **Autor:** Jose Rogerio
 - **Criado em:** 17/04/2024
-- **Labels:** Bug, Phase 2v2, Under WG/DTO Evaluation
+- **Labels:** Bug, Phase 2v2, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1596.md)
 
 ## #1595 - Phase 4A Insurance API v2 not updated in engine
@@ -9799,7 +10399,7 @@
 - **Status:** closed
 - **Autor:** Adelino Afonso Fernandes Avelino
 - **Criado em:** 09/04/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1585.md)
 
 ## #1584 - API Automatic Payments - Post recurring-consents - startDateTime field validation
@@ -9814,7 +10414,7 @@
 
 - **Status:** closed
 - **Autor:** joao brandao
-- **Criado em:** 08/04/2024
+- **Criado em:** 09/04/2024
 - **Labels:** PHASE 3 :: V4, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1583.md)
 
@@ -9823,7 +10423,7 @@
 - **Status:** closed
 - **Autor:** Daniel Campos
 - **Criado em:** 08/04/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1582.md)
 
 ## #1581 - dcr_api_dcm-pagto-remove-webhook_test-module-v4 expecting webhook call after removing webhook URIs
@@ -9871,7 +10471,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 03/04/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v1, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1576.md)
 
 ## #1575 - payments_api_recurring-payments-consent-limit_test-module_v4 - Monthly test under 2 years
@@ -9999,7 +10599,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 25/03/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, PHASE 3 :: V4, Questions
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, PHASE 3 :: V4, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1560.md)
 
 ## #1559 - Test plan products and services phase 1
@@ -10086,7 +10686,7 @@
 
 - **Status:** closed
 - **Autor:** Hugo Pereira SIlva
-- **Criado em:** 19/03/2024
+- **Criado em:** 20/03/2024
 - **Labels:** Automatic Payments::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1549.md)
 
@@ -10103,7 +10703,7 @@
 - **Status:** closed
 - **Autor:** Jaqueline Duque
 - **Criado em:** 19/03/2024
-- **Labels:** Automatic Payments::v1, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v1, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1547.md)
 
 ## #1546 - Invalid certificate on FVP 1.0 tests
@@ -10119,7 +10719,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 18/03/2024
-- **Labels:** Automatic Payments::v1, Breaking Change, Bug, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v1, Breaking Change, Bug, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1545.md)
 
 ## #1544 - automatic-payments_api_sweeping-accounts-core_test-module_v1  - Unexpected validation on ValidateSelfLinkRegex
@@ -10191,7 +10791,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 14/03/2024
-- **Labels:** Evaluated by WG/DTO, Phase 2v3, Questions
+- **Labels:** Evaluated by AOF, Phase 2v3, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1536.md)
 
 ## #1535 - payments_api_negative_test-module_v4 & payments_api_consents_negative_test-module_v4 - wrong currency
@@ -10255,7 +10855,7 @@
 - **Status:** closed
 - **Autor:** John Oliveira
 - **Criado em:** 14/03/2024
-- **Labels:** Security, Under WG/DTO Evaluation
+- **Labels:** Security, Under AOF Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/1528.md)
 
 ## #1527 - exchange_api_operational-limits_test-module expecting a next link on the last page
@@ -10286,7 +10886,7 @@
 
 - **Status:** closed
 - **Autor:** Gutemberg Cedraz
-- **Criado em:** 13/03/2024
+- **Criado em:** 14/03/2024
 - **Labels:** Automatic Payments::v1, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1524.md)
 
@@ -10519,7 +11119,7 @@
 - **Status:** closed
 - **Autor:** Daniel Santos
 - **Criado em:** 11/03/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, PHASE 3 :: V4
+- **Labels:** Change Request, Evaluated by AOF, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1495.md)
 
 ## #1494 - Unexpected failure in payments_api_recurring-payments-patch_test-module_v4
@@ -10567,7 +11167,7 @@
 - **Status:** closed
 - **Autor:** Gabriel Silva
 - **Criado em:** 11/03/2024
-- **Labels:** Evaluated by WG/DTO, PHASE 3 :: V4, Questions
+- **Labels:** Evaluated by AOF, PHASE 3 :: V4, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1489.md)
 
 ## #1488 - automatic-payments_api_webhook-multiple-consents_test-module_v1 not using the conditional resource for multiple consents
@@ -10846,7 +11446,7 @@
 - **Status:** closed
 - **Autor:** Rafael de Freitas Cassalichio
 - **Criado em:** 04/03/2024
-- **Labels:** Automatic Payments::v1, Breaking Change, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v1, Breaking Change, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1454.md)
 
 ## #1453 - automatic-payments_api_sweeping-accounts-core_test-module_v1 and automatic-payments_api_sweeping-accounts-limits_test-module_v1 same creditor and debitor
@@ -10862,14 +11462,14 @@
 - **Status:** closed
 - **Autor:** Vitor Graciani
 - **Criado em:** 04/03/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1452.md)
 
 ## #1451 - [automatic-payments_api_sweeping-accounts-root-cnpj_test-module_v1] Consent startDateTime and payment date
 
 - **Status:** closed
 - **Autor:** Pedro Dominguite
-- **Criado em:** 01/03/2024
+- **Criado em:** 02/03/2024
 - **Detalhes:** [Ver arquivo completo](./details/1451.md)
 
 ## #1450 - Contas OpenData - Contas comerciais (servicesBundles)
@@ -10986,7 +11586,7 @@
 - **Status:** closed
 - **Autor:** Hugo Pereira SIlva
 - **Criado em:** 29/02/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1435.md)
 
 ## #1434 - [automatic-payments_api_sweeping-accounts-limits_test-module_v1] - CS calling POST /automatic-payments/v1/pix/recurring-payments with wrong token
@@ -11065,7 +11665,7 @@
 - **Status:** closed
 - **Autor:** Caio Tranjan
 - **Criado em:** 28/02/2024
-- **Labels:** Automatic Payments::v1, Evaluated by WG/DTO, Questions
+- **Labels:** Automatic Payments::v1, Evaluated by AOF, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1425.md)
 
 ## #1424 - [automatic-payments_api_sweeping-accounts-root-cnpj_test-module_v1] ISPB not found
@@ -11153,7 +11753,7 @@
 - **Status:** closed
 - **Autor:** Benisson Lopes
 - **Criado em:** 24/02/2024
-- **Labels:** Automatic Payments::v1, Bug, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v1, Bug, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1414.md)
 
 ## #1413 - [payments_api_recurring-payments-patch_test-module_v4] - CS Expecting wrong field on PATCH /v4/pix/payments/consents/{consentId} validation and calling nonexistent GET /v4/pix/payments/consents/{consentId} endpoint
@@ -11161,7 +11761,7 @@
 - **Status:** closed
 - **Autor:** Igor Ceridório
 - **Criado em:** 23/02/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, PHASE 3 :: V4
+- **Labels:** Change Request, Evaluated by AOF, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1413.md)
 
 ## #1412 - payments_api_recurring-payments-patch_test-module_v4 incorrect GET consent path
@@ -11185,7 +11785,7 @@
 - **Status:** closed
 - **Autor:** Esdras Kutomi
 - **Criado em:** 23/02/2024
-- **Labels:** Automatic Payments::v1, Change Request, Evaluated by WG/DTO
+- **Labels:** Automatic Payments::v1, Change Request, Evaluated by AOF
 - **Detalhes:** [Ver arquivo completo](./details/1410.md)
 
 ## #1409 - payments_api_pixscheduling-patch-detentora_test-module_v4 broken test
@@ -11209,7 +11809,7 @@
 - **Status:** closed
 - **Autor:** Cleverson Jose da Silva
 - **Criado em:** 23/02/2024
-- **Labels:** Change Request, Evaluated by WG/DTO, PHASE 3 :: V4
+- **Labels:** Change Request, Evaluated by AOF, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1407.md)
 
 ## #1406 - The field TransactionDate was removed is required
@@ -11695,7 +12295,7 @@
 - **Status:** closed
 - **Autor:** Marcelino Verissimo
 - **Criado em:** 06/02/2024
-- **Labels:** Evaluated by WG/DTO, PHASE 3 :: V4, Questions
+- **Labels:** Evaluated by AOF, PHASE 3 :: V4, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1345.md)
 
 ## #1344 - Test does not find the mtls5 key on config
@@ -11838,7 +12438,7 @@
 
 - **Status:** closed
 - **Autor:** Wesley Silva
-- **Criado em:** 04/02/2024
+- **Criado em:** 05/02/2024
 - **Labels:** Bug, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1327.md)
 
@@ -12187,7 +12787,7 @@
 
 - **Status:** closed
 - **Autor:** Mari Sekine
-- **Criado em:** 28/01/2024
+- **Criado em:** 29/01/2024
 - **Labels:** Phase 4b, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1283.md)
 
@@ -12593,7 +13193,7 @@
 
 - **Status:** closed
 - **Autor:** Liege Kluppel
-- **Criado em:** 16/01/2024
+- **Criado em:** 17/01/2024
 - **Labels:** Phase 4b, Questions
 - **Detalhes:** [Ver arquivo completo](./details/1232.md)
 
@@ -12991,7 +13591,7 @@
 
 - **Status:** closed
 - **Autor:** Gabriel Braganti Pessoa
-- **Criado em:** 09/01/2024
+- **Criado em:** 10/01/2024
 - **Labels:** Automatic Payments::v1, Bug
 - **Detalhes:** [Ver arquivo completo](./details/1182.md)
 
@@ -12999,7 +13599,7 @@
 
 - **Status:** closed
 - **Autor:** Gabriel Braganti Pessoa
-- **Criado em:** 09/01/2024
+- **Criado em:** 10/01/2024
 - **Labels:** Automatic Payments::v1, Issues with specifications
 - **Detalhes:** [Ver arquivo completo](./details/1181.md)
 
@@ -13046,7 +13646,7 @@
 
 - **Status:** closed
 - **Autor:** Christian Eloysio
-- **Criado em:** 08/01/2024
+- **Criado em:** 09/01/2024
 - **Labels:** Breaking Change, Change Request, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1175.md)
 
@@ -13573,7 +14173,7 @@
 
 - **Status:** closed
 - **Autor:** Jorge Rafael
-- **Criado em:** 13/12/2023
+- **Criado em:** 14/12/2023
 - **Labels:** Change Request, PHASE 3 :: V4
 - **Detalhes:** [Ver arquivo completo](./details/1108.md)
 
@@ -13732,7 +14332,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 29/11/2023
+- **Criado em:** 30/11/2023
 - **Labels:** Change Request, Phase 1
 - **Detalhes:** [Ver arquivo completo](./details/1088.md)
 
@@ -14322,7 +14922,7 @@
 
 - **Status:** closed
 - **Autor:** Christian Eloysio
-- **Criado em:** 27/09/2023
+- **Criado em:** 28/09/2023
 - **Labels:** Bug, Phase 2
 - **Detalhes:** [Ver arquivo completo](./details/1013.md)
 
@@ -14698,7 +15298,7 @@
 
 - **Status:** closed
 - **Autor:** Christian Eloysio
-- **Criado em:** 16/09/2023
+- **Criado em:** 17/09/2023
 - **Labels:** Change Request, PHASE 3 :: V3
 - **Detalhes:** [Ver arquivo completo](./details/966.md)
 
@@ -14706,7 +15306,7 @@
 
 - **Status:** closed
 - **Autor:** Christian Eloysio
-- **Criado em:** 16/09/2023
+- **Criado em:** 17/09/2023
 - **Labels:** Change Request, PHASE 3 :: V3
 - **Detalhes:** [Ver arquivo completo](./details/965.md)
 
@@ -14714,7 +15314,7 @@
 
 - **Status:** closed
 - **Autor:** Christian Eloysio
-- **Criado em:** 16/09/2023
+- **Criado em:** 17/09/2023
 - **Labels:** Bug, Phase 2
 - **Detalhes:** [Ver arquivo completo](./details/964.md)
 
@@ -15525,7 +16125,7 @@
 
 - **Status:** closed
 - **Autor:** Carla Moreno
-- **Criado em:** 15/08/2023
+- **Criado em:** 16/08/2023
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/860.md)
 
@@ -16505,7 +17105,7 @@
 
 - **Status:** closed
 - **Autor:** Marcio Silveira
-- **Criado em:** 30/06/2023
+- **Criado em:** 01/07/2023
 - **Detalhes:** [Ver arquivo completo](./details/737.md)
 
 ## #736 - dcr_api_dcm-pagto-remove-webhook_test-module repeats endToEndId in different transactions
@@ -16632,7 +17232,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 26/06/2023
+- **Criado em:** 27/06/2023
 - **Labels:** Bug, Phase 4b
 - **Detalhes:** [Ver arquivo completo](./details/721.md)
 
@@ -16640,7 +17240,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 26/06/2023
+- **Criado em:** 27/06/2023
 - **Labels:** PHASE 3 :: WEBHOOK, Questions
 - **Detalhes:** [Ver arquivo completo](./details/720.md)
 
@@ -16728,7 +17328,7 @@
 
 - **Status:** closed
 - **Autor:** Wanderson Martins
-- **Criado em:** 16/06/2023
+- **Criado em:** 17/06/2023
 - **Labels:** Bug, PHASE 3 :: WEBHOOK
 - **Detalhes:** [Ver arquivo completo](./details/709.md)
 
@@ -16887,7 +17487,7 @@
 
 - **Status:** closed
 - **Autor:** Christian Eloysio
-- **Criado em:** 23/05/2023
+- **Criado em:** 24/05/2023
 - **Labels:** Bug, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/689.md)
 
@@ -17348,7 +17948,7 @@
 
 - **Status:** closed
 - **Autor:** Sr YKL
-- **Criado em:** 10/02/2023
+- **Criado em:** 11/02/2023
 - **Labels:** Questions
 - **Detalhes:** [Ver arquivo completo](./details/631.md)
 
@@ -17388,7 +17988,7 @@
 
 - **Status:** closed
 - **Autor:** MERCIA ALVES
-- **Criado em:** 01/02/2023
+- **Criado em:** 02/02/2023
 - **Labels:** Phase 3, Questions
 - **Detalhes:** [Ver arquivo completo](./details/626.md)
 
@@ -17818,7 +18418,7 @@
 
 - **Status:** closed
 - **Autor:** Ian Ferreira Costa
-- **Criado em:** 09/01/2023
+- **Criado em:** 10/01/2023
 - **Labels:** Bug, Phase 3
 - **Detalhes:** [Ver arquivo completo](./details/571.md)
 
@@ -18354,7 +18954,7 @@
 
 - **Status:** closed
 - **Autor:** Wesley Alves
-- **Criado em:** 06/12/2022
+- **Criado em:** 07/12/2022
 - **Labels:** Bug, Phase 3
 - **Detalhes:** [Ver arquivo completo](./details/504.md)
 
@@ -18458,7 +19058,7 @@
 
 - **Status:** closed
 - **Autor:** Jose Fonseca
-- **Criado em:** 23/11/2022
+- **Criado em:** 24/11/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/491.md)
 
@@ -18628,7 +19228,7 @@
 
 - **Status:** closed
 - **Autor:** Mari Sekine
-- **Criado em:** 19/10/2022
+- **Criado em:** 20/10/2022
 - **Labels:** Mock Bank, Questions
 - **Detalhes:** [Ver arquivo completo](./details/468.md)
 
@@ -19216,7 +19816,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 12/09/2022
+- **Criado em:** 13/09/2022
 - **Labels:** Bug, PHASE 3 :: V1
 - **Detalhes:** [Ver arquivo completo](./details/394.md)
 
@@ -19327,7 +19927,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 31/08/2022
+- **Criado em:** 01/09/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/380.md)
 
@@ -19458,7 +20058,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 25/08/2022
+- **Criado em:** 26/08/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/363.md)
 
@@ -19466,7 +20066,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 25/08/2022
+- **Criado em:** 26/08/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/362.md)
 
@@ -19490,7 +20090,7 @@
 
 - **Status:** closed
 - **Autor:** Paulo Salgado
-- **Criado em:** 24/08/2022
+- **Criado em:** 25/08/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/359.md)
 
@@ -19743,7 +20343,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 16/08/2022
+- **Criado em:** 17/08/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/327.md)
 
@@ -19751,7 +20351,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 16/08/2022
+- **Criado em:** 17/08/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/326.md)
 
@@ -19759,7 +20359,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 16/08/2022
+- **Criado em:** 17/08/2022
 - **Labels:** Phase 2v2, Potential Problem
 - **Detalhes:** [Ver arquivo completo](./details/325.md)
 
@@ -20070,7 +20670,7 @@
 
 - **Status:** closed
 - **Autor:** Guilherme Vinicius Alves Pereira
-- **Criado em:** 12/07/2022
+- **Criado em:** 13/07/2022
 - **Labels:** Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/286.md)
 
@@ -20189,7 +20789,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 23/06/2022
+- **Criado em:** 24/06/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/271.md)
 
@@ -20537,7 +21137,7 @@
 
 - **Status:** closed
 - **Autor:** Bernardo Campos
-- **Criado em:** 28/04/2022
+- **Criado em:** 29/04/2022
 - **Labels:** Issues with specifications, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/227.md)
 
@@ -20545,7 +21145,7 @@
 
 - **Status:** closed
 - **Autor:** Bernardo Campos
-- **Criado em:** 28/04/2022
+- **Criado em:** 29/04/2022
 - **Labels:** Issues with specifications, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/226.md)
 
@@ -20553,7 +21153,7 @@
 
 - **Status:** closed
 - **Autor:** Bernardo Campos
-- **Criado em:** 28/04/2022
+- **Criado em:** 29/04/2022
 - **Labels:** Issues with specifications, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/225.md)
 
@@ -20561,7 +21161,7 @@
 
 - **Status:** closed
 - **Autor:** Bernardo Campos
-- **Criado em:** 28/04/2022
+- **Criado em:** 29/04/2022
 - **Labels:** Issues with specifications, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/224.md)
 
@@ -20576,7 +21176,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 19/04/2022
+- **Criado em:** 20/04/2022
 - **Labels:** New Test Proposal, Security
 - **Detalhes:** [Ver arquivo completo](./details/222.md)
 
@@ -20584,7 +21184,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 14/04/2022
+- **Criado em:** 15/04/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/221.md)
 
@@ -20592,7 +21192,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 14/04/2022
+- **Criado em:** 15/04/2022
 - **Labels:** Bug, Phase 2v2
 - **Detalhes:** [Ver arquivo completo](./details/220.md)
 
@@ -20640,7 +21240,7 @@
 - **Status:** closed
 - **Autor:** Erick Domingues
 - **Criado em:** 01/04/2022
-- **Labels:** Evaluated by WG/DTO, Security
+- **Labels:** Evaluated by AOF, Security
 - **Detalhes:** [Ver arquivo completo](./details/214.md)
 
 ## #213 - Incorrect token used on patch-consents-api-pixscheduling-revoke-authorized test
@@ -20718,7 +21318,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 15/03/2022
+- **Criado em:** 16/03/2022
 - **Labels:** Bug, Phase 4a
 - **Detalhes:** [Ver arquivo completo](./details/204.md)
 
@@ -20726,7 +21326,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 15/03/2022
+- **Criado em:** 16/03/2022
 - **Labels:** Bug, PHASE 3 :: SCHEDULING
 - **Detalhes:** [Ver arquivo completo](./details/203.md)
 
@@ -21258,7 +21858,7 @@
 
 - **Status:** closed
 - **Autor:** Erick Domingues
-- **Criado em:** 06/12/2021
+- **Criado em:** 07/12/2021
 - **Labels:** Bug, PHASE 3 :: V1
 - **Detalhes:** [Ver arquivo completo](./details/134.md)
 
@@ -21495,7 +22095,7 @@
 
 - **Status:** closed
 - **Autor:** Simionatto
-- **Criado em:** 11/11/2021
+- **Criado em:** 12/11/2021
 - **Labels:** Questions, Test Improvement
 - **Detalhes:** [Ver arquivo completo](./details/103.md)
 
@@ -21768,7 +22368,7 @@
 
 - **Status:** closed
 - **Autor:** Weslley Andrade
-- **Criado em:** 26/10/2021
+- **Criado em:** 27/10/2021
 - **Detalhes:** [Ver arquivo completo](./details/65.md)
 
 ## #64 - payments-api-dict-pix-response-test mutates consent creation payload, but not payment creation payload
@@ -21831,7 +22431,7 @@
 
 - **Status:** closed
 - **Autor:** Wesley Alves
-- **Criado em:** 22/10/2021
+- **Criado em:** 23/10/2021
 - **Detalhes:** [Ver arquivo completo](./details/55.md)
 
 ## #54 - payments-api-proxy-fake-email-proxy-test fail with 422 status code response
@@ -21866,14 +22466,14 @@
 
 - **Status:** closed
 - **Autor:** Wesley Alves
-- **Criado em:** 21/10/2021
+- **Criado em:** 22/10/2021
 - **Detalhes:** [Ver arquivo completo](./details/50.md)
 
 ## #48 - Wrong time zone in 'payments-consents-api-payment-date-test'?
 
 - **Status:** closed
 - **Autor:** Patrick Theys
-- **Criado em:** 20/10/2021
+- **Criado em:** 21/10/2021
 - **Detalhes:** [Ver arquivo completo](./details/48.md)
 
 ## #47 - payments-api-negative-tests waiting for PAGAMENTO_DIVERGENTE_DO_CONSENTIMENTO when should wait for VALOR_INCOMPATIVEL

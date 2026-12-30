@@ -1,8 +1,8 @@
 # 📊 Índice de Work Items
 
-**Gerado em:** 16/09/2026, 15:31:13
+**Gerado em:** 30/12/2026, 14:48:50
 
-- **[opened](./opened.md)** - 7 items
-- **[closed](./closed.md)** - 2800 items
+- **[opened](./opened.md)** - 4 items
+- **[closed](./closed.md)** - 2875 items
 
-**Total:** 2807 items
+**Total:** 2879 items

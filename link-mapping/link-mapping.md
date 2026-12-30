@@ -1,6 +1,6 @@
 # 📊 Mapeamento de Links Externos - Documentação Open Finance
 
-**Gerado em:** 30/12/2026, 06:19:06
+**Gerado em:** 30/12/2026, 14:49:32
 
 ## 📈 Estatísticas Gerais
 
