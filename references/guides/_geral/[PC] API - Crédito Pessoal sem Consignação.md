@@ -161,22 +161,22 @@ Regras do Produto1800
     Não haverá limite de quantidade ou carência entre pedidos.
     
 2.  **Será possível a troca de modalidade?**  
-    Não será possível neste primeiro momento. A portabilidade será limitada de CPC para CPC, mas a possibilidade de troca de modalidade será avaliada futuramente.
+    Não será possível neste primeiro momento. A portabilidade será limitada de Crédito Pessoal sem Consignação para Crédito Pessoal sem Consignação, mas a possibilidade de troca de modalidade será avaliada futuramente.
     
 3.  **Como será realizado o cálculo do saldo devedor?**  
     O cálculo seguirá o método utilizado atualmente pelas instituições financeiras.
     
-4.  **Como ficará o fluxo de comparação caso o cliente tenha vários contratos do produto CPC na mesma proponente?**  
+4.  **Como ficará o fluxo de comparação caso o cliente tenha vários contratos do produto Crédito Pessoal sem Consignação na mesma proponente?**  
     A solicitação de portabilidade será feita individualmente para cada operação.
     
-5.  **A portabilidade de crédito do produto CPC no OFB será voltada para Pessoa Física (PF) e Pessoa Jurídica (PJ)?**  
+5.  **A portabilidade de crédito do produto Crédito Pessoal sem Consignação** **no OFB será voltada para Pessoa Física (PF) e Pessoa Jurídica (PJ)?**  
     Apenas para Pessoa Física.
     
 6.  **O cancelamento da portabilidade pelo cliente no aplicativo da credora é obrigatório?**  
-    _Sim, é obrigatório._
+    Sim, é obrigatório.
     
-7.  **Quais modalidades de Crédito Pessoal não estão inclusas nesta primeira entrega?**  
-    Empréstimos com antecipação (Ex.: FGTS, 13º salário, Imposto de Renda, etc), empréstimos com qualquer tipo de garantia, empréstimos atrelados a limite de crédito e empréstimos com fluxo de pagamento irregular.
+7.  **Quais contratos são elegíveis à portabilidade?**  
+    São elegíveis os contratos classificados no CADOC 3040 – Domínio 02 (Empréstimos), Subdomínio 03 (Crédito Pessoal sem Consignação), com ou sem garantia vinculada. A garantia do contrato original não é transferida na portabilidade.
     
 8.  **Com a disponibilização do fluxo de PC no OFB, ainda será possível realizar a solicitação de PC via registradora (Núclea)?**  
     Sim, será possível, porém será necessário a instituição credora implementar políticas para impedir simultaneidade.
@@ -212,10 +212,10 @@ Regras do Produto1800
      A instituição proponente terá acesso aos dados do contrato, incluindo o saldo devedor. No entanto, não será permitida uma nova solicitação de portabilidade para o mesmo contrato enquanto houver outro pedido em andamento.
      
 19.  **Quando o contrato está vinculado a um FIDC, a norma de Portabilidade de Crédito também se aplica?**  
-     _Não. A portabilidade no OFB é apenas para CPC (Crédito Pessoal Clean) neste momento._
+     Não. A portabilidade no OFB é apenas para Crédito Pessoal sem Consignação neste momento.
      
 20.  **O cliente precisa cancelar manualmente o pedido de portabilidade após aceitar uma contraproposta da credora?**  
-     _Não. A aceitação da contraproposta implica atualização automática do status pelo credor._
+     Não. A aceitação da contraproposta implica atualização automática do status pelo credor.
      
 21.  **A nova proposta deve replicar o número original de parcelas do contrato ou considerar apenas o saldo remanescente?**  
      Deve considerar apenas as parcelas restantes, nunca ultrapassando o contrato original.
@@ -227,19 +227,19 @@ Regras do Produto1800
      Se a variação for superior a 15%, a proponente pode cancelar a portabilidade. A tolerância não se aplica à quantidade de parcelas.
      
 24.  **Será possível realizar “troca de modalidade” nos pedidos de portabilidade?**  
-     Não. Apenas CPC para CPC.
+     Não. Apenas Crédito Pessoal sem Consignação para Crédito Pessoal sem Consignação.
      
 25.  **Haverá cobrança por parte do OFB sobre os pedidos de portabilidade?**  
      A adesão ao OFB é gratuita. Outras taxas estão em análise.
      
 26.  **O prazo de 3 dias úteis para a etapa de contraproposta se aplica a todos os produtos...?**  
-     Inicialmente apenas para CPC, mas deve ser aplicado ao Consignado Federal.
+     Inicialmente apenas para Crédito Pessoal sem Consignação, mas deve ser aplicado ao Consignado Federal.
      
 27.  **O fluxo do Open Finance será integrado ao da Núclea?**  
      Não. Os fluxos são independentes. A Núclea será informada apenas para visibilidade institucional.
      
 28.  **Está circulando um cronograma do Open Finance 2025–2026 que apresenta datas diferentes para testes e go live. Essas datas estão corretas?**  
-     _Sim, refletem as datas do escopo inicial do projeto._
+     Sim, refletem as datas do escopo inicial do projeto.
      
 
 Guia de UX1800

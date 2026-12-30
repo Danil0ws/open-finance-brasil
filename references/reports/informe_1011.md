@@ -1,0 +1,5 @@
+# [Open Finance] Informa #1011
+
+Service Desk – Novas categorias do Portal de Dados |
+
+ Informamos que a partir de **05/01/2027** estarão disponíveis novas categorias no Service Desk para o registro de ocorrências e solicitações relacionadas ao **Portal de Dados**.  Os chamados poderão ser abertos pelas instituições participantes, conforme a natureza da demanda.    **1. Incidentes**  Deverão ser utilizadas para o registro de problemas identificados no Portal de Dados, incluindo erros, lentidão, degradação ou indisponibilidade.              **2. Solicitações de Serviço**  Deverão ser utilizadas para o registro de solicitações de informações e melhorias relacionadas ao Portal de Dados.    As informações detalhadas sobre os campos, parâmetros e requisições necessários para as integrações das instituições participantes com o Service Desk estão disponíveis na [Área do Desenvolvedor – Open Finance Brasil](https://openfinancebrasil.atlassian.net/wiki/x/74LRhg).  Eventuais dúvidas relacionadas a esta atualização deverão ser registradas por meio da abertura de um ticket na plataforma do Service Desk. |
