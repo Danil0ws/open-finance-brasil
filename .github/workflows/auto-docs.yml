@@ -15,6 +15,9 @@ concurrency:
 jobs:
   update-docs:
     runs-on: ubuntu-latest
+    # GITLAB_TOKEN é environment secret (environment "actions"), não repository secret:
+    # sem esta linha, secrets.GITLAB_TOKEN resolve vazio e o módulo Certification falha.
+    environment: actions
     timeout-minutes: 90
 
     steps:
