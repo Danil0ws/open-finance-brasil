@@ -1,10 +1,10 @@
 # Participantes Open Finance Brasil
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-28T06:23:55.265Z
+- **Coletado em:** 2026-12-31T07:32:21.417Z
 - **Participantes:** 104
 - **Servidores de autorização:** 212
-- **openid-configuration coletados:** 177 de 207 com discovery
+- **openid-configuration coletados:** 176 de 207 com discovery
 
 | Participante | Registro | Status | Servidores | OpenID OK | Pasta |
 | --- | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@
 | ASAAS GESTAO FINANCEIRA INSTITUICAO DE PAGAMENTO S.A. | 19540550000121 | Active | 1 | 1 | [asaas-gestao-financeira-instituicao-de-pagamento-s-a_7e780f5a-c95e-4e5e-a4e7-66a4fa43dc6c](./asaas-gestao-financeira-instituicao-de-pagamento-s-a_7e780f5a-c95e-4e5e-a4e7-66a4fa43dc6c/README.md) |
 | Magalupay Instituicao de Pagamento S.A. | 13884775000119 | Active | 1 | 1 | [magalupay-instituicao-de-pagamento-s-a_7eebe017-cb01-498c-81e4-6b4149b18e93](./magalupay-instituicao-de-pagamento-s-a_7eebe017-cb01-498c-81e4-6b4149b18e93/README.md) |
 | CRESOL CONFEDERACAO | 10398952000169 | Active | 1 | 1 | [cresol-confederacao_7f1d4439-d1d5-5cf8-84a9-fd05305db9c2](./cresol-confederacao_7f1d4439-d1d5-5cf8-84a9-fd05305db9c2/README.md) |
-| BANCO GENIAL S.A. | 45246410000155 | Active | 1 | 1 | [banco-genial-s-a_8292c33e-d95a-5fe7-8f27-dd7a95c68b55](./banco-genial-s-a_8292c33e-d95a-5fe7-8f27-dd7a95c68b55/README.md) |
+| BANCO GENIAL S.A. | 45246410000155 | Active | 1 | 0 | [banco-genial-s-a_8292c33e-d95a-5fe7-8f27-dd7a95c68b55](./banco-genial-s-a_8292c33e-d95a-5fe7-8f27-dd7a95c68b55/README.md) |
 | NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO | 18236120000158 | Active | 1 | 0 | [nu-pagamentos-s-a-instituicao-de-pagamento_926e3037-a685-553c-afa3-f7cb46ff8084](./nu-pagamentos-s-a-instituicao-de-pagamento_926e3037-a685-553c-afa3-f7cb46ff8084/README.md) |
 | CREFISA S.A. CFI | 60779196000196 | Active | 1 | 1 | [crefisa-s-a-cfi_9294c0e8-ab01-5614-942d-97f261fe3454](./crefisa-s-a-cfi_9294c0e8-ab01-5614-942d-97f261fe3454/README.md) |
 | BANCO DO BRASIL S.A. | 00000000000191 | Active | 3 | 3 | [banco-do-brasil-s-a_9415f224-9f58-56b5-af4c-085b4438e4eb](./banco-do-brasil-s-a_9415f224-9f58-56b5-af4c-085b4438e4eb/README.md) |
@@ -129,6 +129,7 @@
 - **BCO SAFRA S.A.**: https://api-mtls.safra.com.br/open-banking/auth/realms/SafraPJ/.well-known/openid-configuration — fetch failed (https://api-mtls.safra.com.br/open-banking/auth/realms/SafraPJ/.well-known/openid-configuration)
 - **BCO SAFRA S.A.**: https://api-mtls.safra.com.br/open-banking/auth/realms/SafraPF/.well-known/openid-configuration — fetch failed (https://api-mtls.safra.com.br/open-banking/auth/realms/SafraPF/.well-known/openid-configuration)
 - **Confederacao Nacional das Cooperativas do Sicoob**: https://openfinance.sicoob.com.br/orgs/6119aed6562b1e00211d76ca/.well-known/openid-configuration — fetch failed (https://openfinance.sicoob.com.br/orgs/6119aed6562b1e00211d76ca/.well-known/openid-configuration)
+- **BANCO GENIAL S.A.**: https://api.openbanking.bancogenial.com/.well-known/openid-configuration — The operation was aborted due to timeout (https://api.openbanking.bancogenial.com/.well-known/openid-configuration)
 - **NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO**: https://openbanking.api.nubank.com.br/api/pub/.well-known/openid-configuration — fetch failed (https://openbanking.api.nubank.com.br/api/pub/.well-known/openid-configuration)
 - **SHOPEE**: https://seller-auth.open.shopee.com.br/.well-known/openid-configuration — fetch failed (https://seller-auth.open.shopee.com.br/.well-known/openid-configuration)
 - **SHOPEE**: https://auth.open.shopee.com.br/.well-known/openid-configuration — fetch failed (https://auth.open.shopee.com.br/.well-known/openid-configuration)

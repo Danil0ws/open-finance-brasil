@@ -37,13 +37,10 @@
     "offline_access",
     "profile",
     "openid",
-    "accounts",
-    "credit-cards-accounts",
     "customers",
     "resources",
     "consents",
     "payments",
-    "recurring-payments",
     "nrp-consents",
     "invoice-financings",
     "financings",
@@ -54,9 +51,7 @@
     "variable-incomes",
     "treasure-titles",
     "funds",
-    "exchanges",
-    "payroll-credit-portability",
-    "credit-portability"
+    "exchanges"
   ],
   "subject_types_supported": [
     "public"

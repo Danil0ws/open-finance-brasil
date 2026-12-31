@@ -2,16 +2,16 @@
 
 **Status:** opened
 **Total:** 4
-**Gerado em:** 30/12/2026, 14:48:50
+**Gerado em:** 31/12/2026, 07:32:19
 
 ---
 
-## #2951 - [MOCK BANK] Fluxo de criação de vínculo JSR com erro
+## #2951 - [MOCK BANK] Fluxo de criação de vínculo JSR com erro - OMB-1495
 
 - **Status:** opened
 - **Autor:** Sabrina Reis
 - **Criado em:** 29/12/2026
-- **Labels:** Enrollments :: v2, Mock Bank, Squad JSR, Under Evaluation
+- **Labels:** Enrollments :: v2, Mock Bank, Squad JSR, Test Improvement, Under Evaluation
 - **Detalhes:** [Ver arquivo completo](./details/2951.md)
 
 ## #2950 - Solicitação de inclusão de configurações na Whitelist - SD 272317 - OCS-2683

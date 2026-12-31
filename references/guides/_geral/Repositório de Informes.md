@@ -10,6 +10,21 @@ Para receber os Informas assim que forem publicados diretamente no seu e-mail, i
 
 **Data de Envio**
 
+[http://eepurl.com/1xEi7-q36-/](http://eepurl.com/1xEi7-q36-/)
+
+-   GO-LIVE do Novo Portal do Open Finance
+    
+
+[http://eepurl.com/8OARtOCSWP](http://eepurl.com/8OARtOCSWP)
+
+-   Comunicação de Incidentes Cibernéticos
+    
+
+[http://eepurl.com/qqMnA4Kpn3](http://eepurl.com/qqMnA4Kpn3)
+
+-   Service Desk – Novas categorias do Portal de Dados
+    
+
 [http://eepurl.com/EQ3ZYY62yu](http://eepurl.com/EQ3ZYY62yu)
 
 -   Revogação de certificados BRCAC no ambiente de Sandbox

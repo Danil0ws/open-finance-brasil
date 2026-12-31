@@ -1,8 +1,8 @@
 # 📑 Índice do Acervo Local - Open Finance Brasil
 
-> **Última atualização:** 30/12/2026, 14:49:31
+> **Última atualização:** 31/12/2026, 07:33:36
 > **Total de diretórios:** 1013
-> **Total de arquivos:** 6475
+> **Total de arquivos:** 6476
 
 Este índice lista todos os diretórios disponíveis em `references/`.
 
@@ -10,11 +10,11 @@ Este índice lista todos os diretórios disponíveis em `references/`.
 
 | Categoria | Diretórios | Arquivos |
 |-----------|------------|----------|
-| Outros | 1009 | 2901 |
+| Outros | 1009 | 2902 |
 | Guias | 1 | 2591 |
 | Informes | 2 | 845 |
 | OpenAPI | 1 | 56 |
-| **Total** | **1013** | **6475** |
+| **Total** | **1013** | **6476** |
 
 ## 📁 Estrutura Principal
 

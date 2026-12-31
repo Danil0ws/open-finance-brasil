@@ -1,7 +1,7 @@
 # BANCO GENIAL S.A.
 
 - **Fonte:** https://data.directory.openbankingbrasil.org.br/participants
-- **Coletado em:** 2026-12-23T13:13:40.996Z
+- **Coletado em:** 2026-12-31T07:32:21.417Z
 
 | Campo | Valor |
 | --- | --- |
@@ -150,4 +150,4 @@ _(vazio)_
 
 | ID | Status | Issuer | Discovery | Coleta | Arquivo |
 | --- | --- | --- | --- | --- | --- |
-| c308d06e-65d1-4aab-997d-4e9f0e8f3129 | Active | https://api.openbanking.bancogenial.com | [link](https://api.openbanking.bancogenial.com/.well-known/openid-configuration) | OK | [c308d06e-65d1-4aab-997d-4e9f0e8f3129.openid-configuration.md](./c308d06e-65d1-4aab-997d-4e9f0e8f3129.openid-configuration.md) |
+| c308d06e-65d1-4aab-997d-4e9f0e8f3129 | Active | https://api.openbanking.bancogenial.com | [link](https://api.openbanking.bancogenial.com/.well-known/openid-configuration) | Falha | [c308d06e-65d1-4aab-997d-4e9f0e8f3129.openid-configuration.md](./c308d06e-65d1-4aab-997d-4e9f0e8f3129.openid-configuration.md) |

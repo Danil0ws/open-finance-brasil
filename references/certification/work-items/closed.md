@@ -1,10 +1,18 @@
 # 📋 Work Items - closed
 
 **Status:** closed
-**Total:** 2875
-**Gerado em:** 30/12/2026, 14:48:50
+**Total:** 2876
+**Gerado em:** 31/12/2026, 07:32:19
 
 ---
+
+## #2952 - [Certification Routine] Remove Consents Alphanumeric CNPJ from Consents v3.4.0 routine
+
+- **Status:** closed
+- **Autor:** Matheus Mantovani
+- **Criado em:** 30/12/2026
+- **Labels:** Change Request, Conformance Suite, Consents::v3, GT Dados do cliente, Phase 2, Phase 4b
+- **Detalhes:** [Ver arquivo completo](./details/2952.md)
 
 ## #2949 - Raidiam Sandbox Public IPs for WAF Allowlisting
 
