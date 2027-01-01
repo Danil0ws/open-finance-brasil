@@ -1,0 +1,9 @@
+# [Open Finance] Informa #1015
+
+ERRATA: Critérios para os Testes em Produção do Piloto CIBA |
+
+ Conforme a publicação da **Instrução Normativa BCB nº 804, de 30 de dezembro de 2026**, foram estabelecidas as orientações, condições e os prazos para a realização dos testes em produção relativos ao **Piloto CIBA**, no âmbito do Open Finance.  **Cronograma do Piloto**  Reforçamos que os marcos e prazos definidos para o piloto CIBA permanecem inalterados.  Adicionalmente, as agendas de acompanhamento com as instituições serão encaminhadas pela estrutura da AOF a partir do dia **08/01/2027**. As agendas de *war rooms*, previstas para o período de **19/01/2027 a 15/04/2027**, também serão confirmadas, conforme cronograma abaixo:      **Página de Diretrizes**  O link da página com as diretrizes para a realização dos testes em produção será compartilhado por meio de Informa no dia **07/01/2027**.  Em caso de dúvidas, orientamos que as instituições utilizem os canais oficiais de comunicação do GT de Dados do Cliente, responsável pelo acompanhamento do piloto. |
+
+ Divulgação do Workshop do Piloto CIBA |
+
+ Conforme divulgado no Informa #938 (“Divulgação Aprovação do Cronograma Projeto CIBA”), publicado em **21/08/2026**, o período do Piloto CIBA ocorrerá entre **19/01/2027 e 19/04/2027**.  Com o objetivo de apresentar os principais detalhes sobre o funcionamento do Piloto CIBA e esclarecer dúvidas das instituições participantes, a Associação Open Finance promoverá um workshop.   - **Data:** 15/01/2027 (sexta-feira) - **Horário:** 16h às 18h - **Tema:** Workshop Piloto CIBA - **Link:** [Entrar no workshop](https://teams.microsoft.com/meet/280671840434167?p=TmdjIq9SOulbHKPmFG "https://teams.microsoft.com/meet/280671840434167?p=TmdjIq9SOulbHKPmFG")   Os materiais apresentados e a gravação do workshop também serão compartilhados posteriormente via Informa. |

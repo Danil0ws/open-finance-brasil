@@ -1,6 +1,6 @@
 # Consentimento - Regras de Validação
 
-v 1.0.8
+v 1.0.9
 
 **Objetivo desta página**
 
@@ -42,7 +42,7 @@ authorisationFlowIntent
     
 -   Se authorisationFlowIntent for vazio, retorna Vazio
     
--   SeauthorisationFlowIntent não for HYBRID\_FLOW ou CIBA, retorna Inválido
+-   Se authorisationFlowIntent não for HYBRID\_FLOW ou CIBA, retorna Inválido
     
 
 companyProfileInfo
@@ -122,7 +122,7 @@ expirationDateTime
 
 **ENTÃO**
 
--   Se o expirationDateTime for nulo, retorna Nulo
+-   Se o expirationDateTime estiver ausente ou nulo, não há crítica (consentimento com prazo indeterminado)
     
 -   Se o expirationDateTime for vazio, retorna Vazio
     
@@ -144,7 +144,7 @@ journeyIsLinked
     
 -   Se o journeyIsLinked for vazio, retorna Vazio
     
--   Se o journeyIsLinked não for TRUE, FALSE, true ou false, retorna Invalido
+-   Se o journeyIsLinked não for true ou false, retorna Invalido
     
 
 personType

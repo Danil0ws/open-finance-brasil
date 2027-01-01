@@ -4,13 +4,13 @@
 
 Relacionar a lista de iniciativas implementadas em cada uma das Releases da PCM
 
-2026D1800
+18002026D
 
 **Data da release:** 17/11/2026
 
 **Data do Informa:** 17/11/2026
 
-**Número do Informa:**
+**Número do Informa:** 987, 999, 1008
 
 **Contexto**
 
@@ -65,11 +65,11 @@ Ajustes diversos
 -   additionalInfo dropReason - _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
     _O reporte deverá ser feito por todos os transmissores de dados e detentoras de conta. Para os casos em que ocorram falhas técnicas que impossibilitem a verificação do CPF/CNPJ (incluindo, mas não se limitando, a erros HTTP 4xx, 500 ou timeout na resposta), o reporte deve ser realizado com o valor NO\_CREDENTIAL, Em jornadas de múltipla alçada de pessoas jurídicas, quando a autenticação é bem-sucedida mas os poderes constituídos são insuficientes para finalização do Hybrid Flow, deve-se usar NO\_AUTHORITY._
     
-    **_NONE_**_: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta._  
-    **_NO\_CREDENTIAL_**_: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201._  
-    **_NO\_AUTHORITY_**_: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços._  
-    **_NO\_AUTHORITY\_PERSON\_MISMATCH_**_: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ._  
-    **_CREDENTIAL\_UNAVAILABLE:_** _O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está_ **_temporariamente indisponível_** _para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição._
+    _**NONE**: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta._  
+    _**NO\_CREDENTIAL**: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201._  
+    _**NO\_AUTHORITY**: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    _**NO\_AUTHORITY\_PERSON\_MISMATCH**: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ._  
+    _**CREDENTIAL\_UNAVAILABLE:** O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está **temporariamente indisponível** para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição._
     
 -   additionalInfo journeyIsLinked - TRUE, FALSE
     
@@ -97,15 +97,15 @@ Ajustes diversos
     
 -   additionalInfo dropReason - _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_
     
-    **_NONE:_** _O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._
+    _**NONE:** O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._
     
-    **_NO\_CREDENTIAL:_** _Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._
+    _**NO\_CREDENTIAL:** Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._
     
-    **_CREDENTIAL\_UNAVAILABLE:_** _Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._
+    _**CREDENTIAL\_UNAVAILABLE:** Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._
     
-    **_NO\_AUTHORITY:_** _Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._
+    _**NO\_AUTHORITY:** Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._
     
-    **_NO\_AUTHORITY\_PERSON\_MISMATCH:_** _Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
+    _**NO\_AUTHORITY\_PERSON\_MISMATCH:** Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
     
 -   additionalInfo journeyIsLinked - true, false
     
@@ -171,6 +171,30 @@ Ajustes diversos
     
 -   Pagamentos - campo errorCodes - nomes dos domínios do 422
     
+-   Pagamentos - campo errorCodes - definição
+    
+-   Iniciação de Pagamentos - campo localInstrument - domínio da regra de validação
+    
+-   Iniciação de Pagamentos - campo status - valor REVOKED
+    
+-   Jornada Sem Redirecionamento - campo errorCodes - códigos de Create Consent
+    
+-   Pagamentos Automáticos - campo localInstrument - domínio
+    
+-   Dados Cadastrais e Transacionais - Consentimentos - campo journeyIsLinked
+    
+-   Dados Cadastrais e Transacionais - Dados Cadastrais - campo consentId - Http code
+    
+-   Dados Cadastrais e Transacionais - Consentimentos - campo expirationDateTime - regra de validação
+    
+-   Pagamentos e Dados Cadastrais e Transacionais - campos journeyIsLinked, nfcPayment e isRetryAccepted - domínio da regra de validação
+    
+-   Pagamentos Automáticos - campo errorCodes - método da regra de validação
+    
+-   Jornada Sem Redirecionamento e Pagamentos Automáticos - campos enrollmentId, journeyLinkId e originalRecurringPaymentId - padrão na regra de validação
+    
+-   Jornada Sem Redirecionamento - campo revocationReasonCode - redação da condição de método e statusCode
+    
 
 -   Campos obrigatórios de Dados Abertos, Dados Cadastrais e Transacionais, Serviços, Portabilidade de Crédito, Segurança - campo processTimespan sem regra de preenchimento
     
@@ -187,11 +211,11 @@ Ajustes diversos
 -   Pagamentos e Dados Cadastrais e Transacionais - campo dropReason - _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
     _O reporte deverá ser feito por todos os transmissores de dados e detentoras de conta. Para os casos em que ocorram falhas técnicas que impossibilitem a verificação do CPF/CNPJ (incluindo, mas não se limitando, a erros HTTP 4xx, 500 ou timeout na resposta), o reporte deve ser realizado com o valor NO\_CREDENTIAL, Em jornadas de múltipla alçada de pessoas jurídicas, quando a autenticação é bem-sucedida mas os poderes constituídos são insuficientes para finalização do Hybrid Flow, deve-se usar NO\_AUTHORITY._
     
-    **_NONE_**_: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta._  
-    **_NO\_CREDENTIAL_**_: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201._  
-    **_NO\_AUTHORITY_**_: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços._  
-    **_NO\_AUTHORITY\_PERSON\_MISMATCH_**_: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ._  
-    **_CREDENTIAL\_UNAVAILABLE:_** _O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está_ **_temporariamente indisponível_** _para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição._
+    _**NONE**: quando o CPF (loggedUser) / CNPJ (businessEntity) possui credencial autenticadora e poderes suficientes para prosseguir o fluxo monitorado - exemplo: PF, cliente, que possui credencial ativa, mas não se autenticou; cliente que se autenticou utilizando a credencial correta._  
+    _**NO\_CREDENTIAL**: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201._  
+    _**NO\_AUTHORITY**: quando o CPF (loggedUser) / CNPJ (businessEntity) consegue se autenticar, mas não dispõe de poderes ou alçadas para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    _**NO\_AUTHORITY\_PERSON\_MISMATCH**: quando o CPF (loggedUser) não possui relação com a credencial utilizada na etapa de autenticação do Hybrid Flow - exemplo: consentimento criado para um CPF e autenticado por outro; criado para um CNPJ e autenticado por CPF sem relação com o CNPJ._  
+    _**CREDENTIAL\_UNAVAILABLE:** O CPF/CNPJ é cliente e possui credencial cadastrada, mas ela está **temporariamente indisponível** para uso, ou uma falha técnica impediu a verificação do estado da credencial havendo indício de vínculo com a instituição._
     
 -   Pagamentos - campo errorCodes - obrigatório e validado para statusCode 4xx ou 5xx, exceto 422 (obrigatoriedade) e 4xx ou 5xx (validação)
     
@@ -217,29 +241,55 @@ Ajustes diversos
     
 -   Pagamentos Automáticos - campos status e tokenId - exceto o endpoint /pix/recurring-payments/{originalRecurringPaymentId}/retry
     
+-   Pagamentos - campo errorCodes - domínios do statusCode 422 em formato de lista, por exemplo \["DATA\_PAGAMENTO\_INVALIDA"\]
+    
+-   Pagamentos - campo errorCodes - definição: Registra os códigos de erro detalhados de uma requisição que resultou em um erro HTTP (série 4xx ou 5xx)
+    
+-   Iniciação de Pagamentos - campo localInstrument - DICT, INIC, MANU, QRDN, QRES, AUTO, APDN ou APES
+    
+-   Iniciação de Pagamentos - campo status - REVOKED no domínio de consentimentos (Regras de Obrigatoriedade) e na regra de validação
+    
+-   Jornada Sem Redirecionamento - campo errorCodes - bloco 422ResponseError Create Consent nas Regras de Obrigatoriedade e códigos aceitos na validação de %/enrollments/vx/consents%: COMBINACAO\_PERMISSOES\_INCORRETA, DATA\_EXPIRACAO\_INVALIDA, DEPENDE\_MULTIPLA\_ALCADA, ERRO\_NAO\_MAPEADO, ESTADO\_CONSENTIMENTO\_INVALIDO, INFORMACOES\_PJ\_NAO\_INFORMADAS, PERMISSAO\_PF\_PJ\_EM\_CONJUNTO, PERMISSOES\_PJ\_INCORRETAS, SEM\_PERMISSOES\_FUNCIONAIS\_RESTANTES
+    
+-   Pagamentos Automáticos - campo localInstrument - DICT, INIC, MANU, QRDN, QRES, AUTO, APDN ou APES
+    
+-   Dados Cadastrais e Transacionais - Consentimentos - campo journeyIsLinked - domínio TRUE, FALSE e exemplo FALSE; regra de preenchimento citando "POST /consent" (Pagamentos Automáticos)
+    
+-   Dados Cadastrais e Transacionais - Dados Cadastrais - campo consentId - Http code: Todos
+    
+-   Dados Cadastrais e Transacionais - Consentimentos - campo expirationDateTime - nulo e vazio retornam crítica
+    
+-   Pagamentos e Dados Cadastrais e Transacionais - campos journeyIsLinked, nfcPayment e isRetryAccepted - validação aceita true, false, TRUE ou FALSE
+    
+-   Pagamentos Automáticos - campo errorCodes - validado em qualquer método
+    
+-   Jornada Sem Redirecionamento e Pagamentos Automáticos - campos enrollmentId, journeyLinkId e originalRecurringPaymentId - validação somente de nulo e vazio
+    
+-   Jornada Sem Redirecionamento - campo revocationReasonCode - "método = PATCH OU GET e statusCode = 200"
+    
 
--   Campos obrigatórios de Dados Abertos, Dados Cadastrais e Transacionais, Serviços, Portabilidade de Crédito, Segurança - regra de preenchimento do campo processTimespan = _"_**_Client:_** _as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento;_ **_Server:_** _A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
+-   Campos obrigatórios de Dados Abertos, Dados Cadastrais e Transacionais, Serviços, Portabilidade de Crédito, Segurança - regra de preenchimento do campo processTimespan = _"**Client:** as instituições consumidoras das APIs devem registrar os tempos de resposta das APIs que consomem para envio à PCM. Nelas, a medição do tempo de resposta de cada requisição deve iniciar no momento antes da requisição ser feita e deve terminar após o último byte ser recebido, antes de qualquer processamento; **Server:** A medição na instituição provedora da API deve iniciar quando a requisição é recebida pelo gateway e deve terminar após o último byte da resposta desta requisição ser enviado”_
     
 -   Dados Cadastrais e Transacionais - Consentimento - campo status não obrigatório para o endpoint _/open-banking/payments/v5/consents/{consentId}/pix/payments_
     
--   Dados Cadastrais e Transacionais e Pagamentos - campo companyProfileInfo - inclusão de link para acesso a API paga e referência ao FAQ para maiores detalhes - _[Consulta CNPJ](https://www.loja.serpro.gov.br/consulta-cnpj/product/consultacnpj)_ _(API Consulta CNPJ)_
+-   Dados Cadastrais e Transacionais e Pagamentos - campo companyProfileInfo - inclusão de link para acesso a API paga e referência ao FAQ para maiores detalhes - [_Consulta CNPJ_](https://www.loja.serpro.gov.br/consulta-cnpj/product/consultacnpj) _(API Consulta CNPJ)_
     
     _Para mais detalhes, consulte nosso FAQ._
     
--   Pagamentos - campo errorCodes - regra de preenchimento: _Caso o HTTP Code seja 4XX ou 5XX, esse campo deve ser preenchido com a string obtida em ".errors\[\].code". Caso a informação esteja em formato de lista, enviar apenas o primeiro item da lista._
+-   Pagamentos - campo errorCodes - regra de preenchimento: _Caso o HTTP Code seja 422, esse campo deve ser preenchido com a string obtida em ".errors\[\].code". Caso a informação esteja em formato de lista, enviar apenas o primeiro item da lista._
     
 -   Pagamentos - campo localInstrument - sem obrigatoriedade para GET
     
 -   Pagamentos - campos journeyIsLinked, isRetryAccepted e nfcPayment - domínio = true ou false
     
 -   Pagamentos e Dados Cadastrais e Transacionais - campo dropReason - _O campo dropReason deve ser adicionado nas informações do campo additionalInfo que deverá ser enviado no reporte do provedor do serviço consumido (papel SERVER)_  
-    **_NONE:_** _O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._  
-    **_NO\_CREDENTIAL:_** _Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._  
-    **_CREDENTIAL\_UNAVAILABLE:_** _Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._  
-    **_NO\_AUTHORITY:_** _Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._  
-    **_NO\_AUTHORITY\_PERSON\_MISMATCH:_** _Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
+    _**NONE:** O servidor confirmou que o CPF/CNPJ possui credencial autenticadora apta a prosseguir e alçadas suficientes para o fluxo, seja por verificação na sessão, seja por checagem em seus registros. O drop, se houve, ocorreu por razão alheia a credencial e alçadas, incluindo a não-conclusão ou não-resposta do usuário dentro do prazo (abandono)._  
+    _**NO\_CREDENTIAL:** Quando o CPF/CNPJ não possui credencial autenticadora cadastrada na instituição, por inexistência de relacionamento ou por nunca ter habilitado credencial, alinhado à definição de cliente da IN 706, §2.6.2._  
+    _**CREDENTIAL\_UNAVAILABLE:** Quando o CPF/CNPJ possui credencial autenticadora cadastrada mas ela está temporariamente indisponível para uso (bloqueio por tentativas, expiração, inativação, 2FA indisponível, bloqueio cautelar, KYC pendente), ou quando uma falha técnica impede verificar o estado da credencial. Em ambos os casos o usuário permanece reconhecido como cliente para fins da IN 706, §2.6.2. Na impossibilidade técnica de determinar o estado, classifica-se CREDENTIAL\_UNAVAILABLE; NO\_CREDENTIAL fica reservado aos casos de ausência comprovada de credencial._  
+    _**NO\_AUTHORITY:** Quando o CPF/CNPJ possui credencial autenticadora e consegue se autenticar, mas não dispõe de poderes ou alçadas suficientes para prosseguir no fluxo de compartilhamento de dados e serviços._  
+    _**NO\_AUTHORITY\_PERSON\_MISMATCH:** Quando a identidade autenticada não corresponde àquela para a qual o consentimento foi criado. Aplica-se ao Hybrid Flow._
     
--   Pagamentos - campo errorCodes - obrigatório para statusCode 4xx ou 5xx, exceto 422 e 408 (obrigatoriedade) e validado para 4xx ou 5xx, exceto 408 (validação)
+-   Pagamentos - campo errorCodes - obrigatório e validado somente para statusCode 422 (retirada a obrigatoriedade e a validação para os demais 4xx e 5xx)
     
 -   Iniciação de Pagamentos - campo errorCodes - endpoints %/payments/vx/consents, %/payments/vx/consents/{consentId}, %/payments/vx/pix/payments, %/payments/vx/pix/payments/{paymentId} e %/payments/vx/consents/{consentId}/pix/payments; o endpoint /consents/{consentId}/pix/payments passa a ser validado com a lista de códigos de PIX Payments
     
@@ -262,6 +312,32 @@ Ajustes diversos
 -   Pagamentos Automáticos - campo revocationReasonDetail - %/automatic-payments/vx/pix/recurring-payments%
     
 -   Pagamentos Automáticos - campos status e tokenId - inclui o endpoint /pix/recurring-payments/{originalRecurringPaymentId}/retry
+    
+-   Pagamentos - campo errorCodes - domínios do statusCode 422 apresentados como texto, sem notação de lista, por exemplo DATA\_PAGAMENTO\_INVALIDA (Regras de Obrigatoriedade e Regras de Validação)
+    
+-   Pagamentos - campo errorCodes - definição sem o trecho "(série 4xx ou 5xx)"
+    
+-   Iniciação de Pagamentos - campo localInstrument - DICT, INIC, MANU, QRDN, QRES, APDN ou APES (retirado AUTO)
+    
+-   Iniciação de Pagamentos - campo status - sem o valor REVOKED (Regras de Obrigatoriedade e Regras de Validação)
+    
+-   Jornada Sem Redirecionamento - campo errorCodes - bloco 422ResponseError Create Consent retirado das Regras de Obrigatoriedade e os mesmos códigos retirados da validação de %/enrollments/vx/consents%
+    
+-   Pagamentos Automáticos - campo localInstrument - DICT, INIC, MANU ou AUTO (retirados QRDN, QRES, APDN e APES), nas Regras de Obrigatoriedade e nas Regras de Validação
+    
+-   Dados Cadastrais e Transacionais - Consentimentos - campo journeyIsLinked - domínio true, false e exemplo false; regra de preenchimento citando "POST /consents" (Pagamentos Automáticos)
+    
+-   Dados Cadastrais e Transacionais - Dados Cadastrais - campo consentId - Http code: Todos exceto 4xx e 5xx
+    
+-   Dados Cadastrais e Transacionais - Consentimentos - campo expirationDateTime - ausente ou nulo não gera crítica (consentimento com prazo indeterminado); vazio continua retornando crítica
+    
+-   Pagamentos e Dados Cadastrais e Transacionais - campos journeyIsLinked, nfcPayment e isRetryAccepted - validação aceita somente true ou false, como nas Regras de Obrigatoriedade
+    
+-   Pagamentos Automáticos - campo errorCodes - validado somente no método POST, como nas Regras de Obrigatoriedade
+    
+-   Jornada Sem Redirecionamento e Pagamentos Automáticos - campos enrollmentId, journeyLinkId e originalRecurringPaymentId - quando preenchidos, validados contra o padrão da coluna Padrão das Regras de Obrigatoriedade
+    
+-   Jornada Sem Redirecionamento - campo revocationReasonCode - "método = PATCH, com qualquer statusCode OU método = GET e statusCode = 200" (sem mudança de regra)
     
 
 FAQ PCM
@@ -288,6 +364,20 @@ Ingestão dos reportes CIBA
     
 -   Novos campos em Dados Cadastrais e Transacionais - Consentimentos
     
+-   Versão dos endpoints de reporte CIBA
+    
+-   Endpoint /report-api/vx/ciba/server/bc-authorize
+    
+-   Campos httpMethod e statusCode - endpoints
+    
+-   Campos clientOrgId e serverOrgId - reporte de conglomerado
+    
+-   Campos os, osVersion e platform - obrigatoriedade
+    
+-   Campo notificationTimeStamp - regra de obrigatoriedade
+    
+-   Regras de validação dos novos campos de Consentimentos
+    
 
 Sem documentação para ingestão de reportes CIBA
 
@@ -305,6 +395,20 @@ Sem documentação para ingestão de reportes CIBA
         
     -   rejectionReasonCode
         
+-   Endpoints de reporte na versão v2 (/report-api/v2/ciba/...), na coluna Versões de Campos Obrigatórios e Opcionais - CIBA e nos exemplos do guia de leitura de Regras de Validação - CIBA
+    
+-   Campos authReqId, consentId, error, httpMethod, os, osVersion, platform, serverOrgId, statusCode e timestamp também no endpoint /report-api/vx/ciba/server/bc-authorize
+    
+-   Campos httpMethod e statusCode - endpoints client/bc-authorize, server/bc-authorize, client/cb e server/cb
+    
+-   Campos clientOrgId e serverOrgId - quando a instituição mãe reportar em nome de uma instituição filha, preencher com o organisationId da instituição filha
+    
+-   Campos os, osVersion e platform - não obrigatórios; quando informados, os e platform são validados contra o domínio do campo
+    
+-   Campo notificationTimeStamp - momento em que a transmissora disparou a notificação ao cliente ou aos aprovadores. Sem notificação disparada, informar no reporte de /server/approval o mesmo valor do campo timestamp e não enviar reporte em /server/notification para o authReqId
+    
+-   Regras de validação em Consentimentos (/open-banking/consents/vx/consents): authorisationFlowIntent (nulo, vazio ou diferente de HYBRID\_FLOW e CIBA), expirationDateTime (nulo ou vazio), rejectedBy (nulo, vazio ou diferente de USER, ASPSP e TPP) e rejectionReasonCode (nulo, vazio ou fora do domínio)
+    
 
 Estados de Pagamento
 
@@ -324,7 +428,64 @@ Regras de descarte de Estados de Pagamento documentadas apenas em uma seção da
 -   Campos documentados: clientOrgId, consentId, eventDateTime, paymentId, paymentStatus, paymentType e statusReasonCode, além de propriedades não previstas no payload
     
 
-2026C1800
+Gestão Operacional - Notificações via ticket
+
+Alteração
+
+Ajustes diversos
+
+-   SLA de Envio 95% - campos do arquivo de evidências de Dados Cadastrais, Transacionais e Pagamentos
+    
+-   SLA de Envio 95% - arquivos de evidências de Estoque de Consentimentos
+    
+-   SLA de envio 99% - critério de enviados e de não pareados
+    
+-   SLA de envio 99% - campos do arquivo consolidado e do detalhamento
+    
+-   SLA de Envio - Estados de Pagamento - arquivo de evidências
+    
+-   Qualidade de Dados - escopo e campos do arquivo de evidências
+    
+-   Reportes Descartados - escopo e campos do arquivo de evidências
+    
+-   Reportes Não Pareados - escopo e campos do arquivo de evidências
+    
+
+-   SLA de Envio 95% - timestamp\_gmt\_date, fapiinteractionid, organisationid, role, status e timestamp
+    
+-   SLA de Envio 95% - sem arquivos de evidências de Estoque de Consentimentos
+    
+-   SLA de envio 99% - PAIRED\_INCONSISTENT considerado enviado com processTimeSpan inferior a 15.000 ms
+    
+-   SLA de envio 99% - perc\_sla\_metodo\_endpoint e perc\_unpaired\_inconistent, sem parent\_orgid e sem descrição dos campos do detalhamento
+    
+-   SLA de Envio - Estados de Pagamento - oragnisation\_id, name e evidencias\_reports
+    
+-   Qualidade de Dados - sem Portabilidade de Crédito e Estados de Pagamento
+    
+-   Reportes Descartados - mensagem\_erro\_1 a mensagem\_erro\_4, campo\_erro\_1 a campo\_erro\_4 e evidencias\_de\_xfapi; sem Portabilidade de Crédito, Estados de Pagamento e Endpoints Inválidos (Unlisted)
+    
+-   Reportes Não Pareados - sem Portabilidade de Crédito; statuscode na identificação do reporte
+    
+
+-   SLA de Envio 95% - org\_faltante, nome\_faltante, parent\_orgid, data\_referencia, endpoint, httpmethod, clientorgid, serverorgid, perc\_sla e evidencias\_de\_xfapi
+    
+-   SLA de Envio 95% - \[estoque-de-consentimentos\]-sla-envio (id\_org, organisationname, parent\_orgid, dt\_consent e data\_recebido) e \[estoque-de-consentimentos\]-nunca-reportam (orgid e name)
+    
+-   SLA de envio 99% - enviados: PAIRED e PAIRED\_INCONSISTENT de interações com role CLIENT, statusCode = 408 e processTimeSpan igual ou superior a 15.000 ms (os reportes CLIENT e SERVER contam como enviados); não pareados: UNPAIRED e PAIRED\_INCONSISTENT que não se enquadram nesse critério
+    
+-   SLA de envio 99% - parent\_orgid, percentual\_sla\_endpoint\_metodo e perc\_unpaired\_inconsistent; total\_paired inclui os PAIRED\_INCONSISTENT que atendem ao critério de enviados; descrição dos campos do arquivo de detalhamento
+    
+-   SLA de Envio - Estados de Pagamento - arquivo \[paymentstatus\]-sla com orgid, organisationname, parent\_orgid e evidencias\_reports (até 5 reportId)
+    
+-   Qualidade de Dados - inclusão de Portabilidade de Crédito e Estados de Pagamento; campos reestruturados por arquivo (clients, payments, security, credit-portability, hybridflow, Estados de Pagamento e Estoque de Consentimentos)
+    
+-   Reportes Descartados - inclusão de Portabilidade de Crédito, Estados de Pagamento e Endpoints Inválidos (Unlisted); campos parent\_orgid, status, os e osversion (Hybridflow), error1 a error6, evidencias\_de\_fapi\_discarded e evidencias\_de\_reportid\_discarded
+    
+-   Reportes Não Pareados - inclusão de Portabilidade de Crédito e de parent\_orgid; statuscode retirado da identificação do reporte
+    
+
+18002026C
 
 **Data da release:** 01/09/2026
 
@@ -536,7 +697,7 @@ Todos os statusCode para os endpoints:
     /open-banking/automatic-payments/v2/pix/recurring-payments/{originalRecurringPaymentId}/retry - obrigatório para POST, GET ou PATCH para qualquer statusCode
     
 
-2026B1800
+18002026B
 
 **Data da release:** 11/06/2026
 
@@ -1547,7 +1708,7 @@ Swagger destaulizado
 
 Swagger atualizado
 
-2026A1800
+18002026A
 
 **Data da release:** 17/03/2026
 
@@ -1692,7 +1853,7 @@ Tabelas de campos additionalInfo de Pagamentos Automáticos e PIX Automáticos d
 
 Tabela unificada sob o nome de additionalInfo de Pagamentos Automáticos
 
-2025D1800
+18002025D
 
 **Data da release:** 17/11/2025
 
@@ -1946,7 +2107,7 @@ Retornando sempre o valor inicial, não o total restante
 
 Retornando o total restante
 
-2025C1800
+18002025C
 
 **Data da release:** 01/09/2025
 
@@ -2170,7 +2331,7 @@ De " \* NO\_CREDENTIAL: quando o CPF (loggedUser) / CNPJ (businessEntity) não f
 
 Para " \* NO\_CREDENTIAL: quando o CPF (loggedUser) / CNPJ (businessEntity) não for cliente ou não possuir credencial válida/ativa para prosseguir no fluxo monitorado ou quando o HTTP response code for diferente de 201"
 
-2025B1800
+18002025B
 
 **Data da release:** 01/07/2025
 
@@ -2253,7 +2414,7 @@ Não especificado
 Domínio:  
 AUTHORIZATION\_CODE, REFRESH\_TOKEN, CLIENT\_CREDENTIALS
 
-Release 2025A / 2025A11800
+1800Release 2025A / 2025A1
 
 **Data da release:** 01/04/2025
 

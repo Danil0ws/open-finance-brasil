@@ -1,6 +1,6 @@
 # Iniciação de Pagamentos - Regras de Validação
 
-v 1.1.0
+v 1.1.1
 
 **Objetivo desta página**
 
@@ -130,7 +130,7 @@ companyProfileInfo
     
 -   Se naturezaJuridica for nulo ou vazio e porteEmpresa estiver preenchido, retorna Incompleto - sem Natureza Juridica
     
--   Se naturezaJuridica estiver preenchido e porteEmpresa estiver nulo ou vazio, retorna Incompleto - sem Porta da Empresa
+-   Se naturezaJuridica estiver preenchido e porteEmpresa estiver nulo ou vazio, retorna Incompleto - sem Porte da Empresa
     
 
 consentId

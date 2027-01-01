@@ -1,6 +1,6 @@
 # Pagamentos Automáticos - Regras de Validação
 
-v 1.1.1
+v 1.1.2
 
 **Objetivo desta página**
 
@@ -155,7 +155,7 @@ companyProfileInfo
     
 -   Se naturezaJuridica for nulo ou vazio e porteEmpresa estiver preenchido, retorna Incompleto - sem Natureza Juridica
     
--   Se naturezaJuridica estiver preenchido e porteEmpresa estiver nulo ou vazio, retorna Incompleto - sem Porta da Empresa
+-   Se naturezaJuridica estiver preenchido e porteEmpresa estiver nulo ou vazio, retorna Incompleto - sem Porte da Empresa
     
 
 dropReason
@@ -185,6 +185,8 @@ errorCodes
 -   Role = CLIENT
     
 -   **E** statusCode = 422
+    
+-   **E** método = POST
     
 -   **E** endpoint = %/automatic-payments/vx/pix/recurring-payments%
     
@@ -297,7 +299,7 @@ isRetryAccepted
     
 -   Se isRetryAccepted for vazio, retorna Vazio
     
--   Se isRetryAccepted não for true, false, TRUE ou FALSE, retorna Invalido
+-   Se isRetryAccepted não for true ou false, retorna Invalido
     
 
 journeyIsLinked
@@ -317,7 +319,7 @@ journeyIsLinked
     
 -   Se journeyIsLinked for vazio, retorna Vazio
     
--   Se journeyIsLinked não for true, false, TRUE ou FALSE, retorna Invalido
+-   Se journeyIsLinked não for true ou false, retorna Invalido
     
 
 journeyLinkId
@@ -330,7 +332,7 @@ journeyLinkId
     
 -   **E** método = POST ou GET
     
--   **E** journeyIsLinked = true ou TRUE
+-   **E** journeyIsLinked = true
     
 
 **ENTÃO**
@@ -338,6 +340,8 @@ journeyLinkId
 -   Se journeyLinkId for nulo, retorna Nulo
     
 -   Se journeyLinkId for vazio, retorna Vazio
+    
+-   Se o journeyLinkId estiver preenchido e o REGEX do journeyLinkId não for ^urn:\[a-zA-Z0-9\]\[a-zA-Z0-9-\]{0,31}:\[a-zA-Z0-9()+,\\-.:=@;$\_!\*'%\\/?#\]+$, retorna Invalido
     
 
 localInstrument
@@ -387,6 +391,8 @@ originalRecurringPaymentId
     
 -   Se o endpoint for %/automatic-payments/vx/pix/recurring-payments/{originalRecurringPaymentId}/retry **E** originalRecurringPaymentId for nulo, retorna Nulo
     
+-   Se o originalRecurringPaymentId estiver preenchido e o REGEX do originalRecurringPaymentId não for ^\[a-zA-Z0-9\]\[a-zA-Z0-9\\-\]{0,99}$, retorna Invalido
+    
 
 paymentList
 
@@ -418,7 +424,7 @@ paymentReference
     
 -   **E** endpoint = %/automatic-payments/v_x_/pix/recurring-payments ou /automatic-payments/v_x_/pix/recurring-payments/{recurringPaymentId}
     
--   **E** método = POST e PATCH  
+-   **E** método = POST ou PATCH  
     **OU** GET e statusCode diferente de 4xx e 5xx
     
 -   **E** paymentType = AUTOMATIC
@@ -472,7 +478,7 @@ personType
     
 -   Se personType for vazio, retorna Vazio
     
--   Se personType não for PF, PJ, PESSOA\_JURIDICA, PESSOA\_NATURAL, retorna Invalido
+-   Se personType não for PF, PJ, PESSOA\_JURIDICA ou PESSOA\_NATURAL, retorna Invalido
     
 
 recurringConsentId

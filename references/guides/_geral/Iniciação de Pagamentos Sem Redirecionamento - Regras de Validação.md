@@ -1,6 +1,6 @@
 # Iniciação de Pagamentos Sem Redirecionamento - Regras de Validação
 
-v 1.0.9
+v 1.0.10
 
 **Objetivo desta página**
 
@@ -86,7 +86,7 @@ companyProfileInfo
     
 -   Se naturezaJuridica for nulo ou vazio e porteEmpresa estiver preenchido, retorna Incompleto - sem Natureza Juridica
     
--   Se naturezaJuridica estiver preenchido e porteEmpresa estiver nulo ou vazio, retorna Incompleto - sem Porta da Empresa
+-   Se naturezaJuridica estiver preenchido e porteEmpresa estiver nulo ou vazio, retorna Incompleto - sem Porte da Empresa
     
 
 consentId
@@ -143,7 +143,7 @@ enrollmentId
     
     -   **E** método = POST
         
-    -   **E** statusCode = 2x
+    -   **E** statusCode = 2xx
         
 -   **OU** endpoint = %/enrollments/v_x_/enrollments/{enrollmentId}/fido-registration, %/enrollments/v_x_/enrollments/{enrollmentId}/fido-sign-options, %/enrollments/v_x_/enrollments/{enrollmentId}/risk-signals ou %/enrollments/v_x_/consents/{consentId}/authorise
     
@@ -155,6 +155,8 @@ enrollmentId
 -   Se o enrollmentId e o consentId forem simultaneamente nulos, retorna Nulo
     
 -   Se o enrollmentId e o consentId forem simultaneamente vazios, retorna Vazio
+    
+-   Se o enrollmentId estiver preenchido e o REGEX do enrollmentId não for ^urn:\[a-zA-Z0-9\]\[a-zA-Z0-9\\-\]{0,31}:\[a-zA-Z0-9()+,\\-.:=@;$\_!\*'%\\/?#\]+$, retorna Invalido
     
 
 errorCodes
@@ -233,7 +235,7 @@ journeyIsLinked
     
 -   Se journeyIsLinked for vazio, retorna Vazio
     
--   Se journeyIsLinked não for true, false, TRUE ou FALSE, retorna Invalido
+-   Se journeyIsLinked não for true ou false, retorna Invalido
     
 
 journeyLinkId
@@ -246,7 +248,7 @@ journeyLinkId
     
 -   **E** método = POST ou GET
     
--   **E** journeyIsLinked = true ou TRUE
+-   **E** journeyIsLinked = true
     
 
 **ENTÃO**
@@ -254,6 +256,8 @@ journeyLinkId
 -   Se journeyLinkId for nulo, retorna Nulo
     
 -   Se journeyLinkId for vazio, retorna Vazio
+    
+-   Se o journeyLinkId estiver preenchido e o REGEX do journeyLinkId não for ^urn:\[a-zA-Z0-9\]\[a-zA-Z0-9-\]{0,31}:\[a-zA-Z0-9()+,\\-.:=@;$\_!\*'%\\/?#\]+$, retorna Invalido
     
 
 nfcPayment
@@ -273,7 +277,7 @@ nfcPayment
     
 -   Se nfcPayment for vazio, retorna Vazio
     
--   Se nfcPayment não for true, false, TRUE ou FALSE, retorna Invalido
+-   Se nfcPayment não for true ou false, retorna Invalido
     
 
 personType
@@ -324,7 +328,7 @@ recurringConsentId
 
 -   Role = CLIENT
     
--   **E** endpoint = %/enrollments/v_%_/enrollments/{enrollmentId}/fido-sign-options ou %/enrollments/v_x_/recurring-consents/{recurringConsentId}/authorise
+-   **E** endpoint = %/enrollments/v_x_/enrollments/{enrollmentId}/fido-sign-options ou %/enrollments/v_x_/recurring-consents/{recurringConsentId}/authorise
     
 -   **E** não é método = POST com statusCode 4xx ou 5xx
     
@@ -372,8 +376,8 @@ revocationReasonCode
     
 -   **E** endpoint = %/enrollments/v_x_/enrollments/{enrollmentId}
     
--   **E** método = PATCH  
-    **OU** GET e statusCode = 200
+-   **E** método = PATCH, com qualquer statusCode  
+    **OU** método = GET e statusCode = 200
     
 
 **ENTÃO**
@@ -398,7 +402,7 @@ rp
 
 **ENTÃO**
 
--   Se rp or nulo, retorna Nulo
+-   Se rp for nulo, retorna Nulo
     
 -   Se rp for vazio, retorna Vazio
     

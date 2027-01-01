@@ -10,6 +10,20 @@ Para receber os Informas assim que forem publicados diretamente no seu e-mail, i
 
 **Data de Envio**
 
+[http://eepurl.com/mudJQ7wFV-/](http://eepurl.com/mudJQ7wFV-/)
+
+-   ERRATA: Critérios para os Testes em Produção do Piloto CIBA
+    
+-   Divulgação do Workshop do Piloto CIBA
+    
+
+[http://eepurl.com/1eT06Oq2Wm](http://eepurl.com/1eT06Oq2Wm)
+
+-   Critérios para os Testes em Produção do Piloto CIBA
+    
+-   Divulgação do Workshop do Piloto CIBA
+    
+
 [http://eepurl.com/1xEi7-q36-/](http://eepurl.com/1xEi7-q36-/)
 
 -   GO-LIVE do Novo Portal do Open Finance

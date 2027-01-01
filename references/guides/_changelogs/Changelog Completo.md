@@ -546,6 +546,21 @@ de additionalInfo
 Regras de  
 Validação
 
+1.0.9 (Consentimentos)
+
+31/12/2026
+
+-   Consentimentos:
+    
+    -   Campo expirationDateTime - ausente ou nulo não gera crítica (consentimento com prazo indeterminado, conforme as Regras de Obrigatoriedade); vazio continua retornando crítica
+        
+    -   Campo journeyIsLinked - domínio true ou false (retirados TRUE e FALSE), como nas Regras de Obrigatoriedade
+        
+    -   Campo authorisationFlowIntent - correção de digitação
+        
+
+2026D
+
 1.0.8 (Consentimentos)
 
 08/12/2026
@@ -1021,6 +1036,41 @@ Todos os produtos:
 
 Regras de  
 Validação
+
+1.1.1 (Iniciação), 1.0.10 (Sem Redirecionamento), 1.1.2 (Pagamentos Automáticos)
+
+31/12/2026
+
+-   Todos os produtos:
+    
+    -   Campo companyProfileInfo - texto do retorno corrigido para "Incompleto - sem Porte da Empresa"
+        
+-   Jornada Sem Redirecionamento:
+    
+    -   Campos journeyIsLinked e nfcPayment - domínio true ou false (retirados TRUE e FALSE), como nas Regras de Obrigatoriedade
+        
+    -   Campo journeyLinkId - condição journeyIsLinked = true (antes: true ou TRUE); quando preenchido, validado contra o padrão ^urn:\[a-zA-Z0-9\]\[a-zA-Z0-9-\]{0,31}:\[a-zA-Z0-9()+,\\-.:=@;$\_!\*'%\\/?#\]+$
+        
+    -   Campo enrollmentId - quando preenchido, validado contra o padrão ^urn:\[a-zA-Z0-9\]\[a-zA-Z0-9\\-\]{0,31}:\[a-zA-Z0-9()+,\\-.:=@;$\_!\*'%\\/?#\]+$; statusCode = 2xx (antes: 2x)
+        
+    -   Campo revocationReasonCode - condição reescrita como "método = PATCH, com qualquer statusCode OU método = GET e statusCode = 200" (sem mudança de regra)
+        
+    -   Campos rp e recurringConsentId - correções de digitação
+        
+-   Pagamentos Automáticos:
+    
+    -   Campo errorCodes - validação somente no método POST, como nas Regras de Obrigatoriedade
+        
+    -   Campos journeyIsLinked e isRetryAccepted - domínio true ou false (retirados TRUE e FALSE), como nas Regras de Obrigatoriedade
+        
+    -   Campo journeyLinkId - condição journeyIsLinked = true (antes: true ou TRUE); quando preenchido, validado contra o padrão ^urn:\[a-zA-Z0-9\]\[a-zA-Z0-9-\]{0,31}:\[a-zA-Z0-9()+,\\-.:=@;$\_!\*'%\\/?#\]+$
+        
+    -   Campo originalRecurringPaymentId - quando preenchido, validado contra o padrão ^\[a-zA-Z0-9\]\[a-zA-Z0-9\\-\]{0,99}$
+        
+    -   Campos paymentReference e personType - correções de redação
+        
+
+2026D
 
 1.1.0 (Iniciação), 1.0.9 (Sem Redirecionamento), 1.1.1 (Pagamentos Automáticos)
 
@@ -1914,6 +1964,17 @@ Campos
 Obrigatórios e  
 Opcionais
 
+1.0.2
+
+22/12/2026
+
+-   Campos os, osVersion e platform - deixam de ser obrigatórios; quando informados, os e platform devem seguir o domínio do campo
+    
+-   Campo notificationTimeStamp - regra de obrigatoriedade: informar o momento em que a transmissora disparou a notificação, mesmo que a entrega falhe ou que a aprovação seja concluída pela Central Open Finance. Sem notificação disparada, informar no reporte de /server/approval o mesmo valor do campo timestamp e não enviar reporte em /server/notification para o authReqId
+    
+
+2026D
+
 1.0.1
 
 08/12/2026
@@ -1940,6 +2001,17 @@ Opcionais
 
 Regras de  
 Validação
+
+1.0.2
+
+22/12/2026
+
+-   Campos os e platform - crítica somente quando informados com valor fora do domínio (antes: nulo e vazio também criticados)
+    
+-   Campo osVersion - sem validação (antes: nulo e vazio criticados)
+    
+
+2026D
 
 1.0.1
 
@@ -2352,6 +2424,15 @@ Release Candidate
     
 
 Calendário de releases
+
+1.0.2
+
+31/12/2026
+
+-   Calendário apresentado em tabelas, no lugar das imagens, com as mesmas datas e etapas
+    
+-   Inclusão das releases de 2027 (2027A a 2027D)
+    
 
 1.0.1
 
